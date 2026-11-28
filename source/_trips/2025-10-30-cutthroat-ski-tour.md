@@ -29,7 +29,7 @@ Since avalanche forecasts weren't being performed yet, we wanted to play it cons
 
 On the way out that morning we saw a few car's worth of people at Rainy pass, but no one was parked at Cutthroat, we had the whole place to ourselves.
 
-![Approach](/assets/images/trips/2025-10-30-cutthroat/approach.jpg "Approach"){: .shadow-5.oversized}{: loading="lazy"} <small><i>The start of the approach, before crossing the creek, the shoulder we're going to ski visible on the right.</i></small>
+![Approach](/assets/images/trips/2025-10-30-cutthroat/approach.jpg "Approach"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>The start of the approach, before crossing the creek, the shoulder we're going to ski visible on the right.</i></small>
 
 We basically followed the direct summer trail, there were a couple of skin tracks from what looked like the day before, but not many.
 
@@ -41,7 +41,7 @@ As we got higher it became more apparent how unconsolidated the snow was.
 Had there been a base it would have been stellar, but occasionally a ski would scrape all the way down the side of a hidden boulder.
 This was more apparent above tree line where wind transport had occurred.
 
-![Liberty Bell Group](/assets/images/trips/2025-10-30-cutthroat/liberty-bell-group.jpg "Liberty Bell Group"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Looking back at the Liberty Group from near the top of the shoulder, [Big Kangaroo](/trips/big-kangaroo-ski-tour) to the left and the start of [Birthday Tour](/trips/birthday-ski-tour) to the right.</i></small>
+![Liberty Bell Group](/assets/images/trips/2025-10-30-cutthroat/liberty-bell-group.jpg "Liberty Bell Group"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Looking back at the Liberty Group from near the top of the shoulder, [Big Kangaroo](/trips/big-kangaroo-ski-tour) to the left and the start of [Birthday Tour](/trips/birthday-ski-tour) to the right.</i></small>
 
 We reached to top before where the cliff band started below just as another group caught up to us.
 They were clearly better skiers than us as they all had bushy mustaches.
@@ -51,7 +51,7 @@ We discussed what are plans were for the descent and while we decided to go down
 We finished transitioning, taking in the backdrop surrounding us, and then dropped down the shoulder finding decent snow without many sharks.
 The soft snow was starting to warm up on the open slopes in the October sun, but it was a short run to treeline.
 
-![Ski Tracks](/assets/images/trips/2025-10-30-cutthroat/tracks.jpg "Ski Tracks"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Our ski tracks with Cutthroat Peak in the background.</i></small>
+![Ski Tracks](/assets/images/trips/2025-10-30-cutthroat/tracks.jpg "Ski Tracks"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Our ski tracks with Cutthroat Peak in the background.</i></small>
 
 We picked our way through the rocks, the worst part of the day, as it was nearly impossible to avoid them in some of the tight steep sections.
 Making it all the way back across the creek before transitioning again.

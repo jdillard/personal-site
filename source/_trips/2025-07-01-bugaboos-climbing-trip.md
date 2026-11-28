@@ -21,7 +21,7 @@ We drove in from the West, arriving late at some cabins in Golden for the night,
 
 The road conditions were manageable, but it seems like they have to do routine maintenance as someone was working on a section. We dragged the trailer hitch a few times. Windows of peaks poking through.
 
-![Parking Lot](/assets/images/trips/2025-07-01-bugaboos/parking-lot.jpg "Parking Lot"){: .shadow-5.oversized}{: loading="lazy"} <small><i>All loaded up and ready to hit the [trail](https://caltopo.com/m/KF4GF9V).</i></small>
+![Parking Lot](/assets/images/trips/2025-07-01-bugaboos/parking-lot.jpg "Parking Lot"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>All loaded up and ready to hit the [trail](https://caltopo.com/m/KF4GF9V).</i></small>
 
 We wrapped the car in chicken wire, zip tying pool noodles along the top to prevent scratches on the new car. Most people wrapped their cars, but some people opted to not use wire and seemed to make it out fine.
 
@@ -31,7 +31,7 @@ The packs were heavy from the start, but the true weight wouldn't be realized un
 
 It ended up being a warm day, with full sun for long sections of time.
 
-![Approach](/assets/images/trips/2025-07-01-bugaboos/approach.jpg "Approach"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Breaking out into the open fields with views of Hounds Tooth on the left and Snowpatch Spire on the right.</i></small>
+![Approach](/assets/images/trips/2025-07-01-bugaboos/approach.jpg "Approach"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Breaking out into the open fields with views of Hounds Tooth on the left and Snowpatch Spire on the right.</i></small>
  
 The views were breathtaking, but also a good excuse to catch our breath as we took in the sights and tried to identify peaks and routes to get our bearings.
 
@@ -41,7 +41,7 @@ We stopped by the hut to rest before the final push up to camp, getting to meet 
  
 At Applebee camp there were hangers to keep the packs up and away from the small critters. They filled up fast, so it was a bit of a learning curve on when it was best to have your pack up and when to take it down to arrange gear.
 
-![Applebee Camp](/assets/images/trips/2025-07-01-bugaboos/applebee-camp.jpg "Applebee Camp"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Settling down after setting up camp and discussing the next day's objective.</i></small>
+![Applebee Camp](/assets/images/trips/2025-07-01-bugaboos/applebee-camp.jpg "Applebee Camp"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Settling down after setting up camp and discussing the next day's objective.</i></small>
 
 The toilet was surprisingly nice, with one of the best views I've ever had. If only there wasn't a stream of melting snow you had to stand by while waiting in line to pee.
 
@@ -55,14 +55,14 @@ The rest of the pitches were pretty straight forward, varied, and a lot of fun. 
 
 We paused on the summit, getting a lay of the land and piecing together all the routes we had researched. We also watched the clouds from the incoming storm that was in the forecast roll in.
 
-<div class="video oversized landscape pv2">
-  <div class="fl-ns w-50-ns w-100 pl5-ns">
+<div class="video oversized landscape tw-py-2">
+  <div class="ns:tw-float-left ns:tw-w-1/2 tw-w-full ns:tw-pl-16">
     <iframe title="vimeo-player" src="https://player.vimeo.com/video/1098931219" width="640" height="360" frameborder="0"    allowfullscreen></iframe>
   </div>
-  <div class="fr-ns w-50-ns w-100 pr5-ns">
+  <div class="ns:tw-float-right ns:tw-w-1/2 tw-w-full ns:tw-pr-16">
     <iframe title="vimeo-player" src="https://player.vimeo.com/video/1150894535" width="640" height="360" frameborder="0"    allowfullscreen></iframe>
   </div>
-  <div class="cb"></div>
+  <div class="tw-clear-both"></div>
 </div>
 
 The descent was fairly trivial as we worked our way down, finding the rap rings that dropped us on the the snow, where we plunge stepped back down the way we approached in the morning.
@@ -79,7 +79,7 @@ The weather wasn't great this day either, with high winds and cold temps. We pus
 
 We attempted to simul climb as much as we could, but made slower times than expected. We made it to the first sub peak and discussed if we should go further considering the weather was only getting worse.
 
-![Pigeon Spire](/assets/images/trips/2025-07-01-bugaboos/pigeon-west-ridge.jpg "Pigeon Spire"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Two climbers that quickly soloed to the summit of Pigeon Spire.</i></small>
+![Pigeon Spire](/assets/images/trips/2025-07-01-bugaboos/pigeon-west-ridge.jpg "Pigeon Spire"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Two climbers that quickly soloed to the summit of Pigeon Spire.</i></small>
 
 We decided to call it and head back down, knowing the chances of being benighted were pretty high given our current speed.
 
@@ -87,7 +87,7 @@ We decided to call it and head back down, knowing the chances of being benighted
 
 For the last day we packed up and decided to hit up [Applebee Crack](https://www.mountainproject.com/route/112840439/applebee-crack) (5.9) on the way out as a little consolation prize. It looks burlier than it actually is and was a fun last climb.
 
-![Applebee Crack](/assets/images/trips/2025-07-01-bugaboos/applebee-crack.jpg "Applebee Crack"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Finishing up on Applebee Crack before heading back down from camp.</i></small>
+![Applebee Crack](/assets/images/trips/2025-07-01-bugaboos/applebee-crack.jpg "Applebee Crack"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Finishing up on Applebee Crack before heading back down from camp.</i></small>
 
 Since we decided to leave early due to the weather window our packs didn't get much lighter.
 

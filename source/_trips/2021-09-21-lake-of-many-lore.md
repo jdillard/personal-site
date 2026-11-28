@@ -21,7 +21,7 @@ species of native and non-native carnivorous plants, one being the ever popular
 Venus flytrap, but also a floating log island, I knew I had to figure out a
 way to see it first hand.
 
-![Makeshift Guidebook](/assets/images/trips/lake-of-many-lore-guidebook.jpg "Makeshift Guidebook"){: .shadow-5.oversized}{: loading="lazy"} <small><i>A makeshift guidebook made from an issue of [Douglasia](https://www.wnps.org/douglasia).</i></small>
+![Makeshift Guidebook](/assets/images/trips/lake-of-many-lore-guidebook.jpg "Makeshift Guidebook"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>A makeshift guidebook made from an issue of [Douglasia](https://www.wnps.org/douglasia).</i></small>
 
 We took my inflatable pack raft and three piece Easy Rider kayak carefully down
 to the water as the bog has a sensitive border of soil floating on water.
@@ -32,16 +32,16 @@ Along the edges of the bog we were able to find common sundew as well as yellow
 and purple pitcher plants.
 
 
-![Yellow pitcher plant](/assets/images/trips/lake-of-many-lore-yellow-pitcher.jpg "Yellow pitcher plant"){: .shadow-5.oversized}{: loading="lazy"}<small><i>Sarracenia flava, yellow pitcher plant. Native along the coastal plain from New Jersey to Alabama.</i></small>
+![Yellow pitcher plant](/assets/images/trips/lake-of-many-lore-yellow-pitcher.jpg "Yellow pitcher plant"){: .tw-shadow-5.oversized}{: loading="lazy"}<small><i>Sarracenia flava, yellow pitcher plant. Native along the coastal plain from New Jersey to Alabama.</i></small>
 
 The yellow pitcher plants were most prolific and are propagating more each
 year.
 
-![Purple pitcher plant](/assets/images/trips/lake-of-many-lore-purple-pitcher.jpg "Purple pitcher plant"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Sarracenia purpurea, purple pitcher plant.</i></small>
+![Purple pitcher plant](/assets/images/trips/lake-of-many-lore-purple-pitcher.jpg "Purple pitcher plant"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Sarracenia purpurea, purple pitcher plant.</i></small>
 
 It was a little late in the season to see the Sarracenia purpurea, purple pitcher plant, in it's full glory, but it still made a great showing. The nearest native populations are in Southern Alberta.
 
-![Common Sundew](/assets/images/trips/lake-of-many-lore-common-sundew.jpg "Common Sundew"){: .shadow-5.oversized}{: loading="lazy"}<small><i>Drosera rotundifolia, common sundew, a native carnivorous plant.</i></small>
+![Common Sundew](/assets/images/trips/lake-of-many-lore-common-sundew.jpg "Common Sundew"){: .tw-shadow-5.oversized}{: loading="lazy"}<small><i>Drosera rotundifolia, common sundew, a native carnivorous plant.</i></small>
 
 Unfortunately, the Venus flytraps remained elusive. Perhaps we were too late in
 the season or perhaps they finally perished, being as they come from quite a
@@ -61,7 +61,7 @@ to unload logs from the nearby rail cars and transport them to the mill located
 on the lake (as mills were steam fed and the lake water could also be used to
 store the logs, keeping them from drying out).
 
-![Moss](/assets/images/trips/lake-of-many-lore-moss.jpg "Moss"){: .shadow-5.oversized}{: loading="lazy"}<small><i>Log covered in colorful display of moss, lichen, etc.</i></small>
+![Moss](/assets/images/trips/lake-of-many-lore-moss.jpg "Moss"){: .tw-shadow-5.oversized}{: loading="lazy"}<small><i>Log covered in colorful display of moss, lichen, etc.</i></small>
 
 Over time the log platform filled with dirt, salal plants, and eventually
 trees. The small trees deemed unsatisfactory by the local beaver population now

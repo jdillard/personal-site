@@ -45,7 +45,7 @@ have to agree.
 
 ## The Approach
 
-![Mt Rainier Approach](/assets/images/trips/paradise-glacier-approach.jpg "Mt Rainier approach"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Mt. Rainier approach, heading towards Panorama Point.</i></small>
+![Mt Rainier Approach](/assets/images/trips/paradise-glacier-approach.jpg "Mt Rainier approach"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Mt. Rainier approach, heading towards Panorama Point.</i></small>
 
 The parking lot was average for a winter weekend and the sun loomed overhead,
 reminding us of the head start it got on us. We quickly got ready and started
@@ -57,7 +57,7 @@ decided to boot up it.
 The weather stayed colder and windier than we expected as we moved further and
 further up, and the cloud cover was starting to move in earlier than we expected.
 
-![Nisqually Chute close-up](/assets/images/trips/paradise-glacier-nisqually-chute.jpg "Nisqually Chute close-up"){: .shadow-5.oversized}{: loading="lazy"} <small><i>A close up of the entrance to Nisqually Chute.</i></small>
+![Nisqually Chute close-up](/assets/images/trips/paradise-glacier-nisqually-chute.jpg "Nisqually Chute close-up"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>A close up of the entrance to Nisqually Chute.</i></small>
 
 [Nisqually Chute](/trips/nisqually-bridge-run.html) looked less intimidating
 the closer we got, a welcome relief for me.
@@ -70,7 +70,7 @@ discussed if we were going with plan A or B.  It didn't take long to decide to
 drop down to Paradise Glacier, so the conversation moved to route finding
 logistics to make sure we had a safe exit.
 
-![Descending Paradise Glacier](/assets/images/trips/paradise-glacier-descent.jpg "Descending Paradise Glacier"){: .shadow-5.oversized}{: loading="lazy"}<small><i>Descending Paradise Glacier.</i></small>
+![Descending Paradise Glacier](/assets/images/trips/paradise-glacier-descent.jpg "Descending Paradise Glacier"){: .tw-shadow-5.oversized}{: loading="lazy"}<small><i>Descending Paradise Glacier.</i></small>
 
 We started by having to Work our way over icy wind scoured snow. Luckily the
 snow pack was high this time of year, so crevasses weren't much of a concern.
@@ -81,7 +81,7 @@ To do so, we traversed high on the left side, saving up enough gravity to get
 us through the second half.  After a quick rest we continue working our way
 down, gaining some speed to cross the creek and gain a small knob.
 
-![Looking back towards Paradise Glacier](/assets/images/trips/paradise-glacier-looking-back.jpg "Looking back towards Paradise Glacier"){: .shadow-5.oversized}{: loading="lazy"}<small><i>Looking back towards Paradise Glacier.</i></small>
+![Looking back towards Paradise Glacier](/assets/images/trips/paradise-glacier-looking-back.jpg "Looking back towards Paradise Glacier"){: .tw-shadow-5.oversized}{: loading="lazy"}<small><i>Looking back towards Paradise Glacier.</i></small>
 
 The back side of the knob had a short steep section that was a lot of fun.  We
 then aimed for the trees, having a blast casually cruising down through them

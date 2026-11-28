@@ -91,7 +91,7 @@ hike, with great views often cut short by the rolling fog. As we started
 climbing in elevation the light rain transitioned to a slushy sleet and then to
 snow.
 
-![Devils Pass](/assets/images/posts/devils-pass.jpg "Devil's Pass"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Rain turned to sleet then snow as we hiked through Devil's Pass</i></small>
+![Devils Pass](/assets/images/posts/devils-pass.jpg "Devil's Pass"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Rain turned to sleet then snow as we hiked through Devil's Pass</i></small>
 
 The shelter was a welcome sight upon arrival and we immediately set out on
 gathering fire supplies before everything became drenched. We ended up spending
@@ -117,7 +117,7 @@ others were helping out in that regard.
 > **Side Note:** If you are handy and decide to stop at the shelter, maybe
 replace a shingle or two with the hammer, nails, and shingles left in the corner.
 
-![Devils Park Shelter](/assets/images/posts/devils-park-shelter.jpg "Devil's Park Shelter"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Devil's Park Shelter where we were able to dry out most of our things</i></small>
+![Devils Park Shelter](/assets/images/posts/devils-park-shelter.jpg "Devil's Park Shelter"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Devil's Park Shelter where we were able to dry out most of our things</i></small>
 
 ## Day 3 - Crater Mountain
 
@@ -133,7 +133,7 @@ obvious milestone, before taking the short summit trail to the right. The other
 trail to the left is known to be more treacherous as it has a higher summit and
 our conditions were less than ideal to begin with.
 
-![Crater Lake](/assets/images/posts/crater-lake.jpg "Crater Lake"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Coming up on Crater Lake on the way to summit Crater Mountain</i></small>
+![Crater Lake](/assets/images/posts/crater-lake.jpg "Crater Lake"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Coming up on Crater Lake on the way to summit Crater Mountain</i></small>
 
 The hike up to the lower summit had more downed trees over the path, but without
 packs it was trivial to cross them. The weather cleared a little and we had
@@ -146,7 +146,7 @@ The view from the lower summit is incredible, with a view of Jack Mountain over
 a glacial lake. The upper summit is said to be in the top 5 views for the North
 Cascade region by the out-of-print classic, [*Routes and Rocks*](https://www.thriftbooks.com/w/routes-and-rocks-hikers-guide-to-the-north-cascades-from-glacier-peak-to-lake-chelan/13864318).
 
-![Crater Mountain](/assets/images/posts/crater-mountain.jpg "Crater Mountain"){: .shadow-5.oversized}{: loading="lazy"} <small><i>The view of Jack Mountain from the lower summit of Crater Mountain</i></small>
+![Crater Mountain](/assets/images/posts/crater-mountain.jpg "Crater Mountain"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>The view of Jack Mountain from the lower summit of Crater Mountain</i></small>
 
 We hung out at the top a little bit, then after taking our fill of pictures,
 headed back down to camp and start supper. When we got back to camp there was an

@@ -8,8 +8,8 @@ cover: false
 {% assign sorted = (site.trips | sort: 'date') | reverse %}
 {% for post in sorted %}
 
-<article style="margin-left: -8px;margin-right: -8px;" class="hide-child tw-font-sans tw-mx-auto tw-text-base tw-leading-normal tw-my-5 ns:tw-pt-3 tw-pt-2 tw-pb-3 hover:tw-bg-near-white tw-border-0 tw-border-l-4 tw-border-solid tw-border-white hover:tw-border-light-red">
-    <div style="margin-left: -50px;width: 25%;" class="grow tw-float-left ns:tw-pr-3 ns:tw-block tw-hidden tw-mb-4 ns:tw-mb-0 tw-w-full">
+<article style="margin-left: -8px;margin-right: -8px;" class="tw-group tw-font-sans tw-mx-auto tw-text-base tw-leading-normal tw-my-5 ns:tw-pt-3 tw-pt-2 tw-pb-3 hover:tw-bg-near-white tw-border-0 tw-border-l-4 tw-border-solid tw-border-white hover:tw-border-light-red">
+    <div style="margin-left: -50px;width: 25%;" class="tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus:tw-scale-105 active:tw-scale-90 tw-float-left ns:tw-pr-3 ns:tw-block tw-hidden tw-mb-4 ns:tw-mb-0 tw-w-full">
         <a href="{{ post.url }}">
             <img src="{{ post.image.path }}" class="tw-block tw-shadow-lg tw-rounded-lg" alt="{{ post.title }}" loading="lazy">
         </a>
@@ -27,11 +27,11 @@ cover: false
                     {{ post.date | date: "%B %d, %Y" }}
                 </time>
                 {% for category in post.categories %}
-                <a class="link dim tw-text-xs tw-rounded tw-px-2 tw-mb-2 tw-hidden ns:tw-inline-block tw-text-white tw-bg-silver" href="/trips/archive.html#{{ category }}">{{ category }}</a>
+                <a class="tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus:tw-opacity-50 active:tw-opacity-80 tw-text-xs tw-rounded tw-px-2 tw-mb-2 tw-hidden ns:tw-inline-block tw-text-white tw-bg-silver" href="/trips/archive.html#{{ category }}">{{ category }}</a>
                 {% endfor %}
             </div>
             <!--show Read More link/button on parent hover-->
-            <a class="child grow tw-rounded-full tw-font-bold tw-text-light-red hover:tw-text-white hover:tw-bg-light-red tw-no-underline tw-border tw-border-solid tw-border-current tw-py-1 tw-px-3 tw-inline-flex tw-items-center tw-mr-3" href="{{ post.url }}">
+            <a class="tw-opacity-0 tw-transition-opacity group-hover:tw-opacity-100 group-focus-within:tw-opacity-100 tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus:tw-scale-105 active:tw-scale-90 tw-rounded-full tw-font-bold tw-text-light-red hover:tw-text-white hover:tw-bg-light-red tw-no-underline tw-border tw-border-solid tw-border-current tw-py-1 tw-px-3 tw-inline-flex tw-items-center tw-mr-3" href="{{ post.url }}">
                 Read More
                 <svg class="tw-w-4" data-icon="chevronRight" viewBox="0 0 32 32" style="fill:currentcolor">
                     <title>chevronRight icon</title>
@@ -45,5 +45,5 @@ cover: false
 {% endfor %}
 
 <p class="tw-mx-auto tw-text-center">
-    <a class="link dim tw-text-sm ns:tw-px-4 tw-px-3 ns:tw-py-3 tw-py-2 tw-mb-2 tw-inline-block tw-text-white tw-bg-light-red" href="/trips/archive.html">View Archive</a>
+    <a class="tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus:tw-opacity-50 active:tw-opacity-80 tw-text-sm ns:tw-px-4 tw-px-3 ns:tw-py-3 tw-py-2 tw-mb-2 tw-inline-block tw-text-white tw-bg-light-red" href="/trips/archive.html">View Archive</a>
 </p>

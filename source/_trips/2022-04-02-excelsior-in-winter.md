@@ -32,7 +32,7 @@ This was the first hike approach I had done for a ski objective and while it
 wasn't as enjoyable for me as skinning through snow covered trees, it was nice
 to be able to gain elevation faster and more efficiently.
 
-![Excelsior Approach](/assets/images/trips/excelsior-in-winter-approach.jpg "Excelsior approach"){: .shadow-5.oversized}{: loading="lazy"} <small><i>The approach to Excelsior from the Highway 542 trailhead.</i></small>
+![Excelsior Approach](/assets/images/trips/excelsior-in-winter-approach.jpg "Excelsior approach"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>The approach to Excelsior from the Highway 542 trailhead.</i></small>
 
 I was the only skier that day, and while it was funny to pass people on a
 dirt trail with a full ski setup on my back, everyone I passed was stoked
@@ -42,14 +42,14 @@ Once I got to the tree line the landscape was flat white. Clouds rolled through
 and the sun shined through gaps in the clouds providing beams of contrast that
 scanned the terrain.
 
-![The West Face of Excelsior](/assets/images/trips/excelsior-in-winter-west-face.jpg "The West Face of Excelsior"){: .shadow-5.oversized}{: loading="lazy"}<small><i>The West bowl is much shallower, resulting in shorter runs.</i></small>
+![The West Face of Excelsior](/assets/images/trips/excelsior-in-winter-west-face.jpg "The West Face of Excelsior"){: .tw-shadow-5.oversized}{: loading="lazy"}<small><i>The West bowl is much shallower, resulting in shorter runs.</i></small>
 
 The West Face provides a nice short runs, with the snow piling up in
 interesting folds. There is also the option of skiing the face on the other
 side of the saddle, but it's a popular snowmobiling spot and they might beat
 you to the powder.
 
-![The East Face of Excelsior](/assets/images/trips/excelsior-in-winter-east-face.jpg "The East Face of Excelsior"){: .shadow-5.oversized}{: loading="lazy"}<small><i>The East face of Excelsior provides the chance for the longest run.</i></small>
+![The East Face of Excelsior](/assets/images/trips/excelsior-in-winter-east-face.jpg "The East Face of Excelsior"){: .tw-shadow-5.oversized}{: loading="lazy"}<small><i>The East face of Excelsior provides the chance for the longest run.</i></small>
 
 The East face is where it's at, providing a much longer almost 400 foot run,
 allowing several options for creative turns. There are also two other faces

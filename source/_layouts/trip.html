@@ -6,9 +6,9 @@ js_includes:
 ---
 
 <main {% if page.cover %}class="post-cover"{% endif %}>
-    <article style="box-shadow: 0px 15px 17px rgb(50 50 50 / 26%);" class="avenir tw-p-2 tw-mx-auto tw-max-w-5xl tw-bg-white tw-text-black/70 tw-border-solid tw-border-x tw-border-y-0 tw-border-near-white">
+    <article style="box-shadow: 0px 15px 17px rgb(50 50 50 / 26%);" class="tw-font-avenir tw-p-2 tw-mx-auto tw-max-w-5xl tw-bg-white tw-text-black/70 tw-border-solid tw-border-x tw-border-y-0 tw-border-near-white">
         <header>
-            <h1 class="ns:tw-text-5xl tw-text-2xl tw-mx-auto tw-text-center tw-max-w-5xl ns:tw-mt-20 tw-mt-8 tw-mb-8 tw-text-black/70 tw-font-athelas !tw-leading-snug avenir">{{ page.title }}</h1>
+            <h1 class="ns:tw-text-5xl tw-text-2xl tw-mx-auto tw-text-center tw-max-w-5xl ns:tw-mt-20 tw-mt-8 tw-mb-8 tw-text-black/70 tw-font-athelas !tw-leading-snug">{{ page.title }}</h1>
             <div class="ns:tw-text-base tw-text-xs tw-mx-auto tw-max-w-6-5 tw-mx-1 tw-px-2 tw-py-1 tw-text-right tw-font-sans tw-leading-normal tw-text-gray">
                 <a class="tw-float-left tw-no-underline fancy-link tw-relative tw-text-gray hover:tw-text-light-red" href="https://github.com/jdillard/personal-site/commits/master/source/{{ page.path }}" target="_blank" rel="noopener"><time datetime="{{ page.date | date:"%Y-%m-%d" }}">{{ page.date | date: "%B %d, %Y" }}</time></a>
                 {% if page.categories.size > 0 %}
@@ -34,8 +34,7 @@ js_includes:
             <p class="tw-leading-normal tw-text-sm tw-text-black/70">
                 Here are organizations that need help to make sure the beauty and
                 abundance is still there the next time you visit. For more information,
-                see the <a class="tw-no-underline fancy-link tw-relative tw-text-light-red
-                hover:tw-text-light-red" href="/get-involved"> Get Involved</a> section.
+                see the <a class="tw-no-underline fancy-link tw-relative tw-text-light-red hover:tw-text-light-red" href="/get-involved"> Get Involved</a> section.
             </p>
             <div id="resources" data-state="{{ page.state }}" data-type="{{ page.type }}"></div>
         </div>

@@ -53,14 +53,14 @@ the pressure of the conga line behind us. Along the way, we talked to an older
 gentleman for a bit that looked like he frequented the area, and it was great
 to get some insights and share concerns and goals for the day.
 
-![Nisqually Chute Approach](/assets/images/trips/nisqually-chute-approach.jpg "Nisqually Chute Approach"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Taking a quick break to appreciate the beautiful sights of the Nisqually Chute.</i></small>
+![Nisqually Chute Approach](/assets/images/trips/nisqually-chute-approach.jpg "Nisqually Chute Approach"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Taking a quick break to appreciate the beautiful sights of the Nisqually Chute.</i></small>
 
 Given the power of the sun and the head start it got on us this morning, we
 split off from the main crowd early and decided to only go up as far as we
 needed to drop into the chute so the snow didn't bake anymore than it already
 had.
 
-![Nisqually Chute Ant Farm](/assets/images/trips/nisqually-chute-ant-farm.jpg "Nisqually Chute Ant Farm"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Looking back it looked like someone spilled an ant farm.</i></small>
+![Nisqually Chute Ant Farm](/assets/images/trips/nisqually-chute-ant-farm.jpg "Nisqually Chute Ant Farm"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Looking back it looked like someone spilled an ant farm.</i></small>
 
 Once we neared the transition spot we picked out at top of rock outcrop, the
 clouds rolled in over the Nisqually River valley. By the time we finished
@@ -69,7 +69,7 @@ first, and I made sure to get a video of him going down, which seemed to last
 forever, but in reality was around a minute long. At that point, the shear size
 of the chute started to sink in.
 
-![Down Nisqually Chute](/assets/images/trips/nisqually-chute-down-the-chute.jpg "Down Nisqually Chute"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Michael dropping in on the Nisqually Chute.</i></small>
+![Down Nisqually Chute](/assets/images/trips/nisqually-chute-down-the-chute.jpg "Down Nisqually Chute"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Michael dropping in on the Nisqually Chute.</i></small>
 
 He gets skiers right over the lip at the bottom of the run and signals that he
 is in an island of safety. I start making my turns, and the chute feels like a
@@ -81,12 +81,12 @@ island of safety it started to get soft, warm, and grabby. We decide to finish
 the bridge run, versus skin up and out, and made some miserable turns down to
 the next section.
 
-![Nisqually Chute Post Run](/assets/images/trips/nisqually-chute-after.jpg "Nisqually Chute Post Run"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Looking back at the chute. We stopped to watch some others drop into the chute that's looker's right.</i></small>
+![Nisqually Chute Post Run](/assets/images/trips/nisqually-chute-after.jpg "Nisqually Chute Post Run"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Looking back at the chute. We stopped to watch some others drop into the chute that's looker's right.</i></small>
 
 The snow got better for the next set of turns, We weren't sure if it was
 reverse corn from the cloud cover, or had just been more protected from the sun.
 
-![Nisqually Chute Half Way](/assets/images/trips/nisqually-chute-half-way.jpg "Nisqually Chute Half Way"){: .shadow-5.oversized}{: loading="lazy"} <small><i>There was a nice section of corn half way down the run.</i></small>
+![Nisqually Chute Half Way](/assets/images/trips/nisqually-chute-half-way.jpg "Nisqually Chute Half Way"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>There was a nice section of corn half way down the run.</i></small>
 
 From there we followed the tracks that were in ahead of use to the right into more
 grabby snow, trying to keep speed, but ultimately having to do the awkward ski
@@ -97,7 +97,7 @@ stepping up the hill so we could build up enough gravity to side hill out.
 > ended up catching up and took the more left, Southern, route staying
 > high and were able to cruise out with out much effort.
 
-![Nisqually Chute Last Leg](/assets/images/trips/nisqually-chute-last-leg.jpg "Nisqually Chute Last Leg"){: .shadow-5.oversized}{: loading="lazy"} <small><i>The last leg of the run with the bridge in sight.</i></small>
+![Nisqually Chute Last Leg](/assets/images/trips/nisqually-chute-last-leg.jpg "Nisqually Chute Last Leg"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>The last leg of the run with the bridge in sight.</i></small>
 
 Skiing along the creek on the way out was beautiful. We reached the bridge
 around 1:00PM and took some obligatory bridge pics, then finished the day at

@@ -1,5 +1,5 @@
 #blockquote styles
-info-box: grow .shadow-5 .dark-blue .bg-lightest-blue .bl .bw3 .b--dark-blue
-tip-box: grow .shadow-5 .dark-green .bg-light-green .bl .bw3 .b--dark-green
-warning-box: grow .shadow-5 .red .bg-light-yellow .bl .bw3 .b--red
-quote: grow .shadow-5 .bg-near-white .bl .bw3 .b--silver
+info-box: .tw-shadow-5 .tw-text-dark-blue .tw-bg-lightest-blue .tw-border-0 .tw-border-l-8 .tw-border-solid .tw-border-dark-blue
+tip-box: .tw-shadow-5 .tw-text-dark-green .tw-bg-light-green .tw-border-0 .tw-border-l-8 .tw-border-solid .tw-border-dark-green
+warning-box: .tw-shadow-5 .tw-text-red .tw-bg-light-yellow .tw-border-0 .tw-border-l-8 .tw-border-solid .tw-border-red
+quote: .tw-shadow-5 .tw-bg-near-white .tw-border-0 .tw-border-l-8 .tw-border-solid .tw-border-silver
