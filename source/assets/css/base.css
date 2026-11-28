@@ -1,15 +1,4 @@
-
-// Converted Variables
-
-
-// Custom Media Query Variables
-
-
-/*
- 
-  BOX SIZING
-
-*/
+/* Element-level base styles kept from Tachyons (Tailwind preflight is disabled) */
 
 html,
 body,
@@ -48,3 +37,4 @@ input[type="url"],
   box-sizing: border-box;
 }
 
+img { max-width: 100%; }
