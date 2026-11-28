@@ -1,23 +1,23 @@
 {{#each @root}}
-<div class="mv4 shadow-5 bg-white mh2-ns mh0 pa3 f7 ba b--light-gray" style="transform: translateZ(0);">
-  <a class="no-underline fancy-link black-70 hover-light-red" href="{{this.url}}">
-    <span class="pv0-ns pv1 b f4-ns f5 lh-copy">{{this.name}}</span>
+<div class="tw-my-8 tw-shadow-5 tw-bg-white ns:tw-mx-2 tw-mx-0 tw-p-4 tw-text-xs tw-border tw-border-solid tw-border-light-gray" style="transform: translateZ(0);">
+  <a class="tw-no-underline fancy-link tw-text-black/70 hover:tw-text-light-red" href="{{this.url}}">
+    <span class="ns:tw-py-0 tw-py-1 tw-font-bold ns:tw-text-xl tw-text-base tw-leading-normal">{{this.name}}</span>
   </a>
-  <p class="lh-copy mt2 mb3 mid-gray">{{this.desc}}</p>
-  <span class="gray">
-    <svg aria-label="stargazers" class="v-mid ml2 mr" height="16" role="img" viewBox="0 0 14 16" width="14">
+  <p class="tw-leading-normal tw-mt-2 tw-mb-4 tw-text-mid-gray">{{this.desc}}</p>
+  <span class="tw-text-gray">
+    <svg aria-label="stargazers" class="tw-align-middle tw-ml-2 mr" height="16" role="img" viewBox="0 0 14 16" width="14">
       <path fill-rule="evenodd" d="M14 6l-4.9-.64L7 1 4.9 5.36 0 6l3.6 3.26L2.67 14 7 11.67 11.33 14l-.93-4.74z"></path>
     </svg>
     {{this.stargazers}}
-    <svg aria-hidden="true" class="v-mid ml2 mr1" height="16" viewBox="0 0 14 16" width="14">
+    <svg aria-hidden="true" class="tw-align-middle tw-ml-2 tw-mr-1" height="16" viewBox="0 0 14 16" width="14">
       <path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path>
     </svg>
     {{this.contributors}}
-    <span class="fr"><strong>Last Change:</strong> {{this.last_push}}</span>
+    <span class="tw-float-right"><strong>Last Change:</strong> {{this.last_push}}</span>
   </span>
 </div>
 {{else}}
-<div class="ma2 pa3 f4-ns f5 ba b--light-gray">
-  <span class="pv0-ns pv1 b lh-copy">There was an error.</span>
+<div class="tw-m-2 tw-p-4 ns:tw-text-xl tw-text-base tw-border tw-border-solid tw-border-light-gray">
+  <span class="ns:tw-py-0 tw-py-1 tw-font-bold tw-leading-normal">There was an error.</span>
 </div>
 {{/each}}

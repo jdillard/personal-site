@@ -81,20 +81,20 @@ function articles(items=[], current_item, active_item, active_type) {
     var found = types.some(el => el.type === item.type);
     if(!found) {
       if(item.type === active_type) {
-        types.push({"color": "light-red", "type": item.type});
+        types.push({"bg_class": "tw-bg-light-red", "type": item.type});
       } else {
-        types.push({"color": "silver", "type": item.type});
+        types.push({"bg_class": "tw-bg-silver", "type": item.type});
       }
     }
   });
   var related_items = items.data.reduce(function(res, item) {
     if(item.type == active_type && item.title != current_item) {
       if((active_item && active_item == item.title) || (!active_item && res.length == 0)) {
-        item['border_color'] = 'light-red';
-        item['text_color'] = 'light-red';
+        item['border_class'] = 'tw-border-light-red';
+        item['text_class'] = 'tw-text-light-red';
       } else {
-        item['border_color'] = 'white';
-        item['text_color'] = 'black-70';
+        item['border_class'] = 'tw-border-white';
+        item['text_class'] = 'tw-text-black/70';
       }
       const date = new Date(item['date_published']);
       item['date_published'] = date.toLocaleDateString("en-US", { year: 'numeric', month: 'long', day: 'numeric' });

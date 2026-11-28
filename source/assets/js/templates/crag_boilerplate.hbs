@@ -1,30 +1,30 @@
-<div id="crag-{{this.number}}" data-crag="{{this.number}}" class="crag-weather mv2 mh2-ns mh0 f7 bg-white ba b--moon-gray shadow-4">
-  <div id="overview-{{this.number}}" id="{{this.slug}}" class="bl bw3">
-    <div class="flex flex-column flex-row-ns pa3">
-      <div class="pr3-ns mb2 mb0-ns w-100 w-40-ns">
-        <a class="sans-serif pv0-ns mv0 b f3-ns f4 lh-copy no-underline relative fancy-link hover-light-red black-70" href="https://forecast.weather.gov/MapClick.php?lat={{this.coordinates.[1]}}&lon={{this.coordinates.[0]}}">{{this.name}}</a> <a href="{{this.mountainProject}}"><img class="w1 ml2" alt="Mountain Project" title="Mountain Project" src="/assets/images/svg/mountain-project-logo.svg"></a>
+<div id="crag-{{this.number}}" data-crag="{{this.number}}" class="crag-weather tw-text-xs tw-bg-white tw-border tw-border-solid tw-border-moon-gray tw-shadow-4">
+  <div id="overview-{{this.number}}" id="{{this.slug}}" class="tw-border-0 tw-border-l-8 tw-border-solid">
+    <div class="tw-flex tw-flex-col ns:tw-flex-row tw-p-4">
+      <div class="ns:tw-pr-4 tw-mb-2 ns:tw-mb-0 tw-w-full ns:tw-w-2/5">
+        <a class="tw-font-sans ns:tw-py-0 tw-my-0 tw-font-bold ns:tw-text-2xl tw-text-xl tw-leading-normal tw-no-underline tw-relative fancy-link hover:tw-text-light-red tw-text-black/70" href="https://forecast.weather.gov/MapClick.php?lat={{this.coordinates.[1]}}&lon={{this.coordinates.[0]}}">{{this.name}}</a> <a href="{{this.mountainProject}}"><img class="tw-w-4 tw-ml-2" alt="Mountain Project" title="Mountain Project" src="/assets/images/svg/mountain-project-logo.svg"></a>
       </div>
-      <div class="mb2 mb0-ns w-100 w-60-ns">
-        <div class="mid-gray pv2 ph3 lh-copy ba b--light-gray bg-near-white">{{this.note}}</div>
+      <div class="tw-mb-2 ns:tw-mb-0 tw-w-full ns:tw-w-3/5">
+        <div class="tw-text-mid-gray tw-py-2 tw-px-4 tw-leading-normal tw-border tw-border-solid tw-border-light-gray tw-bg-near-white">{{this.note}}</div>
       </div>
     </div>
-    <div id="observation-{{this.number}}" class="flex flex-column flex-row-ns ph3 pb3">
-      <div class="w-100 w-40-ns ml2-ns mv0-ns mv2 mid-gray lh-copy ba b--light-gray">
-        <div class="tc bg-mid-gray white">Past Precipitation</div>
-        <svg class="cf" id="precip-{{this.number}}" width="300" height="65"></svg>
-        <div class="fl w-50 ph2 tc bt b--light-gray"><span id="precip-total-{{this.number}}"></span></div>
-        <div class="fr w-50 ph2 tc bl bt b--light-gray"><span id="precip-period-{{this.number}}"></span></div>
+    <div id="observation-{{this.number}}" class="tw-flex tw-flex-col ns:tw-flex-row tw-px-4 tw-pb-4">
+      <div class="tw-w-full ns:tw-w-2/5 ns:tw-ml-2 ns:tw-my-0 tw-my-2 tw-text-mid-gray tw-leading-normal tw-border tw-border-solid tw-border-light-gray">
+        <div class="tw-text-center tw-bg-mid-gray tw-text-white">Past Precipitation</div>
+        <svg class="tw-flow-root" id="precip-{{this.number}}" width="300" height="65"></svg>
+        <div class="tw-float-left tw-w-1/2 tw-px-2 tw-text-center tw-border-0 tw-border-t tw-border-solid tw-border-light-gray"><span id="precip-total-{{this.number}}"></span></div>
+        <div class="tw-float-right tw-w-1/2 tw-px-2 tw-text-center tw-border-0 tw-border-l tw-border-t tw-border-solid tw-border-light-gray"><span id="precip-period-{{this.number}}"></span></div>
       </div>
-      <div class="w-100 w-30-ns ml3-ns mid-gray lh-copy ba b--light-gray">
-        <div class="tc bg-mid-gray white">Forecast</div>
-        <div class="pa2 cf bb b--light-gray" style="min-height:6em">
+      <div class="tw-w-full ns:tw-w-[30%] ns:tw-ml-4 tw-text-mid-gray tw-leading-normal tw-border tw-border-solid tw-border-light-gray">
+        <div class="tw-text-center tw-bg-mid-gray tw-text-white">Forecast</div>
+        <div class="tw-p-2 tw-flow-root tw-border-0 tw-border-b tw-border-solid tw-border-light-gray" style="min-height:6em">
           <strong>Start Date:</strong> <span id="forecast-start-{{this.number}}"></span><br />
           <strong>End Date:</strong> <span id="forecast-end-{{this.number}}"></span><br />
         </div>
-        <div class="fl w-100 ph2 tc"><span id="last-forecast-{{this.number}}"></span></div>
+        <div class="tw-float-left tw-w-full tw-px-2 tw-text-center"><span id="last-forecast-{{this.number}}"></span></div>
       </div>
     </div>
   </div>
   <div id="forecast-{{this.number}}"></div>
 </div>
-<hr id="hr-{{this.number}}" class="mw5 p0 mv4 o-70 b0 bt b--light-red light-red bg-light-red">
+<hr id="hr-{{this.number}}" class="tw-max-w-64 p0 tw-my-8 tw-opacity-70 b0 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">

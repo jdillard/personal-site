@@ -1,13 +1,13 @@
 {{#ifEquals data.offSeason false}}
 {{#if data.expired}}
-<hr class="mw6-ns mw5 mv0 p0 b0 bt bw1 b--light-red light-red bg-light-red">
-<div class="mt3 mb4 pa3 tc mw6 center ba b--light-gray black-70 bg-near-white shadow-5">
-    <p class="mt2 mb2 f6">See the <a class="light-red" href="{{ map_url }}">avalanche map</a> for zones, forecasts, and CalTopo layers.</p>
+<hr class="ns:tw-max-w-lg tw-max-w-64 tw-my-0 p0 b0 tw-border-0 tw-border-t-2 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+<div class="tw-mt-4 tw-mb-8 tw-p-4 tw-text-center tw-max-w-lg tw-mx-auto tw-border tw-border-solid tw-border-light-gray tw-text-black/70 tw-bg-near-white tw-shadow-5">
+    <p class="tw-mt-2 tw-mb-2 tw-text-sm">See the <a class="tw-text-light-red" href="{{ map_url }}">avalanche map</a> for zones, forecasts, and CalTopo layers.</p>
 </div>
 {{else}}
-<hr class="mw6-ns mw5 mv0 p0 b0 bt bw1 b--light-red light-red bg-light-red"><div class="mt3 mb4 b f3-ns tc f4 black-70">Avalanche Danger <a href="{{ data.url }}"><img style="width: 15px;" src="/assets/images/svg/info-icon.svg"/></a></div>
-<table class="f5-ns f6 collapse black-70 w-80-ns center">
-    <thead class="tc">
+<hr class="ns:tw-max-w-lg tw-max-w-64 tw-my-0 p0 b0 tw-border-0 tw-border-t-2 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red"><div class="tw-mt-4 tw-mb-8 tw-font-bold ns:tw-text-2xl tw-text-center tw-text-xl tw-text-black/70">Avalanche Danger <a href="{{ data.url }}"><img style="width: 15px;" src="/assets/images/svg/info-icon.svg"/></a></div>
+<table class="ns:tw-text-base tw-text-sm tw-border-collapse tw-border-spacing-0 tw-text-black/70 ns:tw-w-4/5 tw-mx-auto">
+    <thead class="tw-text-center">
         <tr>
             <td></td>
             {{#each data.danger}}
@@ -16,43 +16,43 @@
         </tr>
     </thead>
     <tbody>
-        <tr class="bg-near-white">
-            <td class="b bw2 ba b--white pv3 ph2 tc">Above Treeline</td>
+        <tr class="tw-bg-near-white">
+            <td class="tw-font-bold tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-2 tw-text-center">Above Treeline</td>
             {{#each data.danger}}
-            <td class="tc bw2 ba b--white pv3 ph3">
+            <td class="tw-text-center tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-4">
                 {{upper_name}}
-                <a href="{{ @root.data.url }}"><img class="v-mid" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ upper_num }}.svg" /></a>
+                <a href="{{ @root.data.url }}"><img class="tw-align-middle" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ upper_num }}.svg" /></a>
             </td>
             {{/each}}
         </tr>
-        <tr class="bg-light-gray">
-            <td class="b bw2 ba b--white pv3 ph2 tc">Near Treeline</td>
+        <tr class="tw-bg-light-gray">
+            <td class="tw-font-bold tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-2 tw-text-center">Near Treeline</td>
             {{#each data.danger}}
-            <td class="tc bw2 ba b--white pv3 ph3">
+            <td class="tw-text-center tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-4">
                 {{ middle_name }}
-                <a href="{{ @root.data.url }}"><img class="v-mid" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ middle_num }}.svg" /></a>
+                <a href="{{ @root.data.url }}"><img class="tw-align-middle" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ middle_num }}.svg" /></a>
             </td>
             {{/each}}
         </tr>
-        <tr class="bg-moon-gray">
-            <td class="b bw2 ba b--white pv3 ph2 tc">Below Treeline</td>
+        <tr class="tw-bg-moon-gray">
+            <td class="tw-font-bold tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-2 tw-text-center">Below Treeline</td>
             {{#each data.danger}}
-            <td class="tc bw2 ba b--white pv3 ph3">
+            <td class="tw-text-center tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-4">
                 {{ lower_name }}
-                <a href="{{ @root.data.url }}"><img class="v-mid" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ lower_num }}.svg" /></a>
+                <a href="{{ @root.data.url }}"><img class="tw-align-middle" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ lower_num }}.svg" /></a>
             </td>
             {{/each}}
         </tr>
     </tbody>
 </table>
-<p class="black-70 f6 tc"><strong>Issued:</strong> {{ data.published }} <strong>Expires:</strong> {{ data.expires }} <strong>Provided By:</strong> <a class="no-underline fancy-link relative light-red hover-light-red" href="{{ data.url }}">{{ data.name }}</a></p>
-<div class="pa3 tc mw6 center ba b--light-gray black-70 bg-near-white shadow-5 mt4">
-  <a href="{{ map_url }}" class="b mid-gray">View CalTopo Avalanche Layers</a>
+<p class="tw-text-black/70 tw-text-sm tw-text-center"><strong>Issued:</strong> {{ data.published }} <strong>Expires:</strong> {{ data.expires }} <strong>Provided By:</strong> <a class="tw-no-underline fancy-link tw-relative tw-text-light-red hover:tw-text-light-red" href="{{ data.url }}">{{ data.name }}</a></p>
+<div class="tw-p-4 tw-text-center tw-max-w-lg tw-mx-auto tw-border tw-border-solid tw-border-light-gray tw-text-black/70 tw-bg-near-white tw-shadow-5 tw-mt-8">
+  <a href="{{ map_url }}" class="tw-font-bold tw-text-mid-gray">View CalTopo Avalanche Layers</a>
 </div>
 {{/if}}
 {{else}}
-<hr class="mw6-ns mw5 mv0 p0 b0 bt bw1 b--light-red light-red bg-light-red">
-<div class="mt3 mb4 pa3 tc mw6 center ba b--light-gray black-70 bg-near-white shadow-5">
-    <p class="mt2 mb2 f6">See the <a class="light-red" href="{{ map_url }}">avalanche map</a> for zones, forecasts, and CalTopo layers.</p>
+<hr class="ns:tw-max-w-lg tw-max-w-64 tw-my-0 p0 b0 tw-border-0 tw-border-t-2 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+<div class="tw-mt-4 tw-mb-8 tw-p-4 tw-text-center tw-max-w-lg tw-mx-auto tw-border tw-border-solid tw-border-light-gray tw-text-black/70 tw-bg-near-white tw-shadow-5">
+    <p class="tw-mt-2 tw-mb-2 tw-text-sm">See the <a class="tw-text-light-red" href="{{ map_url }}">avalanche map</a> for zones, forecasts, and CalTopo layers.</p>
 </div>
 {{/ifEquals}}

@@ -89,20 +89,20 @@ function trips(trips=[], current_trip, active_trip, active_type) {
     const found = types.some(el => el.type === trip.type);
     if(!found) {
       if(trip.type === active_type) {
-        types.push({"color": "light-red", "type": trip.type});
+        types.push({"bg_class": "tw-bg-light-red", "type": trip.type});
       } else {
-        types.push({"color": "silver", "type": trip.type});
+        types.push({"bg_class": "tw-bg-silver", "type": trip.type});
       }
     }
   });
   const related_trips = trips.data.reduce((res, trip) => {
     if(trip.type == active_type && trip.title != current_trip) {
       if((active_trip && active_trip == trip.title) || (!active_trip && res.length == 0)) {
-        trip['border_color'] = 'light-red';
-        trip['text_color'] = 'light-red';
+        trip['border_class'] = 'tw-border-light-red';
+        trip['text_class'] = 'tw-text-light-red';
       } else {
-        trip['border_color'] = 'white';
-        trip['text_color'] = 'black-70';
+        trip['border_class'] = 'tw-border-white';
+        trip['text_class'] = 'tw-text-black/70';
       }
       const date = new Date(trip['date_published']);
       trip['date_published'] = date.toLocaleDateString("en-US", { year: 'numeric', month: 'long', day: 'numeric' });

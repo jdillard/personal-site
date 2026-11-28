@@ -1,16 +1,16 @@
 {{#each @root}}
-  <div class="tc" style="flex:1;">
-    <div class="flex items-stretch justify-center flex-row flex-column-ns">
+  <div class="tw-text-center" style="flex:1;">
+    <div class="tw-flex tw-items-stretch tw-justify-center tw-flex-row ns:tw-flex-col">
       {{#if isDaytime}}
-      <div class="mid-gray bb bw2 b--{{color}} f6-ns f4 ph1 pt2 pb0 lh-copy flex flex-column">
+      <div class="tw-text-mid-gray tw-border-0 tw-border-b-4 tw-border-solid {{border_class}} ns:tw-text-sm tw-text-xl tw-px-1 tw-pt-2 tw-pb-0 tw-leading-normal tw-flex tw-flex-col">
       {{else}}
-      <div class="white bb bw2 b--{{color}} bg-mid-gray f6-ns f4 ph1 pt2 pb0 lh-copy flex flex-column">
+      <div class="tw-text-white tw-border-0 tw-border-b-4 tw-border-solid {{border_class}} tw-bg-mid-gray ns:tw-text-sm tw-text-xl tw-px-1 tw-pt-2 tw-pb-0 tw-leading-normal tw-flex tw-flex-col">
       {{/if}}
-        <div class="f7 mb1">{{hour}}</div>
-        <div class="relative w-80-ns w-90 center">
-          <img class="relative top-0 left-0" alt="{{shortForecast}}" title="{{shortForecast}}" src="/assets/images/svg/{{svg}}.svg#full" />
+        <div class="tw-text-xs tw-mb-1">{{hour}}</div>
+        <div class="tw-relative ns:tw-w-4/5 tw-w-[90%] tw-mx-auto">
+          <img class="tw-relative tw-top-0 tw-left-0" alt="{{shortForecast}}" title="{{shortForecast}}" src="/assets/images/svg/{{svg}}.svg#full" />
         </div>
-        <div class="pv2-ns f7">
+        <div class="ns:tw-py-2 tw-text-xs">
           {{#if temperature}}
           {{temperature}}&deg;
           {{else}}

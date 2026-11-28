@@ -36,8 +36,8 @@ async function getIssues() {
 
         if(response.data.length) {
             const issuesHTML = response.data.map(issue =>
-                `<div class="mv2">
-                  <a class="no-underline relative f6 black-70 hover-light-red" href="${issue.html_url}">
+                `<div class="tw-my-2">
+                  <a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red" href="${issue.html_url}">
                     ${issue.title}
                   </a>
                 </div>`
@@ -45,13 +45,13 @@ async function getIssues() {
 
             issuesContainer.innerHTML = issuesHTML;
         } else {
-            issuesContainer.innerHTML = '<div class="pa4 tc silver ma3 ba b--light-gray">No Issues Found.</div>';
+            issuesContainer.innerHTML = '<div class="tw-p-8 tw-text-center tw-text-silver tw-m-4 tw-border tw-border-solid tw-border-light-gray">No Issues Found.</div>';
         }
     } catch (error) {
         console.error('Error fetching GitHub issues:', error);
 
         document.getElementById("issues").innerHTML =
-        '<div class="pa4 tc silver ma3 ba b--light-gray">Unable to load issues. Please try again later.</div>';
+        '<div class="tw-p-8 tw-text-center tw-text-silver tw-m-4 tw-border tw-border-solid tw-border-light-gray">Unable to load issues. Please try again later.</div>';
     }
 }
 
@@ -113,7 +113,7 @@ async function fetchTidePredictions() {
       console.error('Error fetching tide predictions:', error);
 
       document.getElementById("dates").innerHTML =
-        '<div class="pa4 tc silver ma3 ba b--light-gray">Error loading tide data.</div>';
+        '<div class="tw-p-8 tw-text-center tw-text-silver tw-m-4 tw-border tw-border-solid tw-border-light-gray">Error loading tide data.</div>';
     }
 }
 

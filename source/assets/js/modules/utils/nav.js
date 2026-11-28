@@ -6,9 +6,9 @@
  * Toggle active state on navigation items
  * @param {HTMLCollection} navItems - Collection of nav items
  * @param {string} activeType - The data-name value to mark as active
- * @param {string} activeClass - CSS class to toggle (default: 'light-red')
+ * @param {string} activeClass - CSS class to toggle (default: 'tw-text-light-red')
  */
-export function toggleActiveNav(navItems, activeType, activeClass = 'light-red') {
+export function toggleActiveNav(navItems, activeType, activeClass = 'tw-text-light-red') {
   for (const item of navItems) {
     const name = item.getAttribute('data-name');
     item.classList.toggle(activeClass, name === activeType);

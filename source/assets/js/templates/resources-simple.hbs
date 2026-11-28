@@ -1,9 +1,9 @@
-<ul class="list pl0">
+<ul class="tw-list-none tw-pl-0">
     {{#each @root}}
-    <li class="pv2 f5">
-        <a class="flex-ns items-center no-underline black-70 hover-light-red" href="{{ this.url }}">
-            <span class="pv0-ns pv1 db mr3">{{ this.title }}</span>
-            <time class="f6 gray db nowrap"> {{ this.desc }}...</time>
+    <li class="tw-py-2 tw-text-base">
+        <a class="ns:tw-flex tw-items-center tw-no-underline tw-text-black/70 hover:tw-text-light-red" href="{{ this.url }}">
+            <span class="ns:tw-py-0 tw-py-1 tw-block tw-mr-4">{{ this.title }}</span>
+            <time class="tw-text-sm tw-text-gray tw-block tw-whitespace-nowrap"> {{ this.desc }}...</time>
         </a>
     </li>
 {{/each}}

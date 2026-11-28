@@ -547,7 +547,7 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
             if (!selected) {
                 highlight.style("display", "none");
                 intervals.classed("selected", false).style("opacity", null);
-                results.html('<p class="tc black-60 i">Click a piece in the chart to find its equivalents.</p>');
+                results.html('<p class="tw-text-center tw-text-black/60 tw-italic">Click a piece in the chart to find its equivalents.</p>');
                 return;
             }
 
@@ -586,10 +586,10 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
 
             results.html("");
             results.append("p")
-                .attr("class", "tc mb2")
+                .attr("class", "tw-text-center tw-mb-2")
                 .html('Closest equivalents to <strong>' + selected.manufacturer + ' ' + selected.model +
                       ' #' + selected.size + '</strong> (' + fmt(selected) + ')' +
-                      ' <a href="#" class="clear-compare no-underline light-red f6 ml2">clear</a>');
+                      ' <a href="#" class="clear-compare tw-no-underline tw-text-light-red tw-text-sm tw-ml-2">clear</a>');
             results.select(".clear-compare").on("click", (event) => {
                 event.preventDefault();
                 selectedKey = null;
@@ -597,37 +597,37 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
             });
 
             if (rows.length === 0) {
-                results.append("p").attr("class", "tc black-60 i")
+                results.append("p").attr("class", "tw-text-center tw-text-black/60 tw-italic")
                     .text("No pieces from other brands or models cover at least " + (MIN_COVERAGE * 100) + "% of this range.");
                 return;
             }
 
             const table = results.append("table")
-                .attr("class", "compare-table center f6 collapse");
+                .attr("class", "compare-table tw-mx-auto tw-text-sm tw-border-collapse tw-border-spacing-0");
             table.append("thead").append("tr")
-                .attr("class", "black-50 f7")
+                .attr("class", "tw-text-black/50 tw-text-xs")
                 .selectAll("th")
                 .data(["", "", "Range", "Coverage", ""])
                 .join("th")
-                .attr("class", (d, i) => "normal pv1 ph2 " + (i === 3 ? "tr" : "tl"))
+                .attr("class", (d, i) => "tw-font-normal tw-py-1 tw-px-2 " + (i === 3 ? "tw-text-right" : "tw-text-left"))
                 .text(d => d);
             const row = table.append("tbody")
                 .selectAll("tr")
                 .data(rows)
                 .join("tr")
-                .attr("class", "pointer hover-bg-near-white")
+                .attr("class", "tw-cursor-pointer hover:tw-bg-near-white")
                 .on("click", (event, r) => select(itemKey(r.item)));
 
-            row.append("td").attr("class", "pv1 ph2")
+            row.append("td").attr("class", "tw-py-1 tw-px-2")
                 .html(r => '<span class="swatch ' + r.item.color + '"></span>');
-            row.append("td").attr("class", "pv1 ph2")
+            row.append("td").attr("class", "tw-py-1 tw-px-2")
                 .text(r => r.item.manufacturer + ' ' + r.item.model + ' #' + r.item.size);
-            row.append("td").attr("class", "pv1 ph2 black-60 nowrap")
+            row.append("td").attr("class", "tw-py-1 tw-px-2 tw-text-black/60 tw-whitespace-nowrap")
                 .text(r => fmt(r.item));
-            row.append("td").attr("class", "pv1 ph2 tr b")
+            row.append("td").attr("class", "tw-py-1 tw-px-2 tw-text-right tw-font-bold")
                 .attr("title", "share of the selected range this piece covers")
                 .text(r => Math.round(r.coverage * 100) + '%');
-            row.append("td").attr("class", "pv1 ph2 black-50 i nowrap")
+            row.append("td").attr("class", "tw-py-1 tw-px-2 tw-text-black/50 tw-italic tw-whitespace-nowrap")
                 .text(r => r.note);
         }
 
@@ -673,7 +673,7 @@ function loadTimelineData(domElement) {
             const typeData = dataset.filter(d => visibleTypes.has(d.type) && +d.start >= 0);
             if (typeData.length === 0) {
                 selectedKey = null;
-                d3.select(domElement).html('<p class="tc black-60 i">No pieces match the selected filters.</p>');
+                d3.select(domElement).html('<p class="tw-text-center tw-text-black/60 tw-italic">No pieces match the selected filters.</p>');
                 d3.select("#compare-results").html("");
                 return;
             }
@@ -741,7 +741,7 @@ function getIssues() {
     axios.get('https://api.github.com/repos/jdillard/personal-site/issues?labels=trad&state=open')
       .then(function (response) {
         for (let c in response.data) {
-          let temp_html = '<div class="mv2"><a class="no-underline relative f6 black-70 hover-light-red" href="'+response.data[c].html_url+'">'+response.data[c].title+'</a></div>';
+          let temp_html = '<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red" href="'+response.data[c].html_url+'">'+response.data[c].title+'</a></div>';
           document.getElementById("issues").insertAdjacentHTML("beforeend", temp_html);
         }
       })

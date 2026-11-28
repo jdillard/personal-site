@@ -1,23 +1,23 @@
 {{#*inline "day"}}
-<div class="flex flex-column flex-row-ns items-center pv3 mw5 center">
-    <div class="w-40 b tc fl">
-        <div class="f2">{{weekday}}</div>
-        <div class="f3">{{date}}</div>
+<div class="tw-flex tw-flex-col ns:tw-flex-row tw-items-center tw-py-4 tw-max-w-64 tw-mx-auto">
+    <div class="tw-w-2/5 tw-font-bold tw-text-center tw-float-left">
+        <div class="tw-text-4xl">{{weekday}}</div>
+        <div class="tw-text-2xl">{{date}}</div>
     </div>
-    <div class="w-60 f4 b fr">
+    <div class="tw-w-3/5 tw-text-xl tw-font-bold tw-float-right">
         {{#each lowtides}}
-        <div class="bg-lightest-blue pa1 mv1 tc">{{streak}}</div>
+        <div class="tw-bg-lightest-blue tw-p-1 tw-my-1 tw-text-center">{{streak}}</div>
         {{/each}}
     </div>
-    <div class="cb"></div>
+    <div class="tw-clear-both"></div>
 </div>
 {{/inline}}
-<div class="w-100 w-50-ns fl">
-    <h2 class="tc">This Week</h2>
+<div class="tw-w-full ns:tw-w-1/2 tw-float-left">
+    <h2 class="tw-text-center">This Week</h2>
     {{#each thisweek}}{{> day}}{{/each}}
 </div>
-<div class="w-100 w-50-ns fr">
-    <h2 class="tc">Next Week</h2>
+<div class="tw-w-full ns:tw-w-1/2 tw-float-right">
+    <h2 class="tw-text-center">Next Week</h2>
     {{#each nextweek}}{{> day}}{{/each}}
 </div>
-<div class="cb"></div>
+<div class="tw-clear-both"></div>
