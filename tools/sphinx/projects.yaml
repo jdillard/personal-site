@@ -34,6 +34,8 @@ ignore:
 #   type:       extension | theme | other
 #   categories: extra category slugs to add
 #   summary:    replace a missing or unhelpful PyPI summary
+#   official:   true/false to override the sphinx-doc badge (normally: the repo is
+#               sphinx-doc/<package name>)
 overrides:
   sphinx-autobuild: {type: other}
   sphinx-intl: {type: other}

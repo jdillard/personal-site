@@ -1623,6 +1623,17 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     color: #777;
 }
 
+// factual org badge; it doesn't affect score or order
+.sphinx-chip-official {
+    border-color: #357edd;
+    color: #357edd;
+    text-decoration: none;
+}
+
+.sphinx-chips-center {
+    justify-content: center;
+}
+
 .sphinx-chip-archived {
     border-color: #ffb700;
     color: #a07300;

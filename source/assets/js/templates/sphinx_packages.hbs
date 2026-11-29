@@ -8,6 +8,7 @@
   <p class="sphinx-chips">
     <span class="sphinx-chip sphinx-chip-{{t}}">{{typeLabel}}</span>
     {{#if catName}}<span class="sphinx-chip sphinx-chip-cat">{{catName}}</span>{{/if}}
+    {{#if o}}<span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>{{/if}}
     {{#if a}}<span class="sphinx-chip sphinx-chip-archived">archived</span>{{/if}}
   </p>
   <p class="sphinx-summary">{{#if d}}{{d}}{{else}}No description on PyPI.{{/if}}</p>

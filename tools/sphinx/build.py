@@ -38,6 +38,17 @@ RELATED = 6
 
 # --- per-package fields -------------------------------------------------------
 
+def official(slug, repo, override=None):
+    """In the sphinx-doc GitHub org. The repo name has to match the package, since any
+    package can link to sphinx-doc/sphinx from its PyPI page."""
+    if override is not None:
+        return bool(override)
+    if not repo:
+        return False
+    owner, _, name = repo.partition("/")
+    return owner == "sphinx-doc" and normalize(name) == slug
+
+
 def package_type(classifiers, override=None, slug=""):
     if override:
         return override
@@ -185,6 +196,7 @@ def build_packages(config, metadata, downloads, github, today):
             "downloads": downloads.get(slug, 0),
             "stars": gh.get("stars"),
             "archived": gh.get("archived", False),
+            "official": official(slug, repo, ov.get("official")),
             "pushed": parse_time(gh.get("pushed_at")),
             "topics": gh.get("topics", []),
             "released": released,
@@ -261,7 +273,7 @@ def explorer_json(packages, categories, generated):
                 "n": p["name"], "s": p["slug"], "t": p["type"], "d": p["summary"],
                 "c": p["categories"], "dl": p["downloads"], "st": p["stars"],
                 "r": p["released"].isoformat() if p["released"] else None,
-                "sc": p["score"], "a": p["archived"],
+                "sc": p["score"], "a": p["archived"], "o": p["official"],
             }
             for p in packages
         ],

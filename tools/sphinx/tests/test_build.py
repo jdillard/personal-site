@@ -65,6 +65,18 @@ def test_plain(text, expected):
     assert build.plain(text) == expected
 
 
+@pytest.mark.parametrize("slug, repo, override, expected", [
+    ("sphinx-intl", "sphinx-doc/sphinx-intl", None, True),
+    ("sphinxcontrib-jsmath", "sphinx-doc/sphinxcontrib-jsmath", None, True),
+    ("gxsphinx", "sphinx-doc/sphinx", None, False),  # links to the org, isn't in it
+    ("furo", "pradyunsg/furo", None, False),
+    ("furo", None, None, False),
+    ("some-pkg", "someone/some-pkg", True, True),
+])
+def test_official(slug, repo, override, expected):
+    assert build.official(slug, repo, override) == expected
+
+
 def test_score_bounds():
     assert build.score(0, None, None, False, TODAY) == 0
     assert build.score(10**6, 10**4, TODAY, False, TODAY) == 10

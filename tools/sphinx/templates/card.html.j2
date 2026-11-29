@@ -7,6 +7,7 @@
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-{{ p.type }}">{{ p.type_label }}</span>
         {% if p.card_category %}<span class="sphinx-chip sphinx-chip-cat">{{ cat_names[p.card_category] | text }}</span>{% endif %}
+        {% if p.official %}<span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>{% endif %}
         {% if p.archived %}<span class="sphinx-chip sphinx-chip-archived">archived</span>{% endif %}
       </p>
       <p class="sphinx-summary">{{ p.summary | text if p.summary else "No description on PyPI." }}</p>
