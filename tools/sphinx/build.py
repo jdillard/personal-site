@@ -66,21 +66,6 @@ def clean_license(row):
     return None
 
 
-SPHINX_REQ_RE = re.compile(r"^\s*sphinx\s*(?:\[[^\]]*\])?\s*\(?\s*([<>=!~][^;()]*)?\)?\s*(;.*)?$", re.I)
-
-
-def sphinx_requirement(requires_dist):
-    """The version spec on sphinx itself, e.g. ">=5", "" for unpinned, None if not required."""
-    for req in requires_dist or []:
-        m = SPHINX_REQ_RE.match(req)
-        if not m:
-            continue
-        if m.group(2) and "extra" in m.group(2):
-            continue
-        return (m.group(1) or "").replace(" ", "")
-    return None
-
-
 MARKUP = [
     (re.compile(r"\[([^\]]+)\]\([^)]*\)"), r"\1"),   # [text](url)
     (re.compile(r"`([^`<]+?)\s*<[^>]+>`_{1,2}"), r"\1"),  # `text <url>`_
@@ -196,7 +181,6 @@ def build_packages(config, metadata, downloads, github, today):
             "type": ptype,
             "type_label": TYPE_LABELS[ptype],
             "license": clean_license(row),
-            "requires_sphinx": sphinx_requirement(row.get("requires_dist")),
             "links": links(row, slug, repo),
             "downloads": downloads.get(slug, 0),
             "stars": gh.get("stars"),

@@ -33,7 +33,6 @@ robots: noindex
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx {{ pkg.type_label }}</td></tr>
     {% if pkg.categories %}<tr><th>Categories</th><td>{% for c in pkg.categories %}<a class="fancy-link" href="/sphinx/{{ c }}">{{ cat_names[c] | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
-    {% if pkg.requires_sphinx is not none %}<tr><th>Sphinx</th><td>{{ pkg.requires_sphinx | text or "any version" }}</td></tr>{% endif %}
     {% if pkg.first_released %}<tr><th>First released</th><td>{{ pkg.first_released.strftime("%B %Y") }} ({{ pkg.release_count }} release{{ "s" if pkg.release_count != 1 }})</td></tr>{% endif %}
     {% if pkg.pushed %}<tr><th>Last commit</th><td>{{ pkg.pushed.strftime("%B %Y") }}</td></tr>{% endif %}
   </table>

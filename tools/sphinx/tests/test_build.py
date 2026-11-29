@@ -52,18 +52,6 @@ def test_package_type(classifiers, override, slug, expected):
     assert build.package_type(classifiers, override, slug) == expected
 
 
-@pytest.mark.parametrize("reqs, expected", [
-    (["sphinx (>=7,<9)"], ">=7,<9"),
-    (["Sphinx>=5.0"], ">=5.0"),
-    (["sphinx"], ""),
-    (["sphinx>=5; extra == 'docs'"], None),
-    (["sphinx-design>=1"], None),
-    (None, None),
-])
-def test_sphinx_requirement(reqs, expected):
-    assert build.sphinx_requirement(reqs) == expected
-
-
 @pytest.mark.parametrize("text, expected", [
     ("An extended [CommonMark](https://spec.commonmark.org/) compliant parser,",
      "An extended CommonMark compliant parser,"),
