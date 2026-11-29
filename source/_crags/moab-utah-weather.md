@@ -52,7 +52,7 @@ precipitation-focused reports of current, past, and forecasted climbing weather 
   <select class="tw-m-1 tw-bg-near-white tw-p-2" id="citySel">
     <option value="Denver" selected>Denver</option>
   </select>
-  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/denver-colorado-weather.html">Select Metro</a>
+  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/denver-colorado-weather.html">Select Metro</a>
   <script>
     var states = [];
     states["Texas"] = "Austin"

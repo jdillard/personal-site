@@ -229,7 +229,7 @@ def create_crags(crags)
       f << '  </select>'+"\n"
       state = crag[:metros].split('|')[0].split(', ')[1].gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase
       city = crag[:metros].split('|')[0].split(', ')[0].gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase
-      f << '  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/' + city + '-' + state + '-weather.html">Select Metro</a>'+"\n"
+      f << '  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/' + city + '-' + state + '-weather.html">Select Metro</a>'+"\n"
       f << '  <script>'+"\n"
       f << '    var states = [];'+"\n"
       states.each do |state, cities|
@@ -359,7 +359,7 @@ def create_metros(crags)
         f << '>' + city + '</option>'+"\n"
       end
       f << '  </select>'+"\n"
-      f << '  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/' + slug + '-weather.html">Select Metro</a>'+"\n"
+      f << '  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/' + slug + '-weather.html">Select Metro</a>'+"\n"
       f << '  <script>'+"\n"
       f << '    var states = [];'+"\n"
       states.each do |state, cities|

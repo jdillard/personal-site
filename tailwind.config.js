@@ -9,7 +9,7 @@ module.exports = {
   ],
   prefix: 'tw-',
   corePlugins: {
-    // Preflight stays off; normalize + base element styles come from _sass/_normalize.scss and _base.scss
+    // Preflight stays off; normalize + base element styles come from assets/css/normalize.css and base.css
     preflight: false,
   },
   theme: {
