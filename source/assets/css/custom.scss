@@ -1196,6 +1196,12 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     margin: .5rem auto;
 }
 
+// /sphinx overview: search box under the intro, submits to the explorer
+.sphinx-home-search {
+    margin: 1rem auto 1.5rem;
+    padding: 0 .5rem;
+}
+
 // phones: one full-width picker per row instead of a ragged centered stack
 @media screen and (max-width: 30em) {
     .sphinx-controls .avy-picker {
@@ -1796,6 +1802,125 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 .sphinx-footnote {
     margin-top: 2rem;
     text-align: center;
+}
+
+// top extensions and top themes on /sphinx: two framed tables side by side, stacked on phones
+.sphinx-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+}
+
+@media screen and (min-width: 48em) {
+    .sphinx-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+// framed and tab-labeled like the charts (.avy-map-card); "View all" sits where the avy maps put their hint
+.sphinx-top-panel {
+    padding: .5rem 1rem .5rem;
+    background: #fff;
+}
+
+.sphinx-results a.sphinx-view-all {
+    text-decoration: none;
+
+    // a link, so unlike the avy hint it stays on touch screens
+    @media (hover: none) {
+        display: inline;
+    }
+}
+
+.sphinx-results a.sphinx-view-all:hover,
+.sphinx-results a.sphinx-view-all:focus-visible {
+    color: #FF725C;
+}
+
+// the tab's width cap assumes the hint is hidden on touch; it isn't here
+.sphinx-top-panel .avy-layer-title {
+    max-width: calc(100% - 9.5rem);
+}
+
+.sphinx-top-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .875rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.sphinx-top-table th,
+.sphinx-top-table td {
+    padding: .45rem .5rem;
+    text-align: right;
+    white-space: nowrap;
+    border-bottom: 1px solid #eee;
+}
+
+.sphinx-top-table tr > :first-child {
+    padding-left: 0;
+    text-align: left;
+    white-space: normal;
+}
+
+.sphinx-top-table tr > :last-child {
+    padding-right: 0;
+}
+
+.sphinx-top-table tbody tr:last-child > * {
+    border-bottom: none;
+}
+
+.sphinx-top-table thead th {
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #666;
+}
+
+.sphinx-top-table tbody th a {
+    font-weight: 700;
+    text-decoration: none;
+    color: rgba(0, 0, 0, .8);
+    overflow-wrap: anywhere;
+}
+
+.sphinx-top-table tbody th a:hover,
+.sphinx-top-table tbody th a:focus-visible {
+    color: #FF725C;
+}
+
+.sphinx-top-table tbody th small {
+    display: block;
+    font-size: .75rem;
+    font-weight: 400;
+    color: #777;
+}
+
+// theme descriptions: one line, cut with an ellipsis at whatever width the column has.
+// width 0 / min-width 100% keeps the long text from widening the column itself
+.sphinx-top-table tbody th small.sphinx-top-desc {
+    width: 0;
+    min-width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.sphinx-top-table td small {
+    color: #999;
+}
+
+// phones: drop stars so package names get the room
+@media screen and (max-width: 30em) {
+    .sphinx-top-panel {
+        padding: .25rem .75rem .25rem;
+    }
+
+    .sphinx-top-stars {
+        display: none;
+    }
 }
 
 // category cards on /sphinx: the package card frame; like those, the whole card is the link

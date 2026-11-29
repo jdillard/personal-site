@@ -175,7 +175,10 @@ def test_render(tmp_path, config, packages):
     index = (tmp_path / "sphinx" / "index.md").read_text()
     assert 'id="sphinx-history"' in index
     # the overview previews the top packages and links to the explorer, which has the controls
-    assert 'href="/sphinx/packages/"' in index and 'id="sphinxQuery"' not in index
+    assert 'action="/sphinx/packages/"' in index and 'id="sphinxQuery"' not in index
+    # top extensions and top themes get separate rows, each linking to the full list
+    assert "Top extensions" in index and 'href="/sphinx/packages/#type=extension"' in index
+    assert "Top themes" in index and 'href="/sphinx/themes"' in index
     # category cards name each category's top packages
     assert 'class="sphinx-card sphinx-cat-card"' in index and '<span>Top</span> furo' in index
     explorer = (tmp_path / "sphinx" / "packages.md").read_text()

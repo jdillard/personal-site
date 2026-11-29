@@ -34,8 +34,8 @@ TYPE_CATEGORIES = {"theme": "themes", "domain": "domains"}
 # packages with only the bare "Framework :: Sphinx" classifier are often projects
 # that merely document themselves with Sphinx; keep them only if they say otherwise
 RELEVANT_RE = re.compile(r"sphinx|docutils|restructured|\brst\b|\brest\b|docstrings?|theme", re.I)
-# top packages previewed on /sphinx: 3 rows at its widest (4 across)
-INDEX_TOP = 12
+# rows in the top extensions and top themes tables on /sphinx
+INDEX_TOP = 8
 # packages /sphinx/packages renders before sphinx.js loads and lists them all
 EXPLORER_TOP = 48
 # top packages named on each category card on /sphinx
@@ -514,7 +514,8 @@ def render(packages, config, out_root, generated, history=None):
     live = [p for p in packages if not p["archived"]]
     ranked = [p for p in live if not p["bundled"]]
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
-        top=ranked[:INDEX_TOP], categories=categories,
+        top_extensions=[p for p in ranked if p["type"] == "extension"][:INDEX_TOP],
+        top_themes=[p for p in ranked if p["type"] == "theme"][:INDEX_TOP], categories=categories,
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
         cat_top={k: [p for p in v if not p["archived"] and not p["bundled"]][:CATEGORY_TOP] for k, v in by_cat.items()},
         history=history, growth=growth_summary(packages),

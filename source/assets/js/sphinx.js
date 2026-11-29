@@ -234,6 +234,16 @@ function update() {
   render();
 }
 
+// the /sphinx search box submits ?q=; fold it into the hash, where the rest of the state lives
+const searchQuery = new URLSearchParams(window.location.search).get("q");
+if (searchQuery !== null) {
+  const params = new URLSearchParams(window.location.hash.substring(1));
+  if (searchQuery.trim() && !params.has("q")) params.set("q", searchQuery.trim());
+  const hash = params.toString();
+  history.replaceState(null, "", hash ? `${window.location.pathname}#${hash}` : window.location.pathname);
+  els.q.value = params.get("q") || "";
+}
+
 axios.get('/assets/json/sphinx.json').then(response => {
   const catNames = Object.fromEntries(response.data.categories.map(c => [c.slug, c.name]));
   packages = response.data.packages.map(p => ({
