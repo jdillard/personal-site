@@ -604,6 +604,30 @@ function graph_precip(crag_index, data) {
   x.domain(d3.extent(data, function(d) { return d.date; }));
   y.domain(d3.extent(data, function(d) { return d.precip; }));
 
+  // Rolling 24 hour total, drawn faintly behind the hourly line on its own scale
+  const day = 24 * 60 * 60 * 1000;
+  const rolling = data.map(d => ({
+    date: d.date,
+    total: data.reduce((sum, p) => (p.date <= d.date && p.date > d.date - day) ? sum + p.precip : sum, 0)
+  })).sort((a, b) => a.date - b.date);
+  const yRolling = d3.scaleLinear()
+    .domain([0, d3.max(rolling, d => d.total) || 1])
+    .rangeRound([height, 0]);
+
+  g.append("path")
+    .datum(rolling)
+    .attr("class", "rolling-24h")
+    .attr("fill", "#555555")
+    .attr("fill-opacity", 0.12)
+    .attr("stroke", "none")
+    .attr("d", d3.area()
+      .curve(d3.curveStepAfter)
+      .x(d => x(d.date))
+      .y0(height)
+      .y1(d => yRolling(d.total)))
+    .append("title")
+    .text("Rolling 24 hour total");
+
   g.append("g")
     .attr("class", "precip-axis")
     .attr("transform", "translate(0," + height + ")")
