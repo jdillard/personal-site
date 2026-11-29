@@ -14,6 +14,12 @@ def normalize(name):
     return re.sub(r"[-_.]+", "-", name).lower()
 
 
+def urls_missing(row):
+    """BigQuery sometimes keeps only the labels of project_urls ("Documentation" with no
+    URL) for releases uploaded Mar 2024-Jan 2025; PyPI still has the URLs."""
+    return any("," not in entry for entry in row.get("project_urls") or [])
+
+
 def parse_project_urls(row):
     """PyPI project_urls ("Label, https://...") as {label: url}, plus home_page."""
     urls = {}

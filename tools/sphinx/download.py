@@ -7,7 +7,8 @@ activity) and the open/close dates of every sphinx-doc/sphinx issue and PR. Writ
 
 Hits external services: BigQuery (needs GOOGLE_APPLICATION_CREDENTIALS or
 another ADC login, and GCP_PROJECT), ClickHouse's public SQL endpoint (no
-auth), and GitHub (GITHUB_TOKEN, optional).
+auth), GitHub (GITHUB_TOKEN, optional), and PyPI's JSON API (no auth; only for the
+few releases whose project_urls BigQuery lost).
 
     python tools/sphinx/download.py --dry-run   # print bytes each query would scan
     python tools/sphinx/download.py
@@ -25,7 +26,7 @@ import requests
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import RAW_DIR, PROJECTS_FILE, normalize, github_repo  # noqa: E402
+from common import RAW_DIR, PROJECTS_FILE, normalize, github_repo, urls_missing  # noqa: E402
 
 # refuse to run a query whose dry-run estimate is above this (GB); override with SPHINX_MAX_GB
 MAX_GB = float(os.environ.get("SPHINX_MAX_GB", "100"))
@@ -94,6 +95,28 @@ def fetch_metadata(client, extra, dry_run):
         row.update(latest)
         row["first_upload"] = row["first_upload"].isoformat()
     return sorted(rows, key=lambda r: r["project"])
+
+
+def repair_project_urls(metadata):
+    """Fill in label-only project_urls (see common.urls_missing) from PyPI's JSON API,
+    for the same release. Rows that can't be fetched are left as they are."""
+    broken = [row for row in metadata if urls_missing(row)]
+    print(f"project_urls repair: {len(broken)} rows")
+    fixed = 0
+    for row in broken:
+        url = f"https://pypi.org/pypi/{row['project']}/{row['version']}/json"
+        try:
+            resp = requests.get(url, timeout=30)
+            resp.raise_for_status()
+            urls = resp.json()["info"].get("project_urls") or {}
+        except (requests.RequestException, ValueError, KeyError) as error:
+            print(f"  {row['project']}: {error}")
+            continue
+        if urls:
+            row["project_urls"] = [f"{label}, {link}" for label, link in urls.items()]
+            fixed += 1
+    print(f"  repaired {fixed}")
+    return metadata
 
 
 def fetch_downloads(projects):
@@ -246,6 +269,9 @@ def main():
             write("metadata.json", metadata)
         if args.dry_run:
             return
+
+    metadata = repair_project_urls(metadata)
+    write("metadata.json", metadata)
 
     write("downloads.json", fetch_downloads([normalize(r["project"]) for r in metadata]))
 
