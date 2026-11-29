@@ -51,16 +51,6 @@ js_includes:
       {% endfor %}
     </select>
   </span>
-  <span class="avy-picker">
-    <label for="sphinxSort">Sort</label>
-    <select class="avy-select" id="sphinxSort">
-      <option value="score">Score</option>
-      <option value="downloads">Downloads</option>
-      <option value="stars">Stars</option>
-      <option value="released">Latest release</option>
-      <option value="name">Name</option>
-    </select>
-  </span>
   <br class="sphinx-break">
   {% for id, label in [("sphinxStars", "Stars"), ("sphinxDownloads", "Downloads/mo"), ("sphinxReleased", "Released")] %}
   <span class="avy-picker sphinx-range" id="{{ id }}"{% if id == "sphinxReleased" %} data-years="{{ release_years | join(',') }}"{% endif %}>
@@ -78,8 +68,19 @@ js_includes:
 </form>
 
 <section class="sphinx-results">
-  <p class="sphinx-count"><span id="sphinx-count" aria-live="polite">Top {{ top | length }} of {{ total }} packages</span>
-    <button id="sphinx-reset" class="sphinx-reset" type="button" hidden>Clear filters</button></p>
+  <div class="sphinx-count-row">
+    <p class="sphinx-count"><span id="sphinx-count" aria-live="polite">Top {{ top | length }} of {{ total }} packages</span>
+      <button id="sphinx-reset" class="sphinx-reset" type="button" hidden>Clear filters</button></p>
+    <label class="sphinx-sort" for="sphinxSort">Sort
+      <select id="sphinxSort">
+        <option value="score">Score</option>
+        <option value="downloads">Downloads</option>
+        <option value="stars">Stars</option>
+        <option value="released">Latest release</option>
+        <option value="name">Name</option>
+      </select>
+    </label>
+  </div>
   <ol id="sphinx-list" class="sphinx-cards">
     {% for p in top %}
     {% include "card.html.j2" %}

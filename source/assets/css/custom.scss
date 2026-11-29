@@ -1432,6 +1432,41 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     content: "";
 }
 
+// result count on the left, sort on the right, above the cards
+.sphinx-count-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem 1rem;
+}
+
+.sphinx-sort {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    font-size: .75rem;
+    color: #777;
+}
+
+.sphinx-sort select {
+    padding: .2rem 1.6rem .2rem .4rem;
+    font: inherit;
+    color: #4d4d4d;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23777777' stroke-width='2' stroke-linecap='square'/%3E%3C/svg%3E") no-repeat right .45rem center / .55rem;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    cursor: pointer;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.sphinx-sort select:hover,
+.sphinx-sort select:focus {
+    outline: none;
+    border-color: #FF725C;
+}
+
 .sphinx-reset {
     margin-left: .5rem;
     padding: 0;
