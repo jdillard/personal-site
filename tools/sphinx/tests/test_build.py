@@ -150,6 +150,7 @@ def test_render(tmp_path, config, packages):
     # Liquid tags in package text are neutralized
     assert "{{ x }}" not in page.split("---", 2)[2]
     furo = (tmp_path / "_sphinx" / "furo.md").read_text()
+    assert "<th>Used by</th>" in furo and 'href="/sphinx/sphinx-autobuild"' in furo
     assert "1 open issue · 15 open pull requests · 1.2k forks" in furo
     # no GitHub counts, no row
     assert "open pull request" not in page
@@ -357,3 +358,19 @@ def test_drop_empty(monkeypatch):
     assert kept == [{"project": "popular"}, {"project": "quiet"}]
     # only near-zero-download projects are checked
     assert calls == ["https://pypi.org/pypi/empty/json", "https://pypi.org/pypi/quiet/json"]
+
+
+def test_requirements():
+    row = {"requires_dist": ["Sphinx (>=7)", "sphinx_design[extra]>=0.5", "furo ; python_version < '3.12'",
+                             'pytest ; extra == "testing"', "myst-parser; extra=='docs'"]}
+    assert build.requirements(row) == {"sphinx", "sphinx-design", "furo"}
+    assert build.requirements({"requires_dist": None}) == set()
+
+
+def test_dependencies(packages):
+    # extras (myst-parser for docs) and self-dependencies don't count; sphinx isn't listed
+    assert [p["slug"] for p in packages["sphinx-autobuild"]["depends_on"]] == ["furo"]
+    assert [p["slug"] for p in packages["sphinxcontrib-mermaid"]["depends_on"]] == ["furo"]
+    assert [p["slug"] for p in packages["furo"]["used_by"]] == \
+        [p["slug"] for p in sorted([packages["sphinx-autobuild"], packages["sphinxcontrib-mermaid"]], key=build.rank_key)]
+    assert packages["myst-parser"]["used_by"] == [] and packages["furo"]["depends_on"] == []

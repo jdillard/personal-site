@@ -219,6 +219,40 @@ def maintainer_tips(pkg, row, today, override_type=None):
     return tips
 
 
+REQUIREMENT_NAME = re.compile(r"\s*([A-Za-z0-9][A-Za-z0-9._-]*)")
+# how many "Used by" links a package page shows before "and N more"
+USED_BY_SHOWN = 12
+
+
+def requirements(row):
+    """Normalized names of the release's required dependencies. Extras are skipped: they're
+    mostly what a package needs to build its own docs, not to run."""
+    names = set()
+    for req in row.get("requires_dist") or []:
+        _, _, marker = req.partition(";")
+        if re.search(r"\bextra\s*==", marker):
+            continue
+        m = REQUIREMENT_NAME.match(req)
+        if m:
+            names.add(normalize(m.group(1)))
+    return names
+
+
+def link_dependencies(packages, requires):
+    """Depends on / used by, among listed packages only; both in rank order."""
+    by_slug = {p["slug"]: p for p in packages}
+    for pkg in packages:
+        pkg["depends_on"] = []
+        pkg["used_by"] = []
+    for pkg in packages:
+        for slug in sorted(requires[pkg["slug"]] & by_slug.keys() - {pkg["slug"]}):
+            pkg["depends_on"].append(by_slug[slug])
+            by_slug[slug]["used_by"].append(pkg)
+    for pkg in packages:
+        pkg["depends_on"].sort(key=rank_key)
+        pkg["used_by"].sort(key=rank_key)
+
+
 def compile_categories(config):
     cats = []
     for cat in config.get("categories", []):
@@ -260,6 +294,7 @@ def build_packages(config, metadata, downloads, github, today):
     categories = compile_categories(config)
 
     packages = []
+    requires = {}
     for row in metadata:
         slug = normalize(row["project"])
         if slug in ignore:
@@ -302,9 +337,11 @@ def build_packages(config, metadata, downloads, github, today):
         pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)
         pkg["indexable"] = indexable(pkg)
         pkg["tips"] = maintainer_tips(pkg, row, today, ov.get("type"))
+        requires[slug] = requirements(row)
         packages.append(pkg)
 
     packages.sort(key=rank_key)
+    link_dependencies(packages, requires)
     by_cat = {}
     for pkg in packages:
         for c in pkg["categories"]:
@@ -460,7 +497,7 @@ def render(packages, config, out_root, generated, history=None):
 
     template = env.get_template("package.md.j2")
     for pkg in packages:
-        (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(pkg=pkg, **common))
+        (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(pkg=pkg, used_by_shown=USED_BY_SHOWN, **common))
 
     template = env.get_template("category.md.j2")
     for cat in categories:

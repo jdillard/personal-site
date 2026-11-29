@@ -36,6 +36,8 @@ robots: noindex
     {% if pkg.official %}<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr>{% endif %}
     {% if pkg.categories %}<tr><th>Categories</th><td>{% for c in pkg.categories %}<a class="fancy-link" href="/sphinx/{{ c }}">{{ cat_names[c] | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
     {% if pkg.first_released %}<tr><th>First released</th><td>{{ pkg.first_released.strftime("%B %Y") }} ({{ pkg.release_count }} release{{ "s" if pkg.release_count != 1 }})</td></tr>{% endif %}
+    {% if pkg.depends_on %}<tr><th>Depends on</th><td>{% for p in pkg.depends_on %}<a class="fancy-link" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
+    {% if pkg.used_by %}<tr><th>Used by</th><td>{% for p in pkg.used_by[:used_by_shown] %}<a class="fancy-link" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}{% if pkg.used_by | length > used_by_shown %} and {{ pkg.used_by | length - used_by_shown }} more{% endif %}</td></tr>{% endif %}
     {% if pkg.open_issues is not none %}<tr><th>GitHub</th><td>{{ pkg.open_issues | human }} open issue{{ "s" if pkg.open_issues != 1 }} · {{ pkg.open_prs | human }} open pull request{{ "s" if pkg.open_prs != 1 }} · {{ pkg.forks | human }} fork{{ "s" if pkg.forks != 1 }}</td></tr>{% endif %}
     {% if pkg.pushed %}<tr><th>Last commit</th><td>{{ pkg.pushed.strftime("%B %Y") }}</td></tr>{% endif %}
   </table>

@@ -38,7 +38,7 @@ METADATA_SQL = """
 SELECT
   LOWER(REGEXP_REPLACE(name, r'[-_.]+', '-')) AS project,
   ARRAY_AGG(STRUCT(name, version, summary, keywords, classifiers, home_page, project_urls,
-                   license, license_expression, upload_time)
+                   license, license_expression, requires_dist, upload_time)
             ORDER BY upload_time DESC LIMIT 1)[OFFSET(0)] AS latest,
   MIN(upload_time) AS first_upload,
   COUNT(DISTINCT version) AS release_count
