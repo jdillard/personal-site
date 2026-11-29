@@ -5,8 +5,8 @@ description: The latest avalanche forecasts for New Mexico as CalTopo map layers
 tool: avy
 image:
   path: /assets/images/avy-layers.png
-  width: 175
-  height: 131
+  width: 525
+  height: 393
 js_includes:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
   - avy.js
@@ -16,33 +16,33 @@ css_includes:
 
 <!-- Looking out for you... -->
 
-<section class="measure center lh-copy f5-ns f6 ph2 mv3" style="text-align: justify;">
+<section class="tw-max-w-measure tw-mx-auto tw-leading-normal ns:tw-text-base tw-text-sm tw-px-2 tw-my-4" style="text-align: justify;">
     The latest avalanche forecasts as CalTopo map layers. Each advisory zone gets danger rating and avalanche problem shading, pulled automatically from the local forecast center. Open a zone in CalTopo with one click, or copy the DEM shading rules into your own map. This is a planning aid, not a replacement for reading the full forecast.
 </section>
 
-<p id="settings-toggle" class="mw5 b center tc hover-light-red black-70 pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="settings">Show Instructions</p>
-<section id="settings" class="overflow-hidden" style="display:none;">
-    <div class="mv2 ph2 center">
-        <div class="fn f6 tc">
-            <p class="measure lh-copy center"><a class="no-underline fancy-link relative light-red" href="https://training.caltopo.com/all_users/base-layers/custom2#dem">Digital Elevation Model (DEM)</a> shading lets you create custom shading schemes based on elevation, slope, aspect and tree cover.</p>
-            <p class="measure lh-copy center">These layers are built on relatively low resolution elevation data, so small terrain features and exact slope angles won't always show up. For higher definition terrain analysis (lidar-based), check out <a class="no-underline fancy-link relative light-red" href="https://www.aspectavy.com/">AspectAvy</a> (not affiliated).</p>
-            <hr class="mw5 p0 mv2 o-60 b0 bt b--light-red light-red bg-light-red">
-            <p class="measure lh-copy center"><strong>Avalanche Report</strong></p>
-            <p class="measure lh-copy center">
+<p id="settings-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red focus-visible:tw-text-light-red tw-text-black/70 tw-cursor-pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="settings">Show Instructions</p>
+<section id="settings" class="tw-overflow-hidden" style="display:none;">
+    <div class="tw-my-2 tw-px-2 tw-mx-auto">
+        <div class="tw-float-none tw-text-sm tw-text-center">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><a class="tw-no-underline fancy-link tw-relative tw-text-light-red" href="https://training.caltopo.com/all_users/base-layers/custom2#dem">Digital Elevation Model (DEM)</a> shading lets you create custom shading schemes based on elevation, slope, aspect and tree cover.</p>
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">These layers are built on relatively low resolution elevation data, so small terrain features and exact slope angles won't always show up. For higher definition terrain analysis (lidar-based), check out <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" href="https://www.aspectavy.com/">AspectAvy</a> (not affiliated).</p>
+            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Avalanche Report</strong></p>
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 The selected elevation bands are not meant to be exact, but represent a characteristic of the terrain which varies locally.
             </p>
-            <p class="measure lh-copy center">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 The highest band, <b>ATL</b> (<i>Above Tree Line</i>), typically includes alpine areas beginning as the treeline transitions into open slopes extending to ridges and peaks.
             </p>
-            <p class="measure lh-copy center">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 The middle band, <b>NTL</b> (<i>Near Tree Line</i>), is typically a narrow transition zone between dense forests and treeless alpine areas.
             </p>
-            <p class="measure lh-copy center">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 The lowest band, <b>BTL</b> (<i>Below Tree Line</i>), typically extends from valley floors or snowline to near treeline.
             </p>
-            <hr class="mw5 p0 mv2 o-60 b0 bt b--light-red light-red bg-light-red">
-            <p class="measure lh-copy center"><b>Usage</b></p>
-            <p class="measure lh-copy center">
+            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><b>Usage</b></p>
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 You'll find that <b>Terrain Modeling</b> in the left pane will show layers that can be turned on and edited. The right pane will show <b>Custom Layers</b> that can be toggled on or off.
             </p>
         </div>
@@ -50,7 +50,7 @@ css_includes:
 </section>
 
 <div>
-    <div class="mt4 ph2 tc">
+    <div class="tw-mt-8 tw-px-2 tw-text-center">
         <span class="avy-picker">
             <label for="zoneSel">Zone</label>
             <select class="avy-select" id="zoneSel">
@@ -126,20 +126,20 @@ css_includes:
     </div>
 </div>
 
-<div class="tc mt4">
+<div class="tw-text-center tw-mt-8">
     
     
     
 </div>
 
-<div class="flex flex-column flex-row-ns mt4">
-    <div id="regional_zones" class="ph3 w-100 w-50-ns">
+<div class="tw-flex tw-flex-col ns:tw-flex-row tw-mt-8">
+    <div id="regional_zones" class="tw-px-4 tw-w-full ns:tw-w-1/2">
         
         <div id="TAC-490-report" class="avy-zone" data-id="TAC-490" data-color="#939598" data-published="Friday, November 27, 2026 7:14AM">
             
             
             
-            <div class="pv4 ph2 tc ba b--moon-gray">Report not available. See <a class="no-underline fancy-link relative light-red" href="https://taosavalanchecenter.org/forecasts/#/northern-new-mexico">TAC</a> for more information.</div>
+            <div class="tw-py-8 tw-px-2 tw-text-center tw-border tw-border-solid tw-border-moon-gray">Report not available. See <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" href="https://taosavalanchecenter.org/forecasts/#/northern-new-mexico">TAC</a> for more information.</div>
             
             
 
@@ -148,11 +148,11 @@ css_includes:
 
             
             
-            <div class="bg-near-white br2 ph3 pv2 mt3 tc black-60">
+            <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             
             
-            <p class="f6 mv1 measure center">
-                Forecast data from <a class="no-underline fancy-link relative dark-gray b" href="https://taosavalanchecenter.org/">Taos Avalanche Center</a>. This site is not affiliated with or endorsed by them. Read the <a class="no-underline fancy-link relative dark-gray b" href="https://taosavalanchecenter.org/forecasts/#/northern-new-mexico">full forecast</a> before heading out.
+            <p class="tw-text-sm tw-my-1 tw-max-w-measure tw-mx-auto">
+                Forecast data from <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://taosavalanchecenter.org/">Taos Avalanche Center</a>. This site is not affiliated with or endorsed by them. Read the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://taosavalanchecenter.org/forecasts/#/northern-new-mexico">full forecast</a> before heading out.
             </p>
             
             </div>
@@ -160,7 +160,7 @@ css_includes:
         </div>
         
     </div>
-    <div class="ph3 w-100 w-50-ns mt4 mt0-ns">
+    <div class="tw-px-4 tw-w-full ns:tw-w-1/2 tw-mt-8 ns:tw-mt-0">
         <div class="avy-map-card avy-map-framed">
             <h3 class="avy-layer-title">New Mexico Forecast Zones</h3>
             <span class="avy-map-tip">Click a zone to view</span>
@@ -171,12 +171,12 @@ css_includes:
     </div>
 </div>
 
-<hr id="hr-0" class="mw5 p0 mv4 o-70 b0 bt b--light-red light-red bg-light-red">
+<hr id="hr-0" class="tw-max-w-64 tw-my-8 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
 
 
 {% include feedback.html %}
 
 
-<p id="issues-toggle" class="mw5 b center tc hover-light-red black-70 pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="issues">Show Known Issues</p>
-<section id="issues" class="overflow-hidden tc f6" aria-live="polite">
+<p id="issues-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red focus-visible:tw-text-light-red tw-text-black/70 tw-cursor-pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="issues">Show Known Issues</p>
+<section id="issues" class="tw-overflow-hidden tw-text-center tw-text-sm" aria-live="polite">
 </section>
