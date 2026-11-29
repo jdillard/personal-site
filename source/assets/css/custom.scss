@@ -824,7 +824,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
-// rule color swatches (tachyons h1 w1), a bit bigger to match the larger text
+// rule color swatches (tw-h-4 tw-w-4), a bit bigger to match the larger text
 .avy-layer dd ul .h1 {
     width: 1.15rem;
     height: 1.15rem;

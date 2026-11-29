@@ -65,10 +65,10 @@ module.exports = {
       },
       maxWidth: {
         'measure': '30em',
-        '6-5': '40rem',  // Custom mw6-5 from Tachyons (640px) - original content width
+        '6-5': '40rem',  // original content width (640px)
         '7': '44rem',    // 704px - between 6-5 and 3xl
       },
-      // size only, no bundled line-height (Tachyons f1-f7 never set one)
+      // size only, no bundled line-height
       fontSize: {
         'xs': '.75rem', 'sm': '.875rem', 'base': '1rem', 'lg': '1.125rem', 'xl': '1.25rem',
         '2xl': '1.5rem', '3xl': '1.875rem', '4xl': '2.25rem', '5xl': '3rem', '6xl': '3.75rem',
