@@ -14,6 +14,7 @@ import html
 import json
 import re
 import sys
+from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -399,6 +400,7 @@ def explorer_json(packages, categories, generated, history=None):
                 "c": p["categories"], "dl": p["downloads"], "st": p["stars"],
                 "r": p["released"].isoformat() if p["released"] else None,
                 "sc": p["score"], "a": p["archived"], "o": p["official"],
+                "f": p["first_released"].year if p["first_released"] else None,
             }
             for p in packages
         ],
@@ -409,6 +411,15 @@ def release_years(packages):
     """Every year from the oldest latest-release to the newest, for the explorer's slider."""
     years = [p["released"].year for p in packages if p["released"]]
     return list(range(min(years), max(years) + 1)) if years else []
+
+
+def growth_summary(packages):
+    """Years and busiest year for the new-packages chart's text alternative."""
+    years = Counter(p["first_released"].year for p in packages if p["first_released"])
+    if not years:
+        return None
+    peak = max(years, key=lambda y: (years[y], y))
+    return {"first": min(years), "last": max(years), "peak": peak, "peak_count": years[peak]}
 
 
 def check_collisions(packages, categories):
@@ -459,7 +470,8 @@ def render(packages, config, out_root, generated, history=None):
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
         packages=packages, top=[p for p in packages if not p["archived"]][:INDEX_TOP], categories=categories,
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
-        release_years=release_years(packages), history=history, **common))
+        release_years=release_years(packages), history=history, growth=growth_summary(packages),
+        starred=sum(1 for p in packages if p["stars"] is not None), **common))
 
     with open(json_path, "w") as f:
         json.dump(explorer_json(packages, categories, generated, history), f, separators=(",", ":"), ensure_ascii=False)

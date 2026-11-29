@@ -164,7 +164,12 @@ def test_render(tmp_path, config, packages):
     assert [p["s"] for p in data["packages"]][:2] == ["furo", "myst-parser"]
     assert {c["slug"] for c in data["categories"]} >= {"themes", "markdown"}
     assert data["history"]["issues"] == history["issues"]
-    assert 'id="sphinx-history"' in (tmp_path / "sphinx" / "index.md").read_text()
+    index = (tmp_path / "sphinx" / "index.md").read_text()
+    assert 'id="sphinx-history"' in index
+    # new-packages and stars/downloads charts, and the first-release year they need
+    assert 'id="sphinx-growth"' in index and 'id="sphinx-scatter"' in index
+    furo = next(p for p in data["packages"] if p["s"] == "furo")
+    assert furo["f"] == packages["furo"]["first_released"].year
 
 
 def test_open_counts():
@@ -301,3 +306,12 @@ def test_repair_project_urls(monkeypatch):
     assert github_repo(rows[0]) == "a/x"
     # a failed fetch leaves the row alone
     assert rows[2]["project_urls"] == ["Homepage"]
+
+
+def test_growth_summary(packages):
+    summary = build.growth_summary(list(packages.values()))
+    years = [p["first_released"].year for p in packages.values() if p["first_released"]]
+    assert summary["first"] == min(years) and summary["last"] == max(years)
+    assert summary["peak_count"] == years.count(summary["peak"])
+    assert build.growth_summary([]) is None
+

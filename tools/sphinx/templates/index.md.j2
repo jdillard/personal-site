@@ -98,21 +98,58 @@ js_includes:
   <p>Open issues and pull requests in
     <a class="fancy-link" href="https://github.com/{{ history.repo }}" rel="noopener">{{ history.repo }}</a>
     over time, counted every week.</p>
-  <figure class="sphinx-history" id="sphinx-history">
-    <div class="sphinx-history-bar">
-      <ul class="sphinx-history-legend">
-        <li><span class="sphinx-history-swatch sphinx-history-issues"></span> Issues <b id="sphinx-history-issues">{{ history.issues[-1] }}</b></li>
-        <li><span class="sphinx-history-swatch sphinx-history-prs"></span> Pull requests <b id="sphinx-history-prs">{{ history.prs[-1] }}</b></li>
-        <li class="sphinx-history-date" id="sphinx-history-date">{{ generated }}</li>
+  <figure class="sphinx-chart" id="sphinx-history">
+    <div class="sphinx-chart-bar">
+      <ul class="sphinx-chart-legend">
+        <li><span class="sphinx-chart-swatch sphinx-history-issues"></span> Issues <b id="sphinx-history-issues">{{ history.issues[-1] }}</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-history-prs"></span> Pull requests <b id="sphinx-history-prs">{{ history.prs[-1] }}</b></li>
+        <li class="sphinx-chart-note" id="sphinx-history-date">{{ generated }}</li>
       </ul>
-      <span class="sphinx-history-ranges" role="group" aria-label="Time range">
+      <span class="sphinx-chart-ranges" role="group" aria-label="Time range">
         {% for years, label in [(1, "1y"), (3, "3y"), (5, "5y"), (0, "All")] %}
         <button type="button" data-years="{{ years }}"{% if not years %} aria-pressed="true"{% else %} aria-pressed="false"{% endif %}>{{ label }}</button>
         {% endfor %}
       </span>
     </div>
-    <div class="sphinx-history-chart" id="sphinx-history-chart" role="img"
+    <div class="sphinx-chart-plot" id="sphinx-history-chart" role="img"
       aria-label="Line chart of open issues and pull requests in {{ history.repo }} since {{ history.start[:4] }}; {{ history.issues[-1] }} issues and {{ history.prs[-1] }} pull requests open on {{ generated }}."></div>
+  </figure>
+
+  {% endif %}
+  {% set type_names = [("extension", "Extensions"), ("theme", "Themes"), ("domain", "Domains"), ("other", "Tools")] %}
+  {% if growth %}
+  <h2 id="sphinx-growth-heading">New packages per year</h2>
+  <p>Packages by the year of their first PyPI release. Only packages still on PyPI and listed here are counted,
+    so earlier years run low.</p>
+  <figure class="sphinx-chart" id="sphinx-growth">
+    <div class="sphinx-chart-bar">
+      <ul class="sphinx-chart-legend">
+        {% for t, label in type_names %}
+        <li><span class="sphinx-chart-swatch sphinx-type-{{ t }}"></span> {{ label }} <b id="sphinx-growth-{{ t }}">{{ type_counts[t] }}</b></li>
+        {% endfor %}
+        <li class="sphinx-chart-note" id="sphinx-growth-year">All years</li>
+      </ul>
+    </div>
+    <div class="sphinx-chart-plot" id="sphinx-growth-chart" role="img"
+      aria-label="Stacked bar chart of new Sphinx packages per year, {{ growth.first }} to {{ growth.last }}; the most, {{ growth.peak_count }}, were first released in {{ growth.peak }}."></div>
+  </figure>
+
+  {% endif %}
+  {% if starred %}
+  <h2 id="sphinx-scatter-heading">Stars and downloads</h2>
+  <p>Each dot is a package with a GitHub repository, placed by its stars and its PyPI downloads over the last
+    30 days. Both scales are logarithmic, so packages with no stars or downloads sit on the axes.</p>
+  <figure class="sphinx-chart" id="sphinx-scatter">
+    <div class="sphinx-chart-bar">
+      <ul class="sphinx-chart-legend">
+        {% for t, label in type_names %}
+        <li><span class="sphinx-chart-swatch sphinx-type-{{ t }}"></span> {{ label }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <p class="sphinx-chart-info" id="sphinx-scatter-info" aria-live="polite">Point at a dot to see the package.</p>
+    <div class="sphinx-chart-plot sphinx-chart-tall" id="sphinx-scatter-chart" role="img"
+      aria-label="Scatter plot of GitHub stars against monthly PyPI downloads for {{ starred }} Sphinx packages."></div>
   </figure>
 
   {% endif %}

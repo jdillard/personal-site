@@ -238,9 +238,9 @@ function update() {
 
 axios.get('/assets/json/sphinx.json').then(response => {
   // d3 is a separate chunk so the list doesn't wait on it; a broken chart leaves the list alone
-  if (response.data.history && document.getElementById("sphinx-history")) {
-    import(/* webpackChunkName: "sphinx-history" */ './sphinx-history')
-      .then(({ default: renderHistory }) => renderHistory(response.data.history))
+  if (document.querySelector(".sphinx-chart")) {
+    import(/* webpackChunkName: "sphinx-charts" */ './sphinx-charts')
+      .then(({ default: renderCharts }) => renderCharts(response.data))
       .catch(error => console.log(error));
   }
   const catNames = Object.fromEntries(response.data.categories.map(c => [c.slug, c.name]));

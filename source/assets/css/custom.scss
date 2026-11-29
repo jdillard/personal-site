@@ -1711,12 +1711,12 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     display: none;
 }
 
-// issue/PR history chart on /sphinx (source/assets/js/sphinx-history.js)
-.sphinx-history {
+// charts on /sphinx (source/assets/js/sphinx-charts.js)
+.sphinx-chart {
     margin: 1rem 0 0;
 }
 
-.sphinx-history-bar {
+.sphinx-chart-bar {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -1725,7 +1725,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     margin-bottom: .5rem;
 }
 
-.sphinx-history-legend {
+.sphinx-chart-legend {
     display: flex;
     flex-wrap: wrap;
     gap: .25rem 1rem;
@@ -1735,31 +1735,47 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     font-size: .875rem;
 }
 
-.sphinx-history-legend b {
+.sphinx-chart-legend b {
     font-variant-numeric: tabular-nums;
 }
 
-.sphinx-history-date {
+.sphinx-chart-note {
     color: #777;
 }
 
-.sphinx-history-swatch {
+.sphinx-chart-info {
+    min-height: 1.5em;
+    margin: 0 0 .25rem;
+    font-size: .875rem;
+    color: #555;
+}
+
+.sphinx-chart-swatch {
     display: inline-block;
     width: .9rem;
-    height: 3px;
+    height: .6rem;
     vertical-align: middle;
     background: currentColor;
 }
 
-.sphinx-history-swatch.sphinx-history-issues { color: #FF725C; }
-.sphinx-history-swatch.sphinx-history-prs { color: #333; }
+.sphinx-history-issues { color: #FF725C; }
+.sphinx-history-prs { color: #333; }
+.sphinx-type-extension { color: #FF725C; }
+.sphinx-type-theme { color: #333; }
+.sphinx-type-domain { color: #ffb700; }
+.sphinx-type-other { color: #9a9a9a; }
 
-.sphinx-history-ranges {
+.sphinx-chart-legend .sphinx-history-issues,
+.sphinx-chart-legend .sphinx-history-prs {
+    height: 3px;
+}
+
+.sphinx-chart-ranges {
     display: inline-flex;
     border: 2px solid #333;
 }
 
-.sphinx-history-ranges button {
+.sphinx-chart-ranges button {
     padding: .15rem .6rem;
     font-size: .75rem;
     font-weight: 700;
@@ -1769,59 +1785,88 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     cursor: pointer;
 }
 
-.sphinx-history-ranges button:first-child {
+.sphinx-chart-ranges button:first-child {
     border-left: 0;
 }
 
-.sphinx-history-ranges button[aria-pressed="true"] {
+.sphinx-chart-ranges button[aria-pressed="true"] {
     color: #fff;
     background: #333;
 }
 
-.sphinx-history-chart {
+.sphinx-chart-plot {
     height: 240px;
     touch-action: pan-y;
 }
 
-.sphinx-history-chart svg {
+.sphinx-chart-tall {
+    height: 320px;
+}
+
+.sphinx-chart-plot svg {
     display: block;
     overflow: visible;
 }
 
-.sphinx-history-axis {
+.sphinx-chart-axis {
     font-size: 11px;
     color: #777;
 }
 
-.sphinx-history-grid line {
+.sphinx-chart-axis-label {
+    font-size: 11px;
+    fill: #777;
+}
+
+.sphinx-chart-grid line {
     stroke: #eee;
 }
 
-.sphinx-history-line {
+.sphinx-chart-line {
     fill: none;
+    stroke: currentColor;
     stroke-width: 2;
     stroke-linejoin: round;
 }
 
-.sphinx-history-line.sphinx-history-issues { stroke: #FF725C; }
-.sphinx-history-line.sphinx-history-prs { stroke: #333; }
-
-.sphinx-history-focus line {
+.sphinx-chart-focus line {
     stroke: #aaa;
     stroke-dasharray: 3 3;
 }
 
-.sphinx-history-focus circle {
+.sphinx-chart-focus circle {
+    fill: currentColor;
     stroke: #fff;
     stroke-width: 2;
 }
 
-.sphinx-history-focus circle.sphinx-history-issues { fill: #FF725C; }
-.sphinx-history-focus circle.sphinx-history-prs { fill: #333; }
+.sphinx-chart-bars rect {
+    fill: currentColor;
+    transition: opacity .1s;
+}
 
-.sphinx-history-overlay {
+.sphinx-chart-bars rect.is-dim {
+    opacity: .35;
+}
+
+.sphinx-chart-dots circle {
+    fill: currentColor;
+    fill-opacity: .65;
+}
+
+.sphinx-chart-ring {
+    fill: none;
+    stroke: #333;
+    stroke-width: 2;
+}
+
+.sphinx-chart-overlay {
     fill: none;
     pointer-events: all;
+}
+
+.sphinx-chart-overlay.is-link {
+    cursor: pointer;
 }
 
 // "Listing tips for maintainers" on sphinx package pages
