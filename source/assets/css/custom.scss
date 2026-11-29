@@ -1061,6 +1061,7 @@ ul.tw-list-none li .crag-week-link .crag-week,
 .crag-week-link .crag-week {
     display: flex;
     gap: 2px;
+    width: 5.25rem; // same size for every crag, not the length of its name
     height: 3px;
     margin-top: 2px;
     transform: none;
@@ -1071,4 +1072,10 @@ ul.tw-list-none li .crag-week-link .crag-week,
         border-radius: 2px;
         transform: none;
     }
+}
+
+// nearby links are centered, so center the strip under the name too
+#nearby .crag-week {
+    margin-left: auto;
+    margin-right: auto;
 }
