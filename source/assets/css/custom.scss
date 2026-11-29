@@ -1849,8 +1849,25 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     min-width: 0;
 }
 
+// framed like the /avy maps: light border, pale offset shadow, title as a folder tab
+// on the top border (.avy-map-card / .avy-map-framed / .avy-layer-title)
 .sphinx-chart {
-    margin: 1rem 0 0;
+    margin: 2.25rem 0 1.5rem; // room above for the tab
+    padding: .75rem 1rem 1rem;
+    background: #fff;
+}
+
+// the tab is the chart's h2: undo the prose heading styles
+.sphinx-charts .avy-layer-title {
+    margin: 0;
+    font-size: .85rem;
+    border-bottom: 0;
+}
+
+// "How to read this chart" fold, as on the /avy layer cards: flush with the frame's
+// edges, so it cancels the chart's padding
+.sphinx-chart .avy-howto {
+    margin: 1rem -1rem -1rem;
 }
 
 .sphinx-chart-bar {
