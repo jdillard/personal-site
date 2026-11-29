@@ -614,19 +614,43 @@ function graph_precip(crag_index, data) {
     .domain([0, d3.max(rolling, d => d.total) || 1])
     .rangeRound([height, 0]);
 
+  const rollingArea = d3.area()
+    .curve(d3.curveMonotoneX)
+    .x(d => x(d.date))
+    .y0(height)
+    .y1(d => yRolling(d.total));
+
   g.append("path")
     .datum(rolling)
     .attr("class", "rolling-24h")
     .attr("fill", "#555555")
     .attr("fill-opacity", 0.12)
     .attr("stroke", "none")
-    .attr("d", d3.area()
-      .curve(d3.curveMonotoneX)
-      .x(d => x(d.date))
-      .y0(height)
-      .y1(d => yRolling(d.total)))
+    .attr("d", rollingArea)
     .append("title")
     .text("Rolling 24 hour total");
+
+  // Same area again, slightly darker, clipped to the most recent 24 hours
+  const latest = d3.max(data, d => d.date);
+  const clipId = "precip-last-24h-" + crag_index;
+  g.append("clipPath")
+    .attr("id", clipId)
+    .append("rect")
+    .attr("x", x(latest - day))
+    .attr("y", 0)
+    .attr("width", width - x(latest - day))
+    .attr("height", height);
+
+  g.append("path")
+    .datum(rolling)
+    .attr("class", "rolling-24h-recent")
+    .attr("fill", "#555555")
+    .attr("fill-opacity", 0.12)
+    .attr("stroke", "none")
+    .attr("clip-path", "url(#" + clipId + ")")
+    .attr("d", rollingArea)
+    .append("title")
+    .text("Past 24 hours");
 
   g.append("g")
     .attr("class", "precip-axis")
