@@ -1609,14 +1609,15 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     transition: transform .08s ease-out, box-shadow .08s ease-out;
 }
 
+// a shade darker than the resting gray shadow (#ececec)
 .sphinx-card:hover,
 .sphinx-card:focus-within {
-    box-shadow: 7px 7px 0 #FF725C;
+    box-shadow: 7px 7px 0 #dcdcdc;
 }
 
 .sphinx-card:active {
     transform: translate(3px, 3px);
-    box-shadow: 2px 2px 0 #FF725C;
+    box-shadow: 2px 2px 0 #dcdcdc;
 }
 
 .sphinx-archived {
