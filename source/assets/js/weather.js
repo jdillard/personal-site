@@ -621,7 +621,7 @@ function graph_precip(crag_index, data) {
     .attr("fill-opacity", 0.12)
     .attr("stroke", "none")
     .attr("d", d3.area()
-      .curve(d3.curveStepAfter)
+      .curve(d3.curveMonotoneX)
       .x(d => x(d.date))
       .y0(height)
       .y1(d => yRolling(d.total)))
