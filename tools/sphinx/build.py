@@ -83,7 +83,7 @@ def sphinx_requirement(requires_dist):
 
 def links(row, slug, repo):
     urls = parse_project_urls(row)
-    out = {"pypi": f"https://pypi.org/project/{slug}/"}
+    out = {"pypi": f"https://pypi.org/project/{slug}/", "pepy": f"https://pepy.tech/projects/{slug}"}
     for label, url in urls.items():
         if re.search(r"doc", label, re.I) and "docs" not in out:
             out["docs"] = url
