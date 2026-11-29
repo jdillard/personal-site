@@ -92,6 +92,7 @@ def create_crag_page(crags)
     f << "---\n"
     f << "### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###\n"
     f << "layout: page\n"
+    f << "wide: true\n"
     f << "title: Climbing Weather\n"
     f << "description: Real-time, precipitation-focused reports of current, past, and forecasted climbing weather for local climbing crags\n"
     f << "---\n\n"
