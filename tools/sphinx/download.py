@@ -1,11 +1,13 @@
 """Download raw data for the /sphinx explorer.
 
-Two BigQuery queries against PyPI's public dataset (package metadata, 30-day
-downloads) plus batched GitHub GraphQL lookups (stars, activity). Writes JSON to
-tools/sphinx/raw/ for build.py, which runs offline.
+One BigQuery query against PyPI's public dataset (package metadata), one query
+against ClickHouse's public PyPI mirror (30-day downloads; the same data in
+BigQuery scans ~450 GB per run), plus batched GitHub GraphQL lookups (stars,
+activity). Writes JSON to tools/sphinx/raw/ for build.py, which runs offline.
 
 Hits external services: BigQuery (needs GOOGLE_APPLICATION_CREDENTIALS or
-another ADC login, and GCP_PROJECT) and GitHub (GITHUB_TOKEN, optional).
+another ADC login, and GCP_PROJECT), ClickHouse's public SQL endpoint (no
+auth), and GitHub (GITHUB_TOKEN, optional).
 
     python tools/sphinx/download.py --dry-run   # print bytes each query would scan
     python tools/sphinx/download.py
@@ -13,6 +15,7 @@ another ADC login, and GCP_PROJECT) and GitHub (GITHUB_TOKEN, optional).
 import argparse
 import json
 import os
+import re
 import sys
 import time
 from datetime import datetime, timezone
@@ -32,7 +35,7 @@ METADATA_SQL = """
 SELECT
   LOWER(REGEXP_REPLACE(name, r'[-_.]+', '-')) AS project,
   ARRAY_AGG(STRUCT(name, version, summary, keywords, classifiers, home_page, project_urls,
-                   requires_dist, requires_python, license, upload_time)
+                   requires_dist, requires_python, license, license_expression, upload_time)
             ORDER BY upload_time DESC LIMIT 1)[OFFSET(0)] AS latest,
   MIN(upload_time) AS first_upload,
   COUNT(DISTINCT version) AS release_count
@@ -43,13 +46,15 @@ HAVING LOGICAL_OR(ARRAY_TO_STRING(classifiers, '|') LIKE '%Framework :: Sphinx%'
     OR project IN UNNEST(@extra)
 """
 
+# public, read-only demo endpoint behind clickpy.clickhouse.com
+CLICKHOUSE_URL = "https://sql-clickhouse.clickhouse.com/?user=demo"
 DOWNLOADS_SQL = """
-SELECT file.project AS project, COUNT(*) AS downloads
-FROM `bigquery-public-data.pypi.file_downloads`
-WHERE DATE(timestamp) BETWEEN DATE_SUB(CURRENT_DATE(), INTERVAL 30 DAY)
-                          AND DATE_SUB(CURRENT_DATE(), INTERVAL 1 DAY)
-  AND file.project IN UNNEST(@projects)
+SELECT project, sum(count) AS downloads
+FROM pypi.pypi_downloads_per_day
+WHERE date BETWEEN today() - 30 AND today() - 1
+  AND project IN ({projects})
 GROUP BY project
+FORMAT JSONEachRow
 """
 
 
@@ -89,15 +94,19 @@ def fetch_metadata(client, extra, dry_run):
     return sorted(rows, key=lambda r: r["project"])
 
 
-def fetch_downloads(client, projects, dry_run):
-    from google.cloud import bigquery
-
-    print("downloads query")
-    params = [bigquery.ArrayQueryParameter("projects", "STRING", sorted(projects))]
-    rows = run_query(client, DOWNLOADS_SQL, params, dry_run)
-    if rows is None:
-        return None
-    return {row["project"]: row["downloads"] for row in rows}
+def fetch_downloads(projects):
+    """Downloads over the last 30 days per project, from ClickHouse's PyPI mirror."""
+    print(f"downloads query: {len(projects)} projects")
+    # names are PEP 503-normalized, so this is safe to inline as string literals
+    bad = [p for p in projects if not re.fullmatch(r"[a-z0-9-]+", p)]
+    if bad:
+        raise SystemExit(f"unexpected project names: {bad[:5]}")
+    sql = DOWNLOADS_SQL.format(projects=",".join(f"'{p}'" for p in sorted(projects)))
+    resp = requests.post(CLICKHOUSE_URL, data=sql.encode(), timeout=120)
+    resp.raise_for_status()
+    rows = [json.loads(line) for line in resp.text.splitlines() if line]
+    print(f"  {len(rows)} rows")
+    return {row["project"]: int(row["downloads"]) for row in rows}
 
 
 def fetch_github(repos):
@@ -154,7 +163,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dry-run", action="store_true", help="estimate BigQuery bytes and exit")
     parser.add_argument("--skip-bigquery", action="store_true",
-                        help="reuse raw/metadata.json and raw/downloads.json, refresh GitHub only")
+                        help="reuse raw/metadata.json; refresh downloads and GitHub only")
     args = parser.parse_args()
 
     with open(PROJECTS_FILE) as f:
@@ -171,12 +180,10 @@ def main():
         # save before the next query, so a refused/failed query doesn't waste this one
         if metadata is not None:
             write("metadata.json", metadata)
-        projects = [r["project"] for r in metadata] if metadata else sorted(extra)
-        downloads = fetch_downloads(client, projects, args.dry_run)
         if args.dry_run:
-            print("(downloads estimate grows with the package list; a dry run only knows the extra list)")
             return
-        write("downloads.json", downloads)
+
+    write("downloads.json", fetch_downloads([normalize(r["project"]) for r in metadata]))
 
     repos = {repo for row in metadata if (repo := github_repo(row))}
     write("github.json", fetch_github(repos))

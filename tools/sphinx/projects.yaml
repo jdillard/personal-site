@@ -9,7 +9,6 @@ extra:
   - breathe
   - doxysphinx
   - exhale
-  - linkify-it-py
   - myst-nb
   - myst-parser
   - nbsphinx
@@ -27,6 +26,9 @@ extra:
 # Packages to drop even though they match.
 ignore:
   - sphinx  # the core itself
+  # general-purpose libraries that happen to ship a small Sphinx helper
+  - humanfriendly
+  - pyotrs
 
 # Per-package corrections. Keys:
 #   type:       extension | theme | other
@@ -38,15 +40,15 @@ overrides:
   sphinx-intl: {type: other}
   sphinx-lint: {type: other}
   sphinx-multiversion: {type: extension, module: sphinx_multiversion}
+  numpydoc: {type: extension, module: numpydoc}
+  sphinxcontrib-bibtex: {type: extension, module: sphinxcontrib.bibtex}
   sphinx-tabs: {module: sphinx_tabs.tabs}
   sphinx-immaterial: {type: theme, module: sphinx_immaterial}
   sphinx-toolbox: {module: sphinx_toolbox}
-  sphinxcontrib-bibtex: {module: sphinxcontrib.bibtex}
   sphinxcontrib-mermaid: {module: sphinxcontrib.mermaid}
   sphinxcontrib-spelling: {module: sphinxcontrib.spelling}
   myst-nb: {module: myst_nb}
   nbsphinx: {module: nbsphinx}
-  numpydoc: {module: numpydoc}
   breathe: {module: breathe}
   exhale: {module: exhale}
   furo: {module: furo}
@@ -74,6 +76,7 @@ categories:
       monthly downloads, GitHub stars, and how recently each theme shipped a release.
     match:
       type: theme
+      names: ['dark-mode']
 
   - slug: markdown
     name: Markdown & Notebooks
@@ -94,8 +97,8 @@ categories:
       and API docs for Python and other languages. Most build on or replace
       Sphinx's built-in <code>autodoc</code>.
     match:
-      names: ['autodoc', 'autoapi', 'apidoc', 'numpydoc', 'napoleon', 'breathe', 'exhale', 'doxy', 'typehints', 'automodapi', '^sphinx-js$', 'domain']
-      keywords: ['autodoc', 'docstrings?', 'api (reference|documentation|docs)', 'type hints', 'doxygen']
+      names: ['autodoc', 'autoapi', 'apidoc', 'numpydoc', 'napoleon', 'breathe', 'exhale', 'doxy', 'typehints', 'automodapi', '^sphinx-js$', 'domain', 'click', 'argparse', 'typer', 'openapi', 'swagger', 'jsonschema', 'pydantic', 'programoutput', 'autosummary', 'packagesummary', 'trio', 'enum-tools', 'lua']
+      keywords: ['autodoc', 'docstrings?', 'api (reference|documentation|docs)', 'type hints', 'doxygen', 'argparse', 'click', 'command[- ]line', 'cli', 'openapi', 'json schema', 'autosummary']
 
   - slug: diagrams
     name: Diagrams & Charts
@@ -105,7 +108,7 @@ categories:
       draw.io, and plotting libraries. Diagrams live next to the docs and rebuild
       with them.
     match:
-      names: ['mermaid', 'plantuml', 'graphviz', 'drawio', 'diagram', 'plot', 'kroki', 'blockdiag', 'svgbob', 'tikz', 'd2']
+      names: ['mermaid', 'plantuml', 'graphviz', 'drawio', 'diagram', 'plot', 'kroki', 'blockdiag', 'diag$', 'svgbob', 'tikz', 'd2']
       keywords: ['diagrams?', 'mermaid', 'plantuml', 'graphviz', 'charts?', 'plots?', 'uml']
 
   - slug: layout
@@ -115,8 +118,39 @@ categories:
       Tabs, cards, grids, dropdowns, buttons, and copy buttons for code blocks.
       These add interactive and layout components on top of any theme.
     match:
-      names: ['design', 'tabs', 'copybutton', 'togglebutton', 'panels', 'inline-tabs', 'gallery', 'carousel', 'collapse']
+      names: ['design', 'tabs', 'copybutton', 'togglebutton', 'panels', 'tippy', 'tooltip', 'details', 'prompt', 'inline-tabs', 'gallery', 'carousel', 'collapse']
       keywords: ['tabs', 'cards?', 'grids?', 'dropdowns?', 'copy button', 'toggle', 'components?']
+
+  - slug: media
+    name: Media, Math & Icons
+    title: Sphinx Extensions for Media, Math, and Icons
+    description: >-
+      Embed videos, terminal recordings, images, icons, emoji, and math in Sphinx
+      pages, with a directive or role instead of raw HTML.
+    match:
+      names: ['video', 'youtube', 'asciinema', 'emoji', 'icon', 'image', 'lightbox', 'figure', 'math', 'katex', 'mathjax', 'favicon', 'svg', 'audio', 'iframe', 'embed']
+      keywords: ['videos?', 'youtube', 'images?', 'icons?', 'emoji', 'math', 'latex math', 'equations?', 'favicons?', 'embed(ding)?']
+
+  - slug: content
+    name: Content Reuse & Data
+    title: Sphinx Extensions for Content Reuse, Templating, and Data
+    description: >-
+      Include content from other files or URLs, render Jinja templates, generate
+      pages from data, and show tables and structured data without copying it by
+      hand.
+    match:
+      names: ['jinja', 'include', 'collections', 'literal', 'data-viewer', 'datatables', 'csv', 'excel', 'yaml', 'json', 'toml', 'snippet', 'variables', 'substitution', 'macro', 'template', 'external']
+      keywords: ['include', 'jinja2?', 'templates?', 'tables?', 'data', 'csv', 'yaml', 'json', 'snippets?', 'variables', 'substitutions?']
+
+  - slug: project-info
+    name: Changelogs & Project Info
+    title: Sphinx Extensions for Changelogs and Project Info
+    description: >-
+      Changelogs, release notes, contributor lists, "last updated" dates, and other
+      project metadata, pulled from Git, GitHub, or your packaging config.
+    match:
+      names: ['changelog', 'release', 'contributors', 'git', 'last-updated', 'packaging', 'news', 'towncrier', 'authors', 'log-cabinet', 'removed-in', 'deprecat']
+      keywords: ['changelogs?', 'release notes', 'contributors', 'git', 'last updated', 'versions? history']
 
   - slug: references
     name: References & Linking
@@ -142,12 +176,12 @@ categories:
     name: SEO & Publishing
     title: Sphinx Extensions for SEO and Publishing
     description: >-
-      Sitemaps, Open Graph cards, redirects, analytics, 404 pages, RSS feeds, and
-      versioned docs: the pieces that help a Sphinx site get found and stay
-      navigable once it's published.
+      Sitemaps, Open Graph cards, redirects, analytics, 404 pages, RSS feeds,
+      llms.txt, and versioned docs: the pieces that help a Sphinx site get found
+      and stay navigable once it's published.
     match:
-      names: ['sitemap', 'opengraph', 'ogp', 'reredirects', 'redirects', 'notfound', 'analytics', 'gtagjs', 'feed', 'rss', 'multiversion', 'version', 'social', 'seo', 'canonical']
-      keywords: ['seo', 'sitemaps?', 'open ?graph', 'redirects?', 'analytics', 'rss', 'feeds?', '404', 'versions?', 'social cards?']
+      names: ['sitemap', 'opengraph', 'ogp', 'reredirects', 'redirects', 'notfound', 'analytics', 'gtagjs', 'feed', 'rss', 'multiversion', 'version', 'social', 'seo', 'canonical', 'llm', 'robots']
+      keywords: ['seo', 'sitemaps?', 'open ?graph', 'redirects?', 'analytics', 'rss', 'feeds?', '404', 'versions?', 'social cards?', 'llms?(-full)?(\\.txt)?', 'ai']
 
   - slug: output
     name: PDF & Other Outputs
@@ -156,7 +190,7 @@ categories:
       Builders and tools for output beyond HTML: PDF, slides, man pages,
       Confluence, single-page HTML, and more.
     match:
-      names: ['pdf', 'latex', 'rst2pdf', 'simplepdf', 'revealjs', 'slides', 'confluence', 'markdown-builder', 'builder', 'epub', 'docx']
+      names: ['pdf', 'latex', 'rst2pdf', 'simplepdf', 'revealjs', 'slides', 'confluence', 'markdown-builder', 'builder', 'epub', 'docx', 'help$']
       keywords: ['pdf', 'latex', 'slides', 'presentations?', 'confluence', 'builders?', 'epub']
 
   - slug: i18n
@@ -176,6 +210,5 @@ categories:
       Live-reload servers, linters, spell checkers, and other tools that make
       writing and building Sphinx docs faster and less error-prone.
     match:
-      type: other
-      names: ['autobuild', 'lint', 'spelling', 'vale', 'doc8', 'build']
-      keywords: ['live reload', 'lint(er|ing)?', 'spell ?check(er|ing)?', 'spelling', 'cli', 'command[- ]line']
+      names: ['autobuild', 'lint', 'spelling', 'vale', 'doc8', 'sphobjinv', 'pyproject', 'watch', 'quickstart', 'incrbuild', 'theme-builder']
+      keywords: ['live reload', 'hot reload', 'lint(er|ing)?', 'spell ?check(er|ing)?', 'spelling', 'objects\\.inv']

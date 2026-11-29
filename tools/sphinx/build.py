@@ -26,6 +26,9 @@ REPO_ROOT = TOOL_DIR.parent.parent
 SOURCE = REPO_ROOT / "source"
 
 TYPE_LABELS = {"extension": "extension", "theme": "theme", "other": "tool"}
+# packages with only the bare "Framework :: Sphinx" classifier are often projects
+# that merely document themselves with Sphinx; keep them only if they say otherwise
+RELEVANT_RE = re.compile(r"sphinx|docutils|restructured|\brst\b|\brest\b|docstrings?|theme", re.I)
 # how many packages the explorer renders before JS takes over
 INDEX_TOP = 30
 RELATED = 6
@@ -47,6 +50,8 @@ def package_type(classifiers, override=None):
 
 def clean_license(row):
     """Short license name. Some packages paste the whole license text into the field."""
+    if (row.get("license_expression") or "").strip():
+        return row["license_expression"].strip()
     text = (row.get("license") or "").strip()
     if text and len(text) <= 40 and "\n" not in text and text.upper() not in ("UNKNOWN", "OTHER"):
         return text
@@ -156,6 +161,7 @@ def parse_time(value):
 
 def build_packages(config, metadata, downloads, github, today):
     ignore = {normalize(p) for p in config.get("ignore", [])}
+    extra = {normalize(p) for p in config.get("extra", [])}
     overrides = {normalize(k): v or {} for k, v in (config.get("overrides") or {}).items()}
     categories = compile_categories(config)
 
@@ -170,6 +176,9 @@ def build_packages(config, metadata, downloads, github, today):
         classifiers = row.get("classifiers") or []
         ptype = package_type(classifiers, ov.get("type"))
         released = parse_time(row.get("upload_time"))
+        if ptype == "other" and slug not in extra and slug not in overrides \
+                and not RELEVANT_RE.search(f"{slug} {row.get('summary') or ''}"):
+            continue
         pkg = {
             "slug": slug,
             "name": row.get("name") or slug,

@@ -1323,3 +1323,8 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 .sphinx-results [hidden] {
     display: none;
 }
+
+.sphinx-prose .sphinx-list li {
+    padding: .4rem 0;
+    border-bottom: 1px solid #eee;
+}

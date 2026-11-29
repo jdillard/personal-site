@@ -79,6 +79,10 @@ def test_score_bounds():
     assert build.score(10**6, 10**4, TODAY, True, TODAY) == 7
 
 
+def test_license_expression_wins():
+    assert build.clean_license({"license_expression": "MIT OR Apache-2.0", "license": "BSD"}) == "MIT OR Apache-2.0"
+
+
 def test_license_falls_back_to_classifier(packages):
     assert packages["sphinxcontrib-mermaid"]["license"] == "BSD"
     assert packages["myst-parser"]["license"] == "MIT"
