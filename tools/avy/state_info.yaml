@@ -1,6 +1,10 @@
 # Elevation bands (feet) per state, keyed by avalanche.org zone id; key 0 is the
 # state default for zones without their own entry.
 #
+# Bands are contiguous: btl [0, X], ntl [X+1, Y], atl [Y+1, 20310] (20310 = no upper
+# bound). Put the source (URL or how it was derived) in a comment above each entry, and
+# never invent numbers: leave the zone on the default with a TODO if no source is found.
+#
 # Optional per entry: `confidence` (medium = derived from past forecasts, low = rough
 # estimate), shown on the zone's page as a generic note; say why in a comment. Omit it
 # for bands the center publishes (high). Zones on a US state default are shown as low.
