@@ -8,7 +8,7 @@
     <div class="tw-float-left ns:tw-w-[45%] tw-w-full">
         <ul class="tw-list-none tw-pl-0 tw-mb-8">
             {{#each trips}}
-                <li data-trip="{{this.title}}" class="related-side-nav tw-cursor-pointer tw-py-2 tw-px-2 {{this.text_class}} hover:tw-text-light-red tw-border-0 tw-border-l-4 tw-border-solid {{this.border_class}} hover-b--light-red tw-text-base">
+                <li data-trip="{{this.title}}" class="related-side-nav tw-cursor-pointer tw-py-2 tw-px-2 {{this.text_class}} hover:tw-text-light-red tw-border-0 tw-border-l-4 tw-border-solid {{this.border_class}} hover:tw-border-light-red tw-transition-colors tw-duration-100 tw-text-base">
                 {{this.title}}
             </li>
             {{/each}}

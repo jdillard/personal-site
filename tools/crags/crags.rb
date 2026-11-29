@@ -239,7 +239,7 @@ def create_crags(crags)
       f << '</section>'+"\n"
       # f << '<section class="tw-mx-auto tw-max-w-3xl tw-bg-white tw-px-2 tw-border-0 tw-border-r tw-border-l tw-border-solid tw-border-near-white">'+"\n"
       # f << '    <hr class="tw-max-w-64 tw-mt-8 tw-mb-4 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">'+"\n"
-      # f << '    <div class="mw6-5 tw-mx-auto tw-py-4 tw-px-2">'+"\n"
+      # f << '    <div class="tw-max-w-6-5 tw-mx-auto tw-py-4 tw-px-2">'+"\n"
       # f << '        <div class="tw-font-bold ns:tw-text-2xl ns:tw-text-xl tw-text-base tw-text-black/70">Ways to Get Involved In This Area</div>'+"\n"
       # f << '        <p class="tw-leading-normal tw-text-sm tw-text-black/70">'+"\n"
       # f << '            Here are organizations that need help to make sure the beauty and'+"\n"

@@ -59,16 +59,6 @@
     box-shadow:4px 4px 8px 0 rgba(0,0,0,.05);
 }
 
-.hover-shadow-5:hover {
-    box-shadow: 4px 4px 8px 0px rgba(0,0,0,0.2);
-    transition: box-shadow 0.10s ease-out;
-}
-
-.hover-b--light-red:hover {
-    border-color: #FF725C;
-    transition: border-left 0.10s ease-out;
-}
-
 .post-content > p a, .post-content > p a:visited, .post-content > p a:active, .post-content > p a:hover,
 .post-content > table a, .post-content > table a:visited, .post-content > table a:active, .post-content > table a:hover,
 .post-content > ol a, .post-content > ol a:visited, .post-content > ol a:active, .post-content > ol a:hover,
@@ -298,18 +288,6 @@ svg .precip-axis > g > line {
     visibility: visible;
     -webkit-transform: scaleX(1);
     transform: scaleX(1);
-}
-
-.tj {
-    text-align:justify;
-}
-
-.top-4{
-    top: 4em;
-}
-
-.mw6-5{
-    max-width: 40rem;
 }
 
 @media screen and (min-width: 30em) {

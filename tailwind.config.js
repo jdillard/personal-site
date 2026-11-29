@@ -65,7 +65,7 @@ module.exports = {
       },
       maxWidth: {
         'measure': '30em',
-        '6-5': '40rem',  // original content width (640px)
+        '6-5': '40rem',  // original content width (640px), used by tw-max-w-6-5
         '7': '44rem',    // 704px - between 6-5 and 3xl
       },
       // size only, no bundled line-height

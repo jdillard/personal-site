@@ -7,7 +7,7 @@
 {{#if item_info}}
     <ul style="width: 45%;" class="tw-float-left tw-w-2/5 tw-list-none tw-pl-0">
         {{#each items}}
-            <li data-article="{{this.title}}" class="related-side-nav tw-cursor-pointer tw-py-2 tw-px-2 {{this.text_class}} hover:tw-text-light-red tw-border-0 tw-border-l-4 tw-border-solid {{this.border_class}} hover-b--light-red tw-text-base">
+            <li data-article="{{this.title}}" class="related-side-nav tw-cursor-pointer tw-py-2 tw-px-2 {{this.text_class}} hover:tw-text-light-red tw-border-0 tw-border-l-4 tw-border-solid {{this.border_class}} hover:tw-border-light-red tw-transition-colors tw-duration-100 tw-text-base">
             {{this.title}}
         </li>
         {{/each}}
