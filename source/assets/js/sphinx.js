@@ -146,7 +146,10 @@ function readHash() {
     // unknown values (e.g. a category that was removed) fall back to "any"
     if (els[el].tagName === "SELECT" && els[el].selectedIndex < 0) els[el].value = "";
   }
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(els.since.value)) els.since.value = "";
+  // older links used a full date; keep their year
+  const since = (params.get("since") || "").slice(0, 4);
+  els.since.value = since;
+  if (els.since.selectedIndex < 0) els.since.value = "";
   ranges.forEach(range => range.read(params.get(range.key)));
   els.sort.value = SORTS[params.get("sort")] ? params.get("sort") : "score";
 }
@@ -177,7 +180,7 @@ function matches(p, terms) {
   if (els.cat.value && !p.c.includes(els.cat.value)) return false;
   if (!ranges.every(range => range.matches(p))) return false;
   // ISO dates compare correctly as strings
-  if (els.since.value && (!p.r || p.r < els.since.value)) return false;
+  if (els.since.value && (!p.r || p.r < `${els.since.value}-01-01`)) return false;
   if (els.archived.value === "hide" && p.a) return false;
   if (els.archived.value === "only" && !p.a) return false;
   return terms.every(term => p.hay.includes(term));

@@ -316,7 +316,8 @@ def render(packages, config, out_root, generated):
 
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
         packages=packages, top=packages[:INDEX_TOP], categories=categories,
-        cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages), **common))
+        cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
+        release_years=sorted({p["released"].year for p in packages if p["released"]}, reverse=True), **common))
 
     with open(json_path, "w") as f:
         json.dump(explorer_json(packages, categories, generated), f, separators=(",", ":"), ensure_ascii=False)
