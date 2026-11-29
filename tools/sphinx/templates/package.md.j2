@@ -47,6 +47,18 @@ robots: noindex
     <a class="brutal-button" href="{{ pkg.links.pepy }}" rel="noopener">Download stats</a>
   </p>
 
+  {% if pkg.tips %}
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    {% for tip in pkg.tips %}
+    <li><strong>{{ tip.title | text }}.</strong> {{ tip.text | text }}
+      <pre><code>{{ tip.snippet | text }}</code></pre></li>
+    {% endfor %}
+  </ul>
+
+  {% endif %}
   {% if pkg.related %}
   <h2>Similar {{ "themes" if pkg.categories and pkg.categories[0] == "themes" else "packages" }}</h2>
   <ul class="sphinx-cards">

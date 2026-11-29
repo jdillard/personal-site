@@ -21,7 +21,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import RAW_DIR, PROJECTS_FILE, TOOL_DIR, normalize, parse_project_urls, github_repo  # noqa: E402
+from common import RAW_DIR, PROJECTS_FILE, TOOL_DIR, normalize, parse_project_urls, github_repo, urls_missing  # noqa: E402
 
 REPO_ROOT = TOOL_DIR.parent.parent
 SOURCE = REPO_ROOT / "source"
@@ -131,6 +131,84 @@ def indexable(pkg):
     return bool(pkg["summary"]) and (pkg["downloads"] >= 100 or (pkg["stars"] or 0) >= 10)
 
 
+# --- maintainer tips ------------------------------------------------------------
+
+# (release, end of life) for each Python 3 minor version; see devguide.python.org/versions
+PYTHON_VERSIONS = {
+    3: ("2012-09-29", "2017-09-29"), 4: ("2014-03-16", "2019-03-18"), 5: ("2015-09-13", "2020-09-30"),
+    6: ("2016-12-23", "2021-12-23"), 7: ("2018-06-27", "2023-06-27"), 8: ("2019-10-14", "2024-10-07"),
+    9: ("2020-10-05", "2025-10-31"), 10: ("2021-10-04", "2026-10-31"), 11: ("2022-10-24", "2027-10-31"),
+    12: ("2023-10-02", "2028-10-31"), 13: ("2024-10-07", "2029-10-31"), 14: ("2025-10-07", "2030-10-31"),
+    15: ("2026-10-01", "2031-10-31"),
+}
+PYTHON_CLASSIFIER = re.compile(r"Programming Language :: Python :: 3\.(\d+)$")
+SPHINX_CLASSIFIERS = {"extension": "Extension", "theme": "Theme", "domain": "Domain"}
+
+
+def supported_pythons(today):
+    return [minor for minor, (released, eol) in PYTHON_VERSIONS.items()
+            if date.fromisoformat(released) <= today < date.fromisoformat(eol)]
+
+
+def maintainer_tips(pkg, row, today):
+    """Metadata fixes that would improve the package's listing here and on PyPI:
+    a list of {"title", "text", "snippet"} (snippet is pyproject.toml)."""
+    if pkg["archived"]:
+        return []
+    tips = []
+
+    # download.py repairs label-only project_urls; if that failed, the link exists on PyPI,
+    # so don't claim it's missing
+    if not urls_missing(row) and "repo" not in pkg["links"]:
+        tips.append({
+            "title": "Link the source code",
+            "text": "PyPI lists no repository URL, so stars, activity, and the Source link can't be shown.",
+            "snippet": '[project.urls]\nSource = "https://github.com/<owner>/<repo>"',
+        })
+
+    classifiers = pkg["classifiers"]
+    specific = SPHINX_CLASSIFIERS.get(pkg["type"])
+    if specific and not any(c.startswith("Framework :: Sphinx :: ") for c in classifiers):
+        tips.append({
+            "title": f"Add the Sphinx {specific.lower()} classifier",
+            "text": f"Without it, PyPI and this explorer can't tell the package is a Sphinx {specific.lower()}.",
+            "snippet": f'classifiers = [\n    "Framework :: Sphinx :: {specific}",\n]',
+        })
+    elif not specific and "Framework :: Sphinx" not in classifiers:
+        tips.append({
+            "title": "Add the Sphinx classifier",
+            "text": "Without it, the package doesn't show up in PyPI's Sphinx listings.",
+            "snippet": 'classifiers = [\n    "Framework :: Sphinx",\n]',
+        })
+
+    raw_license = (row.get("license") or "").strip()
+    pasted = len(raw_license) > 40 or "\n" in raw_license
+    if not (row.get("license_expression") or "").strip() and (pkg["license"] is None or pasted):
+        spdx = pkg["license"] if pkg["license"] and re.fullmatch(r"[\w.+-]+", pkg["license"]) else "<SPDX identifier>"
+        tips.append({
+            "title": "Declare the license",
+            "text": ("The license field holds the full license text instead of a license name."
+                     if pasted else "PyPI lists no license.")
+            + " An SPDX expression (PEP 639) is the current way to declare it.",
+            "snippet": f'license = "{spdx}"\nlicense-files = ["LICENSE"]',
+        })
+
+    listed = [int(m.group(1)) for c in classifiers if (m := PYTHON_CLASSIFIER.match(c))]
+    if listed:
+        newest = max(listed)
+        eol = PYTHON_VERSIONS.get(newest, (None, None))[1]
+        if eol and date.fromisoformat(eol) <= today:
+            current = supported_pythons(today)
+            lines = "\n".join(f'    "Programming Language :: Python :: 3.{v}",' for v in current)
+            tips.append({
+                "title": "Update the Python classifiers",
+                "text": f"The newest Python listed is 3.{newest}, which reached end of life in "
+                        f"{date.fromisoformat(eol).strftime('%B %Y')}. If it runs on newer versions, say so.",
+                "snippet": f"classifiers = [\n{lines}\n]",
+            })
+    return tips
+
+
 def compile_categories(config):
     cats = []
     for cat in config.get("categories", []):
@@ -213,6 +291,7 @@ def build_packages(config, metadata, downloads, github, today):
         pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
         pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)
         pkg["indexable"] = indexable(pkg)
+        pkg["tips"] = maintainer_tips(pkg, row, today)
         packages.append(pkg)
 
     packages.sort(key=rank_key)

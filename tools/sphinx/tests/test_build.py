@@ -185,3 +185,106 @@ def test_history_series():
     assert series["issues"][-1] == 2 and series["prs"][-1] == 1
     assert build.history_series(None, TODAY) is None
     assert build.history_series({"repo": "a/b", "issues": [], "prs": []}, TODAY) is None
+
+
+def tip_titles(row, ptype="extension", archived=False, today=TODAY):
+    row = {"project": "x", "project_urls": [], **row}
+    pkg = {
+        "type": ptype, "archived": archived, "classifiers": row.get("classifiers") or [],
+        "license": build.clean_license(row), "links": build.links(row, "x", github_repo(row)),
+    }
+    return [t["title"] for t in build.maintainer_tips(pkg, row, today)]
+
+
+GOOD = {
+    "project_urls": ["Source, https://github.com/a/x"],
+    "classifiers": ["Framework :: Sphinx :: Extension", "Programming Language :: Python :: 3.13"],
+    "license_expression": "MIT",
+}
+
+
+def test_tips_none_when_complete():
+    assert tip_titles(GOOD) == []
+    assert tip_titles({}, archived=True) == []
+
+
+def test_tips_source_link():
+    assert tip_titles({**GOOD, "project_urls": []}) == ["Link the source code"]
+    # labels without URLs (a BigQuery quirk): unknown, so no tip
+    assert tip_titles({**GOOD, "project_urls": ["Documentation", "Source"]}) == []
+
+
+@pytest.mark.parametrize("ptype, classifiers, expected", [
+    ("extension", ["Framework :: Sphinx"], "Add the Sphinx extension classifier"),
+    ("theme", [], "Add the Sphinx theme classifier"),
+    ("other", [], "Add the Sphinx classifier"),
+    ("other", ["Framework :: Sphinx"], None),
+    ("domain", ["Framework :: Sphinx :: Extension"], None),
+])
+def test_tips_sphinx_classifier(ptype, classifiers, expected):
+    titles = tip_titles({**GOOD, "classifiers": classifiers + ["Programming Language :: Python :: 3.13"]}, ptype)
+    assert (expected in titles) if expected else not any("classifier" in t for t in titles)
+
+
+def test_tips_license():
+    no_license = {**GOOD, "license_expression": None}
+    assert "Declare the license" in tip_titles(no_license)
+    pasted = {**no_license, "license": "MIT License\n\nPermission is hereby granted...",
+              "classifiers": GOOD["classifiers"] + ["License :: OSI Approved :: MIT License"]}
+    row = {"project": "x", **pasted}
+    pkg = {"type": "extension", "archived": False, "classifiers": pasted["classifiers"],
+           "license": build.clean_license(row), "links": build.links(row, "x", "a/x")}
+    tip = [t for t in build.maintainer_tips(pkg, row, TODAY) if t["title"] == "Declare the license"][0]
+    assert "full license text" in tip["text"] and 'license = "MIT"' in tip["snippet"]
+    # a license classifier alone is enough
+    assert "Declare the license" not in tip_titles({**no_license, "classifiers": pasted["classifiers"]})
+
+
+def test_tips_python_classifiers():
+    old = {**GOOD, "classifiers": ["Framework :: Sphinx :: Extension", "Programming Language :: Python :: 3.8"]}
+    assert "Update the Python classifiers" in tip_titles(old)
+    # 3.9 reached end of life on 2025-10-31
+    nine = {**GOOD, "classifiers": ["Framework :: Sphinx :: Extension", "Programming Language :: Python :: 3.9"]}
+    assert "Update the Python classifiers" not in tip_titles(nine, today=date(2025, 10, 30))
+    assert "Update the Python classifiers" in tip_titles(nine, today=date(2025, 11, 1))
+    # no version classifiers: nothing to call stale
+    assert tip_titles({**GOOD, "classifiers": ["Framework :: Sphinx :: Extension"]}) == []
+    assert build.supported_pythons(date(2026, 11, 29)) == [11, 12, 13, 14, 15]
+
+
+def test_repair_project_urls(monkeypatch):
+    import download
+    from common import urls_missing
+
+    class Resp:
+        def __init__(self, data):
+            self.data = data
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return self.data
+
+    calls = []
+
+    def fake_get(url, timeout):
+        calls.append(url)
+        if "gone" in url:
+            raise download.requests.ConnectionError("down")
+        return Resp({"info": {"project_urls": {"Documentation": "https://x.readthedocs.io",
+                                                "Source": "https://github.com/a/x"}}})
+
+    monkeypatch.setattr(download.requests, "get", fake_get)
+    rows = [
+        {"project": "x", "version": "1.0", "project_urls": ["Documentation", "Source"]},
+        {"project": "ok", "version": "2.0", "project_urls": ["Source, https://github.com/a/ok"]},
+        {"project": "gone", "version": "3.0", "project_urls": ["Homepage"]},
+    ]
+    assert [urls_missing(r) for r in rows] == [True, False, True]
+    download.repair_project_urls(rows)
+    assert calls == ["https://pypi.org/pypi/x/1.0/json", "https://pypi.org/pypi/gone/3.0/json"]
+    assert rows[0]["project_urls"] == ["Documentation, https://x.readthedocs.io", "Source, https://github.com/a/x"]
+    assert github_repo(rows[0]) == "a/x"
+    # a failed fetch leaves the row alone
+    assert rows[2]["project_urls"] == ["Homepage"]

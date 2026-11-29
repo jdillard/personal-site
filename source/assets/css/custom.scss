@@ -1823,3 +1823,29 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     fill: none;
     pointer-events: all;
 }
+
+// "Listing tips for maintainers" on sphinx package pages
+.sphinx-tips {
+    padding-left: 1.25rem;
+}
+
+.sphinx-tips li {
+    margin-bottom: 1rem;
+}
+
+.sphinx-tips pre {
+    margin: .4rem 0 0;
+    padding: .5rem .75rem;
+    overflow-x: auto;
+    font-size: .8rem;
+    line-height: 1.4;
+    background: #f6f6f6;
+    border-left: 4px solid #FF725C;
+}
+
+.sphinx-tips pre code {
+    padding: 0;
+    background: none;
+    color: #333;
+    font-size: inherit;
+}
