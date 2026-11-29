@@ -1511,12 +1511,6 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
-@media screen and (min-width: 60em) {
-    .sphinx-results .sphinx-cards {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-}
-
 .sphinx-card {
     position: relative;
     display: flex;
