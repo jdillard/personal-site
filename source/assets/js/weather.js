@@ -527,6 +527,25 @@ function populateObservations(crag, data = []) {
     }));
   const total_inches = precips.reduce((sum, p) => sum + p.precip, 0);
 
+  // Airport (METAR) stations omit precipitation when it's dry, so no values there means no rain.
+  // Other stations (RAWS, CWOP, etc.) never send it, so no values there means it isn't measured.
+  const precipMeasured = data.some(i => i.properties.rawMessage) ||
+    recent.some(i => i.properties.precipitationLastHour?.value != null);
+
+  if (!precipMeasured) {
+    observations.border_class = 'tw-border-mid-gray';
+    document.getElementById("overview-"+crag.number).classList.add(observations.border_class);
+    document.getElementById("precip-total-"+crag.number).innerHTML = "n/a";
+    document.getElementById("precip-period-"+crag.number).innerHTML = "not measured";
+    document.getElementById("observation-"+crag.number).insertAdjacentHTML("afterbegin", template_weather_observations(observations));
+    d3.select("#precip-"+crag.number).append("text")
+      .attr("x", "50%").attr("y", "50%")
+      .attr("text-anchor", "middle").attr("dominant-baseline", "middle")
+      .attr("fill", "currentColor")
+      .text("Precipitation not reported by this station");
+    return;
+  }
+
   if(data[0].properties.precipitationLastHour?.value > 0) {
     observations.border_class = 'tw-border-light-red';
   } else if(total_inches > 0) {
