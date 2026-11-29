@@ -495,24 +495,37 @@ function populateObservations(crag, data = []) {
   observations.sunrise = moment(times.sunrise).tz(tzlookup(crag.coordinates[1], crag.coordinates[0])).format('h:mma');
   observations.sunset = moment(times.sunset).tz(tzlookup(crag.coordinates[1], crag.coordinates[0])).format('h:mma');
 
-  let total_inches = 0;
-  let precipitationLastHour = 0;
-
-  const precips = data.filter(
+  const recent = data.filter(
     period => moment(period.properties.timestamp).isSameOrAfter(moment(data[0].properties.timestamp).subtract(2, "days"))
-  )
-  .map(i => {
-    if(i.properties.precipitationLastHour) {
-      precipitationLastHour = +i.properties.precipitationLastHour.value*39.3701;
-    } else {
-      precipitationLastHour += 0;
-    }
-    total_inches += precipitationLastHour;
-    return {
-      'precip': precipitationLastHour,
-      'date': moment(i.properties.timestamp).format('YYYY-MM-DD HH:mm')
-    };
+  );
+
+  // Stations file a routine report once an hour plus specials in between, and each one's
+  // precipitationLastHour is a running total since the previous routine report. Bucket reports
+  // into the hour ending at the routine report (most common minute) and keep the max per bucket.
+  const minuteCounts = {};
+  recent.forEach(i => {
+    const m = moment(i.properties.timestamp).utc().minute();
+    minuteCounts[m] = (minuteCounts[m] || 0) + 1;
   });
+  const routineMinute = +Object.keys(minuteCounts).reduce((a, b) => minuteCounts[a] >= minuteCounts[b] ? a : b, 0);
+
+  const buckets = new Map();
+  recent.forEach(i => {
+    const t = moment(i.properties.timestamp).utc();
+    const end = t.clone().minute(routineMinute).second(0).millisecond(0);
+    if (end.isBefore(t)) end.add(1, 'hour');
+    const key = end.valueOf();
+    const inches = precipToInches(i.properties.precipitationLastHour);
+    buckets.set(key, Math.max(buckets.get(key) || 0, inches));
+  });
+
+  const precips = [...buckets.entries()]
+    .sort((a, b) => b[0] - a[0])
+    .map(([key, precip]) => ({
+      'precip': precip,
+      'date': moment(key).format('YYYY-MM-DD HH:mm')
+    }));
+  const total_inches = precips.reduce((sum, p) => sum + p.precip, 0);
 
   if(data[0].properties.precipitationLastHour?.value > 0) {
     observations.border_class = 'tw-border-light-red';
@@ -527,6 +540,19 @@ function populateObservations(crag, data = []) {
   document.getElementById("precip-period-"+crag.number).innerHTML = "last " + timeSince(new Date(moment(precips[precips.length-1].date)),new Date(moment(precips[0].date)));
   document.getElementById("observation-"+crag.number).insertAdjacentHTML("afterbegin", template_weather_observations(observations));
   graph_precip(crag.number, precips);
+}
+
+/**
+ * Converts a weather.gov quantitative value to inches; missing values count as no precipitation
+ * @param {Object} q {value, unitCode}
+ */
+function precipToInches(q) {
+  if (!q || q.value == null) return 0;
+  switch (q.unitCode) {
+    case 'wmoUnit:m': return q.value * 39.3701;
+    case 'wmoUnit:cm': return q.value / 2.54;
+    default: return q.value / 25.4; // wmoUnit:mm
+  }
 }
 
 function graph_precip(crag_index, data) {
