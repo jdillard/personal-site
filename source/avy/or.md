@@ -26,7 +26,7 @@ css_includes:
         <div class="tw-float-none tw-text-sm tw-text-center">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><a class="tw-no-underline fancy-link tw-relative tw-text-light-red" href="https://training.caltopo.com/all_users/base-layers/custom2#dem">Digital Elevation Model (DEM)</a> shading lets you create custom shading schemes based on elevation, slope, aspect and tree cover.</p>
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">These layers are built on relatively low resolution elevation data, so small terrain features and exact slope angles won't always show up. For higher definition terrain analysis (lidar-based), check out <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" href="https://www.aspectavy.com/">AspectAvy</a> (not affiliated).</p>
-            <hr class="tw-max-w-64 p0 tw-my-2 tw-opacity-60 b0 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Avalanche Report</strong></p>
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 The selected elevation bands are not meant to be exact, but represent a characteristic of the terrain which varies locally.
@@ -40,7 +40,7 @@ css_includes:
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 The lowest band, <b>BTL</b> (<i>Below Tree Line</i>), typically extends from valley floors or snowline to near treeline.
             </p>
-            <hr class="tw-max-w-64 p0 tw-my-2 tw-opacity-60 b0 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><b>Usage</b></p>
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 You'll find that <b>Terrain Modeling</b> in the left pane will show layers that can be turned on and edited. The right pane will show <b>Custom Layers</b> that can be toggled on or off.
@@ -366,7 +366,7 @@ css_includes:
     </div>
 </div>
 
-<hr id="hr-0" class="tw-max-w-64 p0 tw-my-8 tw-opacity-70 b0 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+<hr id="hr-0" class="tw-max-w-64 tw-my-8 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
 
 
 {% include feedback.html %}

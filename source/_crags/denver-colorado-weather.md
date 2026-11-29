@@ -23,15 +23,15 @@ from <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" target=
         <div class="tw-float-none tw-text-sm tw-text-center ns:tw-float-left l:tw-w-1/2 tw-w-full tw-py-2">
             <span class="tw-text-xs tw-font-bold">Instructions:</span>
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Show/hide crags</strong> by clicking on their name to the left; green mean shown and gray means hidden.</p>
-            <hr class="tw-max-w-64 p0 tw-my-2 tw-opacity-60 b0 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Show/hide hourly forecasts</strong> by clicking the desired day.</p>
-            <hr class="tw-max-w-64 p0 tw-my-2 tw-opacity-60 b0 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Current and Past conditions</strong> are measured by the nearest weather station. <strong>Forecast conditions</strong> are calculated and polled separately.</p>
-            <hr class="tw-max-w-64 p0 tw-my-2 tw-opacity-60 b0 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Having issues?</strong> Try <a id="clear-cache" class="tw-no-underline tw-relative fancy-link tw-text-light-red hover:tw-text-light-red" href="#">clearing the local cache</a>.</p>
         </div>
     </div>
-      <hr class="tw-clear-both tw-max-w-64 p0 tw-mb-4 tw-opacity-70 b0 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+      <hr class="tw-clear-both tw-max-w-64 tw-mb-4 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
     <section class="ns:tw-mx-16 tw-mx-2 tw-p-4 tw-border tw-border-solid tw-border-moon-gray tw-rounded tw-bg-near-white">
       <h3 class="tw-mt-2">Submit a New Area</h3>
       <form class="tw-text-black/80" name="new-crag" data-netlify="true">
