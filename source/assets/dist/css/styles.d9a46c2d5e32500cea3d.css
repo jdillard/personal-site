@@ -1328,10 +1328,6 @@ select{
   --tw-bg-opacity: 1;
   background-color: rgb(119 119 119 / var(--tw-bg-opacity, 1));
 }
-.tw-bg-green{
-  --tw-bg-opacity: 1;
-  background-color: rgb(25 169 116 / var(--tw-bg-opacity, 1));
-}
 .tw-bg-light-gray{
   --tw-bg-opacity: 1;
   background-color: rgb(238 238 238 / var(--tw-bg-opacity, 1));
@@ -1382,10 +1378,6 @@ select{
 .tw-bg-white{
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
-}
-.tw-bg-yellow{
-  --tw-bg-opacity: 1;
-  background-color: rgb(255 215 0 / var(--tw-bg-opacity, 1));
 }
 .tw-bg-cover{
   background-size: cover;

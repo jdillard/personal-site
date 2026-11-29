@@ -4,7 +4,6 @@ require 'set'
 require 'net/http'
 require 'uri'
 require 'json'
-require 'date'
 
 # weekly forecast properties per office, fetched once and shared by every page that needs them
 $forecasts = {}
@@ -26,40 +25,6 @@ def fetch_forecast(office)
 
   sleep(0.5)
   $forecasts[office]
-end
-
-# icon names that weather.js treats as precipitation (see iconToSVG)
-PRECIP_ICONS = %w[rain rain_showers rain_fzra rain_snow sleet tsra tsra_hi tsra_sct snow snow_fzra]
-
-# [{date:, precip:}] for the first 7 forecast days, a day being its daytime and night periods
-def forecast_week(office)
-  forecast = fetch_forecast(office)
-  return [] unless forecast && forecast["periods"]
-
-  # like weather.js, skip a leading night-only period (e.g. "Tonight") so the week starts on the next full day
-  periods = forecast["periods"]
-  periods = periods.drop(1) unless periods.first && periods.first["isDaytime"]
-
-  days = {}
-  periods.each do |period|
-    date = period["startTime"][0, 10]
-    icons = URI.parse(period["icon"]).path.split("/").drop(4).map { |i| i.split(",")[0] }
-    days[date] = (days[date] || false) || icons.any? { |i| PRECIP_ICONS.include?(i) }
-  end
-  days.first(7).map { |date, precip| { date: Date.parse(date), precip: precip } }
-end
-
-# thin 7-segment strip under a crag name, green for dry days and yellow for precipitation
-def week_strip(office)
-  week = forecast_week(office)
-  return '' if week.empty?
-
-  segments = week.map do |day|
-    label = day[:date].strftime('%a') + (day[:precip] ? ': precipitation' : ': dry')
-    '<span class="' + (day[:precip] ? 'tw-bg-yellow' : 'tw-bg-green') + '" title="' + label + '"></span>'
-  end
-  summary = week.map { |day| day[:date].strftime('%a') + ' ' + (day[:precip] ? 'precipitation' : 'dry') }.join(', ')
-  '<span class="crag-week" role="img" aria-label="7-day forecast: ' + summary + '">' + segments.join + '</span>'
 end
 
 def create_crag_page(crags)
@@ -275,7 +240,7 @@ def create_crags(crags)
             crags.each do |crag2|
               if crag2[:name] != crag[:name]
                 url = crag2[:name].gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase + "-" + crag2[:state].gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase
-                f << '<a class="crag-week-link tw-whitespace-nowrap tw-no-underline tw-text-light-red tw-mx-4" href="/crags/' + url + '-weather.html">' + crag2[:name] + week_strip(crag2[:office]) + '</a>'+"\n"
+                f << '<a class="tw-whitespace-nowrap tw-no-underline fancy-link tw-relative tw-text-light-red tw-mx-4" href="/crags/' + url + '-weather.html">' + crag2[:name] + '</a>'+"\n"
               end
             end
           end

@@ -1050,32 +1050,3 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
         }
     }
 }
-
-// crags: 7-day forecast strip under crag names (one thin segment per day, green dry / yellow precip);
-// selectors outrank the list's `ul.tw-list-none li a span` block/slide rule
-.crag-week-link {
-    display: inline-block;
-}
-
-ul.tw-list-none li .crag-week-link .crag-week,
-.crag-week-link .crag-week {
-    display: flex;
-    gap: 2px;
-    width: 5.25rem; // same size for every crag, not the length of its name
-    height: 3px;
-    margin-top: 2px;
-    transform: none;
-
-    > span {
-        display: block;
-        flex: 1;
-        border-radius: 2px;
-        transform: none;
-    }
-}
-
-// nearby links are centered, so center the strip under the name too
-#nearby .crag-week {
-    margin-left: auto;
-    margin-right: auto;
-}
