@@ -1316,6 +1316,14 @@ select{
   --tw-border-opacity: 1;
   border-color: rgb(255 215 0 / var(--tw-border-opacity, 1));
 }
+.tw-border-b-green{
+  --tw-border-opacity: 1;
+  border-bottom-color: rgb(25 169 116 / var(--tw-border-opacity, 1));
+}
+.tw-border-b-yellow{
+  --tw-border-opacity: 1;
+  border-bottom-color: rgb(255 215 0 / var(--tw-border-opacity, 1));
+}
 .tw-bg-gray{
   --tw-bg-opacity: 1;
   background-color: rgb(119 119 119 / var(--tw-bg-opacity, 1));

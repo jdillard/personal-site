@@ -332,6 +332,11 @@ function populateForecasts(crag, data = []) {
       }
     });
   forecasts.border_class = (clear_forecast) ? 'tw-border-green' : 'tw-border-yellow';
+  // Color the bottom border of each day name by whether that day or night has precipitation
+  forecasts.periods.forEach(p => {
+    const icons = [p.icon_left, p.icon_right, p.night_icon_left, p.night_icon_right].join(' ');
+    p.day_border_class = new RegExp(precipitation.join("|")).test(icons) ? 'tw-border-b-yellow' : 'tw-border-b-green';
+  });
 
   document.getElementById("last-forecast-"+crag.number).innerHTML = (updated) ? "updated " + timeSince(new Date(updated)) + " ago" : "";
   document.getElementById("forecast-start-"+crag.number).innerHTML = start_date;
@@ -670,6 +675,19 @@ function graph_precip(crag_index, data) {
     .attr("d", line);
 }
 
+/**
+ * Shows or hides the colored precipitation borders under a crag's day names. They are hidden
+ * while a day's hourly forecast is open so they aren't confused with the hourly borders.
+ * @param {String}  crag_index
+ * @param {Boolean} show
+ */
+function setDayBorders(crag_index, show) {
+  u('#forecast-'+crag_index+' .forecast-day').each(function(el) {
+    if (!el.dataset.border) return;
+    el.classList.toggle(el.dataset.border, show);
+  });
+}
+
 function normalizePage() {
   u('.hourly-forecast').each(function(el){
     el.classList.remove('tw-flex');
@@ -678,6 +696,7 @@ function normalizePage() {
   u('.forecast-day').each(function(el){
     el.dataset.active = false;
     el.classList.remove('tw-bg-light-gray');
+    if (el.dataset.border) el.classList.add(el.dataset.border);
   });
   u('.daytime').each(function(el){
     el.classList.remove('tw-bg-near-white');
@@ -742,6 +761,7 @@ u('[id^=forecast-]').on("click", ".forecast-day", function(el) {
     hourly_forecast.classList.add('tw-hidden');
     u(el.srcElement).removeClass('tw-bg-light-gray');
     el.srcElement.dataset.active = false;
+    setDayBorders(crag_index, true);
     daytime.classList.add('tw-bg-white');
     daytime.classList.remove('tw-bg-near-white');
     nighttime.classList.add('tw-bg-mid-gray');
@@ -753,6 +773,7 @@ u('[id^=forecast-]').on("click", ".forecast-day", function(el) {
     });
     u(el.srcElement).addClass('tw-bg-light-gray');
     el.srcElement.dataset.active = true;
+    setDayBorders(crag_index, false);
     hourly_forecast.classList.remove('tw-hidden');
     hourly_forecast.classList.add('tw-flex');
     u('#forecast-'+crag_index+' .daytime').each(function(el) {
