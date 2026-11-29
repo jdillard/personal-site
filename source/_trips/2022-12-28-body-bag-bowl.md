@@ -36,21 +36,21 @@ This allowed us to take the lift later in the day for alternative exit if we wan
 
 Once we got out of the trees and got a look at Blackcomb and Disease Ridge we noticed it looked a lot more bony than we had naively expected.
 
-![7th Heaven Approach](/assets/images/trips/7th-heaven-approach.jpg "7th Heaven Approach"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Approaching Disease Ridge from the bottom of 7th Heaven.</i></small>
+![7th Heaven Approach](/assets/images/trips/7th-heaven-approach.jpg "7th Heaven Approach"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Approaching Disease Ridge from the bottom of 7th Heaven.</i></small>
 
 We continued working our way up the ridge, stopping at the first rock cropping and deciding to drop in an test the snow out.
 That pocket was deeper than expected, but there were no obvious signs of reaction.
 
 In the process, we saw two parties go through the mousetrap towards the Decker-Disease Ridge col, so we decided to follow as that was one of the potential tours we had planned for the day.
 
-![Decker-Disease Ridge Col](/assets/images/trips/decker-desease-ridge-col.jpg "Decker-Disease Ridge Col"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Working our way out of the mousetrap to the Decker-Disease Ridge Col.</i></small>
+![Decker-Disease Ridge Col](/assets/images/trips/decker-desease-ridge-col.jpg "Decker-Disease Ridge Col"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Working our way out of the mousetrap to the Decker-Disease Ridge Col.</i></small>
 
 We caught up to one of the parties at the col and transitioned before dropping down to Circle Lake for a short fun little ski.
 As we transitioned on Circle Lake to work our way up the East Col, the sun came out for a short bit lightening the mood for the day.
 
 The visibility also opened up a little and the expansiveness of the area really sunk in at that point.
 
-![Circle Lake](/assets/images/trips/circle-lake.jpg "Circle Lake"){: .shadow-5.oversized}{: loading="lazy"} <small><i>A ray of sunlight shining down on Circle Lake as we head towards the East Col.</i></small>
+![Circle Lake](/assets/images/trips/circle-lake.jpg "Circle Lake"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>A ray of sunlight shining down on Circle Lake as we head towards the East Col.</i></small>
 
 We stopped at the top of Body Bag, hoping to get an idea if the entrance was in, then worked our way to the top of East Col.
 We chatted with the party that was in front of us, sharing objectives and observations of the day, and in the process learning they were locals and this lap was their early season tradition.
@@ -60,13 +60,13 @@ Apparently the other party, who I happened to overhear having a conversation wit
 {: {{site.data.css.tip-box}} }
 > **Tip:** Don't go down Blackcomb Glacier or you can loose access privileges for a year.
 
-![Decker-Blackcomb Col](/assets/images/trips/decker-blackcomb-col.jpg "Decker-Blackcomb Col"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Checking out the entrance to Body Bag Bowl from Decker-Blackcomb Col.</i></small>
+![Decker-Blackcomb Col](/assets/images/trips/decker-blackcomb-col.jpg "Decker-Blackcomb Col"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Checking out the entrance to Body Bag Bowl from Decker-Blackcomb Col.</i></small>
 
 The party in front of us said they planned on doing Body Bag as well, so we followed suit knowing we had knowledgeable people to observe as they worked there way through the rocky entrance.
 
 Getting into Body Bag didn't end up being as bad as I thought, we had to take our skis off for a short section, but we had the luxury of following their boot pack.
 
-![Body Bag](/assets/images/trips/body-bag.jpg "Body Bag"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Looking back at our tracks on Body Bag.</i></small>
+![Body Bag](/assets/images/trips/body-bag.jpg "Body Bag"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Looking back at our tracks on Body Bag.</i></small>
 
 The rest of Body Bag was fantastic and there was lots of hooting and hollering as we worked out back to the base of Seventh Heaven.
 Due to the time of day, we decided to ski our Sunset and it was the possibly the most miserable decent.

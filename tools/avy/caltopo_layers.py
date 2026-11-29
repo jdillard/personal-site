@@ -307,7 +307,7 @@ def band_confidence(elevations, fallback=False):
 
 
 def center_message(prefix, zone):
-    return f'{prefix} See <a class="no-underline fancy-link relative light-red" href="{zone["url"]}">{zone["center_id"]}</a> for more information.'
+    return f'{prefix} See <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" href="{zone["url"]}">{zone["center_id"]}</a> for more information.'
 
 
 def is_expired(expires):

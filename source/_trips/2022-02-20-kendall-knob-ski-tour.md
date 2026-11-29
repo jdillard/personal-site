@@ -40,7 +40,7 @@ opportunity to learn without consequence this time around.
 We parked on WA-906 and had a nice chat with the family next to us getting
 ready to do some resort skiing, before heading towards the [Pacific Crest Trail North Trailhead](https://goo.gl/maps/7bzLNNVGnF1Bi1Eo9).
 
-![Kendall Trees Approach](/assets/images/trips/kendall-knob-approach.jpg "Kendall Trees Approach"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Working our way up through the Kendall trees, making good time.</i></small>
+![Kendall Trees Approach](/assets/images/trips/kendall-knob-approach.jpg "Kendall Trees Approach"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Working our way up through the Kendall trees, making good time.</i></small>
 
 We worked our way up through the trees, making good time and passing a couple
 parties on the way. We shared our respective objectives for the day, discussing
@@ -49,7 +49,7 @@ our thoughts on the snow conditions.
 Just as we neared the top of the trees, we saw a skier dropping down through
 trees, the powdery turns looked like fun.
 
-![Kendall ski lines](/assets/images/trips/kendall-knob-ski-lines.jpg "Kendall ski lines"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Ski lines above Kendall trees.</i></small>
+![Kendall ski lines](/assets/images/trips/kendall-knob-ski-lines.jpg "Kendall ski lines"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Ski lines above Kendall trees.</i></small>
 
 We ended up going a little higher then we planned, but decided to traverse over
 anyways and get a closer look before making a decision on whether or not to
@@ -76,7 +76,7 @@ We finally got to [Kendall Knob #2](https://www.peakbagger.com/peak.aspx?pid=211
 but didn't tag the true high point. The view here over I-90 was pretty amazing, you
 almost forget you're so close to civilization at times.
 
-![Kendall Knob descent](/assets/images/trips/kendall-knob-tree-descent.jpg "Kendall Knob descent"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Descending off Kendall Knob through the trees.</i></small>
+![Kendall Knob descent](/assets/images/trips/kendall-knob-tree-descent.jpg "Kendall Knob descent"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Descending off Kendall Knob through the trees.</i></small>
 
 We discussed the plan for getting down through the trees, but it wasn't long
 before we unknowingly got off course. In the excitement of an open section we

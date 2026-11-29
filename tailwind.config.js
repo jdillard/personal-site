@@ -3,19 +3,19 @@ module.exports = {
   content: [
     './source/**/*.html',
     './source/**/*.md',
+    './source/_data/*.yml',
     './source/assets/js/**/*.js',
     './source/assets/js/**/*.hbs',
   ],
-  // Prefix all Tailwind classes to avoid conflicts with Tachyons during migration
   prefix: 'tw-',
   corePlugins: {
-    // Disable Preflight (CSS reset) to avoid conflicts with Tachyons' normalize
+    // Preflight stays off; normalize + base element styles come from assets/css/normalize.css and base.css
     preflight: false,
   },
   theme: {
     extend: {
       colors: {
-        // Grayscale (from Tachyons)
+        // Grayscale
         'near-black': '#111',
         'dark-gray': '#333',
         'mid-gray': '#555',
@@ -54,7 +54,7 @@ module.exports = {
         'washed-red': '#ffdfdf',
       },
       screens: {
-        // Match Tachyons breakpoints
+        // not-small / large breakpoints
         'ns': '30em',   // 480px - "not small"
         'l': '60em',    // 960px - "large"
       },
@@ -64,8 +64,18 @@ module.exports = {
         'baskerville': ['Baskerville', 'serif'],
       },
       maxWidth: {
-        '6-5': '40rem',  // Custom mw6-5 from Tachyons (640px) - original content width
+        'measure': '30em',
+        '6-5': '40rem',  // original content width (640px), used by tw-max-w-6-5
         '7': '44rem',    // 704px - between 6-5 and 3xl
+      },
+      // size only, no bundled line-height
+      fontSize: {
+        'xs': '.75rem', 'sm': '.875rem', 'base': '1rem', 'lg': '1.125rem', 'xl': '1.25rem',
+        '2xl': '1.5rem', '3xl': '1.875rem', '4xl': '2.25rem', '5xl': '3rem', '6xl': '3.75rem',
+      },
+      boxShadow: {
+        '4': '2px 2px 8px 0px rgba(0, 0, 0, 0.2)',
+        '5': '4px 4px 8px 0px rgba(0, 0, 0, 0.2)',
       },
       divideWidth: {
         '2': '2px',

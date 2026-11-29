@@ -1,8 +1,8 @@
 {% if page.comment_issue_id %}
-<section style="box-shadow: 0px 15px 17px rgb(50 50 50 / 26%);" class="center mw8 bg-white ph2 br bl b--near-white">
-    <hr class="mw6-ns mw5 mv0 p0 b0 bt bw1 b--light-red light-red bg-light-red">
-    <div class="mw6-5 center pv3 ph2">
-        <div class="mv3 b tc f2-ns f4 black-70">Comments</div>
+<section style="box-shadow: 0px 15px 17px rgb(50 50 50 / 26%);" class="tw-mx-auto tw-max-w-5xl tw-bg-white tw-px-2 tw-border-0 tw-border-r tw-border-l tw-border-solid tw-border-near-white">
+    <hr class="ns:tw-max-w-lg tw-max-w-64 tw-my-0 tw-border-0 tw-border-t-2 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+    <div class="tw-max-w-6-5 tw-mx-auto tw-py-4 tw-px-2">
+        <div class="tw-my-4 tw-font-bold tw-text-center ns:tw-text-4xl tw-text-xl tw-text-black/70">Comments</div>
             {% include {{ page.comment_issue_id | prepend: "comments/" | append: ".html" }} %}
     </div>
 </section>

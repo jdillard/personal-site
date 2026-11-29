@@ -5,8 +5,8 @@ description: The latest avalanche forecasts as CalTopo map layers, with danger r
 tool: avy
 image:
   path: /assets/images/avy-layers.png
-  width: 175
-  height: 131
+  width: 525
+  height: 393
 js_includes:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
   - avy.js
@@ -16,12 +16,12 @@ css_includes:
 
 <!-- Looking out for you... -->
 
-<section class="measure center lh-copy f5-ns f6 ph2 mv3" style="text-align: justify;">
+<section class="tw-max-w-measure tw-mx-auto tw-leading-normal ns:tw-text-base tw-text-sm tw-px-2 tw-my-4" style="text-align: justify;">
     The latest avalanche forecasts as CalTopo map layers. Each advisory zone gets danger rating and avalanche problem shading, pulled automatically from the local forecast center. Open a zone in CalTopo with one click, or copy the DEM shading rules into your own map. This is a planning aid, not a replacement for reading the full forecast.
 </section>
 
 <div>
-    <div class="mt4 ph2 tc">
+    <div class="tw-mt-8 tw-px-2 tw-text-center">
         <span class="avy-picker">
             <label for="indexSel">Region</label>
             <select class="avy-select" id="indexSel">
@@ -41,7 +41,7 @@ css_includes:
     </div>
 </div>
 
-<div id="avy-layout" class="avy-layout ph3 mt3">
+<div id="avy-layout" class="avy-layout tw-px-4 tw-mt-4">
     <div class="avy-layout-map">
         <div class="avy-map-card avy-map-framed">
             <h3 id="map-title" class="avy-layer-title">All Forecast Zones</h3>
@@ -53,12 +53,12 @@ css_includes:
     {% for state in states %}
     {% if state.active %}
         <div id="{{ state.state | lower }}-region" class="avy-region avy-layer">
-            <h3 class="avy-layer-title"><a class="no-underline fancy-link relative dark-gray hover-light-red" href="{{ state.page }}.html">{{ state.name }}</a></h3>
-            <ul id="{{ state.state | lower }}-zones" class="list pl1 f5 mv1">
+            <h3 class="avy-layer-title"><a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{ state.page }}.html">{{ state.name }}</a></h3>
+            <ul id="{{ state.state | lower }}-zones" class="tw-list-none tw-pl-1 tw-text-base tw-my-1">
                 {% for zone in state.zones %}
-                <li data-zone="{{ zone.slug }}" data-color="{{ zone.color }}" class="pv1">
-                    <div style="clear: both;background-color: {{ zone.color }}" class="fl mr2 h1 w1"></div>
-                    <a class="no-underline fancy-link relative black-70 hover-light-red" href="{{ state.page }}.html#zone-{{ zone.slug }}" title="{{ zone.name }}">{{ zone.short_name | default(zone.name) }}</a>
+                <li data-zone="{{ zone.slug }}" data-color="{{ zone.color }}" class="tw-py-1">
+                    <div style="clear: both;background-color: {{ zone.color }}" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{ state.page }}.html#zone-{{ zone.slug }}" title="{{ zone.name }}">{{ zone.short_name | default(zone.name) }}</a>
                 </li>
                 {% endfor %}
             </ul>
@@ -66,12 +66,12 @@ css_includes:
     {% endif %}
     {% endfor %}
         <div id="canada-region" class="avy-region avy-layer">
-            <h3 class="avy-layer-title"><a class="no-underline fancy-link relative dark-gray hover-light-red" href="/avy/canada.html">Canada</a></h3>
-            <ul id="canada-zones" class="list pl1 f5 mv1">
+            <h3 class="avy-layer-title"><a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html">Canada</a></h3>
+            <ul id="canada-zones" class="tw-list-none tw-pl-1 tw-text-base tw-my-1">
                 {% for area in areas %}
-                <li data-zone="{{ area.slug }}" data-color="{{ area.color }}"{% if area.has_subregions %} data-subregions="true"{% endif %} class="pv1">
-                    <div style="clear: both;background-color: {{ area.color }}" class="fl mr2 h1 w1"></div>
-                    <a class="no-underline fancy-link relative black-70 hover-light-red" href="/avy/canada.html#zone-{{ area.slug }}" title="{{ area.name }}">{{ area.short_name }}</a>
+                <li data-zone="{{ area.slug }}" data-color="{{ area.color }}"{% if area.has_subregions %} data-subregions="true"{% endif %} class="tw-py-1">
+                    <div style="clear: both;background-color: {{ area.color }}" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-{{ area.slug }}" title="{{ area.name }}">{{ area.short_name }}</a>
                 </li>
                 {% endfor %}
             </ul>

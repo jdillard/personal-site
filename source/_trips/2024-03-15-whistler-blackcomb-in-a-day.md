@@ -103,7 +103,7 @@ We opted to stop for a victory hot chocolate at the top versus getting more bonu
 <small><i>Interactive map of our track. Use the slider to explore the route progressively.</i></small>
 
 <noscript>
-![Whistler Blackcomb in a Day](/assets/images/trips/wbiad.png "Whistler Blackcomb in a Day"){: .shadow-5.oversized}{: loading="lazy"}
+![Whistler Blackcomb in a Day](/assets/images/trips/wbiad.png "Whistler Blackcomb in a Day"){: .tw-shadow-5.oversized}{: loading="lazy"}
 <small><i>What our track looked like doing Whistler Blackcomb in a Day.</i></small>
 </noscript>
 

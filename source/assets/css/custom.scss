@@ -3,7 +3,6 @@
 
 // Import partials from `sass_dir` (defaults to `_sass`)
 @import
-    "tachyons",
     "syntax",
     "comments"
 ;
@@ -58,16 +57,6 @@
 
 .top-nav {
     box-shadow:4px 4px 8px 0 rgba(0,0,0,.05);
-}
-
-.hover-shadow-5:hover {
-    box-shadow: 4px 4px 8px 0px rgba(0,0,0,0.2);
-    transition: box-shadow 0.10s ease-out;
-}
-
-.hover-b--light-red:hover {
-    border-color: #FF725C;
-    transition: border-left 0.10s ease-out;
 }
 
 .post-content > p a, .post-content > p a:visited, .post-content > p a:active, .post-content > p a:hover,
@@ -175,7 +164,7 @@
     overflow-x: auto;
 }
 
-ul.list li a span, .rslide {
+ul.tw-list-none li a span, .rslide {
     display: block;
     -webkit-transform: translateX(0);
     -ms-transform: translateX(0);
@@ -185,7 +174,7 @@ ul.list li a span, .rslide {
     transition: all .25s ease;
 }
 
-ul.list li:hover a span, .rslide:hover {
+ul.tw-list-none li:hover a span, .rslide:hover {
     -webkit-transform: translateX(10px);
     -ms-transform: translateX(10px);
     transform: translateX(10px);
@@ -301,25 +290,7 @@ svg .precip-axis > g > line {
     transform: scaleX(1);
 }
 
-.tj {
-    text-align:justify;
-}
-
-.top-4{
-    top: 4em;
-}
-
-.mw6-5{
-    max-width: 40rem;
-}
-
 @media screen and (min-width: 30em) {
-    .w-55-ns {
-        width: 55%;
-    }
-    .w-45-ns {
-        width: 45%;
-    }
     /* center the avy no-access note against the 300px zone map */
     .avy-note-wrap {
         display: flex;
@@ -831,8 +802,8 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
-// rule color swatches (tachyons h1 w1), a bit bigger to match the larger text
-.avy-layer dd ul .h1 {
+// rule color swatches (tw-h-4 tw-w-4), a bit bigger to match the larger text
+.avy-layer dd ul .tw-h-4 {
     width: 1.15rem;
     height: 1.15rem;
     margin-top: 0;
@@ -1034,8 +1005,8 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
         break-inside: avoid;
         margin: 2.25rem 0 .5rem;
 
-        // index region picker hides the other regions with .dn, which this selector outranks
-        &.dn {
+        // index region picker hides the other regions with .tw-hidden, which this selector outranks
+        &.tw-hidden {
             display: none;
         }
     }

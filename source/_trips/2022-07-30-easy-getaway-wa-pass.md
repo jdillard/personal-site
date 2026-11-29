@@ -35,7 +35,7 @@ open trail, before it turns left into steeper terrain. If you pick your path wis
 can follow open areas all the way to the top, with only small patches of dense
 alder.
 
-![Easy Getaway Approach](/assets/images/trips/easy-getaway-approach.jpg "Easy Getaway Approach"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Taking a moment to enjoy the surroundings, a cascading waterfall in the distance.</i></small>
+![Easy Getaway Approach](/assets/images/trips/easy-getaway-approach.jpg "Easy Getaway Approach"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Taking a moment to enjoy the surroundings, a cascading waterfall in the distance.</i></small>
 
 The approach eventually changes to mostly scree and small talus, but if you
 play your cards right, you can keep that to a minimum. The downloadable GPX on
@@ -48,7 +48,7 @@ direction.
 
 ## Climb
 
-![Easy Getaway Route](/assets/images/trips/easy-getaway-route.jpg "Easy Getaway Route"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Looking up at the route. The streaked block just to the left of the top of the dead tree in the center is the fifth pitch.</i></small>
+![Easy Getaway Route](/assets/images/trips/easy-getaway-route.jpg "Easy Getaway Route"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Looking up at the route. The streaked block just to the left of the top of the dead tree in the center is the fifth pitch.</i></small>
 
 Finding the platform start was easy enough.
 
@@ -98,7 +98,7 @@ rappel gear on adventure climbs is good rule in general.
 We rapped to a tree below with more sun damaged slings that we backed up, then
 to the ground.
 
-![Easy Getaway Rappel](/assets/images/trips/easy-getaway-rapell.jpg "Easy Getaway Rappel"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Looking back at the rappel route we took.</i></small>
+![Easy Getaway Rappel](/assets/images/trips/easy-getaway-rapell.jpg "Easy Getaway Rappel"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Looking back at the rappel route we took.</i></small>
 
 From there we crossed the gully and started the traverse up a grassy ramp then
 started to contour towards the next gully system.
@@ -111,13 +111,13 @@ Maybe it's because it was a hot day, but this descent was worse than expected.
 It isn't too difficult to find the starting platform again if you left bags, and there
 isn't much additional elevation to gain to do so.
 
-![Easy Getaway Descent](/assets/images/trips/easy-getaway-descent.jpg "Easy Getaway Descent"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Looking across from the top of the rappel towards the descent traverse.</i></small>
+![Easy Getaway Descent](/assets/images/trips/easy-getaway-descent.jpg "Easy Getaway Descent"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Looking across from the top of the rappel towards the descent traverse.</i></small>
 
 Finding the optimal line on the way down proved to be more difficult, as we
 ended up charging through thick sections of brush versus taking the time to
 find a path that may or may not have ended up being a dead end.
 
-![Easy Getaway Creek](/assets/images/trips/easy-getaway-creek.jpg "Easy Getaway Creek"){: .shadow-5.oversized}{: loading="lazy"} <small><i>A much needed reprieve at the creek.</i></small>
+![Easy Getaway Creek](/assets/images/trips/easy-getaway-creek.jpg "Easy Getaway Creek"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>A much needed reprieve at the creek.</i></small>
 
 The creek gets big enough to dip your feet in down low and makes for a nice
 reprieve before the last push out.

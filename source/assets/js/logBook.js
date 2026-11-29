@@ -36,7 +36,7 @@ function filterRoutes(selectedroutes, selectedType='', selectedStyles=[], select
           selectedType = type;
         }
         if(selectedType != '' && type === selectedType) { checked = "checked"; }
-        let temp_html = `<input type="radio" id="${type}" name="routeType" value="${type}" ${checked}></input><label class="lh-copy ml1 mr3" for="${type}"><strong>${type}</strong> <small>(${routeTypes[type].length})</small></label>`;
+        let temp_html = `<input type="radio" id="${type}" name="routeType" value="${type}" ${checked}></input><label class="tw-leading-normal tw-ml-1 tw-mr-4" for="${type}"><strong>${type}</strong> <small>(${routeTypes[type].length})</small></label>`;
         document.getElementById("route-types").insertAdjacentHTML("beforeend", temp_html);
         index++;
       }
@@ -54,7 +54,7 @@ function filterRoutes(selectedroutes, selectedType='', selectedStyles=[], select
           checked = "checked";
         }
         if(selectedStyles.includes(style)) { checked = "checked"; }
-        let temp_html = `<input type="checkbox" id="${style}" name="routeStyles[]" value="${style}" ${checked}></input><label class="lh-copy ml1 mr3" for="${style}"><strong>${style}</strong> <small>(${routeStyles[style].length})</small></label>`;
+        let temp_html = `<input type="checkbox" id="${style}" name="routeStyles[]" value="${style}" ${checked}></input><label class="tw-leading-normal tw-ml-1 tw-mr-4" for="${style}"><strong>${style}</strong> <small>(${routeStyles[style].length})</small></label>`;
         document.getElementById("route-styles").insertAdjacentHTML("beforeend", temp_html);
         index++;
       }
@@ -72,7 +72,7 @@ function filterRoutes(selectedroutes, selectedType='', selectedStyles=[], select
           checked = "checked";
         }
         if(selectedYears.includes(year)) { checked = "checked"; }
-        let temp_html = `<input type="checkbox" id="${year}" name="routeYears[]" value="${year}" ${checked}></input><label class="lh-copy ml1 mr3" for="${year}"><strong>${year}</strong> <small>(${routeYears[year].length})</small></label>`;
+        let temp_html = `<input type="checkbox" id="${year}" name="routeYears[]" value="${year}" ${checked}></input><label class="tw-leading-normal tw-ml-1 tw-mr-4" for="${year}"><strong>${year}</strong> <small>(${routeYears[year].length})</small></label>`;
         let position = (year.includes(" and before")) ? "beforeend" : "afterbegin";
         document.getElementById("route-years").insertAdjacentHTML(position, temp_html);
         index++;

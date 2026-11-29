@@ -27,7 +27,7 @@ Our original plan was a 3 day trip that started on Lopez Island, used [Jones
 Island State Park](https://parks.state.wa.us/525/Jones-Island) as a base camp,
 and ended back on Lopez Island.
 
-![Salish Sea Itinerary](/assets/images/trips/kayaking-san-juans-itinerary.jpg "Salish Sea Itinerary"){: .shadow-5.oversized}{: loading="lazy"}<small><i>The original route we had mapped out based on [Steph Abegg's trip report](https://stephabegg.com/trip-reports/washington/san-juans-kayak/).</i></small>
+![Salish Sea Itinerary](/assets/images/trips/kayaking-san-juans-itinerary.jpg "Salish Sea Itinerary"){: .tw-shadow-5.oversized}{: loading="lazy"}<small><i>The original route we had mapped out based on [Steph Abegg's trip report](https://stephabegg.com/trip-reports/washington/san-juans-kayak/).</i></small>
 
 For reasons I'll cover later, we ended up using [Turn Island Marine State Park](https://parks.state.wa.us/295/Turn-Island)
 as a base camp instead. Even though we didn't stick to the planned itinerary it
@@ -110,7 +110,7 @@ and saw starfish crawling on the rocks and later that night we were lucky enough
 to be able to hear whales breaching off in the distance as they migrated down
 the channel.
 
-![Turn Island Camp Spot](/assets/images/trips/turn-island-camp-spot.JPG "Turn Island Camp Spot"){: .shadow-5.oversized}{: loading="lazy"} <small><i>A perfect view from Turn Island of the sun falling behind Friday Harbor.</i></small>
+![Turn Island Camp Spot](/assets/images/trips/turn-island-camp-spot.JPG "Turn Island Camp Spot"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>A perfect view from Turn Island of the sun falling behind Friday Harbor.</i></small>
 
 ## Day 2 - Checking out Friday Harbor
 

@@ -17,8 +17,9 @@
     <meta name="msapplication-config" content="/browserconfig.xml">
     <meta name="theme-color" content="#ffffff">
 
-    <link rel="stylesheet" type="text/css" href="/assets/css/custom.css" />
     <link rel="stylesheet" type="text/css" href="/assets/dist/{{ site.data.asset-manifest['styles.css'] }}" />
+    <!-- after Tailwind so site styles win over utilities at equal specificity -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/custom.css" />
 
     {% if page.css_includes %}
       {% for css_file in page.css_includes %}
@@ -41,7 +42,7 @@
 {% elsif page.layout == "trip" or page.layout == "page" %}
   {% capture bg_image %} style="background-image: url('/assets/images/svg/topography.svg');" {% endcapture %}
 {% endif %}
-<body class="sans-serif bg-white" {{ bg_image }}>
+<body class="tw-font-sans tw-bg-white" {{ bg_image }}>
 
   {% include header.html %}
 

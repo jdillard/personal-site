@@ -1,24 +1,24 @@
-<h2 class="tc">Selected Routes</h2>
-<table class="collapse ba br2 b--black-10 center pv2 ph3 f6-ns f7">
+<h2 class="tw-text-center">Selected Routes</h2>
+<table class="tw-border-collapse tw-border-spacing-0 tw-border tw-border-solid tw-rounded tw-border-black/10 tw-mx-auto tw-py-2 tw-px-4 ns:tw-text-sm tw-text-xs">
     <tbody>
-        <tr class="striped--light-gray ">
-            <th class="tl ttu fw6 pv2-ns pv1 ph3-ns ph1">Route</th>
-            <th class="tl ttu fw6 pv2-ns pv1 ph3-ns ph1">Rating</th>
-            <th class="tl ttu fw6 pv2-ns pv1 ph3-ns ph1">Type</th>
-            <th class="tl ttu fw6 pv2-ns pv1 ph3-ns ph1">Style</th>
-            <th class="tl ttu fw6 pv2-ns pv1 ph3-ns ph1">Date</th>
+        <tr class="odd:tw-bg-light-gray ">
+            <th class="tw-text-left tw-uppercase tw-font-semibold ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">Route</th>
+            <th class="tw-text-left tw-uppercase tw-font-semibold ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">Rating</th>
+            <th class="tw-text-left tw-uppercase tw-font-semibold ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">Type</th>
+            <th class="tw-text-left tw-uppercase tw-font-semibold ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">Style</th>
+            <th class="tw-text-left tw-uppercase tw-font-semibold ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">Date</th>
         </tr>
         {{#each @root}}
           {{#each this}}
-            <tr class="striped--light-gray ">
-                <td class="pv2-ns pv1 ph3-ns ph1"><a class="no-underline fancy-link relative black-70 hover-light-red" href="{{this.url}}" target="_blank">{{this.route}}</a></td>
-                <td class="pv2-ns pv1 ph3-ns ph1">{{this.rating}}</td>
-                <td class="pv2-ns pv1 ph3-ns ph1">{{this.type}}</td>
-                <td class="pv2-ns pv1 ph3-ns ph1">{{#ifEquals this.style "Unknown"}}<span class="f7 br-pill ba ph2 pv1 dib bg-washed-red red">{{/ifEquals}}{{this.style}}{{#ifEquals this.style  "Unknown"}}</span>{{/ifEquals}}</td>
-                <td class="pv2-ns pv1 ph3-ns ph1">{{this.date}}</td>
+            <tr class="odd:tw-bg-light-gray ">
+                <td class="ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1"><a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{this.url}}" target="_blank">{{this.route}}</a></td>
+                <td class="ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">{{this.rating}}</td>
+                <td class="ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">{{this.type}}</td>
+                <td class="ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">{{#ifEquals this.style "Unknown"}}<span class="tw-text-xs tw-rounded-full tw-border tw-border-solid tw-px-2 tw-py-1 tw-inline-block tw-bg-washed-red tw-text-red">{{/ifEquals}}{{this.style}}{{#ifEquals this.style  "Unknown"}}</span>{{/ifEquals}}</td>
+                <td class="ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">{{this.date}}</td>
             </tr>
           {{/each}}
         {{/each}}
     </tbody>
 </table>
-<hr id="hr-1" class="mw5 p0 mv4 o-70 b0 bt b--light-red light-red bg-light-red">
+<hr id="hr-1" class="tw-max-w-64 tw-my-8 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">

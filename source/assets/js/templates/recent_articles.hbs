@@ -1,27 +1,27 @@
-<div class="tc mv3">
+<div class="tw-text-center tw-my-4">
     {{#each types}}
-        <span data-type="{{this.type}}" class="related-top-nav f6 link dim br2 pv1 ph2 mb2 mh1 dib white bg-{{this.color}} pointer">{{this.type}}</span>
+        <span data-type="{{this.type}}" class="related-top-nav tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-rounded tw-py-1 tw-px-2 tw-mb-2 tw-mx-1 tw-inline-block tw-text-white {{this.bg_class}} tw-cursor-pointer">{{this.type}}</span>
     {{/each}}
-    <a href="/blog" class="related-top-nav f6 link dim br2 pv1 ph2 mb2 mh1 dib white bg-silver pointer">all articles</a>
+    <a href="/blog" class="related-top-nav tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-rounded tw-py-1 tw-px-2 tw-mb-2 tw-mx-1 tw-inline-block tw-text-white tw-bg-silver tw-cursor-pointer">all articles</a>
 </div>
 {{#if item_info}}
-    <ul style="width: 45%;" class="fl w-40 list pl0">
+    <ul style="width: 45%;" class="tw-float-left tw-w-2/5 tw-list-none tw-pl-0">
         {{#each items}}
-            <li data-article="{{this.title}}" class="related-side-nav pointer pv2 ph2 {{this.text_color}} hover-light-red bl b--{{this.border_color}} hover-b--light-red bw2 f5">
+            <li data-article="{{this.title}}" class="related-side-nav tw-cursor-pointer tw-py-2 tw-px-2 {{this.text_class}} hover:tw-text-light-red tw-border-0 tw-border-l-4 tw-border-solid {{this.border_class}} hover:tw-border-light-red tw-transition-colors tw-duration-100 tw-text-base">
             {{this.title}}
         </li>
         {{/each}}
     </ul>
-    <article style="width: 55%" class="fr ph2 pv3">
-        <div class="mv2 tc gray f6 fw1-ns w-100 fw4">{{item_info.date_published}}</div>
-        <section class="cb f5 fw3 mb3 lh-copy mid-gray">
+    <article style="width: 55%" class="tw-float-right tw-px-2 tw-py-4">
+        <div class="tw-my-2 tw-text-center tw-text-gray tw-text-sm tw-w-full tw-font-normal">{{item_info.date_published}}</div>
+        <section class="tw-clear-both tw-text-base tw-font-light tw-mb-4 tw-leading-normal tw-text-mid-gray">
             <p>{{item_info.summary}}</p>
         </section>
-        <footer class="tc gray f6 fw1-ns fw4">
+        <footer class="tw-text-center tw-text-gray tw-text-sm tw-font-normal">
             <!--show Read More link/button on parent hover-->
-            <a class="br-pill b light-red hover-white hover-bg-light-red no-underline ba grow pv1 ph3 dib inline-flex items-center child mv3" href="{{item_info.url}}">
+            <a class="tw-rounded-full tw-font-bold tw-text-light-red hover:tw-text-white focus-visible:tw-text-white hover:tw-bg-light-red focus-visible:tw-bg-light-red tw-no-underline tw-border tw-border-solid tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus-visible:tw-scale-105 active:tw-scale-90 tw-py-1 tw-px-4 tw-inline-block tw-inline-flex tw-items-center tw-my-4" href="{{item_info.url}}">
                 Read More
-                <svg class="w1" data-icon="chevronRight" viewBox="0 0 32 32" style="fill:currentcolor">
+                <svg class="tw-w-4" data-icon="chevronRight" viewBox="0 0 32 32" style="fill:currentcolor">
                     <title>chevronRight icon</title>
                     <path d="M12 1 L26 16 L12 31 L8 27 L18 16 L8 5 z"></path>
                 </svg>
@@ -29,6 +29,6 @@
         </footer>
     </article>
 {{else}}
-    <div class="pa4 tc silver ma3 ba b--light-gray">No Related Articles. Try A Different Category.</div>
+    <div class="tw-p-8 tw-text-center tw-text-silver tw-m-4 tw-border tw-border-solid tw-border-light-gray">No Related Articles. Try A Different Category.</div>
 {{/if}}
-<div class="cb"></div>
+<div class="tw-clear-both"></div>

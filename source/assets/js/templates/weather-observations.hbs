@@ -1,8 +1,8 @@
 
-<div class="w-100 w-30-ns mid-gray lh-copy ba b--light-gray">
-  <div class="flex flex-column">
-    <div class="tc bg-mid-gray white">Currently</div>
-    <div class="pa2 cf bb b--light-gray" style="min-height:6em">
+<div class="tw-w-full ns:tw-w-[30%] tw-text-mid-gray tw-leading-normal tw-border tw-border-solid tw-border-light-gray">
+  <div class="tw-flex tw-flex-col">
+    <div class="tw-text-center tw-bg-mid-gray tw-text-white">Currently</div>
+    <div class="tw-p-2 tw-flow-root tw-border-0 tw-border-b tw-border-solid tw-border-light-gray" style="min-height:6em">
       <strong>Temp:</strong> {{this.curr_temp}}&deg;F
       {{#if this.curr_heat_index}}
       (feels like {{this.curr_heat_index}}&deg;F)
@@ -20,9 +20,9 @@
       <br />
       <strong>Sunrise:</strong> {{this.sunrise}}&nbsp;&nbsp;<strong>Sunrise:</strong> {{this.sunset}}
     </div>
-    <div class="flex flex-row items-center">
-      <div class="self-center ph2 tc" style="flex:1">{{this.curr_timestamp}} ago</div>
-      <div class="self-center ph2 tc bl b--light-gray nowrap" style="flex:1">{{this.distance}} miles away</div>
+    <div class="tw-flex tw-flex-row tw-items-center">
+      <div class="tw-self-center tw-px-2 tw-text-center" style="flex:1">{{this.curr_timestamp}} ago</div>
+      <div class="tw-self-center tw-px-2 tw-text-center tw-border-0 tw-border-l tw-border-solid tw-border-light-gray tw-whitespace-nowrap" style="flex:1">{{this.distance}} miles away</div>
     </div>
   </div>
 </div>

@@ -1,14 +1,14 @@
 {{#if @root.length}}
 <div class="entry">
   {{#each @root}}
-    <div class="mv4 shadow-5 mh2-ns mh0 pa3 ba bg-white b--light-gray br3">
-      <h4 class="mt1 mb1">
-        <time class="f6 db mr3">{{this.date}}</time>
+    <div class="tw-my-8 tw-shadow-5 ns:tw-mx-2 tw-mx-0 tw-p-4 tw-border tw-border-solid tw-bg-white tw-border-light-gray tw-rounded-lg">
+      <h4 class="tw-mt-1 tw-mb-1">
+        <time class="tw-text-sm tw-block tw-mr-4">{{this.date}}</time>
       </h4>
       {{#each this.data}}
-      <a class="flex-ns items-center no-underline f6 black-70 hover-light-red" href="{{this.link}}">
-        <span class="pv0-ns ml3 pv1 lh-copy rslide db">
-          <!--<span class="near-white bg-animate bg-mid-gray inline-flex items-center mh1 f7 tc br2 ph1">Github</span>-->
+      <a class="ns:tw-flex tw-items-center tw-no-underline tw-text-sm tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{this.link}}">
+        <span class="ns:tw-py-0 tw-ml-4 tw-py-1 tw-leading-normal rslide tw-block">
+          <!--<span class="tw-text-near-white tw-transition-colors tw-bg-mid-gray tw-inline-flex tw-items-center tw-mx-1 tw-text-xs tw-text-center tw-rounded tw-px-1">Github</span>-->
           {{{this.action}}} <strong>{{this.repo.name}}</strong>
         </span>
       </a>
@@ -18,8 +18,8 @@
 </div>
 {{else}}
 <div class="entry"></div>
-  <div class="ma2 pa3 f4-ns f5 ba b--light-gray">
-    <span class="pv0-ns pv1 b lh-copy">No recent activity.</span>
+  <div class="tw-m-2 tw-p-4 ns:tw-text-xl tw-text-base tw-border tw-border-solid tw-border-light-gray">
+    <span class="ns:tw-py-0 tw-py-1 tw-font-bold tw-leading-normal">No recent activity.</span>
   </div>
 </div>
 {{/if}}

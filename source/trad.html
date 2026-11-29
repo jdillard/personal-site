@@ -201,42 +201,42 @@ js_includes:
     }
 </style>
 
-<section class="measure center lh-copy f5-ns f6 ph2 mv4" style="text-align: justify;">
+<section class="tw-max-w-measure tw-mx-auto tw-leading-normal ns:tw-text-base tw-text-sm tw-px-2 tw-my-8" style="text-align: justify;">
     <p>
         <strong>"What's the equivalent?"</strong> Searching for new cams or
         piecing together a rack with a new climbing partner can feel like an
         overwhelming task at times, this comparison chart aims to make that easier.
-        Data sourced from <a class="no-underline i light-red" target="_blank"
+        Data sourced from <a class="tw-no-underline tw-italic tw-text-light-red" target="_blank"
         href="https://stephabegg.com/projects/camstats/">
         Steph Abegg's website</a>.
     </p>
 </section>
 
-<div class="tc mb3 f6">
-    <span class="dib nowrap mh2 mv1">
-        <span class="black-60 mr2">Show:</span>
-        <button class="type-toggle selected pv1 ph3 br2" data-type="active" aria-pressed="true">Active</button>
-        <button class="type-toggle selected pv1 ph3 br2 ml1" data-type="passive" aria-pressed="true">Passive</button>
+<div class="tw-text-center tw-mb-4 tw-text-sm">
+    <span class="tw-inline-block tw-whitespace-nowrap tw-mx-2 tw-my-1">
+        <span class="tw-text-black/60 tw-mr-2">Show:</span>
+        <button class="type-toggle selected tw-py-1 tw-px-4 tw-rounded" data-type="active" aria-pressed="true">Active</button>
+        <button class="type-toggle selected tw-py-1 tw-px-4 tw-rounded tw-ml-1" data-type="passive" aria-pressed="true">Passive</button>
     </span>
-    <span class="dib nowrap mh2 mv1">
-        <span class="black-60 mr2">Scale:</span>
+    <span class="tw-inline-block tw-whitespace-nowrap tw-mx-2 tw-my-1">
+        <span class="tw-text-black/60 tw-mr-2">Scale:</span>
         <span class="segmented">
-            <button class="type-toggle scale-toggle selected pv1 ph3" data-scale="log" aria-pressed="true">Log</button>
-            <button class="type-toggle scale-toggle pv1 ph3" data-scale="linear" aria-pressed="false">Linear</button>
+            <button class="type-toggle scale-toggle selected tw-py-1 tw-px-4" data-scale="log" aria-pressed="true">Log</button>
+            <button class="type-toggle scale-toggle tw-py-1 tw-px-4" data-scale="linear" aria-pressed="false">Linear</button>
         </span>
     </span>
-    <span class="dib nowrap mh2 mv1">
-        <span class="black-60 mr2">Units:</span>
+    <span class="tw-inline-block tw-whitespace-nowrap tw-mx-2 tw-my-1">
+        <span class="tw-text-black/60 tw-mr-2">Units:</span>
         <span class="segmented">
-            <button class="type-toggle units-toggle selected pv1 ph3" data-units="metric" aria-pressed="true">mm</button>
-            <button class="type-toggle units-toggle pv1 ph3" data-units="imperial" aria-pressed="false">in</button>
+            <button class="type-toggle units-toggle selected tw-py-1 tw-px-4" data-units="metric" aria-pressed="true">mm</button>
+            <button class="type-toggle units-toggle tw-py-1 tw-px-4" data-units="imperial" aria-pressed="false">in</button>
         </span>
     </span>
-    <span class="dib nowrap mh2 mv1">
-        <span class="black-60 mr2">Brands:</span>
+    <span class="tw-inline-block tw-whitespace-nowrap tw-mx-2 tw-my-1">
+        <span class="tw-text-black/60 tw-mr-2">Brands:</span>
         <span class="segmented">
-            <button class="type-toggle brand-all selected pv1 ph3" data-show="true" aria-pressed="true">Show all</button>
-            <button class="type-toggle brand-all pv1 ph3" data-show="false" aria-pressed="false">Hide all</button>
+            <button class="type-toggle brand-all selected tw-py-1 tw-px-4" data-show="true" aria-pressed="true">Show all</button>
+            <button class="type-toggle brand-all tw-py-1 tw-px-4" data-show="false" aria-pressed="false">Hide all</button>
         </span>
     </span>
 </div>
@@ -244,10 +244,10 @@ js_includes:
 
 <div id="timeline"></div>
 
-<section id="compare-results" class="measure center mv3 ph2"></section>
+<section id="compare-results" class="tw-max-w-measure tw-mx-auto tw-my-4 tw-px-2"></section>
 
 {% include feedback.html %}
 
-<p id="issues-toggle" class="mw5 b center tc hover-light-red black-70 pointer">Show Known Issues</p>
-<section id="issues" class="overflow-hidden tc">
+<p id="issues-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red tw-text-black/70 tw-cursor-pointer">Show Known Issues</p>
+<section id="issues" class="tw-overflow-hidden tw-text-center">
 </section>

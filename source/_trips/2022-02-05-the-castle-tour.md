@@ -40,14 +40,14 @@ boot packing up to Stevens Canyon Road. We followed the scenic flat road until
 we got to Reflection Lakes, then cut right to start skinning through the trees
 towards The Castle.
 
-![The Castle Approach](/assets/images/trips/the-castle-tour-trees.jpg "The Castle Approach"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Winding our way through the trees after leaving Stevens Canyon Road, with Pinnacle Peak in the background.</i></small>
+![The Castle Approach](/assets/images/trips/the-castle-tour-trees.jpg "The Castle Approach"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Winding our way through the trees after leaving Stevens Canyon Road, with Pinnacle Peak in the background.</i></small>
 
 We worked our way through the trees until we got to the tree line just above
 5,600ft, making for about 700ft of gain since leaving the road. The timing put
 sun just coming over the ridge line, offering an ominous silhouette of The
 Castle in what remained of the low hanging clouds.
 
-![The Castle Silhouette](/assets/images/trips/the-castle-tour-silhouette.jpg "The Castle Silhouette"){: .shadow-5.oversized}{: loading="lazy"} <small><i>The sun rising behind The Castle as the clouds cook off.</i></small>
+![The Castle Silhouette](/assets/images/trips/the-castle-tour-silhouette.jpg "The Castle Silhouette"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>The sun rising behind The Castle as the clouds cook off.</i></small>
 
 For most of the way you can turn around and get glimpses of Mount Rainier
 behind you, with more an more becoming visible as you gain elevation. Since,
@@ -56,13 +56,13 @@ terrain. We also talked about future objectives, such as the [Nisqually Bridge
 Run](/trips/nisqually-bridge-run.html) and Paradise Glacier, as we ran our
 pointed fingers all over the mountain.
 
-![Rainier in the Rear-view](/assets/images/trips/the-castle-tour-rainier.jpg "Rainier in the Rear-view"){: .shadow-5.oversized}{: loading="lazy"} <small><i>Mount Rainier looms behind you on the majority of the approach, giving you a good excuse to turn around and catch your breath.</i></small>
+![Rainier in the Rear-view](/assets/images/trips/the-castle-tour-rainier.jpg "Rainier in the Rear-view"){: .tw-shadow-5.oversized}{: loading="lazy"} <small><i>Mount Rainier looms behind you on the majority of the approach, giving you a good excuse to turn around and catch your breath.</i></small>
 
 While the final push above tree line, another 600ft of gain, was a little technical with the iced up
 snow, you couldn't help but stare into the sun as it rose out of the belly of
 the saddle.
 
-![The Castle Saddle](/assets/images/trips/the-castle-tour-saddle.jpg "The Castle Saddle"){: .shadow-5.oversized}{: loading="lazy"}<small><i>The last push up to the saddle of The Castle, right as the Sun crests over the ridge.</i></small>
+![The Castle Saddle](/assets/images/trips/the-castle-tour-saddle.jpg "The Castle Saddle"){: .tw-shadow-5.oversized}{: loading="lazy"}<small><i>The last push up to the saddle of The Castle, right as the Sun crests over the ridge.</i></small>
 
 ## Skiing the South Slope
 
@@ -72,7 +72,7 @@ decision. Since it was still early the day, we made our way up to the base of
 the rock and ripped skins. The snow was nice an buttery as we dropped all the
 way down, before cutting over and skinning back up to the ridge.
 
-![The South Slope of Castle](/assets/images/trips/the-castle-tour-south-slope.jpg "The South Slope of Castle"){: .shadow-5.oversized}{: loading="lazy"}<small><i>Our tracks on the South slope of The Castle.</i></small>
+![The South Slope of Castle](/assets/images/trips/the-castle-tour-south-slope.jpg "The South Slope of Castle"){: .tw-shadow-5.oversized}{: loading="lazy"}<small><i>Our tracks on the South slope of The Castle.</i></small>
 
 ## The Descent
 

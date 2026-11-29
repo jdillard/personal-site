@@ -5,8 +5,8 @@ description: The latest avalanche forecasts for {{ page }} as CalTopo map layers
 tool: avy
 image:
   path: /assets/images/avy-layers.png
-  width: 175
-  height: 131
+  width: 525
+  height: 393
 js_includes:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
   - avy.js
@@ -16,33 +16,33 @@ css_includes:
 
 <!-- Looking out for you... -->
 
-<section class="measure center lh-copy f5-ns f6 ph2 mv3" style="text-align: justify;">
+<section class="tw-max-w-measure tw-mx-auto tw-leading-normal ns:tw-text-base tw-text-sm tw-px-2 tw-my-4" style="text-align: justify;">
     The latest avalanche forecasts as CalTopo map layers. Each advisory zone gets danger rating and avalanche problem shading, pulled automatically from the local forecast center. Open a zone in CalTopo with one click, or copy the DEM shading rules into your own map. This is a planning aid, not a replacement for reading the full forecast.
 </section>
 
-<p id="settings-toggle" class="mw5 b center tc hover-light-red black-70 pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="settings">Show Instructions</p>
-<section id="settings" class="overflow-hidden" style="display:none;">
-    <div class="mv2 ph2 center">
-        <div class="fn f6 tc">
-            <p class="measure lh-copy center"><a class="no-underline fancy-link relative light-red" href="https://training.caltopo.com/all_users/base-layers/custom2#dem">Digital Elevation Model (DEM)</a> shading lets you create custom shading schemes based on elevation, slope, aspect and tree cover.</p>
-            <p class="measure lh-copy center">These layers are built on relatively low resolution elevation data, so small terrain features and exact slope angles won't always show up. For higher definition terrain analysis (lidar-based), check out <a class="no-underline fancy-link relative light-red" href="https://www.aspectavy.com/">AspectAvy</a> (not affiliated).</p>
-            <hr class="mw5 p0 mv2 o-60 b0 bt b--light-red light-red bg-light-red">
-            <p class="measure lh-copy center"><strong>Avalanche Report</strong></p>
-            <p class="measure lh-copy center">
+<p id="settings-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red focus-visible:tw-text-light-red tw-text-black/70 tw-cursor-pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="settings">Show Instructions</p>
+<section id="settings" class="tw-overflow-hidden" style="display:none;">
+    <div class="tw-my-2 tw-px-2 tw-mx-auto">
+        <div class="tw-float-none tw-text-sm tw-text-center">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><a class="tw-no-underline fancy-link tw-relative tw-text-light-red" href="https://training.caltopo.com/all_users/base-layers/custom2#dem">Digital Elevation Model (DEM)</a> shading lets you create custom shading schemes based on elevation, slope, aspect and tree cover.</p>
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">These layers are built on relatively low resolution elevation data, so small terrain features and exact slope angles won't always show up. For higher definition terrain analysis (lidar-based), check out <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" href="https://www.aspectavy.com/">AspectAvy</a> (not affiliated).</p>
+            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Avalanche Report</strong></p>
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 The selected elevation bands are not meant to be exact, but represent a characteristic of the terrain which varies locally.
             </p>
-            <p class="measure lh-copy center">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 The highest band, <b>ATL</b> (<i>Above Tree Line</i>), typically includes alpine areas beginning as the treeline transitions into open slopes extending to ridges and peaks.
             </p>
-            <p class="measure lh-copy center">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 The middle band, <b>NTL</b> (<i>Near Tree Line</i>), is typically a narrow transition zone between dense forests and treeless alpine areas.
             </p>
-            <p class="measure lh-copy center">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 The lowest band, <b>BTL</b> (<i>Below Tree Line</i>), typically extends from valley floors or snowline to near treeline.
             </p>
-            <hr class="mw5 p0 mv2 o-60 b0 bt b--light-red light-red bg-light-red">
-            <p class="measure lh-copy center"><b>Usage</b></p>
-            <p class="measure lh-copy center">
+            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><b>Usage</b></p>
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">
                 You'll find that <b>Terrain Modeling</b> in the left pane will show layers that can be turned on and edited. The right pane will show <b>Custom Layers</b> that can be toggled on or off.
             </p>
         </div>
@@ -50,7 +50,7 @@ css_includes:
 </section>
 
 <div>
-    <div class="mt4 ph2 tc">
+    <div class="tw-mt-8 tw-px-2 tw-text-center">
         <span class="avy-picker">
             <label for="zoneSel">Zone</label>
             <select class="avy-select" id="zoneSel">
@@ -78,32 +78,32 @@ css_includes:
     </div>
 </div>
 
-<div class="tc mt4">
+<div class="tw-text-center tw-mt-8">
     {% for zone in zones %}
     {% if zone.danger %}
-    <div id="{{ zone.slug }}-title" class="avy-zone-link{% if not loop.first %} dn{% endif %}" data-id="{{ zone.slug }}">
+    <div id="{{ zone.slug }}-title" class="avy-zone-link{% if not loop.first %} tw-hidden{% endif %}" data-id="{{ zone.slug }}">
         <a id="{{ zone.slug }}-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll={{ zone.geo[1] }},{{ zone.geo[0] }}&z=12&b=mbt&{{ zone.layers }}">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     {% endif %}
     {% endfor %}
 </div>
 
-<div class="flex flex-column flex-row-ns mt4">
+<div class="tw-flex tw-flex-col ns:tw-flex-row tw-mt-8">
     {#- aspect rose for a problem rule: 8 slices clockwise from N, active aspects in the problem color #}
     {%- macro aspect_rose(active, color) -%}
-    <svg class="avy-rose fl mr2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true">
+    <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true">
         {%- for d in ["M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z", "M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z", "M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z", "M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z", "M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z", "M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z", "M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z", "M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z"] %}<path d="{{ d }}" fill="{{ color if loop.index0 in active else '#e6e6e6' }}"/>{% endfor -%}
     </svg>
     {%- endmacro %}
-    <div id="regional_zones" class="ph3 w-100 w-50-ns">
+    <div id="regional_zones" class="tw-px-4 tw-w-full ns:tw-w-1/2">
         {% for zone in zones %}
-        <div id="{{ zone.slug }}-report" class="avy-zone{% if not loop.first %} dn{% endif %}" data-id="{{ zone.slug }}" data-color="{{ zone.color }}"{% if zone.has_subregions %} data-subregions="true"{% endif %} data-published="{{ zone.published }}">
+        <div id="{{ zone.slug }}-report" class="avy-zone{% if not loop.first %} tw-hidden{% endif %}" data-id="{{ zone.slug }}" data-color="{{ zone.color }}"{% if zone.has_subregions %} data-subregions="true"{% endif %} data-published="{{ zone.published }}">
             {% if zone.danger or zone.problems %}
             <section class="avy-layers" aria-label="CalTopo layers">
             {% endif %}
             {% if zone.danger %}
             <div class="avy-layer">
-            <dl class="f6 ma0">
+            <dl class="tw-text-sm tw-m-0">
                 <dt>
                     <strong>Avalanche Danger</strong>
                     {#- UT stores each band's layer as a list of rules, other centers as one string #}
@@ -112,12 +112,12 @@ css_includes:
                     {%- set ns.lines = ns.lines + ([rule.layer] if rule.layer is string else rule.layer | list) %}
                     {%- endfor %}
                 </dt>
-                <dd class="ml0">
+                <dd class="tw-ml-0">
                     <div class="tooltip avy-copy"><a data-clipboard-text="{{ ns.lines | join('&#10;') }}" onclick="clickFunc(this, 'danger-tooltip-{{ zone.slug }}'); return false;" onmouseout="outFunc('danger-tooltip-{{ zone.slug }}')" onblur="outFunc('danger-tooltip-{{ zone.slug }}')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-{{ zone.slug }}" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
-                    <ul class="list pl0 mt1 mb0 code f7 rules-{{ zone.slug }}">
+                    <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-{{ zone.slug }}">
                     {% for rule in zone.danger|reverse %}
-                        <li class="pv1 {{ rule.id }}">
-                            <div style="clear: both;" class="dynamic-color fl mr2 h1 w1"
+                        <li class="tw-py-1 {{ rule.id }}">
+                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
                             {% for color in rule.colors %}
                                 data-color{{ loop.index }}="{{ color }}"
                             {% endfor %}
@@ -127,35 +127,35 @@ css_includes:
                     </ul>
                 </dd>
             </dl>
-            <details class="avy-howto"><summary>How to use this <span class="clip">danger </span>layer</summary><div class="avy-howto-body"><p>Danger ratings are regional. Each rating covers a whole elevation band across the forecast zone, not any single slope, and danger varies within a band. Treeline shifts with aspect, terrain and local weather, so band edges aren't lines.</p><p>A Low or Moderate rating doesn't mean every slope is safe: isolated dangerous slopes can exist at any level. Use the rating to set expectations for the day, not to pick slopes.</p></div></details>
+            <details class="avy-howto"><summary>How to use this <span class="tw-sr-only">danger </span>layer</summary><div class="avy-howto-body"><p>Danger ratings are regional. Each rating covers a whole elevation band across the forecast zone, not any single slope, and danger varies within a band. Treeline shifts with aspect, terrain and local weather, so band edges aren't lines.</p><p>A Low or Moderate rating doesn't mean every slope is safe: isolated dangerous slopes can exist at any level. Use the rating to set expectations for the day, not to pick slopes.</p></div></details>
             </div>
             {% else %}
             {% if zone.report_access is sameas false %}
             <div class="avy-note-wrap">
-                <div class="shadow-5 dark-blue bg-lightest-blue bl bw3 b--dark-blue mv3 tl lh-copy" style="border-radius: 5px; font-size: 1.05em; padding: .1em 1.75em;" role="note">
-                    <p class="i" style="margin: .8em 0;"><b>Note:</b> Danger and problem layers aren't available here, as this site doesn't have access to the {{ zone.center_name }}'s forecast data. Please visit the <a class="no-underline fancy-link relative dark-blue b" href="{{ zone.url }}">{{ zone.center_name }}</a> for the latest forecast.</p>
+                <div class="tw-shadow-5 tw-text-dark-blue tw-bg-lightest-blue tw-border-0 tw-border-l-8 tw-border-solid tw-border-dark-blue tw-my-4 tw-text-left tw-leading-normal" style="border-radius: 5px; font-size: 1.05em; padding: .1em 1.75em;" role="note">
+                    <p class="tw-italic" style="margin: .8em 0;"><b>Note:</b> Danger and problem layers aren't available here, as this site doesn't have access to the {{ zone.center_name }}'s forecast data. Please visit the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-blue tw-font-bold" href="{{ zone.url }}">{{ zone.center_name }}</a> for the latest forecast.</p>
                 </div>
             </div>
             {% else %}
-            <div class="pv4 ph2 tc ba b--moon-gray">{{ zone.message }}</div>
+            <div class="tw-py-8 tw-px-2 tw-text-center tw-border tw-border-solid tw-border-moon-gray">{{ zone.message }}</div>
             {% endif %}
             {% endif %}
 
             {% if zone.problems %}
             <div class="avy-layer">
             <h3 class="avy-layer-title">Avalanche Problems</h3>
-            <dl class="f6 ma0">
+            <dl class="tw-text-sm tw-m-0">
                 {% for problem in zone.problems %}
                 <div class="avy-problem">
                     <dt>
                         <strong>{{ problem.label }}</strong>
                     </dt>
-                    <dd class="ml0">
+                    <dd class="tw-ml-0">
                         <div class="tooltip avy-copy"><a data-clipboard-text="{{ problem.rules | map(attribute='layer') | reverse | join('&#10;') }}" onclick="clickFunc(this, 'problem-{{ loop.index }}-tooltip-{{ zone.slug }}'); return false;" onmouseout="outFunc('problem-{{ loop.index }}-tooltip-{{ zone.slug }}')" onblur="outFunc('problem-{{ loop.index }}-tooltip-{{ zone.slug }}')" href="#" role="button" aria-label="Copy {{ problem.label }} rules"><span class="tooltiptext" id="problem-{{ loop.index }}-tooltip-{{ zone.slug }}" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
-                        <ul class="list pl0 mt1 mb0 code f7 rules-{{ zone.slug }}">
+                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-{{ zone.slug }}">
                         {% for rule in problem.rules|reverse %}
-                            <li class="pv1 {{ rule.id }}">
-                                {% if rule.aspects is defined %}{{ aspect_rose(rule.aspects, rule.color) }}{% else %}<div style="clear: both;background-color: {{ rule.color }}" class="fl mr2 h1 w1"></div>{% endif %} <span class="desc">{{ rule.desc }}</span>
+                            <li class="tw-py-1 {{ rule.id }}">
+                                {% if rule.aspects is defined %}{{ aspect_rose(rule.aspects, rule.color) }}{% else %}<div style="clear: both;background-color: {{ rule.color }}" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>{% endif %} <span class="desc">{{ rule.desc }}</span>
                             </li>
                         {% endfor %}
                         </ul>
@@ -163,7 +163,7 @@ css_includes:
                 </div>
                 {% endfor %}
             </dl>
-            <details class="avy-howto"><summary>{% if zone.problems | length > 1 %}How to use these <span class="clip">problem </span>layers{% else %}How to use this <span class="clip">problem </span>layer{% endif %}</summary><div class="avy-howto-body"><p>Problem aspects and elevations show where the forecaster expects each problem to be most widespread or most sensitive, not hard boundaries. A problem can also exist on neighboring aspects and elevations, and unshaded slopes aren't free of it.</p><p>Gullies, ridges and convex rolls face many directions within one slope, so one slope can fall partly inside and partly outside the shading. A slope outside the shading can still be threatened by a shaded slope above it. Read the forecast's problem description for likelihood, size and distribution.</p></div></details>
+            <details class="avy-howto"><summary>{% if zone.problems | length > 1 %}How to use these <span class="tw-sr-only">problem </span>layers{% else %}How to use this <span class="tw-sr-only">problem </span>layer{% endif %}</summary><div class="avy-howto-body"><p>Problem aspects and elevations show where the forecaster expects each problem to be most widespread or most sensitive, not hard boundaries. A problem can also exist on neighboring aspects and elevations, and unshaded slopes aren't free of it.</p><p>Gullies, ridges and convex rolls face many directions within one slope, so one slope can fall partly inside and partly outside the shading. A slope outside the shading can still be threatened by a shaded slope above it. Read the forecast's problem description for likelihood, size and distribution.</p></div></details>
             </div>
             {% endif %}
             {% if zone.danger or zone.problems %}
@@ -171,7 +171,7 @@ css_includes:
             {% endif %}
 
             {% if (zone.danger or zone.problems) and zone.confidence in ("medium", "low") %}
-            <div class="f6 black-70 bl bw2 {{ 'b--gold bg-washed-yellow' if zone.confidence == 'medium' else 'b--light-red bg-washed-red' }} pa2 br2 mv3 lh-copy" role="note">
+            <div class="tw-text-sm tw-text-black/70 tw-border-0 tw-border-l-4 tw-border-solid {{ 'tw-border-gold tw-bg-washed-yellow' if zone.confidence == 'medium' else 'tw-border-light-red tw-bg-washed-red' }} tw-p-2 tw-rounded tw-my-4 tw-leading-normal" role="note">
                 <b>{{ zone.confidence | title }} confidence elevation bands.</b>
                 {% if zone.confidence == "medium" -%}
                 {{ zone.center_name }} doesn't publish numeric elevation bands, so these are derived from elevations mentioned in its past forecasts.
@@ -182,15 +182,15 @@ css_includes:
             </div>
             {% endif %}
             {% if (zone.danger and zone.published) or zone.report_access is not sameas false %}
-            <div class="bg-near-white br2 ph3 pv2 mt3 tc black-60">
+            <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             {% if zone.danger and zone.published %}
-            <p class="f7 f6-ns code mt1 mb2">
+            <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
                 <strong>Issued at:</strong> {{ zone.published }}
             </p>
             {% endif %}
             {% if zone.report_access is not sameas false %}
-            <p class="f6 mv1 measure center">
-                Forecast data from <a class="no-underline fancy-link relative dark-gray b" href="{{ zone.center_link }}">{{ zone.center_name }}</a>. This site is not affiliated with or endorsed by them. Read the <a class="no-underline fancy-link relative dark-gray b" href="{{ zone.url }}">full forecast</a> before heading out.
+            <p class="tw-text-sm tw-my-1 tw-max-w-measure tw-mx-auto">
+                Forecast data from <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="{{ zone.center_link }}">{{ zone.center_name }}</a>. This site is not affiliated with or endorsed by them. Read the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="{{ zone.url }}">full forecast</a> before heading out.
             </p>
             {% endif %}
             </div>
@@ -198,25 +198,25 @@ css_includes:
         </div>
         {% endfor %}
     </div>
-    <div class="ph3 w-100 w-50-ns mt4 mt0-ns">
+    <div class="tw-px-4 tw-w-full ns:tw-w-1/2 tw-mt-8 ns:tw-mt-0">
         <div class="avy-map-card avy-map-framed">
             <h3 class="avy-layer-title">{{ page }} Forecast Zones</h3>
             <span class="avy-map-tip">Click a zone to view</span>
             <div class="avy-map" id="map"></div>
             {# only when a zone on this page covers several areas, then for every zone so the page is consistent #}
             {% if zones | selectattr("areas", "defined") | map(attribute="areas") | map("length") | select(">", 1) | list %}
-            <details id="zone-areas" class="avy-howto dn"><summary>Areas in this zone</summary><div class="avy-howto-body"><p><b>This zone covers:</b> <span id="zone-areas-list"></span></p></div></details>
+            <details id="zone-areas" class="avy-howto tw-hidden"><summary>Areas in this zone</summary><div class="avy-howto-body"><p><b>This zone covers:</b> <span id="zone-areas-list"></span></p></div></details>
             {% endif %}
         </div>
     </div>
 </div>
 
-<hr id="hr-0" class="mw5 p0 mv4 o-70 b0 bt b--light-red light-red bg-light-red">
+<hr id="hr-0" class="tw-max-w-64 tw-my-8 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
 
 {% raw %}
 {% include feedback.html %}
 {% endraw %}
 
-<p id="issues-toggle" class="mw5 b center tc hover-light-red black-70 pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="issues">Show Known Issues</p>
-<section id="issues" class="overflow-hidden tc f6" aria-live="polite">
+<p id="issues-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red focus-visible:tw-text-light-red tw-text-black/70 tw-cursor-pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="issues">Show Known Issues</p>
+<section id="issues" class="tw-overflow-hidden tw-text-center tw-text-sm" aria-live="polite">
 </section>

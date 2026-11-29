@@ -27,9 +27,9 @@ function getIssues() {
     if (issues && issues.length) {
       issues.forEach(issue => {
         const div = document.createElement("div");
-        div.className = "mv2";
+        div.className = "tw-my-2";
         const link = document.createElement("a");
-        link.className = "no-underline relative f6 black-70 hover-light-red";
+        link.className = "tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red";
         link.href = issue.html_url;
         link.textContent = issue.title;
         div.appendChild(link);
@@ -37,7 +37,7 @@ function getIssues() {
       });
     } else {
       const div = document.createElement("div");
-      div.className = "pa4 tc silver ma3 ba b--light-gray";
+      div.className = "tw-p-8 tw-text-center tw-text-silver tw-m-4 tw-border tw-border-solid tw-border-light-gray";
       div.textContent = issues ? "No Issues Found." : "Couldn't load issues. Try again later.";
       section.appendChild(div);
     }
@@ -54,17 +54,17 @@ function setHash(hash) {
 function showRegion(region_id, updateHash = true) {
   if(region_id == "all") {
     document.querySelectorAll('.avy-region').forEach(function(div) {
-      div.classList.remove('dn');
+      div.classList.remove('tw-hidden');
     });
   } else {
     const region = document.getElementById(`${region_id}-region`);
     if (!region) return false;
 
     document.querySelectorAll('.avy-region').forEach(function(div) {
-      div.classList.add('dn');
+      div.classList.add('tw-hidden');
     });
 
-    region.classList.remove('dn');
+    region.classList.remove('tw-hidden');
   }
 
   // single region: list beside the map; all: full-width map with lists below
@@ -96,7 +96,7 @@ function showZoneAreas() {
   if (!areas || !list || !option) return;
 
   list.textContent = option.title || option.textContent.trim();
-  areas.classList.remove('dn');
+  areas.classList.remove('tw-hidden');
 }
 
 // region page: show zone details (report/map)
@@ -105,13 +105,13 @@ function showZone(zone_id, updateHash = true) {
   if (!report) return false;
 
   document.querySelectorAll('.avy-zone').forEach(function(div) {
-    div.classList.add('dn');
+    div.classList.add('tw-hidden');
   });
 
-  report.classList.remove('dn');
+  report.classList.remove('tw-hidden');
 
   document.querySelectorAll('.avy-zone-link').forEach(function(div) {
-    div.classList.toggle('dn', div.dataset.id !== zone_id);
+    div.classList.toggle('tw-hidden', div.dataset.id !== zone_id);
   });
 
   if(updateHash) setHash(`zone-${zone_id}`);
