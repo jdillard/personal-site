@@ -118,6 +118,7 @@ function slugify(text) {
 
 // TODO make DRY, this is pulled from index.js
 function timeSince(date, recentDate = new Date()) {
+  if (isNaN(date) || isNaN(recentDate)) return "unknown time";
   var seconds = Math.floor((recentDate - date) / 1000);
   var interval = Math.floor(seconds / 31536000);
 
@@ -216,7 +217,8 @@ function populateForecasts(crag, data = []) {
 
   forecasts.name = crag.name;
   forecasts.crag_index = crag.number;
-  forecasts.updated = moment(data.updated).format('MM/DD hh:mm a');
+  const updated = data.updateTime || data.generatedAt || data.updated;
+  forecasts.updated = moment(updated).format('MM/DD hh:mm a');
   forecasts.periods = data.periods
     .reduce(function(a, b, i) {
       let day_icons = [];
@@ -331,7 +333,7 @@ function populateForecasts(crag, data = []) {
     });
   forecasts.border_class = (clear_forecast) ? 'tw-border-green' : 'tw-border-yellow';
 
-  document.getElementById("last-forecast-"+crag.number).innerHTML = "updated " + timeSince(new Date(data.updated)) + " ago";
+  document.getElementById("last-forecast-"+crag.number).innerHTML = (updated) ? "updated " + timeSince(new Date(updated)) + " ago" : "";
   document.getElementById("forecast-start-"+crag.number).innerHTML = start_date;
   document.getElementById("forecast-end-"+crag.number).innerHTML = end_date;
   document.getElementById("forecast-"+crag.number).innerHTML = template_weather_forecasts(forecasts);
