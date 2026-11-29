@@ -1,7 +1,7 @@
 <div class="tw-flex tw-flex-col ns:tw-flex-row tw-border-0 tw-border-l-8 tw-border-solid tw-border-light-gray">
 {{#each this.periods}}
   <div class="tw-text-center" style="flex:1;">
-      <div data-crag="{{@root.crag_index}}" data-day="{{@index}}" data-date="{{date}}" data-active="false" data-border="{{day_border_class}}" class="forecast-day ns:tw-block tw-hidden tw-cursor-pointer tw-font-sans tw-text-mid-gray tw-font-bold ns:tw-text-base tw-text-xl tw-border-0 tw-border-t tw-border-b-4 tw-border-solid tw-border-light-gray {{day_border_class}} tw-py-2 tw-relative fancy-link hover:tw-text-light-red">{{name}}</div>
+      <div data-crag="{{@root.crag_index}}" data-day="{{@index}}" data-date="{{date}}" data-active="false" data-border="{{day_border_class}}" class="forecast-day ns:tw-block tw-hidden tw-cursor-pointer tw-font-sans tw-text-mid-gray tw-font-bold ns:tw-text-base tw-text-xl tw-border-0 tw-border-t tw-border-b-4 tw-border-solid tw-border-light-gray {{day_border_class}} tw-py-2 hover:tw-text-light-red">{{name}}</div>
   </div>
 {{/each}}
 </div>
@@ -9,7 +9,7 @@
 <div class="tw-flex tw-flex-col ns:tw-flex-row tw-border-0 tw-border-l-8 tw-border-solid {{this.border_class}}">
 {{#each this.periods}}
   <div class="tw-text-center" style="flex:1;">
-    <div data-crag="{{@root.crag_index}}" data-day="{{@index}}" data-date="{{date}}" data-active="false" data-border="{{day_border_class}}" class="forecast-day ns:tw-hidden tw-cursor-pointer tw-font-sans tw-text-mid-gray tw-font-bold ns:tw-text-base tw-text-xl tw-border-0 tw-border-t tw-border-b-4 tw-border-solid tw-border-light-gray {{day_border_class}} tw-py-2 tw-relative fancy-link hover:tw-text-light-red">{{name}}</div>
+    <div data-crag="{{@root.crag_index}}" data-day="{{@index}}" data-date="{{date}}" data-active="false" data-border="{{day_border_class}}" class="forecast-day ns:tw-hidden tw-cursor-pointer tw-font-sans tw-text-mid-gray tw-font-bold ns:tw-text-base tw-text-xl tw-border-0 tw-border-t tw-border-b-4 tw-border-solid tw-border-light-gray {{day_border_class}} tw-py-2 hover:tw-text-light-red">{{name}}</div>
     <div id="hourly-forecast-{{@root.crag_index}}-{{@index}}" class="hourly-forecast tw-hidden tw-flex-row tw-overflow-x-auto"></div>
     <div class="tw-flex tw-items-stretch tw-justify-center tw-flex-row ns:tw-flex-col">
       <div id="{{@root.crag_index}}-daytime-{{@index}}" class="daytime tw-text-mid-gray tw-bg-white ns:tw-text-sm tw-text-xl tw-px-2 tw-pt-2 tw-pb-0 tw-leading-normal tw-flex tw-flex-col tw-flex-auto tw-min-w-0 tw-min-h-0">
