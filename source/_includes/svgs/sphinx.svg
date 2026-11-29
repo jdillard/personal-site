@@ -1,0 +1,5 @@
+<!-- placeholder: replace with the Eye of Horus icon (keep fill/stroke="currentColor" and the include params) -->
+<svg class="tw-w-full" xmlns="http://www.w3.org/2000/svg" width="{{ include.width }}" height="{{ include.height }}" viewBox="0 0 120 80" aria-hidden="true">
+  <path d="M6 40 C30 8 90 8 114 40 C90 72 30 72 6 40 Z" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="60" cy="40" r="15" fill="currentColor"/>
+</svg>
