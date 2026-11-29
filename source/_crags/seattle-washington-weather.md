@@ -150,9 +150,10 @@ from <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" target=
     ]
   }
 ]</script>
-<section id="nearby" class="tw-text-center tw-leading-normal">
-  <h3>Other Metros</h3>
-  <select class="tw-m-1 tw-bg-near-white tw-p-2" id="stateSel">
+<section id="nearby" class="tw-text-center tw-leading-normal tw-mt-6">
+  <span class="avy-picker">
+  <label for="stateSel">State</label>
+  <select class="avy-select" id="stateSel">
     <option value="Texas">Texas</option>
     <option value="Washington" selected>Washington</option>
     <option value="Colorado">Colorado</option>
@@ -160,10 +161,13 @@ from <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" target=
     <option value="Utah">Utah</option>
     <option value="California">California</option>
   </select>
-  <select class="tw-m-1 tw-bg-near-white tw-p-2" id="citySel">
+  </span>
+  <span class="avy-picker">
+  <label for="citySel">Metro</label>
+  <select class="avy-select" id="citySel">
     <option value="Seattle" selected>Seattle</option>
   </select>
-  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/seattle-washington-weather.html">Select Metro</a>
+  </span>
   <script>
     var states = [];
     states["Texas"] = "Austin"

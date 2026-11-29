@@ -196,8 +196,35 @@ def create_crags(crags)
       f << "    </div>\n"
       f << "</section>\n"
       f << '<section id="weather" data-crag="' + slug + '" class="ns:tw-my-8 tw-my-4 tw-px-2 tw-mx-auto"></section>'+"\n"
-      f << '<section id="nearby" class="tw-text-center tw-leading-normal">'+"\n"
-      f << '  <h3>Nearby Crags</h3>'+"\n"
+      f << '<section id="nearby" class="tw-text-center tw-leading-normal tw-mt-6">'+"\n"
+      f << '  <span class="avy-picker">'+"\n"
+      f << '  <label for="stateSel">State</label>'+"\n"
+      f << '  <select class="avy-select" id="stateSel">'+"\n"
+      states.each do |state, cities|
+        f << '    <option value="' + state + '"'
+        state === crag[:metros].split('|')[0].split(', ')[1] ?  f << ' selected' :  f << ''
+        f << '>' + state + '</option>'+"\n"
+      end
+      f << '  </select>'+"\n"
+      f << '  </span>'+"\n"
+      f << '  <span class="avy-picker">'+"\n"
+      f << '  <label for="citySel">Metro</label>'+"\n"
+      f << '  <select class="avy-select" id="citySel">'+"\n"
+      states[crag[:metros].split('|')[0].split(', ')[1]].each do |city|
+        f << '    <option value="' + city + '"'
+        city === crag[:metros].split('|')[0].split(', ')[0] ?  f << ' selected' :  f << ''
+        f << '>' + city + '</option>'+"\n"
+      end
+      f << '  </select>'+"\n"
+      f << '  </span>'+"\n"
+      f << '  <script>'+"\n"
+      f << '    var states = [];'+"\n"
+      states.each do |state, cities|
+        f << '    states["' + state + '"] = "' +  cities.to_a.join('|') + '"'+"\n"
+      end
+      f << '  </script>'+"\n"
+      f << '</section>'+"\n"
+      f << '<section id="nearby" class="tw-text-center tw-leading-normal tw-mt-6">'+"\n"
       local_crags.each do |metro, crags|
         crag[:metros].split("|").each do |metro2|
           if metro == metro2
@@ -210,32 +237,6 @@ def create_crags(crags)
           end
         end
       end
-      f << '</section>'+"\n"
-      f << '<section id="nearby" class="tw-text-center tw-leading-normal">'+"\n"
-      f << '  <h3>Other Metros</h3>'+"\n"
-      f << '  <select class="tw-m-1 tw-bg-near-white tw-p-2" id="stateSel">'+"\n"
-      states.each do |state, cities|
-        f << '    <option value="' + state + '"'
-        state === crag[:metros].split('|')[0].split(', ')[1] ?  f << ' selected' :  f << ''
-        f << '>' + state + '</option>'+"\n"
-      end
-      f << '  </select>'+"\n"
-      f << '  <select class="tw-m-1 tw-bg-near-white tw-p-2" id="citySel">'+"\n"
-      states[crag[:metros].split('|')[0].split(', ')[1]].each do |city|
-        f << '    <option value="' + city + '"'
-        city === crag[:metros].split('|')[0].split(', ')[0] ?  f << ' selected' :  f << ''
-        f << '>' + city + '</option>'+"\n"
-      end
-      f << '  </select>'+"\n"
-      state = crag[:metros].split('|')[0].split(', ')[1].gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase
-      city = crag[:metros].split('|')[0].split(', ')[0].gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase
-      f << '  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/' + city + '-' + state + '-weather.html">Select Metro</a>'+"\n"
-      f << '  <script>'+"\n"
-      f << '    var states = [];'+"\n"
-      states.each do |state, cities|
-        f << '    states["' + state + '"] = "' +  cities.to_a.join('|') + '"'+"\n"
-      end
-      f << '  </script>'+"\n"
       f << '</section>'+"\n"
       # f << '<section class="tw-mx-auto tw-max-w-3xl tw-bg-white tw-px-2 tw-border-0 tw-border-r tw-border-l tw-border-solid tw-border-near-white">'+"\n"
       # f << '    <hr class="tw-max-w-64 tw-mt-8 tw-mb-4 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">'+"\n"
@@ -343,23 +344,27 @@ def create_metros(crags)
       crag_array = Array.new
       crags_config(f, local_crags[metro])
       f << "</script>\n"
-      f << '<section id="nearby" class="tw-text-center tw-leading-normal">'+"\n"
-      f << '  <h3>Other Metros</h3>'+"\n"
-      f << '  <select class="tw-m-1 tw-bg-near-white tw-p-2" id="stateSel">'+"\n"
+      f << '<section id="nearby" class="tw-text-center tw-leading-normal tw-mt-6">'+"\n"
+      f << '  <span class="avy-picker">'+"\n"
+      f << '  <label for="stateSel">State</label>'+"\n"
+      f << '  <select class="avy-select" id="stateSel">'+"\n"
       states.each do |state, cities|
         f << '    <option value="' + state + '"'
         state === metro.split(', ')[1] ?  f << ' selected' :  f << ''
           f << '>' + state + '</option>'+"\n"
       end
       f << '  </select>'+"\n"
-      f << '  <select class="tw-m-1 tw-bg-near-white tw-p-2" id="citySel">'+"\n"
+      f << '  </span>'+"\n"
+      f << '  <span class="avy-picker">'+"\n"
+      f << '  <label for="citySel">Metro</label>'+"\n"
+      f << '  <select class="avy-select" id="citySel">'+"\n"
       states[metro.split(', ')[1]].each do |city|
         f << '    <option value="' + city + '"'
         city === metro.split(', ')[0] ?  f << ' selected' :  f << ''
         f << '>' + city + '</option>'+"\n"
       end
       f << '  </select>'+"\n"
-      f << '  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/' + slug + '-weather.html">Select Metro</a>'+"\n"
+      f << '  </span>'+"\n"
       f << '  <script>'+"\n"
       f << '    var states = [];'+"\n"
       states.each do |state, cities|

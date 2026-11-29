@@ -22,7 +22,6 @@ let storage_keys = Object.keys(localStorage).filter(word => word.startsWith("cra
 
 const stateSel = document.getElementById("stateSel");
 const citySel = document.getElementById("citySel");
-const selectMetro = document.getElementById("selectMetro");
 
 /**
  * Get list of active crags
@@ -596,14 +595,23 @@ if (document.body.contains(weather_section)) {
     populate(crags);
   }
 
+  // picking a metro goes straight to its page; a state change lists its metros
+  // under a "Select metro" placeholder and waits for a pick
+  const goToMetro = (city, state) => {
+    window.location.href = '/crags/' + slugify(city) + '-' + slugify(state) + '-weather.html';
+  };
+
   stateSel.onchange = function () {
     citySel.length = 0;
-    states[this.value].split("|").forEach(city => citySel.options[citySel.options.length] = new Option(city, city));
-    selectMetro.href = '/crags/' + slugify(states[this.value].split("|")[0].toLowerCase()) + '-' + slugify(this.value.toLowerCase()) + '-weather.html';
+    const placeholder = new Option("Select metro", "", true, true);
+    placeholder.disabled = true;
+    citySel.add(placeholder);
+    states[this.value].split("|").forEach(city => citySel.add(new Option(city, city)));
+    citySel.focus();
   }
 
   citySel.onchange = function () {
-    selectMetro.href = '/crags/' + slugify(this.value) + '-' + slugify(stateSel.value.toLowerCase()) + '-weather.html';
+    if (this.value) goToMetro(this.value, stateSel.value);
   }
 
   document.getElementById("clear-cache").addEventListener("click", function(event){

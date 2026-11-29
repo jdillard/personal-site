@@ -28,14 +28,10 @@ precipitation-focused reports of current, past, and forecasted climbing weather 
     </div>
 </section>
 <section id="weather" data-crag="little-cottonwood-canyon-utah" class="ns:tw-my-8 tw-my-4 tw-px-2 tw-mx-auto"></section>
-<section id="nearby" class="tw-text-center tw-leading-normal">
-  <h3>Nearby Crags</h3>
-<a class="tw-whitespace-nowrap tw-no-underline fancy-link tw-relative tw-text-light-red tw-mx-4" href="/crags/moab-utah-weather.html">Moab</a>
-<a class="tw-whitespace-nowrap tw-no-underline fancy-link tw-relative tw-text-light-red tw-mx-4" href="/crags/city-of-rocks-idaho-weather.html">City of Rocks</a>
-</section>
-<section id="nearby" class="tw-text-center tw-leading-normal">
-  <h3>Other Metros</h3>
-  <select class="tw-m-1 tw-bg-near-white tw-p-2" id="stateSel">
+<section id="nearby" class="tw-text-center tw-leading-normal tw-mt-6">
+  <span class="avy-picker">
+  <label for="stateSel">State</label>
+  <select class="avy-select" id="stateSel">
     <option value="Texas">Texas</option>
     <option value="Washington">Washington</option>
     <option value="Colorado">Colorado</option>
@@ -43,10 +39,13 @@ precipitation-focused reports of current, past, and forecasted climbing weather 
     <option value="Utah" selected>Utah</option>
     <option value="California">California</option>
   </select>
-  <select class="tw-m-1 tw-bg-near-white tw-p-2" id="citySel">
+  </span>
+  <span class="avy-picker">
+  <label for="citySel">Metro</label>
+  <select class="avy-select" id="citySel">
     <option value="Salt Lake City" selected>Salt Lake City</option>
   </select>
-  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/salt-lake-city-utah-weather.html">Select Metro</a>
+  </span>
   <script>
     var states = [];
     states["Texas"] = "Austin"
@@ -56,6 +55,10 @@ precipitation-focused reports of current, past, and forecasted climbing weather 
     states["Utah"] = "Salt Lake City"
     states["California"] = "San Francisco|Los Angeles"
   </script>
+</section>
+<section id="nearby" class="tw-text-center tw-leading-normal tw-mt-6">
+<a class="tw-whitespace-nowrap tw-no-underline fancy-link tw-relative tw-text-light-red tw-mx-4" href="/crags/moab-utah-weather.html">Moab</a>
+<a class="tw-whitespace-nowrap tw-no-underline fancy-link tw-relative tw-text-light-red tw-mx-4" href="/crags/city-of-rocks-idaho-weather.html">City of Rocks</a>
 </section>
 {% include feedback.html %}
 <p id="issues-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red tw-text-black/70 tw-cursor-pointer">Show Known Issues</p>
