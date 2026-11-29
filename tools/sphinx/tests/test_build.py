@@ -160,6 +160,9 @@ def test_render(tmp_path, config, packages):
     assert "1 open issue · 15 open pull requests · 1.2k forks" in furo
     # no GitHub counts, no row
     assert "open pull request" not in page
+    # GitHub topics link to their topic pages; no topics, no row
+    assert '<a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a>' in furo
+    assert "<th>GitHub topics</th>" not in page
     noindex = (tmp_path / "_sphinx" / "sphinx-old-thing.md").read_text()
     assert "robots: noindex" in noindex and "sitemap: false" in noindex
 

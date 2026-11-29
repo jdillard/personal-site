@@ -36,6 +36,7 @@ robots: noindex
     <tr><th>Type</th><td>Sphinx {{ pkg.type_label }}</td></tr>
     {% if pkg.official %}<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr>{% endif %}
     {% if pkg.categories %}<tr><th>Categories</th><td>{% for c in pkg.categories %}<a class="fancy-link" href="/sphinx/{{ c }}">{{ cat_names[c] | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
+    {% if pkg.topics %}<tr><th>GitHub topics</th><td>{% for t in pkg.topics %}<a class="fancy-link" href="https://github.com/topics/{{ t | urlencode }}" rel="noopener">{{ t | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
     {% if pkg.first_released %}<tr><th>First released</th><td>{{ pkg.first_released.strftime("%B %Y") }} ({{ pkg.release_count }} release{{ "s" if pkg.release_count != 1 }})</td></tr>{% endif %}
     {% if pkg.depends_on %}<tr><th>Depends on</th><td>{% for p in pkg.depends_on %}<a class="fancy-link" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
     {% if pkg.used_by %}<tr><th>Used by</th><td>{% for p in pkg.used_by[:used_by_shown] %}<a class="fancy-link" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}{% if pkg.used_by | length > used_by_shown %} and {{ pkg.used_by | length - used_by_shown }} more{% endif %}</td></tr>{% endif %}
