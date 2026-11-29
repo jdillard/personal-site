@@ -168,12 +168,14 @@ def main():
 
         client = bigquery.Client(project=os.environ.get("GCP_PROJECT"))
         metadata = fetch_metadata(client, extra, args.dry_run)
+        # save before the next query, so a refused/failed query doesn't waste this one
+        if metadata is not None:
+            write("metadata.json", metadata)
         projects = [r["project"] for r in metadata] if metadata else sorted(extra)
         downloads = fetch_downloads(client, projects, args.dry_run)
         if args.dry_run:
-            print("(scan size depends on the date range, not the package list, so this matches a real run)")
+            print("(downloads estimate grows with the package list; a dry run only knows the extra list)")
             return
-        write("metadata.json", metadata)
         write("downloads.json", downloads)
 
     repos = {repo for row in metadata if (repo := github_repo(row))}
