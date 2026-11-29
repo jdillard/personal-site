@@ -16,8 +16,6 @@ const els = {
   type: document.getElementById("sphinxType"),
   cat: document.getElementById("sphinxCat"),
   sort: document.getElementById("sphinxSort"),
-  stars: document.getElementById("sphinxStars"),
-  downloads: document.getElementById("sphinxDownloads"),
   since: document.getElementById("sphinxSince"),
   archived: document.getElementById("sphinxArchived"),
   reset: document.getElementById("sphinx-reset"),
@@ -51,7 +49,95 @@ const SORTS = {
 };
 
 // filter controls and their hash keys; sort is handled separately (its default isn't "")
-const FILTERS = { q: "q", type: "type", cat: "cat", stars: "stars", downloads: "dl", since: "since", archived: "archived" };
+const FILTERS = { q: "q", type: "type", cat: "cat", since: "since", archived: "archived" };
+
+// two-handle min/max slider over fixed, roughly log-spaced stops; the last stop means "no max"
+class RangeFilter {
+  constructor(id, key, field, stops) {
+    this.root = document.getElementById(id);
+    this.min = document.getElementById(`${id}Min`);
+    this.max = document.getElementById(`${id}Max`);
+    this.output = this.root.querySelector("output");
+    this.key = key;
+    this.field = field;
+    this.stops = stops;
+    this.last = stops.length - 1;
+    [this.min, this.max].forEach(input => { input.max = this.last; });
+    this.reset();
+    // keep the handles from crossing: the one being dragged pushes the other
+    this.min.addEventListener("input", () => {
+      if (+this.min.value > +this.max.value) this.max.value = this.min.value;
+      this.paint();
+    });
+    this.max.addEventListener("input", () => {
+      if (+this.max.value < +this.min.value) this.min.value = this.max.value;
+      this.paint();
+    });
+  }
+
+  get lo() { return this.stops[+this.min.value]; }
+
+  get hi() { return +this.max.value === this.last ? Infinity : this.stops[+this.max.value]; }
+
+  get active() { return +this.min.value > 0 || +this.max.value < this.last; }
+
+  reset() {
+    this.min.value = 0;
+    this.max.value = this.last;
+    this.paint();
+  }
+
+  // nearest stop at or below a value from the URL
+  index(value) {
+    let i = 0;
+    while (i < this.last && this.stops[i + 1] <= value) i++;
+    return i;
+  }
+
+  // "100-1000", "100-" (no max), or a bare "100" (min only, older links)
+  read(text) {
+    this.reset();
+    const m = /^(\d*)(-(\d*))?$/.exec(text || "");
+    if (!m) return;
+    if (m[1]) this.min.value = this.index(+m[1]);
+    if (m[3]) this.max.value = Math.max(this.index(+m[3]), +this.min.value);
+    this.paint();
+  }
+
+  write() {
+    if (!this.active) return "";
+    return `${this.lo}-${this.hi === Infinity ? "" : this.hi}`;
+  }
+
+  matches(p) {
+    const value = p[this.field] || 0;
+    return value >= this.lo && value <= this.hi;
+  }
+
+  paint() {
+    const pct = i => `${(i / this.last) * 100}%`;
+    this.root.style.setProperty("--lo", pct(+this.min.value));
+    this.root.style.setProperty("--hi", pct(+this.max.value));
+    // both handles at the right end: the max input is on top and can't move right,
+    // so lift the min handle to let it be dragged back
+    this.min.style.zIndex = +this.min.value === this.last ? 2 : "";
+    const label = n => (n === Infinity ? "" : human(n));
+    if (!this.active) this.output.textContent = "Any";
+    else if (this.hi === Infinity) this.output.textContent = `≥ ${label(this.lo)}`;
+    else if (this.lo === 0) this.output.textContent = `≤ ${label(this.hi)}`;
+    else if (this.lo === this.hi) this.output.textContent = label(this.lo);
+    else this.output.textContent = `${label(this.lo)} – ${label(this.hi)}`;
+    const text = i => (i === this.last ? `${human(this.stops[i])}+` : human(this.stops[i]));
+    this.min.setAttribute("aria-valuetext", text(+this.min.value));
+    this.max.setAttribute("aria-valuetext", text(+this.max.value));
+  }
+}
+
+const ranges = [
+  new RangeFilter("sphinxStars", "stars", "st", [0, 5, 10, 25, 50, 100, 250, 500, 1000, 2500, 5000]),
+  new RangeFilter("sphinxDownloads", "dl", "dl",
+    [0, 10, 100, 500, 1000, 5000, 10000, 50000, 100000, 500000, 1000000, 5000000]),
+];
 
 function readHash() {
   const params = new URLSearchParams(window.location.hash.substring(1));
@@ -61,6 +147,7 @@ function readHash() {
     if (els[el].tagName === "SELECT" && els[el].selectedIndex < 0) els[el].value = "";
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(els.since.value)) els.since.value = "";
+  ranges.forEach(range => range.read(params.get(range.key)));
   els.sort.value = SORTS[params.get("sort")] ? params.get("sort") : "score";
 }
 
@@ -71,6 +158,10 @@ function writeHash() {
     const value = els[el].value.trim();
     if (value) params.set(key, value);
   }
+  ranges.forEach(range => {
+    const value = range.write();
+    if (value) params.set(range.key, value);
+  });
   if (els.sort.value !== "score") params.set("sort", els.sort.value);
   const hash = params.toString();
   const base = window.location.pathname + window.location.search;
@@ -78,14 +169,13 @@ function writeHash() {
 }
 
 function filtered() {
-  return Object.keys(FILTERS).some(el => els[el].value.trim());
+  return Object.keys(FILTERS).some(el => els[el].value.trim()) || ranges.some(range => range.active);
 }
 
 function matches(p, terms) {
   if (els.type.value && p.t !== els.type.value) return false;
   if (els.cat.value && !p.c.includes(els.cat.value)) return false;
-  if (els.stars.value && (p.st || 0) < Number(els.stars.value)) return false;
-  if (els.downloads.value && p.dl < Number(els.downloads.value)) return false;
+  if (!ranges.every(range => range.matches(p))) return false;
   // ISO dates compare correctly as strings
   if (els.since.value && (!p.r || p.r < els.since.value)) return false;
   if (els.archived.value === "hide" && p.a) return false;
@@ -130,10 +220,13 @@ axios.get('/assets/json/sphinx.json').then(response => {
   render();
 
   els.q.addEventListener("input", update);
-  [els.type, els.cat, els.sort, els.stars, els.downloads, els.since, els.archived]
+  [els.type, els.cat, els.sort, els.since, els.archived]
     .forEach(el => el.addEventListener("change", update));
+  // filter while dragging; the list is small enough to re-render per step
+  ranges.forEach(range => [range.min, range.max].forEach(input => input.addEventListener("input", update)));
   els.reset.addEventListener("click", () => {
     Object.keys(FILTERS).forEach(el => { els[el].value = ""; });
+    ranges.forEach(range => range.reset());
     update();
   });
   els.more.addEventListener("click", () => { shown += PAGE; render(); });
