@@ -26,6 +26,7 @@ extra:
 # Packages to drop even though they match.
 ignore:
   - sphinx  # the core itself
+  - gxsphinx  # a fork of Sphinx itself
   # general-purpose libraries that happen to ship a small Sphinx helper
   - humanfriendly
   - pyotrs
