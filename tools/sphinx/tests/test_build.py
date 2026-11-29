@@ -315,3 +315,45 @@ def test_growth_summary(packages):
     assert summary["peak_count"] == years.count(summary["peak"])
     assert build.growth_summary([]) is None
 
+
+
+def test_drop_deleted(monkeypatch):
+    import download
+
+    class Resp:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"projects": [{"name": "Live_Pkg"}, {"name": "other"}]}
+
+    monkeypatch.setattr(download.requests, "get", lambda url, timeout, headers: Resp())
+    rows = [{"project": "live-pkg"}, {"project": "gone"}]
+    assert download.drop_deleted(rows) == [{"project": "live-pkg"}]
+
+    def down(url, timeout, headers):
+        raise download.requests.ConnectionError("down")
+
+    monkeypatch.setattr(download.requests, "get", down)
+    assert download.drop_deleted(rows) == rows
+
+
+def test_drop_empty(monkeypatch):
+    import download
+
+    class Resp:
+        def __init__(self, status_code):
+            self.status_code = status_code
+
+    calls = []
+
+    def fake_get(url, timeout):
+        calls.append(url)
+        return Resp(404 if "empty" in url else 200)
+
+    monkeypatch.setattr(download.requests, "get", fake_get)
+    rows = [{"project": "popular"}, {"project": "empty"}, {"project": "quiet"}]
+    kept = download.drop_empty(rows, {"popular": 5000, "empty": 1, "quiet": 3})
+    assert kept == [{"project": "popular"}, {"project": "quiet"}]
+    # only near-zero-download projects are checked
+    assert calls == ["https://pypi.org/pypi/empty/json", "https://pypi.org/pypi/quiet/json"]

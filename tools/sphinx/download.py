@@ -7,8 +7,8 @@ activity) and the open/close dates of every sphinx-doc/sphinx issue and PR. Writ
 
 Hits external services: BigQuery (needs GOOGLE_APPLICATION_CREDENTIALS or
 another ADC login, and GCP_PROJECT), ClickHouse's public SQL endpoint (no
-auth), GitHub (GITHUB_TOKEN, optional), and PyPI's JSON API (no auth; only for the
-few releases whose project_urls BigQuery lost).
+auth), GitHub (GITHUB_TOKEN, optional), and PyPI (no auth): its project index, to drop
+deleted projects, and its JSON API for the few releases whose project_urls BigQuery lost.
 
     python tools/sphinx/download.py --dry-run   # print bytes each query would scan
     python tools/sphinx/download.py
@@ -95,6 +95,45 @@ def fetch_metadata(client, extra, dry_run):
         row.update(latest)
         row["first_upload"] = row["first_upload"].isoformat()
     return sorted(rows, key=lambda r: r["project"])
+
+
+def drop_deleted(metadata):
+    """Drop projects no longer on PyPI: BigQuery keeps metadata for deleted projects.
+    One request for PyPI's full project index (~50 MB); on failure, keep everything."""
+    try:
+        resp = requests.get("https://pypi.org/simple/", timeout=300,
+                            headers={"Accept": "application/vnd.pypi.simple.v1+json"})
+        resp.raise_for_status()
+        live = {normalize(p["name"]) for p in resp.json()["projects"]}
+    except (requests.RequestException, ValueError, KeyError) as error:
+        print(f"PyPI project index unavailable, keeping all projects: {error}")
+        return metadata
+    kept = [row for row in metadata if normalize(row["project"]) in live]
+    print(f"deleted from PyPI: {len(metadata) - len(kept)} projects dropped")
+    return kept
+
+
+# live projects get a few dozen downloads a month from mirrors and bots even if nobody
+# uses them; projects whose files were all deleted get a handful
+EMPTY_MAX_DOWNLOADS = 20
+
+
+def drop_empty(metadata, downloads):
+    """Drop projects that are still on PyPI but have no releases left (every file deleted):
+    the JSON API 404s for them. Only near-zero-download projects are checked."""
+    kept = []
+    for row in metadata:
+        project = normalize(row["project"])
+        if downloads.get(project, 0) < EMPTY_MAX_DOWNLOADS:
+            try:
+                resp = requests.get(f"https://pypi.org/pypi/{project}/json", timeout=30)
+                if resp.status_code == 404:
+                    print(f"  no releases on PyPI, dropped: {project}")
+                    continue
+            except requests.RequestException as error:
+                print(f"  {project}: {error}")
+        kept.append(row)
+    return kept
 
 
 def repair_project_urls(metadata):
@@ -270,10 +309,11 @@ def main():
         if args.dry_run:
             return
 
-    metadata = repair_project_urls(metadata)
+    metadata = drop_deleted(metadata)
+    downloads = fetch_downloads([normalize(r["project"]) for r in metadata])
+    write("downloads.json", downloads)
+    metadata = repair_project_urls(drop_empty(metadata, downloads))
     write("metadata.json", metadata)
-
-    write("downloads.json", fetch_downloads([normalize(r["project"]) for r in metadata]))
 
     repos = {repo for row in metadata if (repo := github_repo(row))}
     write("github.json", fetch_github(repos))
