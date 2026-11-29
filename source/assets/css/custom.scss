@@ -1305,6 +1305,45 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     outline: none;
 }
 
+.sphinx-check {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    margin: .5rem .75rem;
+    vertical-align: bottom;
+    padding-bottom: .6rem;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+// square checkbox in the picker style
+.sphinx-check input {
+    -webkit-appearance: none;
+    appearance: none;
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    background: #fff;
+    border: 3px solid $avy-gray;
+    border-radius: 0;
+    box-shadow: 3px 3px 0 $avy-gray;
+    cursor: pointer;
+}
+
+.sphinx-check input:checked {
+    background: #FF725C;
+}
+
+.sphinx-check:hover input,
+.sphinx-check input:focus-visible {
+    outline: none;
+    box-shadow: 3px 3px 0 #FF725C;
+}
+
 // second row of filters starts on its own line
 .sphinx-break {
     display: block;

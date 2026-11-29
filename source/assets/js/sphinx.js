@@ -48,7 +48,7 @@ const SORTS = {
 };
 
 // filter controls and their hash keys; sort is handled separately (its default isn't "")
-const FILTERS = { q: "q", type: "type", cat: "cat", archived: "archived" };
+const FILTERS = { q: "q", type: "type", cat: "cat" };
 
 // two-handle min/max slider over fixed, roughly log-spaced stops; the last stop means "no max"
 class RangeFilter {
@@ -154,6 +154,8 @@ function readHash() {
     if (els[el].tagName === "SELECT" && els[el].selectedIndex < 0) els[el].value = "";
   }
   ranges.forEach(range => range.read(params.get(range.key)));
+  // archived packages are hidden unless asked for (older links: archived=only)
+  els.archived.checked = ["1", "only"].includes(params.get("archived"));
   // older links: since=YYYY or since=YYYY-MM-DD meant "released in or after that year"
   const since = /^(\d{4})/.exec(params.get("since") || "");
   if (since && !params.get("released")) ranges[2].read(`${since[1]}-`);
@@ -171,6 +173,7 @@ function writeHash() {
     const value = range.write();
     if (value) params.set(range.key, value);
   });
+  if (els.archived.checked) params.set("archived", "1");
   if (els.sort.value !== "score") params.set("sort", els.sort.value);
   const hash = params.toString();
   const base = window.location.pathname + window.location.search;
@@ -178,15 +181,15 @@ function writeHash() {
 }
 
 function filtered() {
-  return Object.keys(FILTERS).some(el => els[el].value.trim()) || ranges.some(range => range.active);
+  return Object.keys(FILTERS).some(el => els[el].value.trim()) || ranges.some(range => range.active)
+    || els.archived.checked;
 }
 
 function matches(p, terms) {
   if (els.type.value && p.t !== els.type.value) return false;
   if (els.cat.value && !p.c.includes(els.cat.value)) return false;
   if (!ranges.every(range => range.matches(p))) return false;
-  if (els.archived.value === "hide" && p.a) return false;
-  if (els.archived.value === "only" && !p.a) return false;
+  if (p.a && !els.archived.checked) return false;
   return terms.every(term => p.hay.includes(term));
 }
 
@@ -198,9 +201,11 @@ function render() {
   els.list.innerHTML = page.length
     ? template(page)
     : '<li class="sphinx-empty">No packages match.</li>';
-  els.count.textContent = results.length === packages.length
+  // archived packages are hidden by default, so they only count once shown
+  const total = els.archived.checked ? packages.length : packages.filter(p => !p.a).length;
+  els.count.textContent = results.length === total
     ? `${results.length} packages`
-    : `${results.length} of ${packages.length} packages`;
+    : `${results.length} of ${total} packages`;
   els.more.hidden = results.length <= shown;
   els.reset.hidden = !filtered();
 }
@@ -233,6 +238,7 @@ axios.get('/assets/json/sphinx.json').then(response => {
   ranges.forEach(range => [range.min, range.max].forEach(input => input.addEventListener("input", update)));
   els.reset.addEventListener("click", () => {
     Object.keys(FILTERS).forEach(el => { els[el].value = ""; });
+    els.archived.checked = false;
     ranges.forEach(range => range.reset());
     update();
   });

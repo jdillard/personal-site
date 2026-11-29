@@ -321,7 +321,7 @@ def render(packages, config, out_root, generated):
             template.render(cat=cat, packages=by_cat[cat["slug"]], **common))
 
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
-        packages=packages, top=packages[:INDEX_TOP], categories=categories,
+        packages=packages, top=[p for p in packages if not p["archived"]][:INDEX_TOP], categories=categories,
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
         release_years=release_years(packages), **common))
 

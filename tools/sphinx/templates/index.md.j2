@@ -63,14 +63,9 @@ js_includes:
     </span>
   </span>
   {% endfor %}
-  <span class="avy-picker">
-    <label for="sphinxArchived">Archived</label>
-    <select class="avy-select" id="sphinxArchived">
-      <option value="">Include</option>
-      <option value="hide">Hide</option>
-      <option value="only">Only archived</option>
-    </select>
-  </span>
+  <label class="sphinx-check" for="sphinxArchived">
+    <input id="sphinxArchived" type="checkbox"> Show archived
+  </label>
   <p class="sphinx-reset-wrap"><button id="sphinx-reset" class="sphinx-reset fancy-link" type="button" hidden>Clear filters</button></p>
 </form>
 
