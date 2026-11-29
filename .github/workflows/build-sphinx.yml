@@ -1,0 +1,52 @@
+name: Build Sphinx Explorer
+on:
+  # Run at 09:00 UTC on Mondays
+  schedule: [{cron: "0 9 * * 1"}]
+  workflow_dispatch:
+  # TEMPORARY: build data for the PR's deploy preview; remove before merging
+  push:
+    branches: [sphinx-explorer]
+    paths-ignore:
+      - 'source/_sphinx/**'
+      - 'source/sphinx/**'
+      - 'source/assets/json/sphinx.json'
+jobs:
+  sphinx:
+    name: Build Sphinx explorer data
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # commit built data
+    steps:
+    - name: Checkout repo
+      uses: actions/checkout@v5
+
+    - name: Authenticate to Google Cloud
+      uses: google-github-actions/auth@v2
+      with:
+        credentials_json: ${{ secrets.GCP_SA_KEY }}
+
+    - name: Set up Python
+      uses: actions/setup-python@v7
+      with:
+        python-version: "3.12"
+        cache: pip
+
+    - name: Run python scripts
+      env:
+        GCP_PROJECT: ${{ secrets.GCP_PROJECT }}
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: |
+        set -xe
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+        python tools/sphinx/download.py
+        python tools/sphinx/build.py
+
+    - name: Commit changes
+      uses: EndBug/add-and-commit@v11
+      with:
+        default_author: github_actions
+        message: "Update built sphinx data"
+        add: '["source/_sphinx", "source/sphinx", "source/assets/json/sphinx.json"]'
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

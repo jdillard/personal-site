@@ -7,3 +7,4 @@ numpy~=2.5
 timezonefinder~=9.2
 python-dateutil~=4.0
 pyyaml~=6.0
+google-cloud-bigquery~=3.0

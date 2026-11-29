@@ -1,0 +1,141 @@
+import json
+import sys
+from datetime import date
+from pathlib import Path
+
+import pytest
+import yaml
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+import build  # noqa: E402
+from common import github_repo, normalize  # noqa: E402
+
+FIXTURES = Path(__file__).parent / "fixtures"
+TODAY = date(2025, 11, 24)
+
+
+@pytest.fixture(scope="module")
+def config():
+    return yaml.safe_load(build.PROJECTS_FILE.read_text())
+
+
+@pytest.fixture(scope="module")
+def packages(config):
+    metadata, downloads, github, _ = build.load_raw(FIXTURES)
+    return {p["slug"]: p for p in build.build_packages(config, metadata, downloads, github, TODAY)}
+
+
+def test_normalize():
+    assert normalize("Sphinx_RTD.Theme") == "sphinx-rtd-theme"
+
+
+@pytest.mark.parametrize("row, expected", [
+    ({"project_urls": ["Source, https://github.com/Owner/Repo.git"]}, "owner/repo"),
+    ({"project_urls": ["Docs, https://x.readthedocs.io"], "home_page": "https://github.com/a/b"}, "a/b"),
+    ({"project_urls": ["Funding, https://github.com/sponsors/a", "Code, https://github.com/a/b"]}, "a/b"),
+    ({"project_urls": ["Docs, https://x.readthedocs.io"]}, None),
+])
+def test_github_repo(row, expected):
+    assert github_repo(row) == expected
+
+
+@pytest.mark.parametrize("classifiers, override, expected", [
+    (["Framework :: Sphinx :: Theme"], None, "theme"),
+    (["Framework :: Sphinx :: Extension"], None, "extension"),
+    (["Framework :: Sphinx"], None, "other"),
+    (["Framework :: Sphinx :: Extension"], "theme", "theme"),
+])
+def test_package_type(classifiers, override, expected):
+    assert build.package_type(classifiers, override) == expected
+
+
+@pytest.mark.parametrize("reqs, expected", [
+    (["sphinx (>=7,<9)"], ">=7,<9"),
+    (["Sphinx>=5.0"], ">=5.0"),
+    (["sphinx"], ""),
+    (["sphinx>=5; extra == 'docs'"], None),
+    (["sphinx-design>=1"], None),
+    (None, None),
+])
+def test_sphinx_requirement(reqs, expected):
+    assert build.sphinx_requirement(reqs) == expected
+
+
+@pytest.mark.parametrize("slug, ptype, override, expected", [
+    ("sphinxcontrib-mermaid", "extension", None, "sphinxcontrib.mermaid"),
+    ("sphinx-copybutton", "extension", None, "sphinx_copybutton"),
+    ("sphinx-tabs", "extension", "sphinx_tabs.tabs", "sphinx_tabs.tabs"),
+    ("furo", "theme", None, None),  # theme names aren't guessable
+    ("myst-parser", "extension", None, None),
+])
+def test_conf_module(slug, ptype, override, expected):
+    assert build.conf_module(slug, ptype, override) == expected
+
+
+def test_score_bounds():
+    assert build.score(0, None, None, False, TODAY) == 0
+    assert build.score(10**6, 10**4, TODAY, False, TODAY) == 10
+    # archived repos get no recency points
+    assert build.score(10**6, 10**4, TODAY, True, TODAY) == 7
+
+
+def test_license_falls_back_to_classifier(packages):
+    assert packages["sphinxcontrib-mermaid"]["license"] == "BSD"
+    assert packages["myst-parser"]["license"] == "MIT"
+    assert packages["sphinx-old-thing"]["license"] is None
+
+
+def test_ignore_and_overrides(packages):
+    assert "sphinx" not in packages
+    assert packages["sphinx-autobuild"]["type"] == "other"
+    assert packages["furo"]["module"] == "furo"
+
+
+def test_categories(packages):
+    assert packages["furo"]["categories"][0] == "themes"
+    assert "markdown" in packages["myst-parser"]["categories"]
+    assert "diagrams" in packages["sphinxcontrib-mermaid"]["categories"]
+    assert "authoring" in packages["sphinx-autobuild"]["categories"]
+
+
+def test_indexable(packages):
+    assert packages["furo"]["indexable"]
+    # no summary, 20 downloads, 2 stars
+    assert not packages["sphinx-old-thing"]["indexable"]
+
+
+def test_related_excludes_self(packages):
+    for pkg in packages.values():
+        assert pkg["slug"] not in {p["slug"] for p in pkg["related"]}
+
+
+def test_collision_check(config):
+    with pytest.raises(SystemExit):
+        build.check_collisions([{"slug": "themes"}], config["categories"])
+
+
+def test_render(tmp_path, config, packages):
+    (tmp_path / "_sphinx").mkdir()
+    stale = tmp_path / "_sphinx" / "gone.md"
+    stale.write_text("---\n### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###\n---\n")
+    kept = tmp_path / "_sphinx" / "hand-written.md"
+    kept.write_text("---\ntitle: mine\n---\n")
+
+    pkgs = sorted(packages.values(), key=build.rank_key)
+    build.render(pkgs, config, tmp_path, "2025-11-24")
+
+    assert not stale.exists() and kept.exists()
+    page = (tmp_path / "_sphinx" / "sphinxcontrib-mermaid.md").read_text()
+    # Liquid tags in package text are neutralized
+    assert "{{ x }}" not in page.split("---", 2)[2]
+    assert '"sphinxcontrib.mermaid"' in page
+    noindex = (tmp_path / "_sphinx" / "sphinx-old-thing.md").read_text()
+    assert "robots: noindex" in noindex and "sitemap: false" in noindex
+
+    # categories with no packages get no page
+    assert (tmp_path / "sphinx" / "themes.md").exists()
+    assert not (tmp_path / "sphinx" / "requirements.md").exists()
+
+    data = json.loads((tmp_path / "assets" / "json" / "sphinx.json").read_text())
+    assert [p["s"] for p in data["packages"]][:2] == ["furo", "myst-parser"]
+    assert {c["slug"] for c in data["categories"]} >= {"themes", "markdown"}

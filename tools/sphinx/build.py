@@ -1,0 +1,354 @@
+"""Build the /sphinx explorer from tools/sphinx/raw/ (see download.py). Offline.
+
+Writes:
+  source/assets/json/sphinx.json  explorer data
+  source/_sphinx/<package>.md     one page per package (collection, /sphinx/<package>)
+  source/sphinx/<category>.md     category landing pages
+  source/sphinx/index.md          explorer page
+
+    python tools/sphinx/build.py
+"""
+import argparse
+import html
+import json
+import re
+import sys
+from datetime import date, datetime
+from pathlib import Path
+
+import yaml
+from jinja2 import Environment, FileSystemLoader
+
+sys.path.insert(0, str(Path(__file__).parent))
+from common import RAW_DIR, PROJECTS_FILE, TOOL_DIR, normalize, parse_project_urls, github_repo  # noqa: E402
+
+REPO_ROOT = TOOL_DIR.parent.parent
+SOURCE = REPO_ROOT / "source"
+
+TYPE_LABELS = {"extension": "extension", "theme": "theme", "other": "tool"}
+# how many packages the explorer renders before JS takes over
+INDEX_TOP = 30
+RELATED = 6
+
+
+# --- per-package fields -------------------------------------------------------
+
+def package_type(classifiers, override=None):
+    if override:
+        return override
+    if any(c.startswith("Framework :: Sphinx :: Theme") for c in classifiers):
+        return "theme"
+    if any(c.startswith("Framework :: Sphinx :: Extension") for c in classifiers):
+        return "extension"
+    if any(c.startswith("Framework :: Sphinx :: Domain") for c in classifiers):
+        return "extension"
+    return "other"
+
+
+def clean_license(row):
+    """Short license name. Some packages paste the whole license text into the field."""
+    text = (row.get("license") or "").strip()
+    if text and len(text) <= 40 and "\n" not in text and text.upper() not in ("UNKNOWN", "OTHER"):
+        return text
+    for c in row.get("classifiers") or []:
+        if c.startswith("License :: ") and not c.endswith(":: Other/Proprietary License"):
+            name = c.split(" :: ")[-1]
+            return name.replace(" License", "").replace("OSI Approved", "").strip() or None
+    return None
+
+
+SPHINX_REQ_RE = re.compile(r"^\s*sphinx\s*(?:\[[^\]]*\])?\s*\(?\s*([<>=!~][^;()]*)?\)?\s*(;.*)?$", re.I)
+
+
+def sphinx_requirement(requires_dist):
+    """The version spec on sphinx itself, e.g. ">=5", "" for unpinned, None if not required."""
+    for req in requires_dist or []:
+        m = SPHINX_REQ_RE.match(req)
+        if not m:
+            continue
+        if m.group(2) and "extra" in m.group(2):
+            continue
+        return (m.group(1) or "").replace(" ", "")
+    return None
+
+
+def links(row, slug, repo):
+    urls = parse_project_urls(row)
+    out = {"pypi": f"https://pypi.org/project/{slug}/"}
+    for label, url in urls.items():
+        if re.search(r"doc", label, re.I) and "docs" not in out:
+            out["docs"] = url
+    if repo:
+        out["repo"] = f"https://github.com/{repo}"
+    else:
+        for label, url in urls.items():
+            if re.search(r"source|code|repo", label, re.I) or re.search(r"gitlab|bitbucket|codeberg", url):
+                out["repo"] = url
+                break
+    home = urls.get("Homepage") or urls.get("homepage") or urls.get("Home")
+    if "docs" not in out and home and home != out.get("repo"):
+        out["docs"] = home
+    return out
+
+
+def conf_module(slug, ptype, override=None):
+    """Name to put in conf.py. Only guessed for naming patterns that reliably map."""
+    if override:
+        return override
+    if ptype != "extension":
+        return None
+    if slug.startswith("sphinxcontrib-"):
+        return "sphinxcontrib." + slug[len("sphinxcontrib-"):].replace("-", "_")
+    if slug.startswith("sphinx-") and not slug.endswith("-theme"):
+        return slug.replace("-", "_")
+    return None
+
+
+def score(downloads, stars, released, archived, today):
+    """0-10: downloads (0-4) + stars (0-3) + release recency (0-3). Documented on /sphinx."""
+    pts = 0
+    pts += next((p for limit, p in ((100_000, 4), (10_000, 3), (1_000, 2), (100, 1)) if downloads >= limit), 0)
+    pts += next((p for limit, p in ((1_000, 3), (100, 2), (10, 1)) if (stars or 0) >= limit), 0)
+    if released and not archived:
+        days = (today - released).days
+        pts += next((p for limit, p in ((365, 3), (730, 2), (1460, 1)) if days < limit), 0)
+    return pts
+
+
+def indexable(pkg):
+    """Whether the package page is worth a search engine's time."""
+    return bool(pkg["summary"]) and (pkg["downloads"] >= 100 or (pkg["stars"] or 0) >= 10)
+
+
+def compile_categories(config):
+    cats = []
+    for cat in config.get("categories", []):
+        rules = cat.get("match", {})
+        cats.append({
+            **{k: v for k, v in cat.items() if k != "match"},
+            "type": rules.get("type"),
+            "classifiers": set(rules.get("classifiers", [])),
+            "names": [re.compile(r, re.I) for r in rules.get("names", [])],
+            "keywords": [re.compile(rf"\b(?:{r})\b", re.I) for r in rules.get("keywords", [])],
+            "packages": {normalize(p) for p in rules.get("packages", [])},
+        })
+    return cats
+
+
+def match_categories(pkg, categories):
+    text = " ".join([pkg["summary"] or "", pkg["keywords"] or "", " ".join(pkg["topics"])])
+    out = []
+    for cat in categories:
+        if (
+            (cat["type"] and pkg["type"] == cat["type"])
+            or cat["classifiers"] & set(pkg["classifiers"])
+            or any(r.search(pkg["slug"]) for r in cat["names"])
+            or any(r.search(text) for r in cat["keywords"])
+            or pkg["slug"] in cat["packages"]
+        ):
+            out.append(cat["slug"])
+    return out
+
+
+def parse_time(value):
+    return datetime.fromisoformat(value.replace("Z", "+00:00")).date() if value else None
+
+
+def build_packages(config, metadata, downloads, github, today):
+    ignore = {normalize(p) for p in config.get("ignore", [])}
+    overrides = {normalize(k): v or {} for k, v in (config.get("overrides") or {}).items()}
+    categories = compile_categories(config)
+
+    packages = []
+    for row in metadata:
+        slug = normalize(row["project"])
+        if slug in ignore:
+            continue
+        ov = overrides.get(slug, {})
+        repo = github_repo(row)
+        gh = github.get(repo, {}) if repo else {}
+        classifiers = row.get("classifiers") or []
+        ptype = package_type(classifiers, ov.get("type"))
+        released = parse_time(row.get("upload_time"))
+        pkg = {
+            "slug": slug,
+            "name": row.get("name") or slug,
+            "version": row.get("version"),
+            "summary": (ov.get("summary") or row.get("summary") or "").strip(),
+            "keywords": row.get("keywords") or "",
+            "classifiers": classifiers,
+            "type": ptype,
+            "type_label": TYPE_LABELS[ptype],
+            "license": clean_license(row),
+            "requires_python": (row.get("requires_python") or "").replace(" ", "") or None,
+            "requires_sphinx": sphinx_requirement(row.get("requires_dist")),
+            "links": links(row, slug, repo),
+            "module": conf_module(slug, ptype, ov.get("module")),
+            "downloads": downloads.get(slug, 0),
+            "stars": gh.get("stars"),
+            "archived": gh.get("archived", False),
+            "pushed": parse_time(gh.get("pushed_at")),
+            "topics": gh.get("topics", []),
+            "released": released,
+            "first_released": parse_time(row.get("first_upload")),
+            "release_count": row.get("release_count") or 1,
+        }
+        pkg["score"] = score(pkg["downloads"], pkg["stars"], released, pkg["archived"], today)
+        pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
+        pkg["indexable"] = indexable(pkg)
+        packages.append(pkg)
+
+    packages.sort(key=rank_key)
+    by_cat = {}
+    for pkg in packages:
+        for c in pkg["categories"]:
+            by_cat.setdefault(c, []).append(pkg)
+    for pkg in packages:
+        pool = by_cat.get(pkg["categories"][0], []) if pkg["categories"] else [p for p in packages if p["type"] == pkg["type"]]
+        pkg["related"] = [p for p in pool if p["slug"] != pkg["slug"]][:RELATED]
+    return packages
+
+
+def rank_key(pkg):
+    return (-pkg["score"], -pkg["downloads"], pkg["slug"])
+
+
+# --- output ------------------------------------------------------------------
+
+def human(n):
+    if n is None:
+        return "-"
+    if n >= 1_000_000:
+        return f"{n / 1_000_000:.1f}M".replace(".0M", "M")
+    if n >= 1_000:
+        return f"{n / 1_000:.1f}k".replace(".0k", "k")
+    return str(n)
+
+
+def text(value):
+    """HTML-escape, and keep Liquid from reading {{ }} / {% %} in package text."""
+    return html.escape(value or "").replace("{", "&#123;").replace("}", "&#125;")
+
+
+def yaml_str(value):
+    return json.dumps(value or "", ensure_ascii=False)
+
+
+def jsonld(pkg, cat_names):
+    data = {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": pkg["name"],
+        "description": pkg["summary"] or None,
+        "programmingLanguage": "Python",
+        "codeRepository": pkg["links"].get("repo"),
+        "url": pkg["links"].get("docs") or pkg["links"]["pypi"],
+        "license": pkg["license"],
+        "version": pkg["version"],
+        "dateModified": pkg["released"].isoformat() if pkg["released"] else None,
+        "keywords": ["Sphinx", f"Sphinx {pkg['type_label']}"] + [cat_names[c] for c in pkg["categories"]],
+    }
+    out = json.dumps({k: v for k, v in data.items() if v}, indent=2, ensure_ascii=False)
+    # keep </script> and Liquid tags in package text from breaking the page
+    return out.replace("<", "\\u003c").replace("{{", "{\\u007b").replace("{%", "{\\u0025")
+
+
+def explorer_json(packages, categories, generated):
+    return {
+        "generated": generated,
+        "categories": [{"slug": c["slug"], "name": c["name"]} for c in categories],
+        "packages": [
+            {
+                "n": p["name"], "s": p["slug"], "t": p["type"], "d": p["summary"],
+                "c": p["categories"], "dl": p["downloads"], "st": p["stars"],
+                "r": p["released"].isoformat() if p["released"] else None,
+                "sc": p["score"], "a": p["archived"],
+            }
+            for p in packages
+        ],
+    }
+
+
+def check_collisions(packages, categories):
+    clash = {p["slug"] for p in packages} & ({c["slug"] for c in categories} | {"index"})
+    if clash:
+        raise SystemExit(f"package slugs collide with category pages: {sorted(clash)}")
+
+
+def clear_generated(directory):
+    """Remove previously generated files so dropped packages don't linger."""
+    if not directory.exists():
+        return
+    for path in directory.glob("*.md"):
+        if "THIS FILE IS AUTO-GENERATED" in path.read_text().split("\n", 2)[1]:
+            path.unlink()
+
+
+def render(packages, config, out_root, generated):
+    check_collisions(packages, config.get("categories", []))
+    by_cat = {c["slug"]: [p for p in packages if c["slug"] in p["categories"]] for c in config.get("categories", [])}
+    # an empty category page is thin content; leave it out until something lands in it
+    categories = [c for c in config.get("categories", []) if by_cat[c["slug"]]]
+    cat_names = {c["slug"]: c["name"] for c in categories}
+
+    env = Environment(loader=FileSystemLoader(TOOL_DIR / "templates"), keep_trailing_newline=True,
+                      trim_blocks=True, lstrip_blocks=True)
+    env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld)
+    common = {"generated": generated, "cat_names": cat_names, "type_counts": {
+        t: sum(1 for p in packages if p["type"] == t) for t in TYPE_LABELS}}
+
+    pkg_dir = out_root / "_sphinx"
+    page_dir = out_root / "sphinx"
+    json_path = out_root / "assets" / "json" / "sphinx.json"
+    for d in (pkg_dir, page_dir, json_path.parent):
+        d.mkdir(parents=True, exist_ok=True)
+    clear_generated(pkg_dir)
+    clear_generated(page_dir)
+
+    template = env.get_template("package.md.j2")
+    for pkg in packages:
+        (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(pkg=pkg, **common))
+
+    template = env.get_template("category.md.j2")
+    for cat in categories:
+        (page_dir / f"{cat['slug']}.md").write_text(
+            template.render(cat=cat, packages=by_cat[cat["slug"]], **common))
+
+    (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
+        packages=packages, top=packages[:INDEX_TOP], categories=categories,
+        cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages), **common))
+
+    with open(json_path, "w") as f:
+        json.dump(explorer_json(packages, categories, generated), f, separators=(",", ":"), ensure_ascii=False)
+        f.write("\n")
+
+
+def load_raw(raw_dir):
+    def read(name, default):
+        path = raw_dir / name
+        return json.loads(path.read_text()) if path.exists() else default
+
+    metadata = read("metadata.json", None)
+    if metadata is None:
+        raise SystemExit(f"{raw_dir}/metadata.json missing; run download.py first")
+    fetched = read("fetched.json", {}).get("fetched_at")
+    return metadata, read("downloads.json", {}), read("github.json", {}), fetched
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--raw", type=Path, default=RAW_DIR, help="raw data directory")
+    parser.add_argument("--out", type=Path, default=SOURCE, help="Jekyll source directory")
+    args = parser.parse_args()
+
+    config = yaml.safe_load(PROJECTS_FILE.read_text())
+    metadata, downloads, github, fetched = load_raw(args.raw)
+    generated = (fetched or date.today().isoformat())[:10]
+    today = date.fromisoformat(generated)
+    packages = build_packages(config, metadata, downloads, github, today)
+    render(packages, config, args.out, generated)
+    print(f"{len(packages)} packages, {sum(p['indexable'] for p in packages)} indexable")
+
+
+if __name__ == "__main__":
+    main()
