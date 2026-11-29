@@ -2,13 +2,14 @@
     <li class="sphinx-card{{ ' sphinx-archived' if p.archived }}">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a></h3>
-        <span class="sphinx-score" title="score out of 10">{{ p.score }}</span>
+        {% if not p.bundled %}<span class="sphinx-score" title="score out of 10">{{ p.score }}</span>{% endif %}
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-{{ p.type }}">{{ p.type_label }}</span>
         {% if p.card_category %}<span class="sphinx-chip sphinx-chip-cat">{{ cat_names[p.card_category] | text }}</span>{% endif %}
         {% if p.official %}<span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>{% endif %}
         {% if p.archived %}<span class="sphinx-chip sphinx-chip-archived">archived</span>{% endif %}
+        {% if p.bundled %}<span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>{% endif %}
       </p>
       <p class="sphinx-summary">{{ p.summary | text if p.summary else "No description on PyPI." }}</p>
       <dl class="sphinx-card-stats">

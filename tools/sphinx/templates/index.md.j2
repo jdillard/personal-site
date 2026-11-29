@@ -91,7 +91,7 @@ js_includes:
     <p class="sphinx-chart-info" id="sphinx-scatter-info" aria-live="polite">Point at a dot to see the package.</p>
     <div class="sphinx-chart-plot sphinx-chart-tall" id="sphinx-scatter-chart" role="img"
       aria-label="Scatter plot of GitHub stars against monthly PyPI downloads for {{ starred }} Sphinx packages."></div>
-    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each dot is a package with a GitHub repository, placed by its stars and its PyPI downloads over the last 30 days. Both scales are logarithmic, so packages with no stars or downloads sit on the axes.</p></div></details>
+    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each dot is a package with a GitHub repository, placed by its stars and its PyPI downloads over the last 30 days. Both scales are logarithmic, so packages with no stars or downloads sit on the axes. Packages Sphinx installs as its own dependencies are left out.</p></div></details>
   </figure>
   </div>
 
@@ -117,7 +117,8 @@ js_includes:
 
   <h2 id="how-its-ranked">How it's ranked</h2>
   <p>Each package gets a score out of 10 from three public signals. It's a rough guide to how widely used and
-    actively maintained a package is, not a review of its quality.</p>
+    actively maintained a package is, not a review of its quality. Packages that Sphinx installs as its own
+    dependencies, such as alabaster, aren't scored: most of their downloads come from Sphinx itself.</p>
   <table class="sphinx-details">
     <tr><th>Downloads</th><td>up to 4 points: 100+, 1k+, 10k+, or 100k+ PyPI downloads in the last 30 days</td></tr>
     <tr><th>GitHub stars</th><td>up to 3 points: 10+, 100+, or 1k+ stars</td></tr>

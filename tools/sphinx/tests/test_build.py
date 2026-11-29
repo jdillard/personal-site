@@ -450,3 +450,18 @@ def test_moved_repo(config):
     assert mermaid["links"]["repo"] == "https://github.com/new-org/mermaid" and mermaid["stars"] == 9
     tip = next(t for t in mermaid["tips"] if t["title"] == "Fix the source link")
     assert "now lives" in tip["text"] and 'Source = "https://github.com/new-org/mermaid"' in tip["snippet"]
+
+
+def test_bundled_with_sphinx(config):
+    # Sphinx's own requirements mark a listed package as bundled
+    metadata, downloads, github, _ = build.load_raw(FIXTURES)
+    metadata = [{**r, "requires_dist": ["sphinxcontrib-mermaid>=1", "docutils"]} if r["project"] == "sphinx" else r
+                for r in metadata]
+    pkgs = build.build_packages(config, metadata, downloads, github, TODAY)
+    by_slug = {p["slug"]: p for p in pkgs}
+    assert by_slug["sphinxcontrib-mermaid"]["bundled"] and not by_slug["furo"]["bundled"]
+    # ranked last, and nobody's "similar" pick
+    assert pkgs[-1]["slug"] == "sphinxcontrib-mermaid"
+    assert all(r["slug"] != "sphinxcontrib-mermaid" for p in pkgs for r in p["related"])
+    flags = {p["s"]: p.get("b") for p in build.explorer_json(pkgs, [], "2025-11-24")["packages"]}
+    assert flags["sphinxcontrib-mermaid"] is True and flags["furo"] is None

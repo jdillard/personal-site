@@ -1730,6 +1730,12 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     color: #a07300;
 }
 
+// installed with Sphinx itself, so not ranked
+.sphinx-chip-bundled {
+    border-color: #999;
+    color: #777;
+}
+
 .sphinx-summary {
     flex: 1;
     margin: .6rem 0 .75rem;

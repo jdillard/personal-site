@@ -219,7 +219,8 @@ function renderScatter(packages) {
   const hint = info.textContent;
   // log scales can't show 0; those sit on the axis at 1
   const points = packages
-    .filter(p => p.st !== null && p.st !== undefined)
+    // bundled with Sphinx: their downloads are Sphinx's, so they'd only skew the chart
+    .filter(p => p.st !== null && p.st !== undefined && !p.b)
     .map(p => ({ ...p, x: Math.max(p.dl, 1), y: Math.max(p.st, 1) }));
   const powers = (lo, hi) => {
     const out = [];

@@ -3,13 +3,14 @@
 <li class="sphinx-card{{#if a}} sphinx-archived{{/if}}">
   <div class="sphinx-card-head">
     <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/{{s}}">{{n}}</a></h3>
-    <span class="sphinx-score" title="score out of 10">{{sc}}</span>
+    {{#unless b}}<span class="sphinx-score" title="score out of 10">{{sc}}</span>{{/unless}}
   </div>
   <p class="sphinx-chips">
     <span class="sphinx-chip sphinx-chip-{{t}}">{{typeLabel}}</span>
     {{#if catName}}<span class="sphinx-chip sphinx-chip-cat">{{catName}}</span>{{/if}}
     {{#if o}}<span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>{{/if}}
     {{#if a}}<span class="sphinx-chip sphinx-chip-archived">archived</span>{{/if}}
+    {{#if b}}<span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>{{/if}}
   </p>
   <p class="sphinx-summary">{{#if d}}{{d}}{{else}}No description on PyPI.{{/if}}</p>
   <dl class="sphinx-card-stats">

@@ -41,10 +41,12 @@ function monthYear(date) {
   return `${MONTHS[Number(m) - 1]} ${y}`;
 }
 
+// packages bundled with Sphinx (b) aren't ranked: they go last in the ranking sorts
+const unranked = (a, b) => (a.b ? 1 : 0) - (b.b ? 1 : 0);
 const SORTS = {
-  score: (a, b) => b.sc - a.sc || b.dl - a.dl,
-  downloads: (a, b) => b.dl - a.dl,
-  stars: (a, b) => (b.st || 0) - (a.st || 0) || b.dl - a.dl,
+  score: (a, b) => unranked(a, b) || b.sc - a.sc || b.dl - a.dl,
+  downloads: (a, b) => unranked(a, b) || b.dl - a.dl,
+  stars: (a, b) => unranked(a, b) || (b.st || 0) - (a.st || 0) || b.dl - a.dl,
   released: (a, b) => (b.r || "").localeCompare(a.r || ""),
   name: (a, b) => a.s.localeCompare(b.s),
 };

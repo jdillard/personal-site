@@ -21,13 +21,14 @@ robots: noindex
 <section class="sphinx-prose">
   {% if pkg.summary %}<p class="sphinx-lede">{{ pkg.summary | text }}</p>{% endif %}
   {% if pkg.official %}<p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>{% endif %}
+  {% if pkg.bundled %}<p class="sphinx-note">Sphinx installs this {{ pkg.type_label }} as one of its own dependencies, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>{% endif %}
   {% if pkg.archived %}<p class="sphinx-note">The GitHub repository is archived, so this {{ pkg.type_label }} is likely no longer maintained.</p>{% endif %}
 
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>{{ pkg.downloads | human }}<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>{{ pkg.stars | human }}</dd></div>
     <div><dt>Latest</dt><dd>{{ pkg.version | text }}<small>{{ pkg.released.strftime("%b %Y") if pkg.released else "" }}</small></dd></div>
-    <div><dt>Score</dt><dd>{{ pkg.score }}<small>/10</small></dd></div>
+    <div><dt>Score</dt><dd>{% if pkg.bundled %}-<small>bundled</small>{% else %}{{ pkg.score }}<small>/10</small>{% endif %}</dd></div>
   </dl>
 
   <h2>Details</h2>

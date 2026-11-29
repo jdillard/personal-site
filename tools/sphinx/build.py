@@ -281,6 +281,10 @@ def build_packages(config, metadata, downloads, github, today):
     categories = compile_categories(config)
     repos = repo_overrides(config)
 
+    # installed with Sphinx itself: their downloads are mostly Sphinx's, so they aren't ranked
+    sphinx_row = next((r for r in metadata if normalize(r["project"]) == "sphinx"), {})
+    bundled = requirements(sphinx_row)
+
     packages = []
     requires = {}
     for row in metadata:
@@ -321,6 +325,7 @@ def build_packages(config, metadata, downloads, github, today):
             "open_prs": gh.get("open_prs"),
             "archived": gh.get("archived", False),
             "official": official(slug, repo, ov.get("official")),
+            "bundled": slug in bundled,
             "pushed": parse_time(gh.get("pushed_at")),
             "topics": gh.get("topics", []),
             "released": released,
@@ -345,12 +350,13 @@ def build_packages(config, metadata, downloads, github, today):
             by_cat.setdefault(c, []).append(pkg)
     for pkg in packages:
         pool = by_cat.get(pkg["categories"][0], []) if pkg["categories"] else [p for p in packages if p["type"] == pkg["type"]]
-        pkg["related"] = [p for p in pool if p["slug"] != pkg["slug"]][:RELATED]
+        pkg["related"] = [p for p in pool if p["slug"] != pkg["slug"] and not p["bundled"]][:RELATED]
     return packages
 
 
 def rank_key(pkg):
-    return (-pkg["score"], -pkg["downloads"], pkg["slug"])
+    """Best first; packages bundled with Sphinx go last, unranked."""
+    return (pkg.get("bundled", False), -pkg["score"], -pkg["downloads"], pkg["slug"])
 
 
 # --- issue/PR history -------------------------------------------------------
@@ -436,6 +442,8 @@ def explorer_json(packages, categories, generated, history=None):
                 "sc": p["score"], "a": p["archived"], "o": p["official"],
                 # no working source link (the explorer's "No source link" filter)
                 **({"ns": True} if "repo" not in p["links"] else {}),
+                # installed with Sphinx: sorted last and left off the stars/downloads chart
+                **({"b": True} if p["bundled"] else {}),
                 "f": p["first_released"].year if p["first_released"] else None,
             }
             for p in packages
@@ -504,12 +512,13 @@ def render(packages, config, out_root, generated, history=None):
             template.render(cat=cat, packages=by_cat[cat["slug"]], **common))
 
     live = [p for p in packages if not p["archived"]]
+    ranked = [p for p in live if not p["bundled"]]
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
-        top=live[:INDEX_TOP], categories=categories,
+        top=ranked[:INDEX_TOP], categories=categories,
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
-        cat_top={k: [p for p in v if not p["archived"]][:CATEGORY_TOP] for k, v in by_cat.items()},
+        cat_top={k: [p for p in v if not p["archived"] and not p["bundled"]][:CATEGORY_TOP] for k, v in by_cat.items()},
         history=history, growth=growth_summary(packages),
-        starred=sum(1 for p in packages if p["stars"] is not None), **common))
+        starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"]), **common))
     (page_dir / "packages.md").write_text(env.get_template("explorer.md.j2").render(
         top=live[:EXPLORER_TOP], categories=categories, total=len(packages),
         release_years=release_years(packages), **common))
