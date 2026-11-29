@@ -601,8 +601,10 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     box-shadow: 2px 2px 0 $avy-gray;
 }
 
-// CalTopo map button, matches .avy-select but filled as the primary action
-.avy-button {
+// CalTopo map button, matches .avy-select but filled as the primary action;
+// .brutal-button reuses it elsewhere (trips/blog archive links)
+.avy-button,
+.brutal-button {
     display: inline-block;
     padding: .7rem 1.2rem;
     font-size: .875rem;
@@ -619,13 +621,16 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 }
 
 .avy-button:hover,
-.avy-button:focus-visible {
+.avy-button:focus-visible,
+.brutal-button:hover,
+.brutal-button:focus-visible {
     outline: none;
     color: #fff;
     box-shadow: 7px 7px 0 #FF725C;
 }
 
-.avy-button:active {
+.avy-button:active,
+.brutal-button:active {
     transform: translate(3px, 3px);
     box-shadow: 2px 2px 0 #FF725C;
 }
