@@ -1239,11 +1239,10 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     top: 50%;
     left: 9px;
     right: 9px;
-    height: 5px;
+    height: 3px;
     transform: translateY(-50%);
-    border: 2px solid $avy-gray;
     background: linear-gradient(to right,
-        #fff var(--lo), #FF725C var(--lo), #FF725C var(--hi), #fff var(--hi));
+        #ddd var(--lo), #FF725C var(--lo), #FF725C var(--hi), #ddd var(--hi));
 }
 
 .sphinx-range-track input {
@@ -1270,35 +1269,33 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 
 .sphinx-range-track input::-webkit-slider-thumb {
     -webkit-appearance: none;
-    width: 18px;
-    height: 18px;
+    width: 14px;
+    height: 14px;
     background: #fff;
-    border: 3px solid $avy-gray;
+    border: 2px solid $avy-gray;
     border-radius: 0;
-    box-shadow: 3px 3px 0 $avy-gray;
     cursor: pointer;
     pointer-events: auto;
 }
 
 .sphinx-range-track input::-moz-range-thumb {
-    width: 12px;
-    height: 12px;
+    width: 10px;
+    height: 10px;
     background: #fff;
-    border: 3px solid $avy-gray;
+    border: 2px solid $avy-gray;
     border-radius: 0;
-    box-shadow: 3px 3px 0 $avy-gray;
     cursor: pointer;
     pointer-events: auto;
 }
 
 .sphinx-range-track input:hover::-webkit-slider-thumb,
 .sphinx-range-track input:focus-visible::-webkit-slider-thumb {
-    box-shadow: 3px 3px 0 #FF725C;
+    border-color: #FF725C;
 }
 
 .sphinx-range-track input:hover::-moz-range-thumb,
 .sphinx-range-track input:focus-visible::-moz-range-thumb {
-    box-shadow: 3px 3px 0 #FF725C;
+    border-color: #FF725C;
 }
 
 .sphinx-range-track input:focus-visible {
@@ -1324,24 +1321,50 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     -webkit-appearance: none;
     appearance: none;
     flex: none;
-    width: 18px;
-    height: 18px;
+    width: 14px;
+    height: 14px;
     margin: 0;
     background: #fff;
-    border: 3px solid $avy-gray;
+    border: 1px solid #999;
     border-radius: 0;
-    box-shadow: 3px 3px 0 $avy-gray;
     cursor: pointer;
 }
 
 .sphinx-check input:checked {
     background: #FF725C;
+    border-color: #FF725C;
+    box-shadow: inset 0 0 0 2px #fff;
 }
 
 .sphinx-check:hover input,
 .sphinx-check input:focus-visible {
     outline: none;
-    box-shadow: 3px 3px 0 #FF725C;
+    border-color: #FF725C;
+}
+
+// the explorer has many controls, so they drop the avy pickers' heavy border and shadow
+.sphinx-controls .avy-select {
+    border: 1px solid #ccc;
+    box-shadow: none;
+    font-weight: 400;
+    transition: border-color .1s ease-out;
+}
+
+.sphinx-controls .avy-select:hover,
+.sphinx-controls .avy-select:focus {
+    border-color: #FF725C;
+    box-shadow: none;
+}
+
+.sphinx-controls .avy-select:active {
+    transform: none;
+    box-shadow: none;
+}
+
+.sphinx-controls .avy-picker label,
+.sphinx-check {
+    color: #999;
+    font-weight: 600;
 }
 
 // second row of filters starts on its own line
