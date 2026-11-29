@@ -23,7 +23,7 @@ cover: false
         </section>
         <footer class="tw-text-gray tw-text-xs tw-font-normal tw-flex tw-items-center tw-justify-between">
             <div>
-                <time class="tw-mr-2" datetime="{{ post.date | date: "%Y-%m-%d" }}">
+                <time class="tw-mr-2 tw-text-sm" datetime="{{ post.date | date: "%Y-%m-%d" }}">
                     {{ post.date | date: "%B %d, %Y" }}
                 </time>
                 {% for category in post.categories %}

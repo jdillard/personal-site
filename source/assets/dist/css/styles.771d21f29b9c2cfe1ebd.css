@@ -2064,10 +2064,6 @@ select{
   .ns\:tw-text-xl{
     font-size: 1.25rem;
   }
-
-  .ns\:tw-font-thin{
-    font-weight: 100;
-  }
 }
 @media (min-width: 60em){
 

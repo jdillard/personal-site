@@ -4,7 +4,7 @@
       <a class="ns:tw-text-xl tw-text-lg tw-font-bold ns:tw-flex tw-items-center tw-no-underline tw-text-black/70 hover:tw-text-light-red" href="{{this.url}}">
         <span class="ns:tw-py-0 tw-py-1 tw-leading-normal tw-block">{{this.title}}</span>
       </a>
-      <footer class="tw-text-gray tw-text-sm ns:tw-font-thin tw-font-normal">
+      <footer class="tw-text-gray tw-text-sm tw-font-normal">
            {{#each this.categories}}
            <a class="tw-text-sm tw-no-underline fancy-link tw-relative tw-text-gray hover:tw-text-light-red" href="/blog/archive.html#{{this}}">{{this}}</a>{{#unless @last}} / {{/unless}}
            {{/each}}
