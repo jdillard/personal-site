@@ -180,7 +180,6 @@ def build_packages(config, metadata, downloads, github, today):
             "type": ptype,
             "type_label": TYPE_LABELS[ptype],
             "license": clean_license(row),
-            "requires_python": (row.get("requires_python") or "").replace(" ", "") or None,
             "requires_sphinx": sphinx_requirement(row.get("requires_dist")),
             "links": links(row, slug, repo),
             "downloads": downloads.get(slug, 0),
