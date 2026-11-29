@@ -129,6 +129,12 @@ def test_release_years_are_continuous():
     assert build.release_years([]) == []
 
 
+def test_packages_slug_is_reserved(config, packages):
+    clash = {**packages["furo"], "slug": "packages"}
+    with pytest.raises(SystemExit):
+        build.check_collisions([clash], config.get("categories", []))
+
+
 def test_collision_check(config):
     with pytest.raises(SystemExit):
         build.check_collisions([{"slug": "themes"}], config["categories"])
@@ -159,6 +165,7 @@ def test_render(tmp_path, config, packages):
 
     # categories with no packages get no page
     assert (tmp_path / "sphinx" / "themes.md").exists()
+    assert 'href="/sphinx/packages/#cat=themes"' in (tmp_path / "sphinx" / "themes.md").read_text()
     assert not (tmp_path / "sphinx" / "requirements.md").exists()
 
     data = json.loads((tmp_path / "assets" / "json" / "sphinx.json").read_text())
@@ -167,8 +174,17 @@ def test_render(tmp_path, config, packages):
     assert data["history"]["issues"] == history["issues"]
     index = (tmp_path / "sphinx" / "index.md").read_text()
     assert 'id="sphinx-history"' in index
+    # the overview previews the top packages and links to the explorer, which has the controls
+    assert 'href="/sphinx/packages/"' in index and 'id="sphinxQuery"' not in index
+    # category cards name each category's top packages
+    assert 'class="sphinx-card sphinx-cat-card"' in index and '<span>Top</span> furo' in index
+    explorer = (tmp_path / "sphinx" / "packages.md").read_text()
+    assert "permalink: /sphinx/packages/" in explorer and 'id="sphinxQuery"' in explorer
+    assert 'id="sphinx-more"' not in explorer
     # new-packages and stars/downloads charts, and the first-release year they need
     assert 'id="sphinx-growth"' in index and 'id="sphinx-scatter"' in index
+    # only packages without a working source link carry "ns"
+    assert all("ns" not in p for p in data["packages"])
     furo = next(p for p in data["packages"] if p["s"] == "furo")
     assert furo["f"] == packages["furo"]["first_released"].year
 
@@ -400,6 +416,9 @@ def test_gone_repos(config):
     titles = [t["title"] for t in mermaid["tips"]]
     assert "Fix the source link" in titles and "Link the source code" not in titles
     assert "repo" in pkgs["furo"]["links"]
+    # the explorer's "No source link" filter
+    flags = {p["s"]: p.get("ns") for p in build.explorer_json(list(pkgs.values()), [], "2025-11-24")["packages"]}
+    assert flags["sphinxcontrib-mermaid"] is True and flags["furo"] is None
 
 
 def test_repo_override(config):

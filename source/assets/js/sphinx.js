@@ -1,14 +1,10 @@
 import axios from 'axios';
 
-// webpack's publicPath is '' (page-relative); lazy chunks live under /assets/dist/
-__webpack_public_path__ = "/assets/dist/";  // eslint-disable-line no-undef, camelcase
-
-// /sphinx explorer: the page ships with the top packages rendered; this loads
-// the full list and filters/sorts it. State lives in the URL hash so views can be shared.
+// /sphinx/packages explorer: the page ships with the top packages rendered; this loads
+// every package and filters/sorts it. State lives in the URL hash so views can be shared.
 
 const template = require("./templates/sphinx_packages.hbs");
 
-const PAGE = 50;
 const TYPE_LABELS = { extension: "extension", theme: "theme", domain: "domain", other: "tool" };
 // categories that just restate a type; cards show the next category instead (as in build.py)
 const TYPE_CATEGORIES = { theme: "themes", domain: "domains" };
@@ -21,17 +17,16 @@ const els = {
   sort: document.getElementById("sphinxSort"),
   archived: document.getElementById("sphinxArchived"),
   official: document.getElementById("sphinxOfficial"),
+  noSource: document.getElementById("sphinxNoSource"),
   reset: document.getElementById("sphinx-reset"),
   toggle: document.getElementById("sphinx-filter-toggle"),
   panel: document.getElementById("sphinx-filters"),
   badge: document.getElementById("sphinx-filter-badge"),
   list: document.getElementById("sphinx-list"),
   count: document.getElementById("sphinx-count"),
-  more: document.getElementById("sphinx-more"),
 };
 
 let packages = [];
-let shown = PAGE;
 
 function human(n) {
   if (n === null || n === undefined) return "-";
@@ -164,6 +159,7 @@ function readHash() {
   // archived packages are hidden unless asked for (older links: archived=only)
   els.archived.checked = ["1", "only"].includes(params.get("archived"));
   els.official.checked = params.get("official") === "1";
+  els.noSource.checked = params.get("nosource") === "1";
   // older links: since=YYYY or since=YYYY-MM-DD meant "released in or after that year"
   const since = /^(\d{4})/.exec(params.get("since") || "");
   if (since && !params.get("released")) ranges[2].read(`${since[1]}-`);
@@ -183,6 +179,7 @@ function writeHash() {
   });
   if (els.archived.checked) params.set("archived", "1");
   if (els.official.checked) params.set("official", "1");
+  if (els.noSource.checked) params.set("nosource", "1");
   if (els.sort.value !== "score") params.set("sort", els.sort.value);
   const hash = params.toString();
   const base = window.location.pathname + window.location.search;
@@ -191,13 +188,14 @@ function writeHash() {
 
 // filters in the collapsible panel that are set (search and sort don't count)
 function activeFilters() {
-  return [els.type.value, els.cat.value, els.archived.checked, els.official.checked].filter(Boolean).length
+  return [els.type.value, els.cat.value, els.archived.checked, els.official.checked, els.noSource.checked]
+    .filter(Boolean).length
     + ranges.filter(range => range.active).length;
 }
 
 function filtered() {
   return Object.keys(FILTERS).some(el => els[el].value.trim()) || ranges.some(range => range.active)
-    || els.archived.checked || els.official.checked;
+    || els.archived.checked || els.official.checked || els.noSource.checked;
 }
 
 function matches(p, terms) {
@@ -206,23 +204,22 @@ function matches(p, terms) {
   if (!ranges.every(range => range.matches(p))) return false;
   if (p.a && !els.archived.checked) return false;
   if (els.official.checked && !p.o) return false;
+  // no working source link: none on PyPI or in projects.yaml, or its GitHub repo is gone
+  if (els.noSource.checked && !p.ns) return false;
   return terms.every(term => p.hay.includes(term));
 }
 
 function render() {
   const terms = els.q.value.toLowerCase().split(/\s+/).filter(Boolean);
   const results = packages.filter(p => matches(p, terms)).sort(SORTS[els.sort.value]);
-  const page = results.slice(0, shown);
-
-  els.list.innerHTML = page.length
-    ? template(page)
+  els.list.innerHTML = results.length
+    ? template(results)
     : '<li class="sphinx-empty">No packages match.</li>';
   // archived packages are hidden by default, so they only count once shown
   const total = els.archived.checked ? packages.length : packages.filter(p => !p.a).length;
   els.count.textContent = results.length === total
     ? `${results.length} packages`
     : `${results.length} of ${total} packages`;
-  els.more.hidden = results.length <= shown;
   els.reset.hidden = !filtered();
   const count = activeFilters();
   els.badge.hidden = !count;
@@ -231,18 +228,11 @@ function render() {
 }
 
 function update() {
-  shown = PAGE;
   writeHash();
   render();
 }
 
 axios.get('/assets/json/sphinx.json').then(response => {
-  // d3 is a separate chunk so the list doesn't wait on it; a broken chart leaves the list alone
-  if (document.querySelector(".sphinx-chart")) {
-    import(/* webpackChunkName: "sphinx-charts" */ './sphinx-charts')
-      .then(({ default: renderCharts }) => renderCharts(response.data))
-      .catch(error => console.log(error));
-  }
   const catNames = Object.fromEntries(response.data.categories.map(c => [c.slug, c.name]));
   packages = response.data.packages.map(p => ({
     ...p,
@@ -258,7 +248,7 @@ axios.get('/assets/json/sphinx.json').then(response => {
   render();
 
   els.q.addEventListener("input", update);
-  [els.type, els.cat, els.sort, els.archived, els.official]
+  [els.type, els.cat, els.sort, els.archived, els.official, els.noSource]
     .forEach(el => el.addEventListener("change", update));
   // filter while dragging; the list is small enough to re-render per step
   ranges.forEach(range => [range.min, range.max].forEach(input => input.addEventListener("input", update)));
@@ -271,11 +261,11 @@ axios.get('/assets/json/sphinx.json').then(response => {
     Object.keys(FILTERS).forEach(el => { els[el].value = ""; });
     els.archived.checked = false;
     els.official.checked = false;
+    els.noSource.checked = false;
     ranges.forEach(range => range.reset());
     update();
   });
-  els.more.addEventListener("click", () => { shown += PAGE; render(); });
-  window.addEventListener("hashchange", () => { readHash(); shown = PAGE; render(); });
+  window.addEventListener("hashchange", () => { readHash(); render(); });
 }).catch(error => {
   // keep the server-rendered top list; just say filtering is unavailable
   console.log(error);

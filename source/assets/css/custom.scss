@@ -1330,6 +1330,13 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     cursor: pointer;
 }
 
+// no focus ring after a click (the Tailwind forms plugin draws a blue one with box-shadow);
+// keyboard focus shows as the coral border instead. Before :checked, which sets its own shadow
+.sphinx-check input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
 .sphinx-check input:checked {
     background: #FF725C;
     border-color: #FF725C;
@@ -1363,7 +1370,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 
 .sphinx-controls .avy-picker label,
 .sphinx-check {
-    color: #999;
+    color: #777;
     font-weight: 600;
 }
 
@@ -1511,14 +1518,94 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
+// /sphinx/packages: options in a left pane beside the list on wide screens; phones keep
+// the search box with its filter toggle above the list
+@media screen and (min-width: 60em) {
+    .sphinx-explorer {
+        display: grid;
+        grid-template-columns: 15rem minmax(0, 1fr);
+        gap: 2rem;
+        align-items: start;
+        padding: 0 1rem;
+    }
+
+    .sphinx-sidebar {
+        position: sticky;
+        top: 1rem;
+        max-height: calc(100vh - 2rem);
+        overflow-y: auto;
+        margin: 1rem 0;
+        padding: 0 .25rem 1rem 0;
+        text-align: left;
+    }
+
+    .sphinx-sidebar .avy-picker,
+    .sphinx-sidebar .sphinx-search {
+        display: block;
+        max-width: none;
+        margin: 0 0 1.1rem;
+    }
+
+    .sphinx-sidebar .avy-select,
+    .sphinx-sidebar .sphinx-range-track {
+        width: 100%;
+    }
+
+    // always open here, so no toggle
+    .sphinx-sidebar .sphinx-filter-toggle,
+    .sphinx-sidebar .sphinx-break {
+        display: none;
+    }
+
+    .sphinx-sidebar .sphinx-filter-panel,
+    .sphinx-sidebar .sphinx-filter-panel[hidden] {
+        display: block;
+        margin-top: 0;
+    }
+
+    .sphinx-sidebar .sphinx-check {
+        display: flex;
+        margin: 0 0 .6rem;
+        padding-bottom: 0;
+    }
+
+    // fill the column: auto side margins would shrink it to the cards and center it,
+    // so a short result list would get fewer, wider-spaced columns
+    .sphinx-explorer .sphinx-results-full {
+        margin: 1rem 0 0;
+        padding: 0;
+    }
+}
+
+// "Top packages" heading on the /sphinx overview, beside its "Browse all" button
+.sphinx-section-title {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+// the /sphinx explorer runs full width: the list fills it with up to 4 columns,
+// while its intro, charts and notes (.sphinx-prose) keep a reading width
+.sphinx-results-full {
+    max-width: none;
+    padding: 0 1rem;
+}
+
+@media screen and (min-width: 30em) {
+    .sphinx-results-full .sphinx-cards {
+        // at most 4 across (each column at least a quarter of the row, less the gaps), fewer when narrow
+        grid-template-columns: repeat(auto-fill, minmax(max(18rem, calc((100% - 3 * 1.25rem) / 4)), 1fr));
+    }
+}
+
 .sphinx-card {
     position: relative;
     display: flex;
     flex-direction: column;
     padding: .9rem 1rem .75rem;
     background: #fff;
-    border: 3px solid $avy-gray;
-    box-shadow: 5px 5px 0 $avy-gray;
+    // same light frame as the avy layer cards
+    border: var(--avy-card-bw) solid $avy-card-border;
+    box-shadow: 5px 5px 0 #ececec;
     transition: transform .08s ease-out, box-shadow .08s ease-out;
 }
 
@@ -1540,6 +1627,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     display: flex;
     align-items: flex-start;
     gap: .5rem;
+    padding-right: 1.5rem; // clear of the corner score
 }
 
 .sphinx-card-title {
@@ -1573,15 +1661,23 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     color: #FF725C;
 }
 
+// a square in the card's top-right corner: the card's own top and right borders,
+// plus a lighter left and bottom
 .sphinx-score {
-    flex: none;
-    min-width: 1.75rem;
-    padding: .1rem 0;
-    text-align: center;
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
     font-size: .875rem;
     font-weight: 700;
-    color: #fff;
-    background: $avy-gray;
+    font-variant-numeric: tabular-nums;
+    color: #999;
+    border-left: var(--avy-card-bw) solid #e2e2e2;
+    border-bottom: var(--avy-card-bw) solid #e2e2e2;
 }
 
 .sphinx-chips {
@@ -1695,15 +1791,33 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     text-align: center;
 }
 
-.sphinx-cats {
-    columns: 2;
-    list-style: none;
-    padding: 0;
+// category cards on /sphinx: the package card frame; like those, the whole card is the link
+.sphinx-cat-cards {
+    margin-top: .75rem;
 }
 
-.sphinx-cats li {
-    padding: .25rem 0;
-    break-inside: avoid;
+.sphinx-cat-count {
+    margin: .2rem 0 .6rem;
+    font-size: .8rem;
+    color: #777;
+}
+
+.sphinx-cat-top {
+    margin: auto 0 0;
+    padding-top: .5rem;
+    font-size: .8rem;
+    line-height: 1.4;
+    color: #555;
+    border-top: 1px solid #eee;
+}
+
+.sphinx-cat-top span {
+    margin-right: .25rem;
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #999;
 }
 
 // .brutal-button sets display, which beats the hidden attribute
@@ -1712,6 +1826,29 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 }
 
 // charts on /sphinx (source/assets/js/sphinx-charts.js)
+// two across when there's room; an odd last chart takes the whole row
+.sphinx-charts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 2.5rem;
+    max-width: none;
+    padding: 0 1rem;
+}
+
+@media screen and (min-width: 60em) {
+    .sphinx-charts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sphinx-chart-panel:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+    }
+}
+
+.sphinx-chart-panel {
+    min-width: 0;
+}
+
 .sphinx-chart {
     margin: 1rem 0 0;
 }

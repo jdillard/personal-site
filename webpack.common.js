@@ -60,6 +60,7 @@ module.exports = {
     tripArchive: "./source/assets/js/trip-archive.js",
     weather: "./source/assets/js/weather.js",
     sphinx: "./source/assets/js/sphinx.js",
+    sphinxHome: "./source/assets/js/sphinx-home.js",
     tailwind: "./source/assets/css/tailwind.css"
   },
   output: {

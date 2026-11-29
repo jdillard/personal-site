@@ -4,7 +4,8 @@ Writes:
   source/assets/json/sphinx.json  explorer data (plus the sphinx-doc/sphinx issue/PR chart)
   source/_sphinx/<package>.md     one page per package (collection, /sphinx/<package>)
   source/sphinx/<category>.md     category landing pages
-  source/sphinx/index.md          explorer page
+  source/sphinx/index.md          overview: top packages, charts, categories
+  source/sphinx/packages.md       explorer: search and filter every package
 
     python tools/sphinx/build.py
 """
@@ -33,8 +34,12 @@ TYPE_CATEGORIES = {"theme": "themes", "domain": "domains"}
 # packages with only the bare "Framework :: Sphinx" classifier are often projects
 # that merely document themselves with Sphinx; keep them only if they say otherwise
 RELEVANT_RE = re.compile(r"sphinx|docutils|restructured|\brst\b|\brest\b|docstrings?|theme", re.I)
-# how many packages the explorer renders before JS takes over
-INDEX_TOP = 30
+# top packages previewed on /sphinx: 3 rows at its widest (4 across)
+INDEX_TOP = 12
+# packages /sphinx/packages renders before sphinx.js loads and lists them all
+EXPLORER_TOP = 48
+# top packages named on each category card on /sphinx
+CATEGORY_TOP = 3
 RELATED = 6
 # days between points in the issue/PR history chart
 HISTORY_STEP = 7
@@ -429,6 +434,8 @@ def explorer_json(packages, categories, generated, history=None):
                 "c": p["categories"], "dl": p["downloads"], "st": p["stars"],
                 "r": p["released"].isoformat() if p["released"] else None,
                 "sc": p["score"], "a": p["archived"], "o": p["official"],
+                # no working source link (the explorer's "No source link" filter)
+                **({"ns": True} if "repo" not in p["links"] else {}),
                 "f": p["first_released"].year if p["first_released"] else None,
             }
             for p in packages
@@ -452,7 +459,7 @@ def growth_summary(packages):
 
 
 def check_collisions(packages, categories):
-    clash = {p["slug"] for p in packages} & ({c["slug"] for c in categories} | {"index"})
+    clash = {p["slug"] for p in packages} & ({c["slug"] for c in categories} | {"index", "packages"})
     if clash:
         raise SystemExit(f"package slugs collide with category pages: {sorted(clash)}")
 
@@ -496,11 +503,16 @@ def render(packages, config, out_root, generated, history=None):
         (page_dir / f"{cat['slug']}.md").write_text(
             template.render(cat=cat, packages=by_cat[cat["slug"]], **common))
 
+    live = [p for p in packages if not p["archived"]]
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
-        packages=packages, top=[p for p in packages if not p["archived"]][:INDEX_TOP], categories=categories,
+        top=live[:INDEX_TOP], categories=categories,
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
-        release_years=release_years(packages), history=history, growth=growth_summary(packages),
+        cat_top={k: [p for p in v if not p["archived"]][:CATEGORY_TOP] for k, v in by_cat.items()},
+        history=history, growth=growth_summary(packages),
         starred=sum(1 for p in packages if p["stars"] is not None), **common))
+    (page_dir / "packages.md").write_text(env.get_template("explorer.md.j2").render(
+        top=live[:EXPLORER_TOP], categories=categories, total=len(packages),
+        release_years=release_years(packages), **common))
 
     with open(json_path, "w") as f:
         json.dump(explorer_json(packages, categories, generated, history), f, separators=(",", ":"), ensure_ascii=False)
