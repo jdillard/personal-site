@@ -25,6 +25,6 @@ jobs:
       with:
         default_author: github_actions
         message: "Update built crag data"
-        add: "source/_crags"
+        add: "source/_crags source/crags.html"
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
