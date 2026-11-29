@@ -13,7 +13,7 @@ js_includes:
                 <a class="tw-float-left">{{ page.type | capitalize }}</span>
                 {% if page.categories.size > 0 %}
                     {% for category in page.categories %}
-                        <a data-proofer-ignore class="tw-no-underline fancy-link tw-relative tw-text-gray hover:tw-text-light-red" href="/library.html#{{ category | slugify }}">{{ category }}</a>{% unless forloop.last %} / {% endunless %}
+                        <a data-proofer-ignore class="tw-no-underline fancy-link tw-relative tw-text-gray hover:tw-text-light-red focus-visible:tw-text-light-red" href="/library.html#{{ category | slugify }}">{{ category }}</a>{% unless forloop.last %} / {% endunless %}
                     {% endfor %}
                 {% endif %}
             </div>
@@ -29,7 +29,7 @@ js_includes:
             <ul class="tw-list-none tw-pl-0">
                 {% for item in site.library limit:5 %}
                 <li class="tw-py-2 tw-text-base">
-                    <a class="ns:tw-flex tw-items-center tw-no-underline tw-text-black/70 hover:tw-text-light-red" href="{{ item.url }}">
+                    <a class="ns:tw-flex tw-items-center tw-no-underline tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{ item.url }}">
                         <span class="tw-text-sm tw-text-gray tw-mr-4">{{ item.type | capitalize }}</span>
                         <span class="ns:tw-py-0 tw-py-1 tw-block">{{ item.title }}</span>
                     </a>

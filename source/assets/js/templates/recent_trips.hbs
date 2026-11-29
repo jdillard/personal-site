@@ -1,8 +1,8 @@
 <div class="tw-text-center tw-my-4">
     {{#each types}}
-        <span data-type="{{this.type}}" class="related-top-nav tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus:tw-opacity-50 active:tw-opacity-80 tw-rounded tw-py-1 tw-px-2 tw-mb-2 tw-mx-1 tw-inline-block tw-text-white {{this.bg_class}} tw-cursor-pointer">{{this.type}}</span>
+        <span data-type="{{this.type}}" class="related-top-nav tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-rounded tw-py-1 tw-px-2 tw-mb-2 tw-mx-1 tw-inline-block tw-text-white {{this.bg_class}} tw-cursor-pointer">{{this.type}}</span>
     {{/each}}
-    <a href="/trips" class="related-top-nav tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus:tw-opacity-50 active:tw-opacity-80 tw-rounded tw-py-1 tw-px-2 tw-mb-2 tw-mx-1 tw-inline-block tw-text-white tw-bg-silver tw-cursor-pointer">all trips</a>
+    <a href="/trips" class="related-top-nav tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-rounded tw-py-1 tw-px-2 tw-mb-2 tw-mx-1 tw-inline-block tw-text-white tw-bg-silver tw-cursor-pointer">all trips</a>
 </div>
 {{#if trip_info}}
     <div class="tw-float-left ns:tw-w-[45%] tw-w-full">
@@ -17,13 +17,13 @@
     <div class="ns:tw-w-[55%] tw-w-full tw-float-right tw-px-2 tw-py-4">
         <div class="tw-px-4 l:tw-px-0 tw-flex">
             <a href="{{trip_info.url}}">
-                <img src="{{trip_info.image}}" class="tw-float-left tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus:tw-scale-105 active:tw-scale-90 tw-block tw-shadow-4" alt="{{ trip_info.title }}" loading="lazy">
+                <img src="{{trip_info.image}}" class="tw-float-left tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus-visible:tw-scale-105 active:tw-scale-90 tw-block tw-shadow-4" alt="{{ trip_info.title }}" loading="lazy">
             </a>
             <footer class="tw-text-gray tw-text-sm tw-w-3/5 tw-text-center tw-font-normal tw-px-4 tw-py-8">
                 <time class="tw-my-2" datetime="2022-04-16">{{trip_info.date_published}}</time>
                 <br />
                 <!--show Read More link/button on parent hover-->
-                <a class="tw-rounded-full tw-font-bold tw-text-light-red hover:tw-text-white hover:tw-bg-light-red tw-no-underline tw-border tw-border-solid tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus:tw-scale-105 active:tw-scale-90 tw-py-1 tw-px-4 tw-inline-block tw-inline-flex tw-items-center tw-opacity-0 tw-transition-opacity group-hover:tw-opacity-100 group-focus-within:tw-opacity-100 tw-my-4" href="{{trip_info.url}}">
+                <a class="tw-rounded-full tw-font-bold tw-text-light-red hover:tw-text-white focus-visible:tw-text-white hover:tw-bg-light-red focus-visible:tw-bg-light-red tw-no-underline tw-border tw-border-solid tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus-visible:tw-scale-105 active:tw-scale-90 tw-py-1 tw-px-4 tw-inline-block tw-inline-flex tw-items-center tw-opacity-0 tw-transition-opacity group-hover:tw-opacity-100 group-focus-within:tw-opacity-100 tw-my-4" href="{{trip_info.url}}">
                     Read More
                     <svg class="tw-w-4" data-icon="chevronRight" viewBox="0 0 32 32" style="fill:currentcolor">
                         <title>chevronRight icon</title>

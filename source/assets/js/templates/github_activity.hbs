@@ -6,7 +6,7 @@
         <time class="tw-text-sm tw-block tw-mr-4">{{this.date}}</time>
       </h4>
       {{#each this.data}}
-      <a class="ns:tw-flex tw-items-center tw-no-underline tw-text-sm tw-text-black/70 hover:tw-text-light-red" href="{{this.link}}">
+      <a class="ns:tw-flex tw-items-center tw-no-underline tw-text-sm tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{this.link}}">
         <span class="ns:tw-py-0 tw-ml-4 tw-py-1 tw-leading-normal rslide tw-block">
           <!--<span class="tw-text-near-white tw-transition-colors tw-bg-mid-gray tw-inline-flex tw-items-center tw-mx-1 tw-text-xs tw-text-center tw-rounded tw-px-1">Github</span>-->
           {{{this.action}}} <strong>{{this.repo.name}}</strong>

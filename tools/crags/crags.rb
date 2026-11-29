@@ -46,7 +46,7 @@ def create_crag_page(crags)
     f << '<ul class="tw-list-none tw-pl-4 tw-text-sm tw-mt-2">'+"\n"
     metros.each do |metro|
       metro_slug = metro.gsub(',', '').gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase
-      f << '<li><a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red" href="/crags/' + metro_slug + '-weather.html">' + metro + "</a></li>\n"
+      f << '<li><a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/crags/' + metro_slug + '-weather.html">' + metro + "</a></li>\n"
     end
     f << "</ul>\n"
     f << '<h2 class="tw-border-0 tw-border-b tw-border-solid tw-border-moon-gray">Crag by State</h2>'+"\n"
@@ -55,7 +55,7 @@ def create_crag_page(crags)
       f << '<ul class="tw-list-none tw-pl-4 tw-text-sm tw-mt-2">'+"\n"
       crags.each do |crag|
         crag_slug = crag.gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase + '-' + state.gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase
-        f << '<li><a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red" href="/crags/' + crag_slug + '-weather.html">' + crag + "</a></li>\n"
+        f << '<li><a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/crags/' + crag_slug + '-weather.html">' + crag + "</a></li>\n"
       end
       f << "</ul>\n"
     end
@@ -189,7 +189,7 @@ def create_crags(crags)
       f << '            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">'+"\n"
       f << '            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Current and Past conditions</strong> are measured by the nearest weather station. <strong>Forecast conditions</strong> are calculated and polled separately.</p>'+"\n"
       f << '            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">'+"\n"
-      f << '            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Having issues?</strong> Try <a id="clear-cache" class="tw-no-underline tw-relative fancy-link tw-text-light-red hover:tw-text-light-red" href="#">clearing the local cache</a>.</p>'+"\n"
+      f << '            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Having issues?</strong> Try <a id="clear-cache" class="tw-no-underline tw-relative fancy-link tw-text-light-red hover:tw-text-light-red focus-visible:tw-text-light-red" href="#">clearing the local cache</a>.</p>'+"\n"
       f << '            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">'+"\n"
       f << '            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">Weather data sourced from <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" target="_blank" href="https://www.weather.gov/documentation/services-web-api">weather.gov</a>.</p>'+"\n"
       f << "        </div>\n"
@@ -229,7 +229,7 @@ def create_crags(crags)
       f << '  </select>'+"\n"
       state = crag[:metros].split('|')[0].split(', ')[1].gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase
       city = crag[:metros].split('|')[0].split(', ')[0].gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase
-      f << '  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/' + city + '-' + state + '-weather.html">Select Metro</a>'+"\n"
+      f << '  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/' + city + '-' + state + '-weather.html">Select Metro</a>'+"\n"
       f << '  <script>'+"\n"
       f << '    var states = [];'+"\n"
       states.each do |state, cities|
@@ -320,7 +320,7 @@ def create_metros(crags)
       f << '            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">'+"\n"
       f << '            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Current and Past conditions</strong> are measured by the nearest weather station. <strong>Forecast conditions</strong> are calculated and polled separately.</p>'+"\n"
       f << '            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">'+"\n"
-      f << '            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Having issues?</strong> Try <a id="clear-cache" class="tw-no-underline tw-relative fancy-link tw-text-light-red hover:tw-text-light-red" href="#">clearing the local cache</a>.</p>'+"\n"
+      f << '            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Having issues?</strong> Try <a id="clear-cache" class="tw-no-underline tw-relative fancy-link tw-text-light-red hover:tw-text-light-red focus-visible:tw-text-light-red" href="#">clearing the local cache</a>.</p>'+"\n"
       f << "        </div>\n"
       f << "    </div>\n"
       f << '      <hr class="tw-clear-both tw-max-w-64 tw-mb-4 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">'+"\n"
@@ -330,7 +330,7 @@ def create_metros(crags)
       f << '          <label for="mp-url" class="tw-text-sm tw-font-bold tw-block tw-mb-2">Mountain Project Area URL</label>'+"\n"
       f << '          <input id="metro" name="metro" type="hidden" value="' + metro + '">'+"\n"
       f << '          <input id="mp-url" name="mp-url" class="tw-appearance-none tw-border tw-border-solid tw-border-moon-gray tw-p-2 tw-mb-2 tw-block tw-w-full" placeholder="https://www.mountainproject.com/area/105833381/yosemite-national-park" type="text">'+"\n"
-      f << '        <div class="tw-mt-4"><input class="tw-font-bold tw-px-4 tw-py-2 tw-appearance-none tw-border tw-border-solid tw-border-black tw-bg-white tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus:tw-scale-105 active:tw-scale-90 tw-cursor-pointer tw-text-sm" type="submit" value="Submit"></div>'+"\n"
+      f << '        <div class="tw-mt-4"><input class="tw-font-bold tw-px-4 tw-py-2 tw-appearance-none tw-border tw-border-solid tw-border-black tw-bg-white tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus-visible:tw-scale-105 active:tw-scale-90 tw-cursor-pointer tw-text-sm" type="submit" value="Submit"></div>'+"\n"
       f << '      </form>'+"\n"
       f << '    </section>'+"\n"
       f << "</section>\n"
@@ -359,7 +359,7 @@ def create_metros(crags)
         f << '>' + city + '</option>'+"\n"
       end
       f << '  </select>'+"\n"
-      f << '  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/' + slug + '-weather.html">Select Metro</a>'+"\n"
+      f << '  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/' + slug + '-weather.html">Select Metro</a>'+"\n"
       f << '  <script>'+"\n"
       f << '    var states = [];'+"\n"
       states.each do |state, cities|

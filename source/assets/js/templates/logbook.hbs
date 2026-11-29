@@ -11,7 +11,7 @@
         {{#each @root}}
           {{#each this}}
             <tr class="odd:tw-bg-light-gray ">
-                <td class="ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1"><a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red" href="{{this.url}}" target="_blank">{{this.route}}</a></td>
+                <td class="ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1"><a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{this.url}}" target="_blank">{{this.route}}</a></td>
                 <td class="ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">{{this.rating}}</td>
                 <td class="ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">{{this.type}}</td>
                 <td class="ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1">{{#ifEquals this.style "Unknown"}}<span class="tw-text-xs tw-rounded-full tw-border tw-border-solid tw-px-2 tw-py-1 tw-inline-block tw-bg-washed-red tw-text-red">{{/ifEquals}}{{this.style}}{{#ifEquals this.style  "Unknown"}}</span>{{/ifEquals}}</td>

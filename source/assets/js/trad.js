@@ -741,7 +741,7 @@ function getIssues() {
     axios.get('https://api.github.com/repos/jdillard/personal-site/issues?labels=trad&state=open')
       .then(function (response) {
         for (let c in response.data) {
-          let temp_html = '<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red" href="'+response.data[c].html_url+'">'+response.data[c].title+'</a></div>';
+          let temp_html = '<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="'+response.data[c].html_url+'">'+response.data[c].title+'</a></div>';
           document.getElementById("issues").insertAdjacentHTML("beforeend", temp_html);
         }
       })

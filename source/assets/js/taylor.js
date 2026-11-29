@@ -37,7 +37,7 @@ async function getIssues() {
         if(response.data.length) {
             const issuesHTML = response.data.map(issue =>
                 `<div class="tw-my-2">
-                  <a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red" href="${issue.html_url}">
+                  <a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="${issue.html_url}">
                     ${issue.title}
                   </a>
                 </div>`

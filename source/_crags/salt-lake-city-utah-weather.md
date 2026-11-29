@@ -28,7 +28,7 @@ from <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" target=
             <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Current and Past conditions</strong> are measured by the nearest weather station. <strong>Forecast conditions</strong> are calculated and polled separately.</p>
             <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
-            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Having issues?</strong> Try <a id="clear-cache" class="tw-no-underline tw-relative fancy-link tw-text-light-red hover:tw-text-light-red" href="#">clearing the local cache</a>.</p>
+            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Having issues?</strong> Try <a id="clear-cache" class="tw-no-underline tw-relative fancy-link tw-text-light-red hover:tw-text-light-red focus-visible:tw-text-light-red" href="#">clearing the local cache</a>.</p>
         </div>
     </div>
       <hr class="tw-clear-both tw-max-w-64 tw-mb-4 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
@@ -38,7 +38,7 @@ from <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" target=
           <label for="mp-url" class="tw-text-sm tw-font-bold tw-block tw-mb-2">Mountain Project Area URL</label>
           <input id="metro" name="metro" type="hidden" value="Salt Lake City, Utah">
           <input id="mp-url" name="mp-url" class="tw-appearance-none tw-border tw-border-solid tw-border-moon-gray tw-p-2 tw-mb-2 tw-block tw-w-full" placeholder="https://www.mountainproject.com/area/105833381/yosemite-national-park" type="text">
-        <div class="tw-mt-4"><input class="tw-font-bold tw-px-4 tw-py-2 tw-appearance-none tw-border tw-border-solid tw-border-black tw-bg-white tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus:tw-scale-105 active:tw-scale-90 tw-cursor-pointer tw-text-sm" type="submit" value="Submit"></div>
+        <div class="tw-mt-4"><input class="tw-font-bold tw-px-4 tw-py-2 tw-appearance-none tw-border tw-border-solid tw-border-black tw-bg-white tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus-visible:tw-scale-105 active:tw-scale-90 tw-cursor-pointer tw-text-sm" type="submit" value="Submit"></div>
       </form>
     </section>
 </section>
@@ -98,7 +98,7 @@ from <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" target=
   <select class="tw-m-1 tw-bg-near-white tw-p-2" id="citySel">
     <option value="Salt Lake City" selected>Salt Lake City</option>
   </select>
-  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/salt-lake-city-utah-weather.html">Select Metro</a>
+  <a id="selectMetro" class="tw-text-sm tw-no-underline tw-transition-colors tw-transition-opacity hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-px-4 tw-py-2 tw-m-1 tw-inline-block tw-text-white tw-bg-light-red" href="/crags/salt-lake-city-utah-weather.html">Select Metro</a>
   <script>
     var states = [];
     states["Texas"] = "Austin"

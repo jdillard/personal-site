@@ -53,12 +53,12 @@ css_includes:
     {% for state in states %}
     {% if state.active %}
         <div id="{{ state.state | lower }}-region" class="avy-region avy-layer">
-            <h3 class="avy-layer-title"><a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray hover:tw-text-light-red" href="{{ state.page }}.html">{{ state.name }}</a></h3>
+            <h3 class="avy-layer-title"><a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{ state.page }}.html">{{ state.name }}</a></h3>
             <ul id="{{ state.state | lower }}-zones" class="tw-list-none tw-pl-1 tw-text-base tw-my-1">
                 {% for zone in state.zones %}
                 <li data-zone="{{ zone.slug }}" data-color="{{ zone.color }}" class="tw-py-1">
                     <div style="clear: both;background-color: {{ zone.color }}" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red" href="{{ state.page }}.html#zone-{{ zone.slug }}" title="{{ zone.name }}">{{ zone.short_name | default(zone.name) }}</a>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{ state.page }}.html#zone-{{ zone.slug }}" title="{{ zone.name }}">{{ zone.short_name | default(zone.name) }}</a>
                 </li>
                 {% endfor %}
             </ul>
@@ -66,12 +66,12 @@ css_includes:
     {% endif %}
     {% endfor %}
         <div id="canada-region" class="avy-region avy-layer">
-            <h3 class="avy-layer-title"><a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray hover:tw-text-light-red" href="/avy/canada.html">Canada</a></h3>
+            <h3 class="avy-layer-title"><a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html">Canada</a></h3>
             <ul id="canada-zones" class="tw-list-none tw-pl-1 tw-text-base tw-my-1">
                 {% for area in areas %}
                 <li data-zone="{{ area.slug }}" data-color="{{ area.color }}"{% if area.has_subregions %} data-subregions="true"{% endif %} class="tw-py-1">
                     <div style="clear: both;background-color: {{ area.color }}" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red" href="/avy/canada.html#zone-{{ area.slug }}" title="{{ area.name }}">{{ area.short_name }}</a>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-{{ area.slug }}" title="{{ area.name }}">{{ area.short_name }}</a>
                 </li>
                 {% endfor %}
             </ul>

@@ -10,10 +10,10 @@ js_includes:
         <header>
             <h1 class="ns:tw-text-5xl tw-text-2xl tw-mx-auto tw-text-center tw-max-w-5xl ns:tw-mt-20 tw-mt-8 tw-mb-8 tw-text-black/70 tw-font-athelas !tw-leading-snug">{{ page.title }}</h1>
             <div class="ns:tw-text-base tw-text-xs tw-mx-auto tw-max-w-6-5 tw-px-2 tw-py-1 tw-text-right tw-font-sans tw-leading-normal tw-text-gray">
-                <a class="tw-float-left tw-no-underline fancy-link tw-relative tw-text-gray hover:tw-text-light-red" href="https://github.com/jdillard/personal-site/commits/master/source/{{ page.path }}" target="_blank" rel="noopener"><time datetime="{{ page.date | date:"%Y-%m-%d" }}">{{ page.date | date: "%B %d, %Y" }}</time></a>
+                <a class="tw-float-left tw-no-underline fancy-link tw-relative tw-text-gray hover:tw-text-light-red focus-visible:tw-text-light-red" href="https://github.com/jdillard/personal-site/commits/master/source/{{ page.path }}" target="_blank" rel="noopener"><time datetime="{{ page.date | date:"%Y-%m-%d" }}">{{ page.date | date: "%B %d, %Y" }}</time></a>
                 {% if page.categories.size > 0 %}
                     {% for category in page.categories %}
-                        <a data-proofer-ignore class="tw-no-underline fancy-link tw-relative tw-text-gray hover:tw-text-light-red" href="/blog/archive.html#{{ category | slugify }}">{{ category }}</a>{% unless forloop.last %} / {% endunless %}
+                        <a data-proofer-ignore class="tw-no-underline fancy-link tw-relative tw-text-gray hover:tw-text-light-red focus-visible:tw-text-light-red" href="/blog/archive.html#{{ category | slugify }}">{{ category }}</a>{% unless forloop.last %} / {% endunless %}
                     {% endfor %}
                 {% endif %}
             </div>
