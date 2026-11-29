@@ -193,13 +193,13 @@ def test_history_series():
     assert build.history_series({"repo": "a/b", "issues": [], "prs": []}, TODAY) is None
 
 
-def tip_titles(row, ptype="extension", archived=False, today=TODAY):
+def tip_titles(row, ptype="extension", archived=False):
     row = {"project": "x", "project_urls": [], **row}
     pkg = {
         "slug": "x", "type": ptype, "archived": archived, "classifiers": row.get("classifiers") or [],
         "license": build.clean_license(row), "links": build.links(row, "x", github_repo(row)),
     }
-    return [t["title"] for t in build.maintainer_tips(pkg, row, today)]
+    return [t["title"] for t in build.maintainer_tips(pkg, row)]
 
 
 GOOD = {
@@ -241,7 +241,7 @@ def test_tips_sphinx_classifier_guess(slug, override, expected):
     row = {"project": slug, **GOOD, "classifiers": ["Programming Language :: Python :: 3.13"]}
     pkg = {"slug": slug, "type": "other", "archived": False, "classifiers": row["classifiers"],
            "license": "MIT", "links": build.links(row, slug, "a/x")}
-    tip = build.maintainer_tips(pkg, row, TODAY, override)[0]
+    tip = build.maintainer_tips(pkg, row, override)[0]
     assert [line.strip() for line in tip["snippet"].splitlines()[1:-1]] == expected
 
 
@@ -253,22 +253,10 @@ def test_tips_license():
     row = {"project": "x", **pasted}
     pkg = {"type": "extension", "archived": False, "classifiers": pasted["classifiers"],
            "license": build.clean_license(row), "links": build.links(row, "x", "a/x")}
-    tip = [t for t in build.maintainer_tips(pkg, row, TODAY) if t["title"] == "Declare the license"][0]
+    tip = [t for t in build.maintainer_tips(pkg, row) if t["title"] == "Declare the license"][0]
     assert "full license text" in tip["text"] and 'license = "MIT"' in tip["snippet"]
     # a license classifier alone is enough
     assert "Declare the license" not in tip_titles({**no_license, "classifiers": pasted["classifiers"]})
-
-
-def test_tips_python_classifiers():
-    old = {**GOOD, "classifiers": ["Framework :: Sphinx :: Extension", "Programming Language :: Python :: 3.8"]}
-    assert "Update the Python classifiers" in tip_titles(old)
-    # 3.9 reached end of life on 2025-10-31
-    nine = {**GOOD, "classifiers": ["Framework :: Sphinx :: Extension", "Programming Language :: Python :: 3.9"]}
-    assert "Update the Python classifiers" not in tip_titles(nine, today=date(2025, 10, 30))
-    assert "Update the Python classifiers" in tip_titles(nine, today=date(2025, 11, 1))
-    # no version classifiers: nothing to call stale
-    assert tip_titles({**GOOD, "classifiers": ["Framework :: Sphinx :: Extension"]}) == []
-    assert build.supported_pythons(date(2026, 11, 29)) == [11, 12, 13, 14, 15]
 
 
 def test_repair_project_urls(monkeypatch):
@@ -412,3 +400,34 @@ def test_gone_repos(config):
     titles = [t["title"] for t in mermaid["tips"]]
     assert "Fix the source link" in titles and "Link the source code" not in titles
     assert "repo" in pkgs["furo"]["links"]
+
+
+def test_repo_override(config):
+    from common import package_repo, repo_overrides
+
+    config = {**config, "overrides": {**config["overrides"], "Furo": {"repo": "PradyunSG/furo"}}}
+    overrides = repo_overrides(config)
+    assert overrides["furo"] == "pradyunsg/furo"
+    assert package_repo({"project": "furo", "project_urls": []}, overrides) == "pradyunsg/furo"
+    assert package_repo({"project": "x", "project_urls": ["Source, https://github.com/a/x"]}, overrides) == "a/x"
+
+    metadata, downloads, github, _ = build.load_raw(FIXTURES)
+    # furo's PyPI metadata without any links: the override still finds its repo
+    metadata = [{**r, "project_urls": [], "home_page": None} if r["project"] == "furo" else r for r in metadata]
+    furo = {p["slug"]: p for p in build.build_packages(config, metadata, downloads, github, TODAY)}["furo"]
+    assert furo["links"]["repo"] == "https://github.com/pradyunsg/furo"
+    assert furo["stars"] == github["pradyunsg/furo"]["stars"]
+    # PyPI still lacks the link, so the tip stays
+    tip = next(t for t in furo["tips"] if t["title"] == "Link the source code")
+    assert tip["text"] == "PyPI lists no repository URL."
+
+
+def test_moved_repo(config):
+    # PyPI links a repo that's gone; projects.yaml says where the project moved
+    config = {**config, "overrides": {**config["overrides"], "sphinxcontrib-mermaid": {"repo": "new-org/mermaid"}}}
+    metadata, downloads, github, _ = build.load_raw(FIXTURES)
+    github = {**github, "mgaitan/sphinxcontrib-mermaid": {"gone": True}, "new-org/mermaid": {"stars": 9}}
+    mermaid = {p["slug"]: p for p in build.build_packages(config, metadata, downloads, github, TODAY)}["sphinxcontrib-mermaid"]
+    assert mermaid["links"]["repo"] == "https://github.com/new-org/mermaid" and mermaid["stars"] == 9
+    tip = next(t for t in mermaid["tips"] if t["title"] == "Fix the source link")
+    assert "now lives" in tip["text"] and 'Source = "https://github.com/new-org/mermaid"' in tip["snippet"]

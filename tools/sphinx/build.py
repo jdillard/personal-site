@@ -22,7 +22,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import RAW_DIR, PROJECTS_FILE, TOOL_DIR, normalize, parse_project_urls, github_repo, urls_missing  # noqa: E402
+from common import RAW_DIR, PROJECTS_FILE, TOOL_DIR, normalize, parse_project_urls, github_repo, urls_missing, repo_overrides, package_repo  # noqa: E402
 
 REPO_ROOT = TOOL_DIR.parent.parent
 SOURCE = REPO_ROOT / "source"
@@ -134,42 +134,31 @@ def indexable(pkg):
 
 # --- maintainer tips ------------------------------------------------------------
 
-# (release, end of life) for each Python 3 minor version; see devguide.python.org/versions
-PYTHON_VERSIONS = {
-    3: ("2012-09-29", "2017-09-29"), 4: ("2014-03-16", "2019-03-18"), 5: ("2015-09-13", "2020-09-30"),
-    6: ("2016-12-23", "2021-12-23"), 7: ("2018-06-27", "2023-06-27"), 8: ("2019-10-14", "2024-10-07"),
-    9: ("2020-10-05", "2025-10-31"), 10: ("2021-10-04", "2026-10-31"), 11: ("2022-10-24", "2027-10-31"),
-    12: ("2023-10-02", "2028-10-31"), 13: ("2024-10-07", "2029-10-31"), 14: ("2025-10-07", "2030-10-31"),
-    15: ("2026-10-01", "2031-10-31"),
-}
-PYTHON_CLASSIFIER = re.compile(r"Programming Language :: Python :: 3\.(\d+)$")
 SPHINX_CLASSIFIERS = {"extension": "Extension", "theme": "Theme", "domain": "Domain"}
 
 
-def supported_pythons(today):
-    return [minor for minor, (released, eol) in PYTHON_VERSIONS.items()
-            if date.fromisoformat(released) <= today < date.fromisoformat(eol)]
-
-
-def maintainer_tips(pkg, row, today, override_type=None):
+def maintainer_tips(pkg, row, override_type=None):
     """Metadata fixes that would improve the package's listing here and on PyPI:
     a list of {"title", "text", "snippet"} (snippet is pyproject.toml)."""
     if pkg["archived"]:
         return []
     tips = []
 
-    if pkg.get("repo_gone"):
+    if pkg.get("repo_gone") or pkg.get("pypi_repo_gone"):
         tips.append({
             "title": "Fix the source link",
-            "text": "The GitHub repository linked from PyPI doesn't exist or isn't public.",
-            "snippet": '[project.urls]\nSource = "https://<host>/<owner>/<repo>"',
+            "text": "The GitHub repository linked from PyPI doesn't exist or isn't public."
+                    + (" The project now lives at the repository below." if pkg.get("pypi_repo_gone") else ""),
+            "snippet": '[project.urls]\nSource = "'
+                       + (pkg["links"]["repo"] if pkg.get("pypi_repo_gone") else "https://<host>/<owner>/<repo>") + '"',
         })
     # download.py repairs label-only project_urls; if that failed, the link exists on PyPI,
     # so don't claim it's missing
-    elif not urls_missing(row) and "repo" not in pkg["links"]:
+    elif not urls_missing(row) and ("repo" not in pkg["links"] or pkg.get("repo_override")):
         tips.append({
             "title": "Link the source code",
-            "text": "PyPI lists no repository URL, so stars, activity, and the Source link can't be shown.",
+            "text": "PyPI lists no repository URL"
+                    + ("." if pkg.get("repo_override") else ", so stars, activity, and the Source link can't be shown."),
             "snippet": '[project.urls]\nSource = "https://github.com/<owner>/<repo>"',
         })
 
@@ -209,19 +198,6 @@ def maintainer_tips(pkg, row, today, override_type=None):
             "snippet": f'license = "{spdx}"\nlicense-files = ["LICENSE"]',
         })
 
-    listed = [int(m.group(1)) for c in classifiers if (m := PYTHON_CLASSIFIER.match(c))]
-    if listed:
-        newest = max(listed)
-        eol = PYTHON_VERSIONS.get(newest, (None, None))[1]
-        if eol and date.fromisoformat(eol) <= today:
-            current = supported_pythons(today)
-            lines = "\n".join(f'    "Programming Language :: Python :: 3.{v}",' for v in current)
-            tips.append({
-                "title": "Update the Python classifiers",
-                "text": f"The newest Python listed is 3.{newest}, which reached end of life in "
-                        f"{date.fromisoformat(eol).strftime('%B %Y')}. If it runs on newer versions, say so.",
-                "snippet": f"classifiers = [\n{lines}\n]",
-            })
     return tips
 
 
@@ -298,6 +274,7 @@ def build_packages(config, metadata, downloads, github, today):
     extra = {normalize(p) for p in config.get("extra", [])}
     overrides = {normalize(k): v or {} for k, v in (config.get("overrides") or {}).items()}
     categories = compile_categories(config)
+    repos = repo_overrides(config)
 
     packages = []
     requires = {}
@@ -306,7 +283,7 @@ def build_packages(config, metadata, downloads, github, today):
         if slug in ignore:
             continue
         ov = overrides.get(slug, {})
-        repo = github_repo(row)
+        repo = package_repo(row, repos)
         gh = github.get(repo, {}) if repo else {}
         classifiers = row.get("classifiers") or []
         ptype = package_type(classifiers, ov.get("type"), slug)
@@ -327,6 +304,11 @@ def build_packages(config, metadata, downloads, github, today):
             "links": links(row, slug, repo),
             # GitHub said NOT_FOUND: deleted, or private (download.py)
             "repo_gone": gh.get("gone", False),
+            # PyPI itself names no repo; projects.yaml supplied it
+            "repo_override": slug in repos and not github_repo(row),
+            # PyPI links a repo that's gone, and projects.yaml points at where it moved
+            "pypi_repo_gone": bool(github_repo(row) and github_repo(row) != repo
+                                   and github.get(github_repo(row), {}).get("gone")),
             "downloads": downloads.get(slug, 0),
             "stars": gh.get("stars"),
             "forks": gh.get("forks"),
@@ -346,7 +328,7 @@ def build_packages(config, metadata, downloads, github, today):
         pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
         pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)
         pkg["indexable"] = indexable(pkg)
-        pkg["tips"] = maintainer_tips(pkg, row, today, ov.get("type"))
+        pkg["tips"] = maintainer_tips(pkg, row, ov.get("type"))
         requires[slug] = requirements(row)
         packages.append(pkg)
 

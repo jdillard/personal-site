@@ -47,3 +47,14 @@ def github_repo(row):
                 continue
             return f"{owner}/{name}".lower()
     return None
+
+
+def repo_overrides(config):
+    """{package: "owner/name"} from projects.yaml overrides that set `repo`."""
+    return {normalize(name): ov["repo"].lower()
+            for name, ov in (config.get("overrides") or {}).items() if ov and ov.get("repo")}
+
+
+def package_repo(row, overrides):
+    """The GitHub "owner/name" for a package: projects.yaml's `repo`, else its PyPI metadata."""
+    return overrides.get(normalize(row["project"])) or github_repo(row)

@@ -26,7 +26,7 @@ import requests
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import RAW_DIR, PROJECTS_FILE, normalize, github_repo, urls_missing  # noqa: E402
+from common import RAW_DIR, PROJECTS_FILE, normalize, urls_missing, repo_overrides, package_repo  # noqa: E402
 
 # refuse to run a query whose dry-run estimate is above this (GB); override with SPHINX_MAX_GB
 MAX_GB = float(os.environ.get("SPHINX_MAX_GB", "100"))
@@ -327,7 +327,8 @@ def main():
     metadata = repair_project_urls(drop_empty(metadata, downloads))
     write("metadata.json", metadata)
 
-    repos = {repo for row in metadata if (repo := github_repo(row))}
+    overrides = repo_overrides(config)
+    repos = {repo for row in metadata if (repo := package_repo(row, overrides))}
     write("github.json", fetch_github(repos))
     history = fetch_history()
     if history is not None:
