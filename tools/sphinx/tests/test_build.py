@@ -64,18 +64,6 @@ def test_sphinx_requirement(reqs, expected):
     assert build.sphinx_requirement(reqs) == expected
 
 
-@pytest.mark.parametrize("slug, ptype, override, expected", [
-    ("sphinxcontrib-mermaid", "extension", None, "sphinxcontrib.mermaid"),
-    ("sphinx-copybutton", "extension", None, "sphinx_copybutton"),
-    ("sphinx-tabs", "extension", "sphinx_tabs.tabs", "sphinx_tabs.tabs"),
-    ("furo", "theme", None, None),  # theme names aren't guessable
-    ("myst-parser", "extension", None, None),
-    ("sphinxcontrib-httpdomain", "domain", None, "sphinxcontrib.httpdomain"),
-])
-def test_conf_module(slug, ptype, override, expected):
-    assert build.conf_module(slug, ptype, override) == expected
-
-
 def test_score_bounds():
     assert build.score(0, None, None, False, TODAY) == 0
     assert build.score(10**6, 10**4, TODAY, False, TODAY) == 10
@@ -96,7 +84,6 @@ def test_license_falls_back_to_classifier(packages):
 def test_ignore_and_overrides(packages):
     assert "sphinx" not in packages
     assert packages["sphinx-autobuild"]["type"] == "other"
-    assert packages["furo"]["module"] == "furo"
 
 
 def test_categories(packages):
@@ -141,7 +128,6 @@ def test_render(tmp_path, config, packages):
     page = (tmp_path / "_sphinx" / "sphinxcontrib-mermaid.md").read_text()
     # Liquid tags in package text are neutralized
     assert "{{ x }}" not in page.split("---", 2)[2]
-    assert '"sphinxcontrib.mermaid"' in page
     noindex = (tmp_path / "_sphinx" / "sphinx-old-thing.md").read_text()
     assert "robots: noindex" in noindex and "sitemap: false" in noindex
 

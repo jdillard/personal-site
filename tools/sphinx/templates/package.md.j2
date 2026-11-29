@@ -29,26 +29,11 @@ robots: noindex
     <div><dt>Score</dt><dd>{{ pkg.score }}<small>/10</small></dd></div>
   </dl>
 
-  <h2>Install</h2>
-<pre class="sphinx-code"><code>pip install {{ pkg.slug }}</code></pre>
-  {% if pkg.module %}
-  <p>Then enable it in <code>conf.py</code>:</p>
-  {% if pkg.type == "theme" %}
-<pre class="sphinx-code"><code>html_theme = "{{ pkg.module }}"</code></pre>
-  {% else %}
-<pre class="sphinx-code"><code>extensions = [
-    "{{ pkg.module }}",
-]</code></pre>
-  {% endif %}
-  {% else %}
-  <p>See the {% if pkg.links.docs %}<a class="fancy-link" href="{{ pkg.links.docs }}" rel="noopener">documentation</a>{% else %}project page{% endif %} for how to enable it in <code>conf.py</code>.</p>
-  {% endif %}
-
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx {{ pkg.type_label }}</td></tr>
     {% if pkg.categories %}<tr><th>Categories</th><td>{% for c in pkg.categories %}<a class="fancy-link" href="/sphinx/{{ c }}">{{ cat_names[c] | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
-    {% if pkg.requires_sphinx is not none %}<tr><th>Sphinx</th><td>{{ pkg.requires_sphinx or "any version" }}</td></tr>{% endif %}
+    {% if pkg.requires_sphinx is not none %}<tr><th>Sphinx</th><td>{{ pkg.requires_sphinx | text or "any version" }}</td></tr>{% endif %}
     {% if pkg.requires_python %}<tr><th>Python</th><td>{{ pkg.requires_python | text }}</td></tr>{% endif %}
     {% if pkg.license %}<tr><th>License</th><td>{{ pkg.license | text }}</td></tr>{% endif %}
     {% if pkg.first_released %}<tr><th>First released</th><td>{{ pkg.first_released.strftime("%B %Y") }} ({{ pkg.release_count }} release{{ "s" if pkg.release_count != 1 }})</td></tr>{% endif %}

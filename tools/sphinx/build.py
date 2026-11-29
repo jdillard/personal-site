@@ -100,19 +100,6 @@ def links(row, slug, repo):
     return out
 
 
-def conf_module(slug, ptype, override=None):
-    """Name to put in conf.py. Only guessed for naming patterns that reliably map."""
-    if override:
-        return override
-    if ptype not in ("extension", "domain"):
-        return None
-    if slug.startswith("sphinxcontrib-"):
-        return "sphinxcontrib." + slug[len("sphinxcontrib-"):].replace("-", "_")
-    if slug.startswith("sphinx-") and not slug.endswith("-theme"):
-        return slug.replace("-", "_")
-    return None
-
-
 def score(downloads, stars, released, archived, today):
     """0-10: downloads (0-4) + stars (0-3) + release recency (0-3). Documented on /sphinx."""
     pts = 0
@@ -196,7 +183,6 @@ def build_packages(config, metadata, downloads, github, today):
             "requires_python": (row.get("requires_python") or "").replace(" ", "") or None,
             "requires_sphinx": sphinx_requirement(row.get("requires_dist")),
             "links": links(row, slug, repo),
-            "module": conf_module(slug, ptype, ov.get("module")),
             "downloads": downloads.get(slug, 0),
             "stars": gh.get("stars"),
             "archived": gh.get("archived", False),

@@ -32,30 +32,16 @@ ignore:
 
 # Per-package corrections. Keys:
 #   type:       extension | theme | other
-#   module:     the name to put in conf.py (extensions = [...] or html_theme = ...)
 #   categories: extra category slugs to add
 #   summary:    replace a missing or unhelpful PyPI summary
 overrides:
   sphinx-autobuild: {type: other}
   sphinx-intl: {type: other}
   sphinx-lint: {type: other}
-  sphinx-multiversion: {type: extension, module: sphinx_multiversion}
-  numpydoc: {type: extension, module: numpydoc}
-  sphinxcontrib-bibtex: {type: extension, module: sphinxcontrib.bibtex}
-  sphinx-tabs: {module: sphinx_tabs.tabs}
-  sphinx-immaterial: {type: theme, module: sphinx_immaterial}
-  sphinx-toolbox: {module: sphinx_toolbox}
-  sphinxcontrib-mermaid: {module: sphinxcontrib.mermaid}
-  sphinxcontrib-spelling: {module: sphinxcontrib.spelling}
-  myst-nb: {module: myst_nb}
-  nbsphinx: {module: nbsphinx}
-  breathe: {module: breathe}
-  exhale: {module: exhale}
-  furo: {module: furo}
-  shibuya: {module: shibuya}
-  pydata-sphinx-theme: {module: pydata_sphinx_theme}
-  sphinx-book-theme: {module: sphinx_book_theme}
-  sphinx-rtd-theme: {module: sphinx_rtd_theme}
+  sphinx-multiversion: {type: extension}
+  numpydoc: {type: extension}
+  sphinxcontrib-bibtex: {type: extension}
+  sphinx-immaterial: {type: theme}
 
 # Category landing pages (/sphinx/<slug>). A package lands in a category when
 # any rule matches:
