@@ -112,7 +112,7 @@ def fetch_downloads(projects):
 
 
 def fetch_github(repos):
-    """Stars, archived, last push, and topics for each "owner/name"."""
+    """Stars, forks, open issues/PRs, archived, last push, and topics for each "owner/name"."""
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
         print("GITHUB_TOKEN not set; skipping GitHub data")
@@ -128,7 +128,8 @@ def fetch_github(repos):
             owner, name = repo.split("/")
             fields.append(
                 f'r{i}: repository(owner: {json.dumps(owner)}, name: {json.dumps(name)}) '
-                '{ nameWithOwner stargazerCount isArchived pushedAt '
+                '{ nameWithOwner stargazerCount isArchived pushedAt forkCount '
+                'issues(states: OPEN) { totalCount } pullRequests(states: OPEN) { totalCount } '
                 'repositoryTopics(first: 20) { nodes { topic { name } } } }'
             )
         query = "query {\n" + "\n".join(fields) + "\n}"
@@ -147,6 +148,9 @@ def fetch_github(repos):
                 continue
             results[repo.lower()] = {
                 "stars": node["stargazerCount"],
+                "forks": node["forkCount"],
+                "open_issues": node["issues"]["totalCount"],
+                "open_prs": node["pullRequests"]["totalCount"],
                 "archived": node["isArchived"],
                 "pushed_at": node["pushedAt"],
                 "topics": [n["topic"]["name"] for n in node["repositoryTopics"]["nodes"]],

@@ -149,6 +149,10 @@ def test_render(tmp_path, config, packages):
     page = (tmp_path / "_sphinx" / "sphinxcontrib-mermaid.md").read_text()
     # Liquid tags in package text are neutralized
     assert "{{ x }}" not in page.split("---", 2)[2]
+    furo = (tmp_path / "_sphinx" / "furo.md").read_text()
+    assert "1 open issue · 15 open pull requests · 1.2k forks" in furo
+    # no GitHub counts, no row
+    assert "open pull request" not in page
     noindex = (tmp_path / "_sphinx" / "sphinx-old-thing.md").read_text()
     assert "robots: noindex" in noindex and "sitemap: false" in noindex
 
