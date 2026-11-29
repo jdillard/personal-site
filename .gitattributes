@@ -5,3 +5,6 @@ source/assets/json/avalanche-reports/** linguist-generated=true
 source/assets/json/avalanche-zones/** linguist-generated=true
 source/_crags/** linguist-generated=true
 source/crags.html linguist-generated=true
+source/_sphinx/** linguist-generated=true
+source/sphinx/** linguist-generated=true
+source/assets/json/sphinx.json linguist-generated=true

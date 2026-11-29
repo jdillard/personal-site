@@ -1,0 +1,12 @@
+{{!-- mirrors tools/sphinx/templates/row.html.j2 --}}
+{{#each this}}
+<li class="sphinx-row{{#if a}} sphinx-archived{{/if}}">
+  <div class="sphinx-row-head">
+    <a class="sphinx-name" href="/sphinx/{{s}}">{{n}}</a>
+    <span class="sphinx-chip sphinx-chip-{{t}}">{{typeLabel}}</span>
+    <span class="sphinx-score" title="score out of 10">{{sc}}</span>
+  </div>
+  {{#if d}}<p class="sphinx-summary">{{d}}</p>{{/if}}
+  <p class="sphinx-meta">{{meta}}</p>
+</li>
+{{/each}}

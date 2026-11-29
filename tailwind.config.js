@@ -6,6 +6,7 @@ module.exports = {
     './source/_data/*.yml',
     './source/assets/js/**/*.js',
     './source/assets/js/**/*.hbs',
+    './tools/sphinx/templates/*.j2',
   ],
   prefix: 'tw-',
   corePlugins: {

@@ -32,6 +32,9 @@ collections:
   trips:
     output: true
     permalink: /trips/:title
+  sphinx:
+    output: true
+    permalink: /sphinx/:title
 
 sass:
     style: compressed
