@@ -82,10 +82,8 @@ def create_crag_page(crags)
   end
 
   #TODO combine into original crag loop?
-  offices = Hash.new
   crags.each do |crag|
     state_locals[crag[:state]].add(crag[:name])
-    offices[crag[:name]] = crag[:office]
   end
 
   File.open("source/crags.html","w") do |f|
@@ -109,19 +107,15 @@ def create_crag_page(crags)
       f << '<li><a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/crags/' + metro_slug + '-weather.html">' + metro + "</a></li>\n"
     end
     f << "</ul>\n"
-    f << "</section>\n\n"
-    # state cards, styled like the /avy region cards
-    f << '<section class="avy-regions tw-px-4 tw-mb-8">'+"\n"
+    f << '<h2 class="tw-border-0 tw-border-b tw-border-solid tw-border-moon-gray">Crag by State</h2>'+"\n"
     state_locals.each do |state, crags|
-      f << '<div class="avy-region avy-layer">'+"\n"
-      f << '<h3 class="avy-layer-title">' + state + "</h3>\n"
-      f << '<ul class="tw-list-none tw-pl-1 tw-text-base tw-my-1">'+"\n"
+      f << '<h3 class="tw-mb-2">' + state + "</h3>\n"
+      f << '<ul class="tw-list-none tw-pl-4 tw-text-sm tw-mt-2">'+"\n"
       crags.each do |crag|
         crag_slug = crag.gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase + '-' + state.gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase
-        f << '<li class="tw-py-1"><a class="crag-week-link tw-no-underline tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/crags/' + crag_slug + '-weather.html">' + crag + week_strip(offices[crag]) + "</a></li>\n"
+        f << '<li><a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/crags/' + crag_slug + '-weather.html">' + crag + "</a></li>\n"
       end
       f << "</ul>\n"
-      f << "</div>\n"
     end
     f << "</section>\n\n"
     f << "{% include feedback.html %}\n"
