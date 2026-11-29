@@ -16,7 +16,6 @@ const els = {
   type: document.getElementById("sphinxType"),
   cat: document.getElementById("sphinxCat"),
   sort: document.getElementById("sphinxSort"),
-  since: document.getElementById("sphinxSince"),
   archived: document.getElementById("sphinxArchived"),
   reset: document.getElementById("sphinx-reset"),
   list: document.getElementById("sphinx-list"),
@@ -49,17 +48,19 @@ const SORTS = {
 };
 
 // filter controls and their hash keys; sort is handled separately (its default isn't "")
-const FILTERS = { q: "q", type: "type", cat: "cat", since: "since", archived: "archived" };
+const FILTERS = { q: "q", type: "type", cat: "cat", archived: "archived" };
 
 // two-handle min/max slider over fixed, roughly log-spaced stops; the last stop means "no max"
 class RangeFilter {
-  constructor(id, key, field, stops) {
+  // value: package -> number; format: number -> label
+  constructor(id, key, value, stops, format = human) {
     this.root = document.getElementById(id);
     this.min = document.getElementById(`${id}Min`);
     this.max = document.getElementById(`${id}Max`);
     this.output = this.root.querySelector("output");
     this.key = key;
-    this.field = field;
+    this.value = value;
+    this.format = format;
     this.stops = stops;
     this.last = stops.length - 1;
     [this.min, this.max].forEach(input => { input.max = this.last; });
@@ -110,7 +111,8 @@ class RangeFilter {
   }
 
   matches(p) {
-    const value = p[this.field] || 0;
+    if (!this.active) return true;
+    const value = this.value(p);
     return value >= this.lo && value <= this.hi;
   }
 
@@ -121,22 +123,27 @@ class RangeFilter {
     // both handles at the right end: the max input is on top and can't move right,
     // so lift the min handle to let it be dragged back
     this.min.style.zIndex = +this.min.value === this.last ? 2 : "";
-    const label = n => (n === Infinity ? "" : human(n));
+    const label = n => (n === Infinity ? "" : this.format(n));
     if (!this.active) this.output.textContent = "Any";
     else if (this.hi === Infinity) this.output.textContent = `≥ ${label(this.lo)}`;
     else if (this.lo === 0) this.output.textContent = `≤ ${label(this.hi)}`;
     else if (this.lo === this.hi) this.output.textContent = label(this.lo);
     else this.output.textContent = `${label(this.lo)} – ${label(this.hi)}`;
-    const text = i => (i === this.last ? `${human(this.stops[i])}+` : human(this.stops[i]));
+    const text = i => (i === this.last ? `${this.format(this.stops[i])}+` : this.format(this.stops[i]));
     this.min.setAttribute("aria-valuetext", text(+this.min.value));
     this.max.setAttribute("aria-valuetext", text(+this.max.value));
   }
 }
 
+// release years come from the data, so the page lists them
+const releaseYears = document.getElementById("sphinxReleased").dataset.years.split(",").map(Number);
+
 const ranges = [
-  new RangeFilter("sphinxStars", "stars", "st", [0, 5, 10, 25, 50, 100, 250, 500, 1000, 2500, 5000]),
-  new RangeFilter("sphinxDownloads", "dl", "dl",
+  new RangeFilter("sphinxStars", "stars", p => p.st || 0, [0, 5, 10, 25, 50, 100, 250, 500, 1000, 2500, 5000]),
+  new RangeFilter("sphinxDownloads", "dl", p => p.dl,
     [0, 10, 100, 500, 1000, 5000, 10000, 50000, 100000, 500000, 1000000, 5000000]),
+  // packages with no known release drop out once a year range is set
+  new RangeFilter("sphinxReleased", "released", p => (p.r ? Number(p.r.slice(0, 4)) : 0), releaseYears, String),
 ];
 
 function readHash() {
@@ -146,11 +153,10 @@ function readHash() {
     // unknown values (e.g. a category that was removed) fall back to "any"
     if (els[el].tagName === "SELECT" && els[el].selectedIndex < 0) els[el].value = "";
   }
-  // older links used a full date; keep their year
-  const since = (params.get("since") || "").slice(0, 4);
-  els.since.value = since;
-  if (els.since.selectedIndex < 0) els.since.value = "";
   ranges.forEach(range => range.read(params.get(range.key)));
+  // older links: since=YYYY or since=YYYY-MM-DD meant "released in or after that year"
+  const since = /^(\d{4})/.exec(params.get("since") || "");
+  if (since && !params.get("released")) ranges[2].read(`${since[1]}-`);
   els.sort.value = SORTS[params.get("sort")] ? params.get("sort") : "score";
 }
 
@@ -179,8 +185,6 @@ function matches(p, terms) {
   if (els.type.value && p.t !== els.type.value) return false;
   if (els.cat.value && !p.c.includes(els.cat.value)) return false;
   if (!ranges.every(range => range.matches(p))) return false;
-  // ISO dates compare correctly as strings
-  if (els.since.value && (!p.r || p.r < `${els.since.value}-01-01`)) return false;
   if (els.archived.value === "hide" && p.a) return false;
   if (els.archived.value === "only" && !p.a) return false;
   return terms.every(term => p.hay.includes(term));
@@ -223,7 +227,7 @@ axios.get('/assets/json/sphinx.json').then(response => {
   render();
 
   els.q.addEventListener("input", update);
-  [els.type, els.cat, els.sort, els.since, els.archived]
+  [els.type, els.cat, els.sort, els.archived]
     .forEach(el => el.addEventListener("change", update));
   // filter while dragging; the list is small enough to re-render per step
   ranges.forEach(range => [range.min, range.max].forEach(input => input.addEventListener("input", update)));

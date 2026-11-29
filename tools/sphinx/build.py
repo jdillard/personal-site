@@ -269,6 +269,12 @@ def explorer_json(packages, categories, generated):
     }
 
 
+def release_years(packages):
+    """Every year from the oldest latest-release to the newest, for the explorer's slider."""
+    years = [p["released"].year for p in packages if p["released"]]
+    return list(range(min(years), max(years) + 1)) if years else []
+
+
 def check_collisions(packages, categories):
     clash = {p["slug"] for p in packages} & ({c["slug"] for c in categories} | {"index"})
     if clash:
@@ -317,7 +323,7 @@ def render(packages, config, out_root, generated):
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
         packages=packages, top=packages[:INDEX_TOP], categories=categories,
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
-        release_years=sorted({p["released"].year for p in packages if p["released"]}, reverse=True), **common))
+        release_years=release_years(packages), **common))
 
     with open(json_path, "w") as f:
         json.dump(explorer_json(packages, categories, generated), f, separators=(",", ":"), ensure_ascii=False)

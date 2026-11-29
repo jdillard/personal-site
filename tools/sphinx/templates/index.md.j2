@@ -54,8 +54,8 @@ js_includes:
     </select>
   </span>
   <br class="sphinx-break">
-  {% for id, label in [("sphinxStars", "Stars"), ("sphinxDownloads", "Downloads/mo")] %}
-  <span class="avy-picker sphinx-range" id="{{ id }}">
+  {% for id, label in [("sphinxStars", "Stars"), ("sphinxDownloads", "Downloads/mo"), ("sphinxReleased", "Released")] %}
+  <span class="avy-picker sphinx-range" id="{{ id }}"{% if id == "sphinxReleased" %} data-years="{{ release_years | join(',') }}"{% endif %}>
     <label for="{{ id }}Min">{{ label }} <output class="sphinx-range-value" for="{{ id }}Min {{ id }}Max">Any</output></label>
     <span class="sphinx-range-track">
       <input id="{{ id }}Min" type="range" min="0" step="1" aria-label="Minimum {{ label | lower }}">
@@ -63,15 +63,6 @@ js_includes:
     </span>
   </span>
   {% endfor %}
-  <span class="avy-picker">
-    <label for="sphinxSince">Released since</label>
-    <select class="avy-select" id="sphinxSince">
-      <option value="">Any year</option>
-      {% for year in release_years %}
-      <option value="{{ year }}">{{ year }}</option>
-      {% endfor %}
-    </select>
-  </span>
   <span class="avy-picker">
     <label for="sphinxArchived">Archived</label>
     <select class="avy-select" id="sphinxArchived">

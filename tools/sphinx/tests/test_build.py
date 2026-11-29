@@ -109,6 +109,12 @@ def test_related_excludes_self(packages):
         assert pkg["slug"] not in {p["slug"] for p in pkg["related"]}
 
 
+def test_release_years_are_continuous():
+    pkgs = [{"released": date(2012, 5, 1)}, {"released": date(2015, 1, 1)}, {"released": None}]
+    assert build.release_years(pkgs) == [2012, 2013, 2014, 2015]
+    assert build.release_years([]) == []
+
+
 def test_collision_check(config):
     with pytest.raises(SystemExit):
         build.check_collisions([{"slug": "themes"}], config["categories"])
