@@ -1,0 +1,6 @@
+# The sphinx data workflow installs only these. google-cloud-bigquery needs
+# python-dateutil<3, which conflicts with the avy pin in the root requirements.txt.
+google-cloud-bigquery~=3.0
+jinja2~=3.1
+pyyaml~=6.0
+requests~=2.34

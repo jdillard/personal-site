@@ -38,7 +38,7 @@ jobs:
       run: |
         set -xe
         python -m pip install --upgrade pip
-        pip install -r requirements.txt
+        pip install -r tools/sphinx/requirements.txt
         python tools/sphinx/download.py
         python tools/sphinx/build.py
 

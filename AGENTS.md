@@ -49,6 +49,9 @@ Keep replies concise.
 ## Sphinx explorer (`tools/sphinx`)
 
 - Tests: `.venv/bin/python -m pytest -q tools/sphinx/tests`.
+- `download.py` needs `tools/sphinx/requirements.txt` in its own venv:
+  google-cloud-bigquery requires python-dateutil<3, which conflicts with the
+  root pin. `build.py` and the tests run in `.venv`.
 - Keep `/sphinx` neutral: no featured or promoted packages; every package is
   ranked by the same score.
 
