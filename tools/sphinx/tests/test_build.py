@@ -142,7 +142,8 @@ def test_render(tmp_path, config, packages):
     kept.write_text("---\ntitle: mine\n---\n")
 
     pkgs = sorted(packages.values(), key=build.rank_key)
-    build.render(pkgs, config, tmp_path, "2025-11-24")
+    history = build.history_series(build.load_history(FIXTURES), TODAY)
+    build.render(pkgs, config, tmp_path, "2025-11-24", history)
 
     assert not stale.exists() and kept.exists()
     page = (tmp_path / "_sphinx" / "sphinxcontrib-mermaid.md").read_text()
@@ -158,3 +159,25 @@ def test_render(tmp_path, config, packages):
     data = json.loads((tmp_path / "assets" / "json" / "sphinx.json").read_text())
     assert [p["s"] for p in data["packages"]][:2] == ["furo", "myst-parser"]
     assert {c["slug"] for c in data["categories"]} >= {"themes", "markdown"}
+    assert data["history"]["issues"] == history["issues"]
+    assert 'id="sphinx-history"' in (tmp_path / "sphinx" / "index.md").read_text()
+
+
+def test_open_counts():
+    items = [["2025-01-01", "2025-01-03"], ["2025-01-02", None]]
+    days = [date(2024, 12, 31), date(2025, 1, 1), date(2025, 1, 2), date(2025, 1, 3), date(2025, 2, 1)]
+    # closed on a day means not open at the end of it
+    assert build.open_counts(items, days) == [0, 1, 2, 1, 1]
+
+
+def test_history_series():
+    series = build.history_series(build.load_history(FIXTURES), TODAY)
+    assert series["repo"] == "sphinx-doc/sphinx" and series["step"] == 7
+    # weekly, ending on today, starting within a week of the first item
+    start = date.fromisoformat(series["start"])
+    assert date(2025, 10, 1) <= start < date(2025, 10, 8)
+    assert (TODAY - start).days % 7 == 0
+    assert len(series["issues"]) == len(series["prs"]) == (TODAY - start).days // 7 + 1
+    assert series["issues"][-1] == 2 and series["prs"][-1] == 1
+    assert build.history_series(None, TODAY) is None
+    assert build.history_series({"repo": "a/b", "issues": [], "prs": []}, TODAY) is None

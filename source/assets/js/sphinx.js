@@ -1,5 +1,8 @@
 import axios from 'axios';
 
+// webpack's publicPath is '' (page-relative); lazy chunks live under /assets/dist/
+__webpack_public_path__ = "/assets/dist/";  // eslint-disable-line no-undef, camelcase
+
 // /sphinx explorer: the page ships with the top packages rendered; this loads
 // the full list and filters/sorts it. State lives in the URL hash so views can be shared.
 
@@ -234,6 +237,12 @@ function update() {
 }
 
 axios.get('/assets/json/sphinx.json').then(response => {
+  // d3 is a separate chunk so the list doesn't wait on it; a broken chart leaves the list alone
+  if (response.data.history && document.getElementById("sphinx-history")) {
+    import(/* webpackChunkName: "sphinx-history" */ './sphinx-history')
+      .then(({ default: renderHistory }) => renderHistory(response.data.history))
+      .catch(error => console.log(error));
+  }
   const catNames = Object.fromEntries(response.data.categories.map(c => [c.slug, c.name]));
   packages = response.data.packages.map(p => ({
     ...p,

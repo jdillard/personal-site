@@ -3,7 +3,7 @@
 One BigQuery query against PyPI's public dataset (package metadata), one query
 against ClickHouse's public PyPI mirror (30-day downloads; the same data in
 BigQuery scans ~450 GB per run), plus batched GitHub GraphQL lookups (stars,
-activity). Writes JSON to tools/sphinx/raw/ for build.py, which runs offline.
+activity) and the open/close dates of every sphinx-doc/sphinx issue and PR. Writes JSON to tools/sphinx/raw/ for build.py, which runs offline.
 
 Hits external services: BigQuery (needs GOOGLE_APPLICATION_CREDENTIALS or
 another ADC login, and GCP_PROJECT), ClickHouse's public SQL endpoint (no
@@ -30,6 +30,8 @@ from common import RAW_DIR, PROJECTS_FILE, normalize, github_repo  # noqa: E402
 # refuse to run a query whose dry-run estimate is above this (GB); override with SPHINX_MAX_GB
 MAX_GB = float(os.environ.get("SPHINX_MAX_GB", "100"))
 GITHUB_BATCH = 50
+# the repo whose issue/PR history is charted on /sphinx
+HISTORY_REPO = ("sphinx-doc", "sphinx")
 
 METADATA_SQL = """
 SELECT
@@ -152,6 +154,64 @@ def fetch_github(repos):
     return results
 
 
+HISTORY_QUERY = """
+query($owner: String!, $name: String!, $issues: String, $prs: String, $getIssues: Boolean!, $getPrs: Boolean!) {
+  repository(owner: $owner, name: $name) {
+    issues(first: 100, after: $issues) @include(if: $getIssues) {
+      pageInfo { hasNextPage endCursor }
+      nodes { createdAt closedAt }
+    }
+    pullRequests(first: 100, after: $prs) @include(if: $getPrs) {
+      pageInfo { hasNextPage endCursor }
+      nodes { createdAt closedAt }
+    }
+  }
+}
+"""
+
+
+def fetch_history():
+    """Created/closed dates (YYYY-MM-DD; closed is null while open) of every issue and PR
+    in HISTORY_REPO. ~14k items, so ~140 requests; refetched in full each run."""
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        print("GITHUB_TOKEN not set; skipping issue/PR history")
+        return None
+
+    owner, name = HISTORY_REPO
+    out = {"repo": f"{owner}/{name}", "issues": [], "prs": []}
+    cursors = {"issues": None, "prs": None}
+    more = {"issues": True, "prs": True}
+    pages = 0
+    while any(more.values()):
+        variables = {"owner": owner, "name": name, "issues": cursors["issues"], "prs": cursors["prs"],
+                     "getIssues": more["issues"], "getPrs": more["prs"]}
+        for attempt in range(3):
+            resp = requests.post("https://api.github.com/graphql",
+                                 json={"query": HISTORY_QUERY, "variables": variables},
+                                 headers={"Authorization": f"bearer {token}"}, timeout=60)
+            if resp.status_code == 200 and not resp.json().get("errors"):
+                break
+            time.sleep(5 * (attempt + 1))
+        resp.raise_for_status()
+        body = resp.json()
+        if body.get("errors"):
+            raise SystemExit(f"GitHub history query failed: {body['errors']}")
+        repo = body["data"]["repository"]
+        for key, field in (("issues", "issues"), ("prs", "pullRequests")):
+            conn = repo.get(field)
+            if not conn:
+                continue
+            out[key] += [[n["createdAt"][:10], n["closedAt"] and n["closedAt"][:10]] for n in conn["nodes"]]
+            cursors[key] = conn["pageInfo"]["endCursor"]
+            more[key] = conn["pageInfo"]["hasNextPage"]
+        pages += 1
+    print(f"history: {len(out['issues'])} issues, {len(out['prs'])} PRs in {pages} requests")
+    for key in ("issues", "prs"):
+        out[key].sort(key=lambda item: (item[0], item[1] or ""))
+    return out
+
+
 def write(name, data):
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     with open(RAW_DIR / name, "w") as f:
@@ -187,6 +247,9 @@ def main():
 
     repos = {repo for row in metadata if (repo := github_repo(row))}
     write("github.json", fetch_github(repos))
+    history = fetch_history()
+    if history is not None:
+        write("history.json", history)
     write("fetched.json", {"fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds")})
 
 

@@ -1,7 +1,7 @@
 """Build the /sphinx explorer from tools/sphinx/raw/ (see download.py). Offline.
 
 Writes:
-  source/assets/json/sphinx.json  explorer data
+  source/assets/json/sphinx.json  explorer data (plus the sphinx-doc/sphinx issue/PR chart)
   source/_sphinx/<package>.md     one page per package (collection, /sphinx/<package>)
   source/sphinx/<category>.md     category landing pages
   source/sphinx/index.md          explorer page
@@ -9,11 +9,12 @@ Writes:
     python tools/sphinx/build.py
 """
 import argparse
+import bisect
 import html
 import json
 import re
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import yaml
@@ -34,6 +35,8 @@ RELEVANT_RE = re.compile(r"sphinx|docutils|restructured|\brst\b|\brest\b|docstri
 # how many packages the explorer renders before JS takes over
 INDEX_TOP = 30
 RELATED = 6
+# days between points in the issue/PR history chart
+HISTORY_STEP = 7
 
 
 # --- per-package fields -------------------------------------------------------
@@ -224,6 +227,36 @@ def rank_key(pkg):
     return (-pkg["score"], -pkg["downloads"], pkg["slug"])
 
 
+# --- issue/PR history -------------------------------------------------------
+
+def open_counts(items, days):
+    """How many of the [created, closed] items were open at the end of each day.
+    Closed on a day means not open that day; closed=None means still open."""
+    created = sorted(date.fromisoformat(c) for c, _ in items)
+    closed = sorted(date.fromisoformat(c) for _, c in items if c)
+    return [bisect.bisect_right(created, d) - bisect.bisect_right(closed, d) for d in days]
+
+
+def history_series(history, today, step=HISTORY_STEP):
+    """Open issues and PRs every `step` days, ending on today, from the first item."""
+    if not history or not (history.get("issues") or history.get("prs")):
+        return None
+    first = min(date.fromisoformat(c) for c, _ in history["issues"] + history["prs"])
+    days = []
+    d = today
+    while d >= first:
+        days.append(d)
+        d -= timedelta(days=step)
+    days.reverse()
+    return {
+        "repo": history["repo"],
+        "start": days[0].isoformat(),
+        "step": step,
+        "issues": open_counts(history["issues"], days),
+        "prs": open_counts(history["prs"], days),
+    }
+
+
 # --- output ------------------------------------------------------------------
 
 def human(n):
@@ -264,9 +297,10 @@ def jsonld(pkg, cat_names):
     return out.replace("<", "\\u003c").replace("{{", "{\\u007b").replace("{%", "{\\u0025")
 
 
-def explorer_json(packages, categories, generated):
+def explorer_json(packages, categories, generated, history=None):
     return {
         "generated": generated,
+        **({"history": history} if history else {}),
         "categories": [{"slug": c["slug"], "name": c["name"]} for c in categories],
         "packages": [
             {
@@ -301,7 +335,7 @@ def clear_generated(directory):
             path.unlink()
 
 
-def render(packages, config, out_root, generated):
+def render(packages, config, out_root, generated, history=None):
     check_collisions(packages, config.get("categories", []))
     by_cat = {c["slug"]: [p for p in packages if c["slug"] in p["categories"]] for c in config.get("categories", [])}
     # an empty category page is thin content; leave it out until something lands in it
@@ -334,10 +368,10 @@ def render(packages, config, out_root, generated):
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
         packages=packages, top=[p for p in packages if not p["archived"]][:INDEX_TOP], categories=categories,
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
-        release_years=release_years(packages), **common))
+        release_years=release_years(packages), history=history, **common))
 
     with open(json_path, "w") as f:
-        json.dump(explorer_json(packages, categories, generated), f, separators=(",", ":"), ensure_ascii=False)
+        json.dump(explorer_json(packages, categories, generated, history), f, separators=(",", ":"), ensure_ascii=False)
         f.write("\n")
 
 
@@ -353,6 +387,11 @@ def load_raw(raw_dir):
     return metadata, read("downloads.json", {}), read("github.json", {}), fetched
 
 
+def load_history(raw_dir):
+    path = raw_dir / "history.json"
+    return json.loads(path.read_text()) if path.exists() else None
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--raw", type=Path, default=RAW_DIR, help="raw data directory")
@@ -364,7 +403,7 @@ def main():
     generated = (fetched or date.today().isoformat())[:10]
     today = date.fromisoformat(generated)
     packages = build_packages(config, metadata, downloads, github, today)
-    render(packages, config, args.out, generated)
+    render(packages, config, args.out, generated, history_series(load_history(args.raw), today))
     print(f"{len(packages)} packages, {sum(p['indexable'] for p in packages)} indexable")
 
 
