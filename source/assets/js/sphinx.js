@@ -16,6 +16,11 @@ const els = {
   type: document.getElementById("sphinxType"),
   cat: document.getElementById("sphinxCat"),
   sort: document.getElementById("sphinxSort"),
+  stars: document.getElementById("sphinxStars"),
+  downloads: document.getElementById("sphinxDownloads"),
+  since: document.getElementById("sphinxSince"),
+  archived: document.getElementById("sphinxArchived"),
+  reset: document.getElementById("sphinx-reset"),
   list: document.getElementById("sphinx-list"),
   count: document.getElementById("sphinx-count"),
   more: document.getElementById("sphinx-more"),
@@ -45,32 +50,46 @@ const SORTS = {
   name: (a, b) => a.s.localeCompare(b.s),
 };
 
+// filter controls and their hash keys; sort is handled separately (its default isn't "")
+const FILTERS = { q: "q", type: "type", cat: "cat", stars: "stars", downloads: "dl", since: "since", archived: "archived" };
+
 function readHash() {
   const params = new URLSearchParams(window.location.hash.substring(1));
-  els.q.value = params.get("q") || "";
-  els.type.value = params.get("type") || "";
-  els.cat.value = params.get("cat") || "";
+  for (const [el, key] of Object.entries(FILTERS)) {
+    els[el].value = params.get(key) || "";
+    // unknown values (e.g. a category that was removed) fall back to "any"
+    if (els[el].tagName === "SELECT" && els[el].selectedIndex < 0) els[el].value = "";
+  }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(els.since.value)) els.since.value = "";
   els.sort.value = SORTS[params.get("sort")] ? params.get("sort") : "score";
-  // unknown values (e.g. a category that was removed) fall back to "all"
-  if (els.type.selectedIndex < 0) els.type.value = "";
-  if (els.cat.selectedIndex < 0) els.cat.value = "";
 }
 
 // update the url hash without triggering a navigation or hashchange event
 function writeHash() {
   const params = new URLSearchParams();
-  if (els.q.value.trim()) params.set("q", els.q.value.trim());
-  if (els.type.value) params.set("type", els.type.value);
-  if (els.cat.value) params.set("cat", els.cat.value);
+  for (const [el, key] of Object.entries(FILTERS)) {
+    const value = els[el].value.trim();
+    if (value) params.set(key, value);
+  }
   if (els.sort.value !== "score") params.set("sort", els.sort.value);
   const hash = params.toString();
   const base = window.location.pathname + window.location.search;
   history.replaceState(null, "", hash ? `${base}#${hash}` : base);
 }
 
+function filtered() {
+  return Object.keys(FILTERS).some(el => els[el].value.trim());
+}
+
 function matches(p, terms) {
   if (els.type.value && p.t !== els.type.value) return false;
   if (els.cat.value && !p.c.includes(els.cat.value)) return false;
+  if (els.stars.value && (p.st || 0) < Number(els.stars.value)) return false;
+  if (els.downloads.value && p.dl < Number(els.downloads.value)) return false;
+  // ISO dates compare correctly as strings
+  if (els.since.value && (!p.r || p.r < els.since.value)) return false;
+  if (els.archived.value === "hide" && p.a) return false;
+  if (els.archived.value === "only" && !p.a) return false;
   return terms.every(term => p.hay.includes(term));
 }
 
@@ -86,6 +105,7 @@ function render() {
     ? `${results.length} packages`
     : `${results.length} of ${packages.length} packages`;
   els.more.hidden = results.length <= shown;
+  els.reset.hidden = !filtered();
 }
 
 function update() {
@@ -110,7 +130,12 @@ axios.get('/assets/json/sphinx.json').then(response => {
   render();
 
   els.q.addEventListener("input", update);
-  [els.type, els.cat, els.sort].forEach(el => el.addEventListener("change", update));
+  [els.type, els.cat, els.sort, els.stars, els.downloads, els.since, els.archived]
+    .forEach(el => el.addEventListener("change", update));
+  els.reset.addEventListener("click", () => {
+    Object.keys(FILTERS).forEach(el => { els[el].value = ""; });
+    update();
+  });
   els.more.addEventListener("click", () => { shown += PAGE; render(); });
   window.addEventListener("hashchange", () => { readHash(); shown = PAGE; render(); });
 }).catch(error => {

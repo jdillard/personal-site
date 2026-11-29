@@ -53,6 +53,39 @@ js_includes:
       <option value="name">Name</option>
     </select>
   </span>
+  <br class="sphinx-break">
+  <span class="avy-picker">
+    <label for="sphinxStars">Min stars</label>
+    <select class="avy-select" id="sphinxStars">
+      <option value="">Any</option>
+      <option value="10">10+</option>
+      <option value="100">100+</option>
+      <option value="1000">1k+</option>
+    </select>
+  </span>
+  <span class="avy-picker">
+    <label for="sphinxDownloads">Min downloads/mo</label>
+    <select class="avy-select" id="sphinxDownloads">
+      <option value="">Any</option>
+      <option value="100">100+</option>
+      <option value="1000">1k+</option>
+      <option value="10000">10k+</option>
+      <option value="100000">100k+</option>
+    </select>
+  </span>
+  <span class="avy-picker">
+    <label for="sphinxSince">Released since</label>
+    <input class="avy-select sphinx-input sphinx-date" id="sphinxSince" type="date" min="2008-01-01">
+  </span>
+  <span class="avy-picker">
+    <label for="sphinxArchived">Archived</label>
+    <select class="avy-select" id="sphinxArchived">
+      <option value="">Include</option>
+      <option value="hide">Hide</option>
+      <option value="only">Only archived</option>
+    </select>
+  </span>
+  <p class="sphinx-reset-wrap"><button id="sphinx-reset" class="sphinx-reset fancy-link" type="button" hidden>Clear filters</button></p>
 </form>
 
 <section class="sphinx-results">

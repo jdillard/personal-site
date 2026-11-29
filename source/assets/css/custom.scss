@@ -1220,8 +1220,47 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
+// second row of filters starts on its own line
+.sphinx-break {
+    display: block;
+    content: "";
+}
+
+.sphinx-date {
+    min-width: 12rem;
+    font-family: inherit;
+}
+
+// size to the picker like the selects; phones keep the full-width rule
+@media screen and (min-width: 30em) {
+    .sphinx-input.sphinx-date {
+        width: auto;
+    }
+}
+
+.sphinx-reset-wrap {
+    margin: .5rem 0 0;
+    min-height: 1.25rem;
+}
+
+.sphinx-reset {
+    position: relative;
+    padding: 0;
+    font: inherit;
+    font-size: .75rem;
+    color: #FF725C;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.sphinx-reset[hidden] {
+    display: none;
+}
+
 // text input dressed like the avy pickers, without the dropdown arrow
 .sphinx-input {
+    box-sizing: border-box; // inputs default to content-box, unlike selects
     width: 100%;
     background-image: none;
     padding-right: .8rem;
