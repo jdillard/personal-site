@@ -1096,6 +1096,9 @@ select{
 .tw-max-w-measure{
   max-width: 30em;
 }
+.tw-max-w-none{
+  max-width: none;
+}
 .tw-max-w-xl{
   max-width: 36rem;
 }
