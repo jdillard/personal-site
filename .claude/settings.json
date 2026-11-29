@@ -1,5 +1,13 @@
 {
   "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python -m pytest -q tools/avy/tests*)",
+      "Bash(.venv/bin/python -m pytest tools/avy/tests*)",
+      "mcp__claude-in-chrome__tabs_context_mcp",
+      "Bash(gh run watch *)",
+      "mcp__claude-in-chrome__find",
+      "mcp__claude-in-chrome__get_page_text"
+    ],
     "ask": [
       "Bash(*download-avy-json.py*)",
       "Bash(*tools/avy/avalanche.py*)",
