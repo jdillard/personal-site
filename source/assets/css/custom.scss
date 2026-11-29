@@ -1019,6 +1019,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
         > div {
             flex: none;
             margin-top: calc((1lh - 1rem) / 2);
+            box-shadow: 3px 3px 0 rgba(0, 0, 0, .13); // match region page rule swatches
         }
     }
 }
