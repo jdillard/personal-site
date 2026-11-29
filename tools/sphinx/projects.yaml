@@ -27,6 +27,8 @@ extra:
 ignore:
   - sphinx  # the core itself
   - gxsphinx  # a fork of Sphinx itself
+  # republished copies of other packages
+  - ashk-sphinx-theme  # sphinx-rtd-theme
   # general-purpose libraries that happen to ship a small Sphinx helper
   - humanfriendly
   - pyotrs
