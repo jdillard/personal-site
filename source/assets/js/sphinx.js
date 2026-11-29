@@ -18,6 +18,9 @@ const els = {
   sort: document.getElementById("sphinxSort"),
   archived: document.getElementById("sphinxArchived"),
   reset: document.getElementById("sphinx-reset"),
+  toggle: document.getElementById("sphinx-filter-toggle"),
+  panel: document.getElementById("sphinx-filters"),
+  badge: document.getElementById("sphinx-filter-badge"),
   list: document.getElementById("sphinx-list"),
   count: document.getElementById("sphinx-count"),
   more: document.getElementById("sphinx-more"),
@@ -180,6 +183,12 @@ function writeHash() {
   history.replaceState(null, "", hash ? `${base}#${hash}` : base);
 }
 
+// filters in the collapsible panel that are set (search and sort don't count)
+function activeFilters() {
+  return [els.type.value, els.cat.value, els.archived.checked].filter(Boolean).length
+    + ranges.filter(range => range.active).length;
+}
+
 function filtered() {
   return Object.keys(FILTERS).some(el => els[el].value.trim()) || ranges.some(range => range.active)
     || els.archived.checked;
@@ -208,6 +217,10 @@ function render() {
     : `${results.length} of ${total} packages`;
   els.more.hidden = results.length <= shown;
   els.reset.hidden = !filtered();
+  const count = activeFilters();
+  els.badge.hidden = !count;
+  els.badge.textContent = count;
+  els.toggle.title = count ? `Filters (${count} active)` : "Filters";
 }
 
 function update() {
@@ -236,6 +249,11 @@ axios.get('/assets/json/sphinx.json').then(response => {
     .forEach(el => el.addEventListener("change", update));
   // filter while dragging; the list is small enough to re-render per step
   ranges.forEach(range => [range.min, range.max].forEach(input => input.addEventListener("input", update)));
+  els.toggle.addEventListener("click", () => {
+    const open = els.panel.hidden;
+    els.panel.hidden = !open;
+    els.toggle.setAttribute("aria-expanded", String(open));
+  });
   els.reset.addEventListener("click", () => {
     Object.keys(FILTERS).forEach(el => { els[el].value = ""; });
     els.archived.checked = false;

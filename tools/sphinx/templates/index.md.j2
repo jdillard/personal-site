@@ -22,8 +22,16 @@ js_includes:
 <form id="sphinx-controls" class="sphinx-controls" role="search" onsubmit="return false">
   <span class="avy-picker sphinx-search">
     <label for="sphinxQuery">Search</label>
-    <input class="avy-select sphinx-input" id="sphinxQuery" type="search" placeholder="markdown, mermaid, dark mode…" autocomplete="off">
+    <span class="sphinx-searchbar">
+      <input class="avy-select sphinx-input" id="sphinxQuery" type="search" placeholder="markdown, mermaid, dark mode…" autocomplete="off">
+      <button id="sphinx-filter-toggle" class="sphinx-filter-toggle" type="button" aria-expanded="false" aria-controls="sphinx-filters" title="Filters">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 6h18M7 12h10M10 18h4" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="square"/></svg>
+        <span class="tw-sr-only">Filters</span>
+        <span id="sphinx-filter-badge" class="sphinx-filter-badge" hidden></span>
+      </button>
+    </span>
   </span>
+  <div id="sphinx-filters" class="sphinx-filter-panel" hidden>
   <span class="avy-picker">
     <label for="sphinxType">Type</label>
     <select class="avy-select" id="sphinxType">
@@ -66,11 +74,12 @@ js_includes:
   <label class="sphinx-check" for="sphinxArchived">
     <input id="sphinxArchived" type="checkbox"> Show archived
   </label>
-  <p class="sphinx-reset-wrap"><button id="sphinx-reset" class="sphinx-reset fancy-link" type="button" hidden>Clear filters</button></p>
+  </div>
 </form>
 
 <section class="sphinx-results">
-  <p id="sphinx-count" class="sphinx-count" aria-live="polite">Top {{ top | length }} of {{ total }} packages</p>
+  <p class="sphinx-count"><span id="sphinx-count" aria-live="polite">Top {{ top | length }} of {{ total }} packages</span>
+    <button id="sphinx-reset" class="sphinx-reset" type="button" hidden>Clear filters</button></p>
   <ol id="sphinx-list" class="sphinx-cards">
     {% for p in top %}
     {% include "card.html.j2" %}

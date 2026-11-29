@@ -1367,26 +1367,84 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     font-weight: 600;
 }
 
+// search box with the filter toggle attached to its right edge
+.sphinx-searchbar {
+    display: flex;
+}
+
+.sphinx-searchbar .sphinx-input {
+    flex: 1;
+    min-width: 0;
+}
+
+.sphinx-filter-toggle {
+    position: relative;
+    flex: none;
+    width: 2.75rem;
+    margin-left: -1px;
+    color: #777;
+    background: #fff;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    transition: color .1s ease-out, border-color .1s ease-out;
+}
+
+.sphinx-filter-toggle svg {
+    display: block;
+    margin: 0 auto;
+}
+
+.sphinx-filter-toggle:hover,
+.sphinx-filter-toggle:focus-visible,
+.sphinx-filter-toggle[aria-expanded="true"] {
+    outline: none;
+    color: #FF725C;
+    border-color: #FF725C;
+}
+
+// number of active filters, so applied filters show while the panel is closed
+.sphinx-filter-badge {
+    position: absolute;
+    top: -.5rem;
+    right: -.5rem;
+    min-width: 1.1rem;
+    height: 1.1rem;
+    padding: 0 .2rem;
+    font-size: .65rem;
+    font-weight: 700;
+    line-height: 1.1rem;
+    color: #fff;
+    background: #FF725C;
+}
+
+.sphinx-filter-badge[hidden],
+.sphinx-filter-panel[hidden] {
+    display: none;
+}
+
+.sphinx-filter-panel {
+    margin-top: .5rem;
+}
+
 // second row of filters starts on its own line
 .sphinx-break {
     display: block;
     content: "";
 }
 
-.sphinx-reset-wrap {
-    margin: .5rem 0 0;
-    min-height: 1.25rem;
-}
-
 .sphinx-reset {
-    position: relative;
+    margin-left: .5rem;
     padding: 0;
     font: inherit;
-    font-size: .75rem;
     color: #FF725C;
     background: none;
     border: 0;
     cursor: pointer;
+}
+
+.sphinx-reset:hover,
+.sphinx-reset:focus-visible {
+    text-decoration: underline;
 }
 
 .sphinx-reset[hidden] {
