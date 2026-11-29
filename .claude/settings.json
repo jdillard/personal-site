@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(*download-avy-json.py*)",
+      "Bash(*tools/avy/avalanche.py*)",
+      "Bash(*crags.rb*)",
+      "Bash(gh workflow run*)"
+    ]
+  }
+}
