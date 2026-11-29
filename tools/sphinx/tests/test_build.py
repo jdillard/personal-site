@@ -64,6 +64,19 @@ def test_sphinx_requirement(reqs, expected):
     assert build.sphinx_requirement(reqs) == expected
 
 
+@pytest.mark.parametrize("text, expected", [
+    ("An extended [CommonMark](https://spec.commonmark.org/) compliant parser,",
+     "An extended CommonMark compliant parser,"),
+    ("Docs with `Sphinx <https://sphinx-doc.org>`_ themes", "Docs with Sphinx themes"),
+    ("An extension to Sphinx :code:`autodoc` for types", "An extension to Sphinx autodoc for types"),
+    ("Allows the `feature-flag` and ``other`` directives", "Allows the feature-flag and other directives"),
+    ("**DEPRECATED** A Sphinx extension", "DEPRECATED A Sphinx extension"),
+    ("  plain   text  ", "plain text"),
+])
+def test_plain(text, expected):
+    assert build.plain(text) == expected
+
+
 def test_score_bounds():
     assert build.score(0, None, None, False, TODAY) == 0
     assert build.score(10**6, 10**4, TODAY, False, TODAY) == 10

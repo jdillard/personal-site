@@ -81,6 +81,22 @@ def sphinx_requirement(requires_dist):
     return None
 
 
+MARKUP = [
+    (re.compile(r"\[([^\]]+)\]\([^)]*\)"), r"\1"),   # [text](url)
+    (re.compile(r"`([^`<]+?)\s*<[^>]+>`_{1,2}"), r"\1"),  # `text <url>`_
+    (re.compile(r":[\w:-]+:`([^`]+)`"), r"\1"),          # :role:`text`
+    (re.compile(r"`{1,2}([^`]+)`{1,2}"), r"\1"),         # `code`, ``code``
+    (re.compile(r"\*\*([^*]+)\*\*|__([^_]+)__"), lambda m: m.group(1) or m.group(2)),  # **bold**
+]
+
+
+def plain(text):
+    """PyPI summaries are plain text, but some carry Markdown or reST markup; keep the words."""
+    for pattern, repl in MARKUP:
+        text = pattern.sub(repl, text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def links(row, slug, repo):
     urls = parse_project_urls(row)
     out = {"pypi": f"https://pypi.org/project/{slug}/", "pepy": f"https://pepy.tech/projects/{slug}"}
@@ -174,7 +190,7 @@ def build_packages(config, metadata, downloads, github, today):
             "slug": slug,
             "name": row.get("name") or slug,
             "version": row.get("version"),
-            "summary": (ov.get("summary") or row.get("summary") or "").strip(),
+            "summary": plain(ov.get("summary") or row.get("summary") or ""),
             "keywords": row.get("keywords") or "",
             "classifiers": classifiers,
             "type": ptype,
