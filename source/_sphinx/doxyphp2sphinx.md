@@ -25,11 +25,26 @@ description: "API Documentation generator for PHP projects which use Sphinx."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>May 2018 (2 releases)</td></tr><tr><th>Last commit</th><td>February 2021</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>May 2018 (2 releases)</td></tr><tr><th>GitHub</th><td>3 open issues · 0 open pull requests · 2 forks</td></tr><tr><th>Last commit</th><td>February 2021</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/mike42/doxyphp2sphinx" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/doxyphp2sphinx/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/doxyphp2sphinx" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.6, which reached end of life in December 2021. If it runs on newer versions, say so.
+      <pre><code>classifiers = [
+    &quot;Programming Language :: Python :: 3.11&quot;,
+    &quot;Programming Language :: Python :: 3.12&quot;,
+    &quot;Programming Language :: Python :: 3.13&quot;,
+    &quot;Programming Language :: Python :: 3.14&quot;,
+    &quot;Programming Language :: Python :: 3.15&quot;,
+]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

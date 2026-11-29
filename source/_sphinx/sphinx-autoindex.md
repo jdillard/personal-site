@@ -25,11 +25,21 @@ description: "Sphinx extension to automatically index the source code for autodo
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>First released</th><td>May 2025 (6 releases)</td></tr><tr><th>Last commit</th><td>November 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>May 2025 (6 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://mickaeldescamps.github.io/sphinx-autoindex" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/mickaeldescamps/sphinx-autoindex" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-autoindex/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-autoindex" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Declare the license.</strong> PyPI lists no license. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;&lt;SPDX identifier&gt;&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

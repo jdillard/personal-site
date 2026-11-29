@@ -27,11 +27,21 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>Sphinx</th><td>&gt;=1.2</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>August 2024 (1 release)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>August 2024 (1 release)</td></tr>  </table>
 
   <p class="sphinx-links">
     <a class="brutal-button" href="https://pypi.org/project/sphinx-link-graph/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-link-graph" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Link the source code.</strong> PyPI lists no repository URL, so stars, activity, and the Source link can&#x27;t be shown.
+      <pre><code>[project.urls]
+Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

@@ -25,10 +25,11 @@ description: "Sphinx extension that adds traceability within documentation"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>Sphinx</th><td>&gt;=1.3</td></tr><tr><th>License</th><td>Apache 2.0</td></tr><tr><th>First released</th><td>January 2016 (4 releases)</td></tr><tr><th>Last commit</th><td>January 2019</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>First released</th><td>January 2016 (4 releases)</td></tr><tr><th>GitHub</th><td>5 open issues · 2 open pull requests · 5 forks</td></tr><tr><th>Last commit</th><td>January 2019</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/t4ngo/sphinxcontrib-traceables" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-traceables/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-traceables" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

@@ -25,10 +25,11 @@ description: "Integrates doxygen html documentation with sphinx."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Python</th><td>&lt;3.15,&gt;=3.9</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>June 2022 (29 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>June 2022 (29 releases)</td></tr><tr><th>GitHub</th><td>29 open issues · 5 open pull requests · 17 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://boschglobal.github.io/doxysphinx/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/boschglobal/doxysphinx" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/doxysphinx/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/doxysphinx" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

@@ -25,10 +25,11 @@ description: "Pagefind search component for Sphinx."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a>, <a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>March 2025 (3 releases)</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a>, <a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>First released</th><td>March 2025 (3 releases)</td></tr><tr><th>GitHub</th><td>7 open issues · 5 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://atsphinx.github.io/pagefind" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/atsphinx/pagefind" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/atsphinx-pagefind/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/atsphinx-pagefind" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

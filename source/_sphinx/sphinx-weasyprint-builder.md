@@ -25,11 +25,26 @@ description: "A Sphinx PDF builder using WeasyPrint"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>License</th><td>EUPL 1.2</td></tr><tr><th>First released</th><td>June 2020 (4 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>June 2020 (4 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://procrastinator.nerv-project.eu/nerv-project/sphinx_weasyprint_builder" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-weasyprint-builder/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-weasyprint-builder" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.9, which reached end of life in October 2025. If it runs on newer versions, say so.
+      <pre><code>classifiers = [
+    &quot;Programming Language :: Python :: 3.11&quot;,
+    &quot;Programming Language :: Python :: 3.12&quot;,
+    &quot;Programming Language :: Python :: 3.13&quot;,
+    &quot;Programming Language :: Python :: 3.14&quot;,
+    &quot;Programming Language :: Python :: 3.15&quot;,
+]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -89,7 +104,7 @@ description: "A Sphinx PDF builder using WeasyPrint"
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>531</dd></div>
+        <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>

@@ -25,11 +25,26 @@ description: "Sphinx extension for embedding sequences of file alterations"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>April 2013 (14 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>April 2013 (14 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://bitbucket.org/masklinn/sphinx-patchqueue" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-patchqueue/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-patchqueue" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.7, which reached end of life in June 2023. If it runs on newer versions, say so.
+      <pre><code>classifiers = [
+    &quot;Programming Language :: Python :: 3.11&quot;,
+    &quot;Programming Language :: Python :: 3.12&quot;,
+    &quot;Programming Language :: Python :: 3.13&quot;,
+    &quot;Programming Language :: Python :: 3.14&quot;,
+    &quot;Programming Language :: Python :: 3.15&quot;,
+]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -115,7 +130,7 @@ description: "Sphinx extension for embedding sequences of file alterations"
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-jsmath is a sphinx extension which renders displayed maths in HTML via JavaScript</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>18.1M<small>/mo</small></dd></div>

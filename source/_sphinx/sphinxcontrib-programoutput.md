@@ -25,10 +25,11 @@ description: "Sphinx extension to include program output"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Sphinx</th><td>&gt;=5.0.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>November 2016 (11 releases)</td></tr><tr><th>Last commit</th><td>August 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>November 2016 (11 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 0 open pull requests · 24 forks</td></tr><tr><th>Last commit</th><td>August 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxcontrib-programoutput.readthedocs.io/en/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/opennti/sphinxcontrib-programoutput" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-programoutput/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-programoutput" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

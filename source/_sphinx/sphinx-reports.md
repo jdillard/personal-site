@@ -25,10 +25,11 @@ description: "A Sphinx extension providing reports and summaries embedded in doc
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>Sphinx</th><td>&lt;10.0,&gt;=9.1</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>January 2024 (27 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>First released</th><td>January 2024 (27 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://pyTooling.GitHub.io/sphinx_reports" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/pytooling/sphinx_reports" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-reports/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-reports" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

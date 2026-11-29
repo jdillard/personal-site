@@ -25,10 +25,11 @@ description: "A sphinx extension that automatically documents argparse commands 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Python</th><td>&gt;=3.6</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>February 2022 (1 release)</td></tr><tr><th>Last commit</th><td>February 2022</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>February 2022 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 1 open pull request · 0 forks</td></tr><tr><th>Last commit</th><td>February 2022</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/ultmaster/sphinx-argparse" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-argparse-nni/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-argparse-nni" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

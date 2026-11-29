@@ -4,7 +4,7 @@ layout: page
 tool: sphinx
 title: "sphinx-autodoc-variants - Sphinx extension"
 title_override: "sphinx-autodoc-variants<br /><small class=\"tw-text-2xl\">Sphinx extension</small>"
-description: "An extension for sphinx to allow automatic documentation of `variants` functions."
+description: "An extension for sphinx to allow automatic documentation of variants functions."
 sitemap: false
 robots: noindex
 ---
@@ -16,7 +16,7 @@ robots: noindex
 / <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">An extension for sphinx to allow automatic documentation of `variants` functions.</p>
+<p class="sphinx-lede">An extension for sphinx to allow automatic documentation of variants functions.</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>65<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>0</dd></div>
@@ -27,11 +27,26 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Python</th><td>&gt;=2.7,!=3.0.*,!=3.1.*,!=3.2.*,!=3.3.*</td></tr><tr><th>License</th><td>Apache 2.0</td></tr><tr><th>First released</th><td>May 2018 (1 release)</td></tr><tr><th>Last commit</th><td>May 2018</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>May 2018 (1 release)</td></tr><tr><th>GitHub</th><td>3 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>May 2018</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/python-variants/sphinx_autodoc_variants" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-autodoc-variants/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-autodoc-variants" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.6, which reached end of life in December 2021. If it runs on newer versions, say so.
+      <pre><code>classifiers = [
+    &quot;Programming Language :: Python :: 3.11&quot;,
+    &quot;Programming Language :: Python :: 3.12&quot;,
+    &quot;Programming Language :: Python :: 3.13&quot;,
+    &quot;Programming Language :: Python :: 3.14&quot;,
+    &quot;Programming Language :: Python :: 3.15&quot;,
+]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -135,7 +150,7 @@ robots: noindex
   "@context": "https://schema.org",
   "@type": "SoftwareSourceCode",
   "name": "sphinx-autodoc-variants",
-  "description": "An extension for sphinx to allow automatic documentation of `variants` functions.",
+  "description": "An extension for sphinx to allow automatic documentation of variants functions.",
   "programmingLanguage": "Python",
   "codeRepository": "https://github.com/python-variants/sphinx_autodoc_variants",
   "url": "https://pypi.org/project/sphinx-autodoc-variants/",

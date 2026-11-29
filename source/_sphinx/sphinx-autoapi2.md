@@ -25,10 +25,11 @@ description: "Sphinx API documentation generator"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=4.0</td></tr><tr><th>Python</th><td>&gt;=3.7</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>February 2023 (1 release)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>February 2023 (1 release)</td></tr><tr><th>GitHub</th><td>54 open issues · 9 open pull requests · 158 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-autoapi.readthedocs.io/en/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/readthedocs/sphinx-autoapi" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-autoapi2/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-autoapi2" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

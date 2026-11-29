@@ -25,10 +25,11 @@ description: "A theme devised by ANSYS, Inc. for Sphinx documentation."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>Sphinx</th><td>&gt;=6.1.0</td></tr><tr><th>Python</th><td>&lt;4,&gt;=3.12</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>May 2022 (116 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>May 2022 (116 releases)</td></tr><tr><th>GitHub</th><td>6 open issues · 6 open pull requests · 7 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxdocs.ansys.com/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/ansys/ansys-sphinx-theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/ansys-sphinx-theme/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/ansys-sphinx-theme" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar themes</h2>
@@ -74,7 +75,7 @@ description: "A theme devised by ANSYS, Inc. for Sphinx documentation."
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>786</dd></div>
+        <div><dt>Stars</dt><dd>789</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
@@ -89,7 +90,7 @@ description: "A theme devised by ANSYS, Inc. for Sphinx documentation."
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>

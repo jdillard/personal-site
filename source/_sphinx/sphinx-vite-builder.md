@@ -25,10 +25,11 @@ description: "PEP 517 build backend + Sphinx extension that orchestrates Vite vi
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Sphinx</th><td>&gt;=8.1</td></tr><tr><th>Python</th><td>&lt;4.0,&gt;=3.10</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>May 2026 (31 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>May 2026 (31 releases)</td></tr><tr><th>GitHub</th><td>5 open issues · 2 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/git-pull/gp-sphinx" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-vite-builder/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-vite-builder" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -89,7 +90,7 @@ description: "PEP 517 build backend + Sphinx extension that orchestrates Vite vi
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>531</dd></div>
+        <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>

@@ -17,7 +17,7 @@ description: "Sphinx extension for documenting Omni commands"
 <p class="sphinx-lede">Sphinx extension for documenting Omni commands</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>452<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>0</dd></div>
     <div><dt>Latest</dt><dd>0.0.1<small>Nov 2024</small></dd></div>
     <div><dt>Score</dt><dd>2<small>/10</small></dd></div>
   </dl>
@@ -25,11 +25,21 @@ description: "Sphinx extension for documenting Omni commands"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=4.0</td></tr><tr><th>Python</th><td>&gt;=3.8</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>November 2024 (1 release)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>November 2024 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>July 2026</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/omnicli-sphinx/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://omnicli.dev" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/omnicli/sphinx-extension" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/omnicli-sphinx/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/omnicli-sphinx" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;MIT&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -135,7 +145,8 @@ description: "Sphinx extension for documenting Omni commands"
   "name": "omnicli-sphinx",
   "description": "Sphinx extension for documenting Omni commands",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/omnicli-sphinx/",
+  "codeRepository": "https://github.com/omnicli/sphinx-extension",
+  "url": "https://omnicli.dev",
   "license": "MIT",
   "version": "0.0.1",
   "dateModified": "2024-11-29",

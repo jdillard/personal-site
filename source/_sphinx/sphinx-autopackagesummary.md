@@ -25,10 +25,11 @@ description: "Sphinx extension to automatically generate autosummary tables for 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.5</td></tr><tr><th>License</th><td>Public Domain</td></tr><tr><th>First released</th><td>October 2019 (5 releases)</td></tr><tr><th>Last commit</th><td>April 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>October 2019 (5 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>April 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/rdb/sphinx-autopackagesummary" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-autopackagesummary/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-autopackagesummary" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

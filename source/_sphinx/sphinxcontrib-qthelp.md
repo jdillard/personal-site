@@ -14,7 +14,7 @@ description: "sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp do
 / <a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp documents</p>
+<p class="sphinx-lede">sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp documents</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>17.7M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>2</dd></div>
@@ -25,10 +25,11 @@ description: "sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp do
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>January 2019 (10 releases)</td></tr><tr><th>Last commit</th><td>October 2024</td></tr>  </table>
+<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>January 2019 (10 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 4 open pull requests · 15 forks</td></tr><tr><th>Last commit</th><td>October 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://www.sphinx-doc.org/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/sphinxcontrib-qthelp" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-qthelp/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-qthelp" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -89,7 +90,7 @@ description: "sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp do
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>531</dd></div>
+        <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>

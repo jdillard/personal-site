@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>Sphinx</th><td>&lt;9.0,&gt;=5.0</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>January 2026 (1 release)</td></tr><tr><th>Last commit</th><td>January 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>First released</th><td>January 2026 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>January 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://patdhlk.github.io/sphinx-needs-tree-map" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/patdhlk/sphinx-needs-tree-map" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-needs-tree-map/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-needs-tree-map" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

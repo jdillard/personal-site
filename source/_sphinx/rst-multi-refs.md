@@ -27,11 +27,24 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>Apache Software</td></tr><tr><th>First released</th><td>February 2024 (1 release)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>February 2024 (1 release)</td></tr>  </table>
 
   <p class="sphinx-links">
     <a class="brutal-button" href="https://pypi.org/project/rst-multi-refs/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/rst-multi-refs" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Link the source code.</strong> PyPI lists no repository URL, so stars, activity, and the Source link can&#x27;t be shown.
+      <pre><code>[project.urls]
+Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;&lt;SPDX identifier&gt;&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -91,7 +104,7 @@ robots: noindex
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>531</dd></div>
+        <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>

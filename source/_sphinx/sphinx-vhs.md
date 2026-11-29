@@ -25,10 +25,11 @@ description: "Sphinx plugin that generates terminal GIFs using charm's VHS"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>&lt;10.0,&gt;=8.0</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>June 2023 (15 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>First released</th><td>June 2023 (15 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 1 open pull request · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-vhs.readthedocs.io/en/stable/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-contrib/vhs" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-vhs/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-vhs" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "Sphinx plugin that generates terminal GIFs using charm's VHS"
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

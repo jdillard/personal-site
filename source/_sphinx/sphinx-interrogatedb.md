@@ -25,10 +25,11 @@ description: "Sphinx extension to enhance autodoc for interrogated modules"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=2.2.0</td></tr><tr><th>License</th><td>Modified BSD License</td></tr><tr><th>First released</th><td>November 2019 (11 releases)</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>November 2019 (11 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/panda3d/sphinx-interrogatedb" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-interrogatedb/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-interrogatedb" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

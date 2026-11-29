@@ -25,10 +25,11 @@ description: "Sphinx extension for autodocumenting localecmd modules"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.8</td></tr><tr><th>License</th><td>BSD-3-Clause</td></tr><tr><th>First released</th><td>December 2025 (12 releases)</td></tr>  </table>
+<tr><th>First released</th><td>December 2025 (12 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://codeberg.org/jbox/sphinx_localecmddoc" rel="noopener">Docs</a><a class="brutal-button" href="https://codeberg.org/jbox/sphinx_localecmddoc" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-localecmddoc/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-localecmddoc" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "Sphinx extension for autodocumenting localecmd modules"
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

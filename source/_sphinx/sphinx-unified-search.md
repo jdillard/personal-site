@@ -25,10 +25,11 @@ description: "Merge search indexes from multiple Sphinx documentation projects."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>October 2026 (7 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>First released</th><td>October 2026 (7 releases)</td></tr><tr><th>GitHub</th><td>4 open issues · 2 open pull requests · 3 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://canonical-sphinx-unified-search.readthedocs-hosted.com/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/canonical/sphinx-unified-search" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-unified-search/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-unified-search" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -40,7 +41,7 @@ description: "Merge search indexes from multiple Sphinx documentation projects."
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx utility that make it easy to translate and to apply translation.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>170.9k<small>/mo</small></dd></div>

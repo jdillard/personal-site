@@ -25,11 +25,24 @@ description: "Sphinx support for documenting DV Flow workflows"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>&gt;=7</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>Apache Software</td></tr><tr><th>First released</th><td>September 2026 (1 release)</td></tr>  </table>
+<tr><th>First released</th><td>September 2026 (1 release)</td></tr>  </table>
 
   <p class="sphinx-links">
     <a class="brutal-button" href="https://pypi.org/project/sphinx-dv-flow/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-dv-flow" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Link the source code.</strong> PyPI lists no repository URL, so stars, activity, and the Source link can&#x27;t be shown.
+      <pre><code>[project.urls]
+Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;&lt;SPDX identifier&gt;&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -41,7 +54,7 @@ description: "Sphinx support for documenting DV Flow workflows"
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

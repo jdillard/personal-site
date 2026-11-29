@@ -25,10 +25,11 @@ description: "Sphinx chart extension using NVD3.js."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>Sphinx</th><td>&gt;=4.0</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>February 2017 (4 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>First released</th><td>February 2017 (4 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 3 open pull requests · 3 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/shkumagai/sphinxcontrib.nvd3" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-nvd3/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-nvd3" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

@@ -14,21 +14,22 @@ description: "Sphinx extension to show tooltips with content embedded when hover
 / <a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">Sphinx extension to show tooltips with content embedded when hover a reference.</p>
+<p class="sphinx-lede">Sphinx extension to show tooltips with content embedded when hover a reference.</p><p class="sphinx-note">The GitHub repository is archived, so this extension is likely no longer maintained.</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>70.5k<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>105</dd></div>
     <div><dt>Latest</dt><dd>1.4.2<small>Nov 2024</small></dd></div>
-    <div><dt>Score</dt><dd>4<small>/10</small></dd></div>
+    <div><dt>Score</dt><dd>5<small>/10</small></dd></div>
   </dl>
 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>Sphinx</th><td>&gt;=5.0</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>August 2019 (20 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>August 2019 (20 releases)</td></tr><tr><th>GitHub</th><td>33 open issues · 1 open pull request · 38 forks</td></tr><tr><th>Last commit</th><td>April 2025</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/sphinx-hoverxref/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://sphinx-hoverxref.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/readthedocs/sphinx-hoverxref" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-hoverxref/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-hoverxref" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -135,7 +136,8 @@ description: "Sphinx extension to show tooltips with content embedded when hover
   "name": "sphinx-hoverxref",
   "description": "Sphinx extension to show tooltips with content embedded when hover a reference.",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/sphinx-hoverxref/",
+  "codeRepository": "https://github.com/readthedocs/sphinx-hoverxref",
+  "url": "https://sphinx-hoverxref.readthedocs.io/",
   "license": "MIT",
   "version": "1.4.2",
   "dateModified": "2024-11-18",

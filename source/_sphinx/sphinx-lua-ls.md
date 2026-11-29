@@ -25,10 +25,11 @@ description: "Automatic documentation generation via EmmyLua/LuaLs"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&lt;10.0,&gt;=8.0</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>March 2025 (24 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>March 2025 (24 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 2 open pull requests · 4 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-lua-ls.readthedocs.io/en/stable/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-contrib/lua-ls" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-lua-ls/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-lua-ls" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

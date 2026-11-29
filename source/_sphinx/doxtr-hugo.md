@@ -25,10 +25,11 @@ description: "Sphinx builder that generates Hugo-ready Markdown and assets from 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a>, <a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Sphinx</th><td>&gt;=5.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>October 2026 (1 release)</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a>, <a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>October 2026 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/doxtr/doxtr-hugo" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/doxtr-hugo/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/doxtr-hugo" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "Sphinx builder that generates Hugo-ready Markdown and assets from 
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
@@ -116,7 +117,7 @@ description: "Sphinx builder that generates Hugo-ready Markdown and assets from 
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>9.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

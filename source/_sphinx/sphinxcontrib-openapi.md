@@ -25,10 +25,11 @@ description: "OpenAPI (fka Swagger) spec renderer for Sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=2.0</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>BSD-3-Clause</td></tr><tr><th>First released</th><td>October 2016 (17 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>October 2016 (17 releases)</td></tr><tr><th>GitHub</th><td>41 open issues · 13 open pull requests · 89 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxcontrib-openapi.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-contrib/openapi" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-openapi/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-openapi" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

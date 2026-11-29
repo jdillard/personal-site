@@ -25,10 +25,11 @@ description: "Link to GitHub issues, pull requests, commits and users from Sphin
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a>, <a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>February 2017 (3 releases)</td></tr><tr><th>Last commit</th><td>April 2020</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a>, <a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>February 2017 (3 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 1 open pull request · 8 forks</td></tr><tr><th>Last commit</th><td>April 2020</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/jupyter/sphinxcontrib_github_alt" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-github-alt/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-github-alt" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

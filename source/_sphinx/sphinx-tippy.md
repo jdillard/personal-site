@@ -17,18 +17,19 @@ description: "Get rich tool tips in your sphinx documentation!"
 <p class="sphinx-lede">Get rich tool tips in your sphinx documentation!</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>46k<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>41</dd></div>
     <div><dt>Latest</dt><dd>0.4.3<small>Apr 2024</small></dd></div>
-    <div><dt>Score</dt><dd>4<small>/10</small></dd></div>
+    <div><dt>Score</dt><dd>5<small>/10</small></dd></div>
   </dl>
 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>Sphinx</th><td>&gt;4</td></tr><tr><th>Python</th><td>&gt;=3.8</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>January 2023 (8 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>First released</th><td>January 2023 (8 releases)</td></tr><tr><th>GitHub</th><td>16 open issues · 7 open pull requests · 12 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/sphinx-tippy/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://sphinx-tippy.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/chrisjsewell/sphinx-tippy" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-tippy/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-tippy" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -135,7 +136,8 @@ description: "Get rich tool tips in your sphinx documentation!"
   "name": "sphinx_tippy",
   "description": "Get rich tool tips in your sphinx documentation!",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/sphinx-tippy/",
+  "codeRepository": "https://github.com/chrisjsewell/sphinx-tippy",
+  "url": "https://sphinx-tippy.readthedocs.io",
   "license": "MIT",
   "version": "0.4.3",
   "dateModified": "2024-04-23",

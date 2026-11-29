@@ -25,10 +25,11 @@ description: "render CLI arguments (sub-commands friendly) defined by argparse m
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=9.0.4</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>February 2021 (44 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>February 2021 (44 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 13 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/tox-dev/sphinx-argparse-cli#sphinx-argparse-cli" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/tox-dev/sphinx-argparse-cli" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-argparse-cli/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-argparse-cli" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

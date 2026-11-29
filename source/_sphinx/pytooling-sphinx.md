@@ -25,10 +25,11 @@ description: "More Sphinx roles, directives and domains."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Sphinx</th><td>&gt;=9.1.1</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>October 2026 (8 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>October 2026 (8 releases)</td></tr><tr><th>GitHub</th><td>5 open issues · 1 open pull request · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://pyTooling.GitHub.io/pyTooling.Sphinx" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/pytooling/pytooling.sphinx" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/pytooling-sphinx/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/pytooling-sphinx" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

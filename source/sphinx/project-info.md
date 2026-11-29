@@ -376,7 +376,7 @@ permalink: /sphinx/project-info
       <p class="sphinx-summary">Keep your sphinx docs in sync with your code.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>341<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Jun 2024</dd></div>
       </dl>
     </li>

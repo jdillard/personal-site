@@ -19,7 +19,7 @@ robots: noindex
 <p class="sphinx-lede">Jupyter Notebook → reStructuredText Cells</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>80<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>2</dd></div>
     <div><dt>Latest</dt><dd>2024.9.15<small>Sep 2024</small></dd></div>
     <div><dt>Score</dt><dd>1<small>/10</small></dd></div>
   </dl>
@@ -27,11 +27,21 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>September 2024 (1 release)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>First released</th><td>September 2024 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>September 2024</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/jupyter-cell/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://github.com/xames3/jupyter-cell/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/xames3/jupyter-cell" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/jupyter-cell/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/jupyter-cell" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;MIT&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar themes</h2>
   <ul class="sphinx-cards">
@@ -76,7 +86,7 @@ robots: noindex
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>786</dd></div>
+        <div><dt>Stars</dt><dd>789</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
@@ -91,7 +101,7 @@ robots: noindex
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>
@@ -137,7 +147,8 @@ robots: noindex
   "name": "jupyter-cell",
   "description": "Jupyter Notebook → reStructuredText Cells",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/jupyter-cell/",
+  "codeRepository": "https://github.com/xames3/jupyter-cell",
+  "url": "https://github.com/xames3/jupyter-cell/",
   "license": "MIT",
   "version": "2024.9.15",
   "dateModified": "2024-09-15",

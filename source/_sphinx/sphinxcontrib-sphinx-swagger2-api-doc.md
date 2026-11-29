@@ -25,11 +25,29 @@ description: "a tools for sphinx gen doc from swagger2 api"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Python</th><td>&gt;3.0</td></tr><tr><th>License</th><td>BSD 2</td></tr><tr><th>First released</th><td>April 2018 (11 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>April 2018 (11 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="http://www.sphinx-doc.org/" rel="noopener">Docs</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-sphinx-swagger2-api-doc/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-sphinx-swagger2-api-doc" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Link the source code.</strong> PyPI lists no repository URL, so stars, activity, and the Source link can&#x27;t be shown.
+      <pre><code>[project.urls]
+Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
+    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.5, which reached end of life in September 2020. If it runs on newer versions, say so.
+      <pre><code>classifiers = [
+    &quot;Programming Language :: Python :: 3.11&quot;,
+    &quot;Programming Language :: Python :: 3.12&quot;,
+    &quot;Programming Language :: Python :: 3.13&quot;,
+    &quot;Programming Language :: Python :: 3.14&quot;,
+    &quot;Programming Language :: Python :: 3.15&quot;,
+]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

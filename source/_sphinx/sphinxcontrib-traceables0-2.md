@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>Sphinx</th><td>&gt;=2.1</td></tr><tr><th>License</th><td>Apache 2.0</td></tr><tr><th>First released</th><td>July 2020 (1 release)</td></tr><tr><th>Last commit</th><td>July 2020</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>First released</th><td>July 2020 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>July 2020</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/superzerg/sphinxcontrib-traceables" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-traceables0-2/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-traceables0-2" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

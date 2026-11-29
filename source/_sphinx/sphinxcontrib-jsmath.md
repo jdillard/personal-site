@@ -14,7 +14,7 @@ description: "sphinxcontrib-jsmath is a sphinx extension which renders displayed
 / <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">sphinxcontrib-jsmath is a sphinx extension which renders displayed maths in HTML via JavaScript</p>
+<p class="sphinx-lede">sphinxcontrib-jsmath is a sphinx extension which renders displayed maths in HTML via JavaScript</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>18.1M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>4</dd></div>
@@ -25,10 +25,11 @@ description: "sphinxcontrib-jsmath is a sphinx extension which renders displayed
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>January 2019 (3 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>January 2019 (3 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 2 open pull requests · 15 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://www.sphinx-doc.org/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/sphinxcontrib-jsmath" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-jsmath/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-jsmath" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

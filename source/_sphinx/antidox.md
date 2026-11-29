@@ -25,10 +25,11 @@ description: "Sphinx extension to extract and insert Doxygen documentation."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>April 2019 (5 releases)</td></tr><tr><th>Last commit</th><td>January 2021</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>April 2019 (5 releases)</td></tr><tr><th>GitHub</th><td>5 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>January 2021</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://antidox.readthedocs.io/en/latest/index.html" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/jcarrano/antidox" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/antidox/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/antidox" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

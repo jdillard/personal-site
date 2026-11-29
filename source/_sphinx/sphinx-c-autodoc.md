@@ -25,10 +25,11 @@ description: "A sphinx autodoc extension for c modules"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=5.0</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>The Unlicense (Unlicense)</td></tr><tr><th>First released</th><td>March 2020 (18 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>March 2020 (18 releases)</td></tr><tr><th>GitHub</th><td>3 open issues · 1 open pull request · 2 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-c-autodoc.readthedocs.io/en/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/speedyleion/sphinx-c-autodoc" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-c-autodoc/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-c-autodoc" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

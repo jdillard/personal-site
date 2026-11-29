@@ -25,11 +25,26 @@ description: "Embedding diagrams rendered with Graphviz."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>Sphinx</th><td>&gt;=2.3.1</td></tr><tr><th>Python</th><td>&gt;=3.4</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>January 2020 (2 releases)</td></tr><tr><th>Last commit</th><td>January 2022</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>January 2020 (2 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>January 2022</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://btd-sphinx-graphviz.readthedocs.io/en/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/buildthedocs/sphinx.graphviz" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/btd-sphinx-graphviz/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/btd-sphinx-graphviz" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.8, which reached end of life in October 2024. If it runs on newer versions, say so.
+      <pre><code>classifiers = [
+    &quot;Programming Language :: Python :: 3.11&quot;,
+    &quot;Programming Language :: Python :: 3.12&quot;,
+    &quot;Programming Language :: Python :: 3.13&quot;,
+    &quot;Programming Language :: Python :: 3.14&quot;,
+    &quot;Programming Language :: Python :: 3.15&quot;,
+]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

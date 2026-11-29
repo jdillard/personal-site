@@ -27,11 +27,21 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>Sphinx</th><td>&gt;=6.0.0</td></tr><tr><th>License</th><td>GNU General Public v3 (GPLv3)</td></tr><tr><th>First released</th><td>February 2025 (1 release)</td></tr><tr><th>Last commit</th><td>February 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>February 2025 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>February 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://pace-neutrons.github.io/inline_reference/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/pace-neutrons/inline_reference" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/inline-reference/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/inline-reference" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;&lt;SPDX identifier&gt;&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

@@ -25,10 +25,11 @@ description: "Extended sphinx autodoc including automatic autosummaries"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Sphinx</th><td>&lt;10.0,&gt;=4.0</td></tr><tr><th>Python</th><td>&gt;=3.7</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>September 2016 (29 releases)</td></tr><tr><th>Last commit</th><td>March 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>September 2016 (29 releases)</td></tr><tr><th>GitHub</th><td>9 open issues · 0 open pull requests · 15 forks</td></tr><tr><th>Last commit</th><td>March 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://autodocsumm.readthedocs.io/en/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/chilipp/autodocsumm" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/autodocsumm/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/autodocsumm" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

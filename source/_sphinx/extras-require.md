@@ -25,10 +25,11 @@ description: "Display a warning at the top of module documentation that it has a
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>Sphinx</th><td>&gt;=3.3.0</td></tr><tr><th>Python</th><td>&gt;=3.6</td></tr><tr><th>License</th><td>BSD-3-Clause</td></tr><tr><th>First released</th><td>May 2020 (15 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>First released</th><td>May 2020 (15 releases)</td></tr><tr><th>GitHub</th><td>3 open issues · 1 open pull request · 1 fork</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://extras-require.readthedocs.io/en/latest" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-toolbox/extras_require" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/extras-require/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/extras-require" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

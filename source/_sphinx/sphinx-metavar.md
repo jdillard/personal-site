@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>License</th><td>The Unlicense (Unlicense)</td></tr><tr><th>First released</th><td>January 2022 (4 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>January 2022 (4 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-metavar.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://gitlab.com/jeanas/sphinx-metavar" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-metavar/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-metavar" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

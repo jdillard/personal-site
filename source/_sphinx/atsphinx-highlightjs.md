@@ -25,10 +25,11 @@ description: "Override code-block output for highlight.js."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>any version</td></tr><tr><th>License</th><td>Apache Software</td></tr><tr><th>First released</th><td>October 2023 (2 releases)</td></tr><tr><th>Last commit</th><td>October 2023</td></tr>  </table>
+<tr><th>First released</th><td>October 2023 (2 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>October 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/atsphinx/highlightjs" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/atsphinx-highlightjs/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/atsphinx-highlightjs" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "Override code-block output for highlight.js."
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

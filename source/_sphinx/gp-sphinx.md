@@ -25,10 +25,11 @@ description: "Shared Sphinx documentation platform for git-pull projects"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>Sphinx</th><td>&lt;9,&gt;=8.1</td></tr><tr><th>Python</th><td>&lt;4.0,&gt;=3.10</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>April 2026 (47 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>April 2026 (47 releases)</td></tr><tr><th>GitHub</th><td>5 open issues · 2 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://gp-sphinx.git-pull.com" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/git-pull/gp-sphinx" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/gp-sphinx/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/gp-sphinx" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

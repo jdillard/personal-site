@@ -25,10 +25,11 @@ description: "sphinx-github-role"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>November 2021 (3 releases)</td></tr><tr><th>Last commit</th><td>February 2022</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>November 2021 (3 releases)</td></tr><tr><th>GitHub</th><td>4 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>February 2022</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-github-role.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/astrojuanlu/sphinx-github-role" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-github-role/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-github-role" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

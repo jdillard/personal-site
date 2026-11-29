@@ -25,10 +25,11 @@ description: "Sphinx extension to setup Reveal.js CopyCode plugin with sphinx-re
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.3</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>MIT License</td></tr><tr><th>First released</th><td>September 2024 (8 releases)</td></tr><tr><th>Last commit</th><td>October 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>September 2024 (8 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>October 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/ftnext/sphinx-revealjs-copycode" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-revealjs-copycode/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-revealjs-copycode" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -89,7 +90,7 @@ description: "Sphinx extension to setup Reveal.js CopyCode plugin with sphinx-re
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>531</dd></div>
+        <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>

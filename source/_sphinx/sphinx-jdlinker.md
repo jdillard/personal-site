@@ -25,10 +25,11 @@ description: "A sphinx extension designed to allow you to create links to a Java
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>July 2016 (14 releases)</td></tr><tr><th>Last commit</th><td>July 2021</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>July 2016 (14 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>July 2021</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/NariKiro/sphinx-JDLinker" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/narikiro/sphinx-jdlinker" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-jdlinker/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-jdlinker" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

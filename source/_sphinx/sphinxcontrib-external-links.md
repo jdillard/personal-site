@@ -25,10 +25,11 @@ description: "Sphinx extension for easily adding reusable external links."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a>, <a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>Sphinx</th><td>&lt;10,&gt;=7.2</td></tr><tr><th>Python</th><td>&lt;4,&gt;=3.9</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>April 2024 (3 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a>, <a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>April 2024 (3 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 10 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxcontribexternal-links.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/finleyfamily/sphinxcontrib.external-links" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-external-links/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-external-links" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

@@ -17,7 +17,7 @@ description: "Keep your sphinx docs in sync with your code."
 <p class="sphinx-lede">Keep your sphinx docs in sync with your code.</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>341<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>7</dd></div>
     <div><dt>Latest</dt><dd>0.4.1<small>Jun 2024</small></dd></div>
     <div><dt>Score</dt><dd>2<small>/10</small></dd></div>
   </dl>
@@ -25,10 +25,11 @@ description: "Keep your sphinx docs in sync with your code."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.7</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>April 2020 (8 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>April 2020 (8 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 3 open pull requests · 2 forks</td></tr><tr><th>Last commit</th><td>August 2024</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/sphinx-gitref/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://sphinx-gitref.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/radiac/sphinx-gitref" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-gitref/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-gitref" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -135,7 +136,8 @@ description: "Keep your sphinx docs in sync with your code."
   "name": "sphinx-gitref",
   "description": "Keep your sphinx docs in sync with your code.",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/sphinx-gitref/",
+  "codeRepository": "https://github.com/radiac/sphinx-gitref",
+  "url": "https://sphinx-gitref.readthedocs.io/",
   "license": "BSD",
   "version": "0.4.1",
   "dateModified": "2024-06-09",

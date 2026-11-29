@@ -25,10 +25,11 @@ description: "Sphinx extension that automatically documents click applications"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=4.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>MIT License</td></tr><tr><th>First released</th><td>April 2017 (45 releases)</td></tr><tr><th>Last commit</th><td>December 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>April 2017 (45 releases)</td></tr><tr><th>GitHub</th><td>17 open issues · 5 open pull requests · 58 forks</td></tr><tr><th>Last commit</th><td>December 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-click.readthedocs.io/en/latest" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/click-contrib/sphinx-click" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-click/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-click" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

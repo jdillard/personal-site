@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Sphinx</th><td>&gt;=4.0</td></tr><tr><th>Python</th><td>&gt;=3.7</td></tr><tr><th>License</th><td>BSD 2-Clause</td></tr><tr><th>First released</th><td>November 2021 (2 releases)</td></tr><tr><th>Last commit</th><td>January 2023</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>November 2021 (2 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>January 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/SamWilsn/picklebuilder" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/samwilsn/picklebuilder" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/picklebuilder/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/picklebuilder" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -91,7 +92,7 @@ robots: noindex
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>531</dd></div>
+        <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>

@@ -25,10 +25,11 @@ description: "Sphinx directive to add unselectable prompt"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>BSD-3-Clause</td></tr><tr><th>First released</th><td>October 2013 (17 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>First released</th><td>October 2013 (17 releases)</td></tr><tr><th>GitHub</th><td>11 open issues · 2 open pull requests · 7 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/sbrunner/sphinx-prompt" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-prompt/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-prompt" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -111,7 +112,7 @@ description: "Sphinx directive to add unselectable prompt"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupyter-cache">jupyter-cache</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
+        <span class="sphinx-score" title="score out of 10">6</span>
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
@@ -119,7 +120,7 @@ description: "Sphinx directive to add unselectable prompt"
       <p class="sphinx-summary">A defined interface for working with a cache of jupyter notebooks.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>733.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>60</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
     </li>

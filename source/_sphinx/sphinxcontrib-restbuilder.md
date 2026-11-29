@@ -25,10 +25,11 @@ description: "Sphinx extension to output reST files."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Python</th><td>&gt;=2.7,!=3.0.*,!=3.1.*,!=3.2.*,!=3.3.*,!=3.4.*</td></tr><tr><th>License</th><td>BSD 2-Clause</td></tr><tr><th>First released</th><td>August 2013 (4 releases)</td></tr><tr><th>Last commit</th><td>December 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>August 2013 (4 releases)</td></tr><tr><th>GitHub</th><td>8 open issues · 2 open pull requests · 27 forks</td></tr><tr><th>Last commit</th><td>December 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/sphinx-contrib/restbuilder" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-restbuilder/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-restbuilder" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -89,7 +90,7 @@ description: "Sphinx extension to output reST files."
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>531</dd></div>
+        <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>

@@ -25,10 +25,11 @@ description: "Click-to-enlarge images for Sphinx documentation"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>Sphinx</th><td>&lt;10.0,&gt;=7.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>GPL-3.0-or-later</td></tr><tr><th>First released</th><td>July 2026 (3 releases)</td></tr><tr><th>Last commit</th><td>July 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>July 2026 (3 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>July 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://aputtu.github.io/sphinx-lightbox/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/aputtu/sphinx-lightbox" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-lightbox/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-lightbox" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

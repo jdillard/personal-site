@@ -25,11 +25,29 @@ description: "sphinx-ref-in-plantuml-hyperlinks is a Sphinx extension to resolve
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>Sphinx</th><td>&gt;=6.1.3</td></tr><tr><th>Python</th><td>&lt;4.0,&gt;=3.10</td></tr><tr><th>First released</th><td>April 2024 (7 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>First released</th><td>April 2024 (7 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
     <a class="brutal-button" href="https://pypi.org/project/sphinx-ref-in-plantuml-hyperlinks/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-ref-in-plantuml-hyperlinks" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Link the source code.</strong> PyPI lists no repository URL, so stars, activity, and the Source link can&#x27;t be shown.
+      <pre><code>[project.urls]
+Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
+    <li><strong>Add the Sphinx classifiers.</strong> Without these, the package doesn&#x27;t show up in PyPI&#x27;s Sphinx listings. The second says what kind of package it is: Extension, Theme, or Domain.
+      <pre><code>classifiers = [
+    &quot;Framework :: Sphinx&quot;,
+    &quot;Framework :: Sphinx :: Extension&quot;,
+]</code></pre></li>
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;&lt;SPDX identifier&gt;&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

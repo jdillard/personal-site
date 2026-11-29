@@ -25,10 +25,11 @@ description: "Sphinx builder for i18n site on single deployment"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a>, <a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>Sphinx</th><td>&gt;=8.0.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>March 2024 (9 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a>, <a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>First released</th><td>March 2024 (9 releases)</td></tr><tr><th>GitHub</th><td>6 open issues · 10 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://atsphinx.github.io/mini18n/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/atsphinx/mini18n" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/atsphinx-mini18n/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/atsphinx-mini18n" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -89,7 +90,7 @@ description: "Sphinx builder for i18n site on single deployment"
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>531</dd></div>
+        <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>

@@ -25,11 +25,21 @@ description: "A Sphinx extension for replacing the built-in search with Algolia 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>Sphinx</th><td>&lt;10,&gt;7</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>First released</th><td>July 2023 (16 releases)</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>First released</th><td>July 2023 (16 releases)</td></tr><tr><th>GitHub</th><td>8 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-docsearch.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/algolia/sphinx-docsearch" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-docsearch/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-docsearch" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Declare the license.</strong> PyPI lists no license. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;&lt;SPDX identifier&gt;&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -40,7 +50,7 @@ description: "A Sphinx extension for replacing the built-in search with Algolia 
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx utility that make it easy to translate and to apply translation.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>170.9k<small>/mo</small></dd></div>

@@ -25,10 +25,11 @@ description: "Autodoc extension to pretty print canned SA queries"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=4</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>GPL-3.0-or-later</td></tr><tr><th>First released</th><td>January 2017 (13 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>January 2017 (13 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://gitlab.com/metapensiero/metapensiero.sphinx.autodoc_sa" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/metapensiero-sphinx-autodoc-sa/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/metapensiero-sphinx-autodoc-sa" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

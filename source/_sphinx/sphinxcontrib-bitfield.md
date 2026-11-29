@@ -25,10 +25,11 @@ description: "Sphinx \"bitfield\" extension"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>Sphinx</th><td>&gt;=0.6</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>January 2019 (8 releases)</td></tr><tr><th>Last commit</th><td>January 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>First released</th><td>January 2019 (8 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 3 forks</td></tr><tr><th>Last commit</th><td>January 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/Arth-ur/sphinxcontrib-bitfield" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/arth-ur/sphinxcontrib-bitfield" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-bitfield/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-bitfield" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

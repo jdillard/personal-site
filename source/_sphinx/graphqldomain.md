@@ -25,10 +25,11 @@ description: "A GraphQL domain for Sphinx."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>Sphinx</th><td>&gt;=4.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>March 2023 (4 releases)</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>First released</th><td>March 2023 (4 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://graphqldomain.readthedocs.org" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/awhetter/graphqldomain" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/graphqldomain/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/graphqldomain" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

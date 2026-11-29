@@ -25,10 +25,11 @@ description: "A Sphinx extension for creating slideshows using Bootstrap Carouse
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>Sphinx</th><td>&gt;=4.0.0</td></tr><tr><th>Python</th><td>&gt;=3.6</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>May 2022 (5 releases)</td></tr><tr><th>Last commit</th><td>November 2023</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>First released</th><td>May 2022 (5 releases)</td></tr><tr><th>GitHub</th><td>9 open issues · 2 open pull requests · 4 forks</td></tr><tr><th>Last commit</th><td>November 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-carousel.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/robpol86/sphinx-carousel" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-carousel/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-carousel" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

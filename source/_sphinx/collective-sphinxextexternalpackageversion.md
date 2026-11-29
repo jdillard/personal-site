@@ -25,10 +25,11 @@ description: "Sphinx extension to show the version of an external package throug
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a>, <a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>October 2026 (2 releases)</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a>, <a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>First released</th><td>October 2026 (2 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://collective-sphinxextexternalpackageversion.readthedocs.io/en/stable/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/collective/sphinx-ext-external-package-version" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/collective-sphinxextexternalpackageversion/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/collective-sphinxextexternalpackageversion" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

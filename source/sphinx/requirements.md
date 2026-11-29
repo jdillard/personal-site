@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Sphinx Extensions for Requirements and Traceability"
-description: "The 25 Sphinx Extensions for Requirements and Traceability on PyPI, ranked by downloads, GitHub stars, and recent releases."
+description: "The 26 Sphinx Extensions for Requirements and Traceability on PyPI, ranked by downloads, GitHub stars, and recent releases."
 permalink: /sphinx/requirements
 ---
 
@@ -18,7 +18,7 @@ permalink: /sphinx/requirements
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">25 packages &middot; <a class="fancy-link" href="/sphinx/#cat=requirements">filter and sort in the explorer</a></p>
+  <p class="sphinx-count">26 packages &middot; <a class="fancy-link" href="/sphinx/#cat=requirements">filter and sort in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
@@ -318,6 +318,21 @@ permalink: /sphinx/requirements
         <div><dt>Downloads</dt><dd>58<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-needs-trace">sphinx-needs-trace</a></h3>
+        <span class="sphinx-score" title="score out of 10">3</span>
+      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">Traceability findings, totals, an interactive trace graph and a merge of needs.json files for sphinx-needs.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>0<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">

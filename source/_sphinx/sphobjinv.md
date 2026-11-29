@@ -25,10 +25,11 @@ description: "Sphinx objects.inv Inspection/Manipulation Tool"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/authoring">Authoring &amp; Tooling</a></td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>May 2016 (20 releases)</td></tr><tr><th>Last commit</th><td>March 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/authoring">Authoring &amp; Tooling</a></td></tr><tr><th>First released</th><td>May 2016 (20 releases)</td></tr><tr><th>GitHub</th><td>72 open issues · 0 open pull requests · 10 forks</td></tr><tr><th>Last commit</th><td>March 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphobjinv.readthedocs.io/en/stable/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/bskinn/sphobjinv" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphobjinv/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphobjinv" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -40,7 +41,7 @@ description: "Sphinx objects.inv Inspection/Manipulation Tool"
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Rebuild Sphinx documentation on changes, with hot reloading in the browser.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>1.9M<small>/mo</small></dd></div>

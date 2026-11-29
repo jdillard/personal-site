@@ -25,10 +25,11 @@ description: "Nix domain and autodoc for Sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.4.0</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>EUPL-1.2</td></tr><tr><th>First released</th><td>January 2026 (7 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>January 2026 (7 releases)</td></tr><tr><th>GitHub</th><td>13 open issues · 2 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxcontrib-nixdomain.readthedocs.io/en/stable/index.html" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/minijackson/sphinxcontrib-nixdomain" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-nixdomain/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-nixdomain" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

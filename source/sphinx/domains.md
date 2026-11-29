@@ -481,7 +481,7 @@ permalink: /sphinx/domains
       <p class="sphinx-summary">This extension allows you to document data processing pipelines that connect tools (&quot;drivers&quot;) and corresponding data products</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>96<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2024</dd></div>
       </dl>
     </li>

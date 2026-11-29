@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>Python</th><td>&lt;4.0,&gt;=3.10</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>April 2026 (8 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>April 2026 (8 releases)</td></tr><tr><th>GitHub</th><td>5 open issues · 2 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/git-pull/gp-sphinx" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-gptheme/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-gptheme" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar themes</h2>
@@ -76,7 +77,7 @@ robots: noindex
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>786</dd></div>
+        <div><dt>Stars</dt><dd>789</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
@@ -91,7 +92,7 @@ robots: noindex
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>

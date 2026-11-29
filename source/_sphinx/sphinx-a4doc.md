@@ -25,10 +25,11 @@ description: "Sphinx domain and autodoc for Antlr4 grammars"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=1.8.0</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>November 2018 (11 releases)</td></tr><tr><th>Last commit</th><td>September 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>November 2018 (11 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 3 forks</td></tr><tr><th>Last commit</th><td>September 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://taminomara.github.io/sphinx-a4doc/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/taminomara/sphinx-a4doc" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-a4doc/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-a4doc" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

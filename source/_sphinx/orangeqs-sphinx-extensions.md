@@ -25,11 +25,21 @@ description: "Sphinx theme and custom extensions used internally by Orange Quant
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>First released</th><td>August 2024 (5 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>August 2024 (5 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://code.orangeqs.com/opensource/oqs-sphinx-theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/orangeqs-sphinx-extensions/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/orangeqs-sphinx-extensions" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;&lt;SPDX identifier&gt;&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar themes</h2>
   <ul class="sphinx-cards">
@@ -74,7 +84,7 @@ description: "Sphinx theme and custom extensions used internally by Orange Quant
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>786</dd></div>
+        <div><dt>Stars</dt><dd>789</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
@@ -89,7 +99,7 @@ description: "Sphinx theme and custom extensions used internally by Orange Quant
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>

@@ -25,10 +25,11 @@ description: "A sphinx extension for creating panels in a grid layout."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>May 2020 (11 releases)</td></tr><tr><th>Last commit</th><td>September 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>First released</th><td>May 2020 (11 releases)</td></tr><tr><th>GitHub</th><td>26 open issues · 8 open pull requests · 19 forks</td></tr><tr><th>Last commit</th><td>September 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-panels.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/executablebooks/sphinx-panels" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-panels/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-panels" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

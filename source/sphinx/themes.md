@@ -61,7 +61,7 @@ permalink: /sphinx/themes
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>786</dd></div>
+        <div><dt>Stars</dt><dd>789</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
@@ -76,7 +76,7 @@ permalink: /sphinx/themes
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>
@@ -162,12 +162,27 @@ permalink: /sphinx/themes
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
-      </p>
+<span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">A light, configurable Sphinx theme</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>18.6M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>781</dd></div>
         <div><dt>Released</dt><dd>Jul 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-press-theme">sphinx-press-theme</a></h3>
+        <span class="sphinx-score" title="score out of 10">7</span>
+      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-theme">theme</span>
+      </p>
+      <p class="sphinx-summary">A Sphinx-doc theme based on Vuepress</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>149.9k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>121</dd></div>
+        <div><dt>Released</dt><dd>Mar 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -453,21 +468,6 @@ permalink: /sphinx/themes
         <div><dt>Downloads</dt><dd>2.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>14</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-press-theme">sphinx-press-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-theme">theme</span>
-      </p>
-      <p class="sphinx-summary">A Sphinx-doc theme based on Vuepress</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>149.9k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Mar 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1756,7 +1756,7 @@ permalink: /sphinx/themes
       <p class="sphinx-summary">TiaC Systems Network (TSN) theme for Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>339<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
     </li>
@@ -1768,7 +1768,7 @@ permalink: /sphinx/themes
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
-      <p class="sphinx-summary">A Sphinx-doc theme based on     Vuepress</p>
+      <p class="sphinx-summary">A Sphinx-doc theme based on Vuepress</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>329<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
@@ -1846,7 +1846,7 @@ permalink: /sphinx/themes
       <p class="sphinx-summary">A Sphinx Documentation Theme.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>218<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
     </li>
@@ -2896,7 +2896,7 @@ permalink: /sphinx/themes
       <p class="sphinx-summary">Jupyter Notebook → reStructuredText Cells</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>80<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2024</dd></div>
       </dl>
     </li>

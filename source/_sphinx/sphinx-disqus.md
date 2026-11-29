@@ -25,10 +25,11 @@ description: "Embed Disqus comments in Sphinx documents/pages."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&lt;4.0,&gt;=3.9</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>June 2021 (2 releases)</td></tr><tr><th>Last commit</th><td>March 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>June 2021 (2 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 1 open pull request · 15 forks</td></tr><tr><th>Last commit</th><td>March 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-disqus.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/robpol86/sphinx-disqus" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-disqus/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-disqus" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -115,7 +116,7 @@ description: "Embed Disqus comments in Sphinx documents/pages."
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-jsmath is a sphinx extension which renders displayed maths in HTML via JavaScript</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>18.1M<small>/mo</small></dd></div>

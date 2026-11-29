@@ -25,10 +25,11 @@ description: "Sphinx directive for documenting dataclass enums in tabular format
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Sphinx</th><td>&gt;=8.0</td></tr><tr><th>Python</th><td>&lt;4.0,&gt;=3.11</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>September 2026 (5 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>September 2026 (5 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxcontrib-enum.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-contrib/enum" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-enum/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-enum" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

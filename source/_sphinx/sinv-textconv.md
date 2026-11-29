@@ -25,10 +25,11 @@ description: "A CLI toolkit for handling Sphinx inventory files."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>First released</th><td>August 2026 (2 releases)</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>August 2026 (2 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/aslowwriter/sinv-textconv" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sinv-textconv/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sinv-textconv" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

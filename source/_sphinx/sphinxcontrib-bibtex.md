@@ -25,11 +25,22 @@ description: "Sphinx extension for BibTeX style citations."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.4</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>June 2012 (40 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>June 2012 (40 releases)</td></tr><tr><th>GitHub</th><td>7 open issues · 0 open pull requests · 50 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/mcmtroffaes/sphinxcontrib-bibtex" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-bibtex/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-bibtex" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Add the Sphinx extension classifier.</strong> Without it, PyPI and this explorer can&#x27;t tell the package is a Sphinx extension.
+      <pre><code>classifiers = [
+    &quot;Framework :: Sphinx :: Extension&quot;,
+]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

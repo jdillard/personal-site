@@ -25,10 +25,11 @@ description: "A Sphinx extension that builds an HTML gallery of examples from an
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>Sphinx</th><td>&gt;=6</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>3-clause BSD</td></tr><tr><th>First released</th><td>January 2015 (54 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>First released</th><td>January 2015 (54 releases)</td></tr><tr><th>GitHub</th><td>107 open issues · 10 open pull requests · 221 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-gallery.github.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-gallery/sphinx-gallery" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-gallery/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-gallery" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -111,7 +112,7 @@ description: "A Sphinx extension that builds an HTML gallery of examples from an
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupyter-cache">jupyter-cache</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
+        <span class="sphinx-score" title="score out of 10">6</span>
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
@@ -119,7 +120,7 @@ description: "A Sphinx extension that builds an HTML gallery of examples from an
       <p class="sphinx-summary">A defined interface for working with a cache of jupyter notebooks.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>733.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>60</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
     </li>

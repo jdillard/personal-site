@@ -17,7 +17,7 @@ description: "Sphinx extension for embeding Isso comments in documents"
 <p class="sphinx-lede">Sphinx extension for embeding Isso comments in documents</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>107<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>0</dd></div>
     <div><dt>Latest</dt><dd>1.0.3<small>Jan 2025</small></dd></div>
     <div><dt>Score</dt><dd>3<small>/10</small></dd></div>
   </dl>
@@ -25,10 +25,11 @@ description: "Sphinx extension for embeding Isso comments in documents"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>&gt;=4</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>GNU General Public v3 (GPLv3)</td></tr><tr><th>First released</th><td>March 2024 (3 releases)</td></tr>  </table>
+<tr><th>First released</th><td>March 2024 (3 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/sphinx-nostalgistjs/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://camargo.eng.br/projects/sphinx-nostalgistjs/README.html" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/lucaspcamargo/sphinx-nostalgistjs" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-nostalgistjs/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-nostalgistjs" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "Sphinx extension for embeding Isso comments in documents"
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
@@ -135,7 +136,8 @@ description: "Sphinx extension for embeding Isso comments in documents"
   "name": "sphinx-nostalgistjs",
   "description": "Sphinx extension for embeding Isso comments in documents",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/sphinx-nostalgistjs/",
+  "codeRepository": "https://github.com/lucaspcamargo/sphinx-nostalgistjs",
+  "url": "https://camargo.eng.br/projects/sphinx-nostalgistjs/README.html",
   "license": "GNU General Public v3 (GPLv3)",
   "version": "1.0.3",
   "dateModified": "2025-01-07",

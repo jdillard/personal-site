@@ -25,10 +25,11 @@ description: "Sphinx extension to enable search as you type for docs hosted on R
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>Python</th><td>&gt;=3.6</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>June 2020 (10 releases)</td></tr><tr><th>Last commit</th><td>July 2024</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>First released</th><td>June 2020 (10 releases)</td></tr><tr><th>GitHub</th><td>13 open issues · 9 open pull requests · 12 forks</td></tr><tr><th>Last commit</th><td>July 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://readthedocs-sphinx-search.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/readthedocs/readthedocs-sphinx-search" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/readthedocs-sphinx-search/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/readthedocs-sphinx-search" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -40,7 +41,7 @@ description: "Sphinx extension to enable search as you type for docs hosted on R
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx utility that make it easy to translate and to apply translation.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>170.9k<small>/mo</small></dd></div>

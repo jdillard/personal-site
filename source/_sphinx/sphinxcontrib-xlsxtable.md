@@ -25,10 +25,11 @@ description: "A sphinx extension for making table from Excel file"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>March 2020 (7 releases)</td></tr><tr><th>Last commit</th><td>July 2023</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>March 2020 (7 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 2 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>July 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/kkAyataka/sphinxcontrib-xlsxtable" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/kkayataka/sphinxcontrib-xlsxtable" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-xlsxtable/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-xlsxtable" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

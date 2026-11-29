@@ -18,17 +18,18 @@ description: "Mermaid diagrams in your Sphinx-powered docs"
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>3.1M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>412</dd></div>
-    <div><dt>Latest</dt><dd>3.0.0a1<small>Nov 2026</small></dd></div>
+    <div><dt>Latest</dt><dd>3.0.0a2<small>Nov 2026</small></dd></div>
     <div><dt>Score</dt><dd>9<small>/10</small></dd></div>
   </dl>
 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.4</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>July 2016 (34 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>First released</th><td>July 2016 (35 releases)</td></tr><tr><th>GitHub</th><td>8 open issues · 1 open pull request · 118 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/mgaitan/sphinxcontrib-mermaid" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-mermaid/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-mermaid" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -138,8 +139,8 @@ description: "Mermaid diagrams in your Sphinx-powered docs"
   "codeRepository": "https://github.com/mgaitan/sphinxcontrib-mermaid",
   "url": "https://pypi.org/project/sphinxcontrib-mermaid/",
   "license": "BSD-2-Clause",
-  "version": "3.0.0a1",
-  "dateModified": "2026-11-15",
+  "version": "3.0.0a2",
+  "dateModified": "2026-11-29",
   "keywords": [
     "Sphinx",
     "Sphinx extension",

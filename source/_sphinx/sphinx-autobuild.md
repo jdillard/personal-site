@@ -14,7 +14,7 @@ description: "Rebuild Sphinx documentation on changes, with hot reloading in the
 / <a class="fancy-link" href="/sphinx/authoring">Authoring &amp; Tooling</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">Rebuild Sphinx documentation on changes, with hot reloading in the browser.</p>
+<p class="sphinx-lede">Rebuild Sphinx documentation on changes, with hot reloading in the browser.</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>1.9M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>612</dd></div>
@@ -25,10 +25,11 @@ description: "Rebuild Sphinx documentation on changes, with hot reloading in the
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/authoring">Authoring &amp; Tooling</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>December 2013 (25 releases)</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
+<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/authoring">Authoring &amp; Tooling</a></td></tr><tr><th>First released</th><td>December 2013 (25 releases)</td></tr><tr><th>GitHub</th><td>19 open issues · 16 open pull requests · 100 forks</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/sphinx-doc/sphinx-autobuild#readme" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/sphinx-autobuild" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-autobuild/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-autobuild" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

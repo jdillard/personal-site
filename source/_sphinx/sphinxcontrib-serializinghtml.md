@@ -14,7 +14,7 @@ description: "sphinxcontrib-serializinghtml is a sphinx extension which outputs 
 / <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">sphinxcontrib-serializinghtml is a sphinx extension which outputs &quot;serialized&quot; HTML files (json and pickle)</p>
+<p class="sphinx-lede">sphinxcontrib-serializinghtml is a sphinx extension which outputs &quot;serialized&quot; HTML files (json and pickle)</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>17.9M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>4</dd></div>
@@ -25,10 +25,11 @@ description: "sphinxcontrib-serializinghtml is a sphinx extension which outputs 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>February 2019 (12 releases)</td></tr><tr><th>Last commit</th><td>October 2024</td></tr>  </table>
+<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>February 2019 (12 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 3 open pull requests · 16 forks</td></tr><tr><th>Last commit</th><td>October 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://www.sphinx-doc.org/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/sphinxcontrib-serializinghtml" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-serializinghtml/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-serializinghtml" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

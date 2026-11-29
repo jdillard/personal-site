@@ -25,10 +25,11 @@ description: "Sphinx extension to display a selection of highlights from a Pytho
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>&lt;5,&gt;=3.2.0</td></tr><tr><th>Python</th><td>&gt;=3.7</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>January 2021 (10 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>First released</th><td>January 2021 (10 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 1 open pull request · 1 fork</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-highlights.readthedocs.io/en/latest" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-toolbox/sphinx-highlights" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-highlights/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-highlights" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "Sphinx extension to display a selection of highlights from a Pytho
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

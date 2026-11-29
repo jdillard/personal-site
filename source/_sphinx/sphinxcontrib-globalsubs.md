@@ -25,10 +25,11 @@ description: "Sphinx global substitutions extension"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.0</td></tr><tr><th>Python</th><td>~=3.4</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>January 2019 (5 releases)</td></tr><tr><th>Last commit</th><td>February 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>January 2019 (5 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 1 open pull request · 5 forks</td></tr><tr><th>Last commit</th><td>February 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/missinglinkelectronics/sphinxcontrib-globalsubs" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-globalsubs/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-globalsubs" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

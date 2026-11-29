@@ -25,10 +25,11 @@ description: "Sphinx Wagtail theme"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>Python</th><td>&gt;=3.8</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>March 2021 (26 releases)</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>March 2021 (26 releases)</td></tr><tr><th>GitHub</th><td>24 open issues · 0 open pull requests · 31 forks</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/wagtail/sphinx_wagtail_theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-wagtail-theme/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-wagtail-theme" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar themes</h2>
@@ -74,7 +75,7 @@ description: "Sphinx Wagtail theme"
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>786</dd></div>
+        <div><dt>Stars</dt><dd>789</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
@@ -89,7 +90,7 @@ description: "Sphinx Wagtail theme"
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>

@@ -25,10 +25,11 @@ description: "Deploy multi-versioned docs to static hosting"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>June 2026 (8 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>June 2026 (8 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://drewcassidy.me/docput/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://git.offworld.city/drewcassidy/docput" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/docput/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/docput" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

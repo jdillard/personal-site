@@ -25,10 +25,11 @@ description: "The TheoWorks Sphinx extension that emits theoworks-schema.json an
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a>, <a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>September 2026 (3 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a>, <a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>First released</th><td>September 2026 (3 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://theoworks.io" rel="noopener">Docs</a><a class="brutal-button" href="https://gitlab.com/theoworks/theoworks" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/theoworks-sphinx-build/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/theoworks-sphinx-build" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

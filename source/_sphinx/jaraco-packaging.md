@@ -25,10 +25,11 @@ description: "tools to supplement packaging Python releases"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>July 2013 (56 releases)</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>July 2013 (56 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 2 open pull requests · 5 forks</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/jaraco/jaraco.packaging" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/jaraco-packaging/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/jaraco-packaging" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

@@ -25,10 +25,11 @@ description: "Auto generate docs for typer commands."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=8.0</td></tr><tr><th>Python</th><td>&lt;4.0,&gt;=3.11</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>December 2023 (42 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>December 2023 (42 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 2 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxcontrib-typer.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-contrib/typer" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-typer/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-typer" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

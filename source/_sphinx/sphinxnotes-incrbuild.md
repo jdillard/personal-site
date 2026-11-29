@@ -25,11 +25,23 @@ description: "Enabling Sphinx incremental builds in CI/CD environment"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/authoring">Authoring &amp; Tooling</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.0</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>BSD-3-Clause</td></tr><tr><th>First released</th><td>May 2025 (14 releases)</td></tr><tr><th>Last commit</th><td>May 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/authoring">Authoring &amp; Tooling</a></td></tr><tr><th>First released</th><td>May 2025 (14 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 1 open pull request · 1 fork</td></tr><tr><th>Last commit</th><td>May 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx.silverrainz.me/incrbuild" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-notes/incrbuild" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxnotes-incrbuild/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxnotes-incrbuild" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Add the Sphinx classifiers.</strong> Without these, the package doesn&#x27;t show up in PyPI&#x27;s Sphinx listings. The second says what kind of package it is: Extension, Theme, or Domain.
+      <pre><code>classifiers = [
+    &quot;Framework :: Sphinx&quot;,
+    &quot;Framework :: Sphinx :: Extension&quot;,
+]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -40,7 +52,7 @@ description: "Enabling Sphinx incremental builds in CI/CD environment"
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Rebuild Sphinx documentation on changes, with hot reloading in the browser.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>1.9M<small>/mo</small></dd></div>

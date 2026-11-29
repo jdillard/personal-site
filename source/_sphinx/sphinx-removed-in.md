@@ -25,10 +25,11 @@ description: "versionremoved and removed-in directives for Sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>August 2016 (8 releases)</td></tr><tr><th>Last commit</th><td>August 2024</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>August 2016 (8 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 3 forks</td></tr><tr><th>Last commit</th><td>August 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/MrSenko/sphinx-removed-in" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/mrsenko/sphinx-removed-in" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-removed-in/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-removed-in" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

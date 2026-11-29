@@ -25,10 +25,11 @@ description: "A Sphinx domain providing VHDL language support."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>Sphinx</th><td>&gt;=9.1.1</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>October 2026 (1 release)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>First released</th><td>October 2026 (1 release)</td></tr><tr><th>GitHub</th><td>2 open issues · 1 open pull request · 5 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://VHDL.GitHub.io/VHDLDomain" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/vhdl/vhdldomain" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/vhdldomain/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/vhdldomain" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

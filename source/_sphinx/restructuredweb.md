@@ -27,11 +27,21 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>December 2017 (1 release)</td></tr><tr><th>Last commit</th><td>December 2022</td></tr>  </table>
+<tr><th>First released</th><td>December 2017 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 3 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>December 2022</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/lakhman/restructuredWeb" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/lakhman/restructuredweb" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/restructuredweb/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/restructuredweb" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;MIT&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -57,7 +67,7 @@ robots: noindex
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Rebuild Sphinx documentation on changes, with hot reloading in the browser.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>1.9M<small>/mo</small></dd></div>
@@ -87,7 +97,7 @@ robots: noindex
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx utility that make it easy to translate and to apply translation.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>170.9k<small>/mo</small></dd></div>

@@ -25,10 +25,11 @@ description: "Neon Wave Sphinx theme with neon grid styling"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>January 2026 (2 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>First released</th><td>January 2026 (2 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/nutsloop/neon-wave#readme" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/nutsloop/neon-wave" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/neon-wave/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/neon-wave" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar themes</h2>
@@ -74,7 +75,7 @@ description: "Neon Wave Sphinx theme with neon grid styling"
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>786</dd></div>
+        <div><dt>Stars</dt><dd>789</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
@@ -89,7 +90,7 @@ description: "Neon Wave Sphinx theme with neon grid styling"
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>

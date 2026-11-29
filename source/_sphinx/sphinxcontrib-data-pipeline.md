@@ -19,7 +19,7 @@ robots: noindex
 <p class="sphinx-lede">This extension allows you to document data processing pipelines that connect tools (&quot;drivers&quot;) and corresponding data products</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>96<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>0</dd></div>
     <div><dt>Latest</dt><dd>0.3.0<small>Apr 2024</small></dd></div>
     <div><dt>Score</dt><dd>1<small>/10</small></dd></div>
   </dl>
@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Sphinx</th><td>&lt;8.0.0,&gt;=7.3.7</td></tr><tr><th>Python</th><td>&lt;4.0,&gt;=3.9</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>April 2024 (2 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>April 2024 (2 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>April 2024</td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://michaelbuehlmann.github.io/sphinxcontrib-data-pipeline/" rel="noopener">Docs</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-data-pipeline/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://michaelbuehlmann.github.io/sphinxcontrib-data-pipeline/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/michaelbuehlmann/sphinxcontrib-data-pipeline" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-data-pipeline/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-data-pipeline" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -137,6 +138,7 @@ robots: noindex
   "name": "sphinxcontrib-data-pipeline",
   "description": "This extension allows you to document data processing pipelines that connect tools (\"drivers\") and corresponding data products",
   "programmingLanguage": "Python",
+  "codeRepository": "https://github.com/michaelbuehlmann/sphinxcontrib-data-pipeline",
   "url": "https://michaelbuehlmann.github.io/sphinxcontrib-data-pipeline/",
   "license": "MIT",
   "version": "0.3.0",

@@ -25,10 +25,11 @@ description: "Seamlessly integrate pydantic models in your Sphinx documentation.
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=4.0</td></tr><tr><th>Python</th><td>&lt;4.0.0,&gt;=3.8.1</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>March 2021 (27 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>March 2021 (27 releases)</td></tr><tr><th>GitHub</th><td>36 open issues · 19 open pull requests · 30 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://github.com/mansenfranzen/autodoc_pydantic" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/autodoc-pydantic/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://github.com/mansenfranzen/autodoc_pydantic" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/mansenfranzen/autodoc_pydantic" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/autodoc-pydantic/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/autodoc-pydantic" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -136,7 +137,7 @@ description: "Seamlessly integrate pydantic models in your Sphinx documentation.
   "description": "Seamlessly integrate pydantic models in your Sphinx documentation.",
   "programmingLanguage": "Python",
   "codeRepository": "https://github.com/mansenfranzen/autodoc_pydantic",
-  "url": "https://pypi.org/project/autodoc-pydantic/",
+  "url": "https://github.com/mansenfranzen/autodoc_pydantic",
   "license": "MIT",
   "version": "2.2.0",
   "dateModified": "2024-04-27",

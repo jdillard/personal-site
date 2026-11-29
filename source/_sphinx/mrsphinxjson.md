@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>AGPL-3.0</td></tr><tr><th>First released</th><td>September 2021 (1 release)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>September 2021 (1 release)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://gitlab.com/anatas_ch/pyl_mrsphinxjson" rel="noopener">Docs</a><a class="brutal-button" href="https://gitlab.com/anatas_ch/pyl_mrsphinxjson/-/issues" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/mrsphinxjson/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/mrsphinxjson" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

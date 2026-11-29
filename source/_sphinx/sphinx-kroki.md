@@ -25,10 +25,11 @@ description: "Kroki integration into sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>April 2026 (1 release)</td></tr><tr><th>Last commit</th><td>May 2024</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>First released</th><td>April 2026 (1 release)</td></tr><tr><th>GitHub</th><td>14 open issues · 7 open pull requests · 18 forks</td></tr><tr><th>Last commit</th><td>May 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/sphinx-contrib/kroki" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-kroki/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-kroki" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

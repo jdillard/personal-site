@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>December 2014 (1 release)</td></tr><tr><th>Last commit</th><td>December 2021</td></tr>  </table>
+<tr><th>First released</th><td>December 2014 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>December 2021</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/TYPO3-Documentation/sphinxcontrib.t3targets" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/typo3-documentation/sphinxcontrib.t3targets" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/t3targets/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/t3targets" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -43,7 +44,7 @@ robots: noindex
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

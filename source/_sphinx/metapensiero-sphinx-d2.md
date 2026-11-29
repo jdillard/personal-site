@@ -25,10 +25,11 @@ description: "Sphinx d2lang extension"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>GPL-3.0-or-later</td></tr><tr><th>First released</th><td>August 2024 (10 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>First released</th><td>August 2024 (10 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://gitlab.com/metapensiero/metapensiero.sphinx.d2/-/blob/master/CHANGES.rst" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/metapensiero-sphinx-d2/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/metapensiero-sphinx-d2" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

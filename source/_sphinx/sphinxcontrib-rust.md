@@ -25,10 +25,11 @@ description: "Sphinx extension for documenting Rust projects"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>Sphinx</th><td>&lt;10,&gt;=7</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>GPL-3.0-or-later</td></tr><tr><th>First released</th><td>April 2024 (22 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>First released</th><td>April 2024 (22 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://gitlab.com/munir0b0t/sphinxcontrib-rust" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-rust/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-rust" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

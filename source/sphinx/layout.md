@@ -113,7 +113,7 @@ permalink: /sphinx/layout
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupyter-cache">jupyter-cache</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
+        <span class="sphinx-score" title="score out of 10">6</span>
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
@@ -121,8 +121,23 @@ permalink: /sphinx/layout
       <p class="sphinx-summary">A defined interface for working with a cache of jupyter notebooks.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>733.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>60</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-tippy">sphinx_tippy</a></h3>
+        <span class="sphinx-score" title="score out of 10">5</span>
+      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
+      <p class="sphinx-summary">Get rich tool tips in your sphinx documentation!</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>46k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>41</dd></div>
+        <div><dt>Released</dt><dd>Apr 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -217,21 +232,6 @@ permalink: /sphinx/layout
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-tippy">sphinx_tippy</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
-      <p class="sphinx-summary">Get rich tool tips in your sphinx documentation!</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>46k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Apr 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-panels">sphinx-panels</a></h3>
         <span class="sphinx-score" title="score out of 10">4</span>
       </div>
@@ -243,6 +243,21 @@ permalink: /sphinx/layout
         <div><dt>Downloads</dt><dd>36.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>84</dd></div>
         <div><dt>Released</dt><dd>Jun 2021</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-sphinx-gallery">myst-sphinx-gallery</a></h3>
+        <span class="sphinx-score" title="score out of 10">4</span>
+      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
+      <p class="sphinx-summary">A Sphinx extension that builds galleries of examples from any set of myst-style markdown/notebook or rst files.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>4k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>11</dd></div>
+        <div><dt>Released</dt><dd>Sep 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -348,21 +363,6 @@ permalink: /sphinx/layout
         <div><dt>Downloads</dt><dd>17.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Sep 2019</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-sphinx-gallery">myst-sphinx-gallery</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">A Sphinx extension that builds galleries of examples from any set of myst-style markdown/notebook or rst files.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Sep 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">

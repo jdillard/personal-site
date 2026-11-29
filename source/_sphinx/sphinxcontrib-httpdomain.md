@@ -25,10 +25,11 @@ description: "Sphinx extension that provides domains for documenting HTTP and We
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>Sphinx</th><td>&gt;=8.1.3</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>June 2011 (28 releases)</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>First released</th><td>June 2011 (28 releases)</td></tr><tr><th>GitHub</th><td>10 open issues · 5 open pull requests · 49 forks</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxcontrib-httpdomain.readthedocs.io/en/stable/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-contrib/httpdomain" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-httpdomain/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-httpdomain" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

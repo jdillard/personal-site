@@ -25,10 +25,11 @@ description: "Sphinx extension to enable documenting PHP code"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>Sphinx</th><td>&lt;10.0,&gt;=1.3</td></tr><tr><th>Python</th><td>&gt;=3.13.5</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>March 2011 (39 releases)</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>First released</th><td>March 2011 (39 releases)</td></tr><tr><th>GitHub</th><td>5 open issues · 1 open pull request · 14 forks</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://markstory.github.io/sphinxcontrib-phpdomain/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/markstory/sphinxcontrib-phpdomain" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-phpdomain/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-phpdomain" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

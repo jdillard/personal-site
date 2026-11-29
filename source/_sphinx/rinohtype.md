@@ -17,7 +17,7 @@ description: "The Python document processor"
 <p class="sphinx-lede">The Python document processor</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>22.6k<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>531</dd></div>
+    <div><dt>Stars</dt><dd>532</dd></div>
     <div><dt>Latest</dt><dd>0.5.6<small>May 2026</small></dd></div>
     <div><dt>Score</dt><dd>8<small>/10</small></dd></div>
   </dl>
@@ -25,10 +25,11 @@ description: "The Python document processor"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Python</th><td>&lt;4.0.0,&gt;=3.10.0</td></tr><tr><th>License</th><td>AGPL-3.0-only</td></tr><tr><th>First released</th><td>April 2015 (17 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>April 2015 (17 releases)</td></tr><tr><th>GitHub</th><td>111 open issues · 11 open pull requests · 64 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="http://www.mos6581.org/rinohtype/master" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/brechtm/rinohtype" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/rinohtype/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/rinohtype" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

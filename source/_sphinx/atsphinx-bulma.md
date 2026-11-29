@@ -25,10 +25,11 @@ description: "Bluma using suite for Sphinx."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>&gt;=7.3.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>December 2024 (11 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>First released</th><td>December 2024 (11 releases)</td></tr><tr><th>GitHub</th><td>5 open issues · 10 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://atsphinx.github.io/bulma" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/atsphinx/bulma" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/atsphinx-bulma/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/atsphinx-bulma" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "Bluma using suite for Sphinx."
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

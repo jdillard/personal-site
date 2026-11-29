@@ -19,7 +19,7 @@ robots: noindex
 <p class="sphinx-lede">Dewmoth - Doxygen Support for Hawkmoth</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>68<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>0</dd></div>
     <div><dt>Latest</dt><dd>0.19.0<small>Oct 2024</small></dd></div>
     <div><dt>Score</dt><dd>1<small>/10</small></dd></div>
   </dl>
@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=3</td></tr><tr><th>Python</th><td>~=3.9</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>October 2024 (1 release)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>October 2024 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>October 2024</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/dewmoth/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://jnikula.github.io/dewmoth/stable/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/llbit/dewmoth" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/dewmoth/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/dewmoth" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -137,7 +138,8 @@ robots: noindex
   "name": "dewmoth",
   "description": "Dewmoth - Doxygen Support for Hawkmoth",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/dewmoth/",
+  "codeRepository": "https://github.com/llbit/dewmoth",
+  "url": "https://jnikula.github.io/dewmoth/stable/",
   "license": "BSD-2-Clause",
   "version": "0.19.0",
   "dateModified": "2024-10-12",

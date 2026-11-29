@@ -25,10 +25,11 @@ description: "A Sphinx extension to integrate Viewer.js for image zooming into S
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>Sphinx</th><td>&gt;=4.0</td></tr><tr><th>Python</th><td>&gt;=3.6</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>February 2026 (2 releases)</td></tr><tr><th>Last commit</th><td>February 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>February 2026 (2 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>February 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/bonassifabio/jb1-zoomies" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/jb1-zoomies/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/jb1-zoomies" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -115,7 +116,7 @@ description: "A Sphinx extension to integrate Viewer.js for image zooming into S
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-jsmath is a sphinx extension which renders displayed maths in HTML via JavaScript</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>18.1M<small>/mo</small></dd></div>

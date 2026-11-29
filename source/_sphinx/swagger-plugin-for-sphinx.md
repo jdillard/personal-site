@@ -25,10 +25,11 @@ description: "Sphinx plugin which renders a OpenAPI specification with Swagger"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>Sphinx</th><td>&lt;10,&gt;=9.0</td></tr><tr><th>Python</th><td>&lt;4,&gt;=3.11</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>March 2022 (28 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>First released</th><td>March 2022 (28 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 7 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/sap/swagger-plugin-for-sphinx" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/swagger-plugin-for-sphinx/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/swagger-plugin-for-sphinx" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

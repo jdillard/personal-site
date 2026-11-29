@@ -14,7 +14,7 @@ description: "A sphinx extension that automatically documents argparse commands 
 / <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">A sphinx extension that automatically documents argparse commands and options</p>
+<p class="sphinx-lede">A sphinx extension that automatically documents argparse commands and options</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>905.6k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>38</dd></div>
@@ -25,10 +25,11 @@ description: "A sphinx extension that automatically documents argparse commands 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=5.1.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>September 2013 (32 releases)</td></tr><tr><th>Last commit</th><td>August 2026</td></tr>  </table>
+<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>September 2013 (32 releases)</td></tr><tr><th>GitHub</th><td>21 open issues · 9 open pull requests · 35 forks</td></tr><tr><th>Last commit</th><td>August 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-argparse.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/sphinx-argparse" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-argparse/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-argparse" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

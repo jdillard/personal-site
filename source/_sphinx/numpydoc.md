@@ -25,11 +25,25 @@ description: "Sphinx extension to support docstrings in Numpy format"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=6</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>April 2009 (37 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>April 2009 (37 releases)</td></tr><tr><th>GitHub</th><td>111 open issues · 26 open pull requests · 184 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://numpydoc.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/numpy/numpydoc" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/numpydoc/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/numpydoc" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Add the Sphinx extension classifier.</strong> Without it, PyPI and this explorer can&#x27;t tell the package is a Sphinx extension.
+      <pre><code>classifiers = [
+    &quot;Framework :: Sphinx :: Extension&quot;,
+]</code></pre></li>
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;BSD&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

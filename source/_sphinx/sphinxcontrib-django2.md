@@ -25,10 +25,11 @@ description: "The changes of this fork have been merged into the original packag
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Python</th><td>&gt;=3.7</td></tr><tr><th>License</th><td>Apache2 2.0 License</td></tr><tr><th>First released</th><td>November 2020 (13 releases)</td></tr><tr><th>Last commit</th><td>March 2023</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>November 2020 (13 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 3 forks</td></tr><tr><th>Last commit</th><td>March 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxcontrib-django2.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/timoludwig/sphinxcontrib-django2" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-django2/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-django2" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

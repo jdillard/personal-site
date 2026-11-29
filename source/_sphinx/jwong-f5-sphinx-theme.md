@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>Python</th><td>!=3.0.*,!=3.1.*,!=3.2.*,!=3.3.*,&gt;=2.7</td></tr><tr><th>License</th><td>Apache2</td></tr><tr><th>First released</th><td>April 2024 (1 release)</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>April 2024 (1 release)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 8 forks</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/F5DevCentral/f5-sphinx-theme" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/f5devcentral/f5-sphinx-theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/jwong-f5-sphinx-theme/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/jwong-f5-sphinx-theme" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar themes</h2>
@@ -76,7 +77,7 @@ robots: noindex
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>786</dd></div>
+        <div><dt>Stars</dt><dd>789</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
@@ -91,7 +92,7 @@ robots: noindex
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>

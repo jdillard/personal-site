@@ -25,11 +25,26 @@ description: "A Sphinx extension for documenting Terraform modules."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>&gt;=3</td></tr><tr><th>Python</th><td>&gt;=3.7</td></tr><tr><th>License</th><td>BSD-2-Clause-Patent</td></tr><tr><th>First released</th><td>May 2024 (2 releases)</td></tr>  </table>
+<tr><th>First released</th><td>May 2024 (2 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://cblegare.gitlab.io/sphinx-terraform" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-terraform/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://cblegare.gitlab.io/sphinx-terraform" rel="noopener">Docs</a><a class="brutal-button" href="https://cblegare.gitlab.io/sphinx-terraform" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-terraform/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-terraform" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.10, which reached end of life in October 2026. If it runs on newer versions, say so.
+      <pre><code>classifiers = [
+    &quot;Programming Language :: Python :: 3.11&quot;,
+    &quot;Programming Language :: Python :: 3.12&quot;,
+    &quot;Programming Language :: Python :: 3.13&quot;,
+    &quot;Programming Language :: Python :: 3.14&quot;,
+    &quot;Programming Language :: Python :: 3.15&quot;,
+]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -41,7 +56,7 @@ description: "A Sphinx extension for documenting Terraform modules."
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
@@ -136,7 +151,7 @@ description: "A Sphinx extension for documenting Terraform modules."
   "description": "A Sphinx extension for documenting Terraform modules.",
   "programmingLanguage": "Python",
   "codeRepository": "https://cblegare.gitlab.io/sphinx-terraform",
-  "url": "https://pypi.org/project/sphinxcontrib-terraform/",
+  "url": "https://cblegare.gitlab.io/sphinx-terraform",
   "license": "BSD-2-Clause-Patent",
   "version": "0.2",
   "dateModified": "2024-05-05",

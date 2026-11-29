@@ -25,10 +25,11 @@ description: "Sphinx Doxygen renderer"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.2</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>August 2011 (70 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>August 2011 (70 releases)</td></tr><tr><th>GitHub</th><td>199 open issues · 28 open pull requests · 216 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://breathe.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/breathe-doc/breathe" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/breathe/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/breathe" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

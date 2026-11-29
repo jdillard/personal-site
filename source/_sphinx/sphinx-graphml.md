@@ -25,10 +25,11 @@ description: "GraphML charts embedding extension for Sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>March 2019 (5 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>March 2019 (5 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://bitbucket.org/tkhyn/sphinx-graphml/" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-graphml/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-graphml" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

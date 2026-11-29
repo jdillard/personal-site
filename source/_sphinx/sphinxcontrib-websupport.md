@@ -14,7 +14,7 @@ description: "sphinxcontrib-websupport provides a Python API to easily integrate
 </nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">sphinxcontrib-websupport provides a Python API to easily integrate Sphinx documentation into your Web application</p>
+<p class="sphinx-lede">sphinxcontrib-websupport provides a Python API to easily integrate Sphinx documentation into your Web application</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>429.6k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>11</dd></div>
@@ -25,10 +25,11 @@ description: "sphinxcontrib-websupport provides a Python API to easily integrate
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>&gt;=5</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>April 2017 (14 releases)</td></tr><tr><th>Last commit</th><td>May 2025</td></tr>  </table>
+<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>First released</th><td>April 2017 (14 releases)</td></tr><tr><th>GitHub</th><td>7 open issues · 5 open pull requests · 23 forks</td></tr><tr><th>Last commit</th><td>May 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://www.sphinx-doc.org/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/sphinxcontrib-websupport" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-websupport/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-websupport" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "sphinxcontrib-websupport provides a Python API to easily integrate
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

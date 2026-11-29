@@ -25,10 +25,11 @@ description: "Documenting CLI programs"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=1.2</td></tr><tr><th>Python</th><td>&gt;=3.8</td></tr><tr><th>License</th><td>2-Clause BSD</td></tr><tr><th>First released</th><td>March 2014 (11 releases)</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>March 2014 (11 releases)</td></tr><tr><th>GitHub</th><td>19 open issues · 1 open pull request · 24 forks</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/sphinx-contrib/autoprogram" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-autoprogram/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-autoprogram" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

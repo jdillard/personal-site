@@ -25,11 +25,21 @@ description: "Add structured information to the end of your python docstrings."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>February 2021 (6 releases)</td></tr><tr><th>Last commit</th><td>April 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>February 2021 (6 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 20 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>April 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://docdata.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/cthoyt/docdata" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/docdata/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/docdata" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;MIT&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

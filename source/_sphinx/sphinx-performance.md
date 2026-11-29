@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Python</th><td>&gt;=3.7.0,&lt;4.0.0</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>February 2022 (7 releases)</td></tr><tr><th>Last commit</th><td>October 2023</td></tr>  </table>
+<tr><th>First released</th><td>February 2022 (7 releases)</td></tr><tr><th>GitHub</th><td>9 open issues · 0 open pull requests · 3 forks</td></tr><tr><th>Last commit</th><td>October 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-performance.readthedocs.io/en/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/useblocks/sphinx-performance" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-performance/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-performance" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -57,7 +58,7 @@ robots: noindex
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Rebuild Sphinx documentation on changes, with hot reloading in the browser.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>1.9M<small>/mo</small></dd></div>
@@ -87,7 +88,7 @@ robots: noindex
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx utility that make it easy to translate and to apply translation.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>170.9k<small>/mo</small></dd></div>

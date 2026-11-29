@@ -25,10 +25,11 @@ description: "Screenshot automation integrations for Python documentation tools"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Python</th><td>&gt;=3.8</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>January 2026 (27 releases)</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>January 2026 (27 releases)</td></tr><tr><th>GitHub</th><td>4 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://heroshot.dev/docs/integrations/mkdocs" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/omachala/heroshot" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/heroshot/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/heroshot" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

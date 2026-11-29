@@ -25,10 +25,11 @@ description: "Get the \"last updated\" time for each Sphinx page from Git"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>Sphinx</th><td>&gt;=1.8</td></tr><tr><th>Python</th><td>&gt;=3.7</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>April 2020 (16 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>April 2020 (16 releases)</td></tr><tr><th>GitHub</th><td>4 open issues · 3 open pull requests · 12 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/mgeier/sphinx-last-updated-by-git/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/mgeier/sphinx-last-updated-by-git" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-last-updated-by-git/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-last-updated-by-git" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

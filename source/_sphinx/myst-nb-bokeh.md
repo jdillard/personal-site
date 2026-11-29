@@ -17,7 +17,7 @@ description: "MyST-NB-Bokeh includes functions for gluing and pasting Bokeh figu
 <p class="sphinx-lede">MyST-NB-Bokeh includes functions for gluing and pasting Bokeh figures in MyST documents.</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>356<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>1</dd></div>
     <div><dt>Latest</dt><dd>2024.1.0.post1<small>Aug 2024</small></dd></div>
     <div><dt>Score</dt><dd>2<small>/10</small></dd></div>
   </dl>
@@ -25,10 +25,11 @@ description: "MyST-NB-Bokeh includes functions for gluing and pasting Bokeh figu
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.2.6</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>BSD-3-Clause</td></tr><tr><th>First released</th><td>June 2021 (12 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>First released</th><td>June 2021 (12 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 2 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/myst-nb-bokeh/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://myst-nb-bokeh.readthedocs.io/en/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/bryanwweber/myst-nb-bokeh" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/myst-nb-bokeh/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/myst-nb-bokeh" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "MyST-NB-Bokeh includes functions for gluing and pasting Bokeh figu
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
@@ -116,7 +117,7 @@ description: "MyST-NB-Bokeh includes functions for gluing and pasting Bokeh figu
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>9.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
@@ -135,7 +136,8 @@ description: "MyST-NB-Bokeh includes functions for gluing and pasting Bokeh figu
   "name": "myst-nb-bokeh",
   "description": "MyST-NB-Bokeh includes functions for gluing and pasting Bokeh figures in MyST documents.",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/myst-nb-bokeh/",
+  "codeRepository": "https://github.com/bryanwweber/myst-nb-bokeh",
+  "url": "https://myst-nb-bokeh.readthedocs.io/en/latest/",
   "license": "BSD-3-Clause",
   "version": "2024.1.0.post1",
   "dateModified": "2024-08-24",

@@ -25,10 +25,11 @@ description: "'Sphinx-Graph' is a plain-text, VCS-friendly, requirements managem
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>Sphinx</th><td>&lt;10,&gt;=7</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>December 2022 (9 releases)</td></tr><tr><th>Last commit</th><td>May 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>First released</th><td>December 2022 (9 releases)</td></tr><tr><th>GitHub</th><td>10 open issues · 4 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>May 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-graph.readthedocs.io/en/latest/index.html" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/danieleades/sphinx-graph" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-graph/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-graph" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

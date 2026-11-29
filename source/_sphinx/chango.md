@@ -25,10 +25,11 @@ description: "CHANgelog GOvernor for Your Project"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>Sphinx</th><td>&lt;10.0,&gt;=8.1</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>December 2024 (10 releases)</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>December 2024 (10 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 1 open pull request · 0 forks</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://chango.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/bibo-joshi/chango" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/chango/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/chango" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

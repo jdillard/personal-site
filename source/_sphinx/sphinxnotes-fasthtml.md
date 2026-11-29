@@ -17,7 +17,7 @@ description: "Sphinx builder specialized for fast incremental HTML build"
 <p class="sphinx-lede">Sphinx builder specialized for fast incremental HTML build</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>157<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>1</dd></div>
     <div><dt>Latest</dt><dd>1.0b1<small>Oct 2024</small></dd></div>
     <div><dt>Score</dt><dd>2<small>/10</small></dd></div>
   </dl>
@@ -25,10 +25,11 @@ description: "Sphinx builder specialized for fast incremental HTML build"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Sphinx</th><td>&gt;=4</td></tr><tr><th>Python</th><td>&gt;=3.8</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>July 2024 (6 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>July 2024 (6 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>May 2026</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/sphinxnotes-fasthtml/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://sphinx.silverrainz.me/fasthtml" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-notes/fasthtml" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxnotes-fasthtml/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxnotes-fasthtml" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -89,7 +90,7 @@ description: "Sphinx builder specialized for fast incremental HTML build"
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>531</dd></div>
+        <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>
@@ -135,7 +136,8 @@ description: "Sphinx builder specialized for fast incremental HTML build"
   "name": "sphinxnotes-fasthtml",
   "description": "Sphinx builder specialized for fast incremental HTML build",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/sphinxnotes-fasthtml/",
+  "codeRepository": "https://github.com/sphinx-notes/fasthtml",
+  "url": "https://sphinx.silverrainz.me/fasthtml",
   "license": "BSD",
   "version": "1.0b1",
   "dateModified": "2024-10-18",

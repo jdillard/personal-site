@@ -25,10 +25,11 @@ description: "A Sphinx extension that enables watermarks for HTML output."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Python</th><td>&gt;=3</td></tr><tr><th>License</th><td>GPLv3</td></tr><tr><th>First released</th><td>March 2024 (1 release)</td></tr><tr><th>Last commit</th><td>August 2025</td></tr>  </table>
+<tr><th>First released</th><td>March 2024 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>August 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://jokneemo.github.io/sphinx-watermark" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/jokneemo/sphinx-watermark" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-watermark/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-watermark" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "A Sphinx extension that enables watermarks for HTML output."
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

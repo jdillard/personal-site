@@ -14,7 +14,7 @@ description: "Sphinx utility that make it easy to translate and to apply transla
 / <a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">Sphinx utility that make it easy to translate and to apply translation.</p>
+<p class="sphinx-lede">Sphinx utility that make it easy to translate and to apply translation.</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>170.9k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>81</dd></div>
@@ -25,10 +25,11 @@ description: "Sphinx utility that make it easy to translate and to apply transla
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>April 2013 (23 releases)</td></tr><tr><th>Last commit</th><td>August 2026</td></tr>  </table>
+<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>First released</th><td>April 2013 (23 releases)</td></tr><tr><th>GitHub</th><td>10 open issues · 0 open pull requests · 41 forks</td></tr><tr><th>Last commit</th><td>August 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-intl.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/sphinx-intl" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-intl/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-intl" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

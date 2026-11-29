@@ -14,7 +14,7 @@ description: "A light, configurable Sphinx theme"
 / <a class="fancy-link" href="/sphinx/themes">Themes</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">A light, configurable Sphinx theme</p>
+<p class="sphinx-lede">A light, configurable Sphinx theme</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>18.6M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>781</dd></div>
@@ -25,10 +25,11 @@ description: "A light, configurable Sphinx theme"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>January 2014 (29 releases)</td></tr><tr><th>Last commit</th><td>July 2024</td></tr>  </table>
+<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>January 2014 (29 releases)</td></tr><tr><th>GitHub</th><td>62 open issues · 12 open pull requests · 187 forks</td></tr><tr><th>Last commit</th><td>July 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://alabaster.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/alabaster" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/alabaster/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/alabaster" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar themes</h2>
@@ -74,7 +75,7 @@ description: "A light, configurable Sphinx theme"
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>786</dd></div>
+        <div><dt>Stars</dt><dd>789</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
@@ -89,7 +90,7 @@ description: "A light, configurable Sphinx theme"
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>

@@ -17,7 +17,7 @@ description: "A MIME-type plugin for rendering JSON output from Jupyter notebook
 <p class="sphinx-lede">A MIME-type plugin for rendering JSON output from Jupyter notebooks to HTML</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>1.5k<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>3</dd></div>
     <div><dt>Latest</dt><dd>0.1.3<small>Jul 2024</small></dd></div>
     <div><dt>Score</dt><dd>3<small>/10</small></dd></div>
   </dl>
@@ -25,10 +25,11 @@ description: "A MIME-type plugin for rendering JSON output from Jupyter notebook
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>June 2024 (3 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>June 2024 (3 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>July 2024</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/myst-nb-json/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://aeisenbarth.github.io/myst-nb-json/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/aeisenbarth/myst-nb-json" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/myst-nb-json/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/myst-nb-json" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "A MIME-type plugin for rendering JSON output from Jupyter notebook
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
@@ -116,7 +117,7 @@ description: "A MIME-type plugin for rendering JSON output from Jupyter notebook
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>9.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
@@ -135,7 +136,8 @@ description: "A MIME-type plugin for rendering JSON output from Jupyter notebook
   "name": "myst-nb-json",
   "description": "A MIME-type plugin for rendering JSON output from Jupyter notebooks to HTML",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/myst-nb-json/",
+  "codeRepository": "https://github.com/aeisenbarth/myst-nb-json",
+  "url": "https://aeisenbarth.github.io/myst-nb-json/",
   "license": "MIT",
   "version": "0.1.3",
   "dateModified": "2024-07-01",

@@ -102,7 +102,7 @@ permalink: /sphinx/media
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-jsmath is a sphinx extension which renders displayed maths in HTML via JavaScript</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>18.1M<small>/mo</small></dd></div>
@@ -853,7 +853,7 @@ permalink: /sphinx/media
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
-      <p class="sphinx-summary">A Sphinx extension for embedding interactive demo     using The Python Playground</p>
+      <p class="sphinx-summary">A Sphinx extension for embedding interactive demo using The Python Playground</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>117<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>

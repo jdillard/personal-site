@@ -25,10 +25,11 @@ description: "An extension to visualize CadQuery 3D parts in your Sphinx documen
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>License</th><td>BSD License</td></tr><tr><th>First released</th><td>February 2019 (14 releases)</td></tr><tr><th>Last commit</th><td>May 2021</td></tr>  </table>
+<tr><th>First released</th><td>February 2019 (14 releases)</td></tr><tr><th>GitHub</th><td>10 open issues · 0 open pull requests · 4 forks</td></tr><tr><th>Last commit</th><td>May 2021</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/Peque/sphinxcadquery" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/peque/sphinxcadquery" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcadquery/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcadquery" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "An extension to visualize CadQuery 3D parts in your Sphinx documen
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

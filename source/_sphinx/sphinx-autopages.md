@@ -25,10 +25,11 @@ description: "sphinx autopages extension"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&lt;4.0,&gt;=3.12</td></tr><tr><th>License</th><td>BSD-3-Clause</td></tr><tr><th>First released</th><td>February 2025 (4 releases)</td></tr><tr><th>Last commit</th><td>May 2026</td></tr>  </table>
+<tr><th>First released</th><td>February 2025 (4 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 5 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>May 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/av8r/sphinx-autopages" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-autopages/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-autopages" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "sphinx autopages extension"
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

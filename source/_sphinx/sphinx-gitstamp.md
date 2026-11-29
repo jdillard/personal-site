@@ -25,10 +25,11 @@ description: "git timestamp generator for Sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>Sphinx</th><td>&gt;=1.2</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>September 2019 (7 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>September 2019 (7 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 2 open pull requests · 3 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/jdillard/sphinx-gitstamp" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-gitstamp/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-gitstamp" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

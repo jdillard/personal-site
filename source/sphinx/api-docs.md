@@ -132,7 +132,7 @@ permalink: /sphinx/api-docs
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">A sphinx extension that automatically documents argparse commands and options</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>905.6k<small>/mo</small></dd></div>
@@ -1426,7 +1426,7 @@ permalink: /sphinx/api-docs
       <p class="sphinx-summary">Sphinx extension for documenting Omni commands</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>452<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
     </li>
@@ -1813,7 +1813,7 @@ permalink: /sphinx/api-docs
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">An extension to Sphinx :code:`autodoc` to augment Sphinx documentation with type annotations, when using Python 2 style type annotations.</p>
+      <p class="sphinx-summary">An extension to Sphinx autodoc to augment Sphinx documentation with type annotations, when using Python 2 style type annotations.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>113<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
@@ -1891,7 +1891,7 @@ permalink: /sphinx/api-docs
       <p class="sphinx-summary">Dewmoth - Doxygen Support for Hawkmoth</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>68<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2024</dd></div>
       </dl>
     </li>
@@ -1993,7 +1993,7 @@ permalink: /sphinx/api-docs
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">An extension for sphinx to allow automatic documentation of `variants` functions.</p>
+      <p class="sphinx-summary">An extension for sphinx to allow automatic documentation of variants functions.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>65<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>

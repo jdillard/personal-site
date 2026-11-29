@@ -125,6 +125,21 @@ permalink: /sphinx/references
         <div><dt>Released</dt><dd>Aug 2023</dd></div>
       </dl>
     </li>
+    <li class="sphinx-card sphinx-archived">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-hoverxref">sphinx-hoverxref</a></h3>
+        <span class="sphinx-score" title="score out of 10">5</span>
+      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
+      <p class="sphinx-summary">Sphinx extension to show tooltips with content embedded when hover a reference.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>70.5k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>105</dd></div>
+        <div><dt>Released</dt><dd>Nov 2024</dd></div>
+      </dl>
+    </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-structured-toc">sphinx-structured-toc</a></h3>
@@ -183,21 +198,6 @@ permalink: /sphinx/references
         <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-hoverxref">sphinx-hoverxref</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
-      <p class="sphinx-summary">Sphinx extension to show tooltips with content embedded when hover a reference.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>70.5k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">

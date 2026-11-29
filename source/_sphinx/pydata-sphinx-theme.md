@@ -17,7 +17,7 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
 <p class="sphinx-lede">Bootstrap-based Sphinx theme from the PyData community</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>2.3M<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>786</dd></div>
+    <div><dt>Stars</dt><dd>789</dd></div>
     <div><dt>Latest</dt><dd>0.24.0<small>Nov 2026</small></dd></div>
     <div><dt>Score</dt><dd>9<small>/10</small></dd></div>
   </dl>
@@ -25,10 +25,11 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>Sphinx</th><td>&lt;10,&gt;=8.2</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>March 2020 (75 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>March 2020 (75 releases)</td></tr><tr><th>GitHub</th><td>136 open issues · 22 open pull requests · 401 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/pydata/pydata-sphinx-theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/pydata-sphinx-theme/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/pydata-sphinx-theme" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar themes</h2>
@@ -74,7 +75,7 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>

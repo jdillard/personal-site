@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>Python</th><td>&gt;=3.6</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>August 2020 (1 release)</td></tr><tr><th>Last commit</th><td>November 2021</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>August 2020 (1 release)</td></tr><tr><th>GitHub</th><td>1 open issue · 3 open pull requests · 2 forks</td></tr><tr><th>Last commit</th><td>November 2021</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/wpilibsuite/sphinxext-linkcheckdiff" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxext-linkcheckdiff/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxext-linkcheckdiff" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

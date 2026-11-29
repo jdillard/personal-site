@@ -25,10 +25,11 @@ description: "Sphinx extension that rewrites GitHub-style links into proper Sphi
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>September 2025 (3 releases)</td></tr><tr><th>Last commit</th><td>September 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>September 2025 (3 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>September 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-linkfix.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/j-moralejo-pinas/sphinx-linkfix" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-linkfix/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-linkfix" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

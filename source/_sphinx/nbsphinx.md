@@ -25,10 +25,11 @@ description: "Jupyter Notebook Tools for Sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>Sphinx</th><td>!=8.2.0,!=8.2.1,&gt;=1.8</td></tr><tr><th>Python</th><td>&gt;=3.8</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>December 2015 (57 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>First released</th><td>December 2015 (57 releases)</td></tr><tr><th>GitHub</th><td>99 open issues · 16 open pull requests · 139 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://nbsphinx.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/spatialaudio/nbsphinx" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/nbsphinx/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/nbsphinx" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "Jupyter Notebook Tools for Sphinx"
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
@@ -101,7 +102,7 @@ description: "Jupyter Notebook Tools for Sphinx"
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>9.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
@@ -110,17 +111,17 @@ description: "Jupyter Notebook Tools for Sphinx"
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-thebe">sphinx-thebe</a></h3>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupyter-cache">jupyter-cache</a></h3>
         <span class="sphinx-score" title="score out of 10">6</span>
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">Integrate interactive code blocks into your documentation with Thebe and Binder.</p>
+      <p class="sphinx-summary">A defined interface for working with a cache of jupyter notebooks.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>125.1k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>30</dd></div>
-        <div><dt>Released</dt><dd>Feb 2024</dd></div>
+        <div><dt>Downloads</dt><dd>733.7k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>60</dd></div>
+        <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
     </li>
   </ul>

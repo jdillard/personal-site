@@ -25,10 +25,11 @@ description: "Searchable and sortable tables in Sphinx documentation"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Sphinx</th><td>&gt;4</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>May 2023 (8 releases)</td></tr><tr><th>Last commit</th><td>February 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>May 2023 (8 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 4 forks</td></tr><tr><th>Last commit</th><td>February 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sharm294.github.io/sphinx-datatables/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sharm294/sphinx-datatables" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-datatables/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-datatables" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

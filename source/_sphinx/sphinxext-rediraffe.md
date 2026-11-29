@@ -14,7 +14,7 @@ description: "Sphinx Extension that redirects non-existent pages to working page
 / <a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">Sphinx Extension that redirects non-existent pages to working pages</p>
+<p class="sphinx-lede">Sphinx Extension that redirects non-existent pages to working pages</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>272.4k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>39</dd></div>
@@ -25,10 +25,11 @@ description: "Sphinx Extension that redirects non-existent pages to working page
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>Sphinx</th><td>&gt;=6.0</td></tr><tr><th>Python</th><td>&gt;=3.9</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>August 2020 (9 releases)</td></tr><tr><th>Last commit</th><td>September 2025</td></tr>  </table>
+<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>First released</th><td>August 2020 (9 releases)</td></tr><tr><th>GitHub</th><td>10 open issues · 4 open pull requests · 18 forks</td></tr><tr><th>Last commit</th><td>September 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxext-rediraffe.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/sphinxext-rediraffe" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxext-rediraffe/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxext-rediraffe" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -50,12 +51,27 @@ description: "Sphinx Extension that redirects non-existent pages to working page
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a></h3>
+        <span class="sphinx-score" title="score out of 10">8</span>
+      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
+      <p class="sphinx-summary">Sitemap generator for Sphinx</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>486.9k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>64</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a></h3>
         <span class="sphinx-score" title="score out of 10">7</span>
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to enable OGP support</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>541.5k<small>/mo</small></dd></div>
@@ -76,21 +92,6 @@ description: "Sphinx Extension that redirects non-existent pages to working page
         <div><dt>Downloads</dt><dd>508.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>74</dd></div>
         <div><dt>Released</dt><dd>Jan 2025</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
-      <p class="sphinx-summary">Sitemap generator for Sphinx</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>486.9k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>64</dd></div>
-        <div><dt>Released</dt><dd>Oct 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">

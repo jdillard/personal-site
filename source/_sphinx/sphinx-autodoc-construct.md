@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>License</th><td>gpl-3.0</td></tr><tr><th>First released</th><td>July 2023 (1 release)</td></tr><tr><th>Last commit</th><td>July 2023</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>July 2023 (1 release)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>July 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/maxdup/sphinx-autodoc-construct" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-autodoc-construct/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-autodoc-construct" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

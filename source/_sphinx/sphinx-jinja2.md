@@ -25,10 +25,11 @@ description: "A sphinx extension to render jinja templates, using minijinja."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.2</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>February 2024 (2 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>February 2024 (2 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 1 open pull request · 3 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-jinja2.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-extensions2/sphinx-jinja2" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-jinja2/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-jinja2" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

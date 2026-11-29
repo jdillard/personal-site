@@ -25,10 +25,11 @@ description: "Sphinx autodoc extension for SystemVerilog, powered by the pyslang
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.0</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>First released</th><td>August 2026 (10 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>August 2026 (10 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://dvkit.org/fvutils/sphinx-systemverilog/" rel="noopener">Docs</a><a class="brutal-button" href="https://git.dvkit.org/fvutils/sphinx-systemverilog.git" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-systemverilog/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-systemverilog" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

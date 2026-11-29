@@ -25,10 +25,11 @@ description: "Automatically add links to code blocks in Sphinx documentation."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>Sphinx</th><td>&gt;=7</td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>August 2026 (32 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>August 2026 (32 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/user27182/sphinx-autocodelink" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-autocodelink/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-autocodelink" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

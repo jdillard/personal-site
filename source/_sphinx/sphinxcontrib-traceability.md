@@ -25,10 +25,11 @@ description: "Sphinx traceability extension"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>License</th><td>GNU General Public License v3 (GPLv3)</td></tr><tr><th>First released</th><td>April 2016 (6 releases)</td></tr><tr><th>Last commit</th><td>November 2023</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>First released</th><td>April 2016 (6 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 0 open pull requests · 12 forks</td></tr><tr><th>Last commit</th><td>November 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/ociu/sphinx-traceability-extension" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-traceability/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-traceability" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

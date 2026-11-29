@@ -25,10 +25,11 @@ description: "Sphinx extensions for writing interactive documents."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Sphinx</th><td>&gt;=1.7.1</td></tr><tr><th>License</th><td>GPL</td></tr><tr><th>First released</th><td>December 2020 (22 releases)</td></tr><tr><th>Last commit</th><td>June 2023</td></tr>  </table>
+<tr><th>First released</th><td>December 2020 (22 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 17 open pull requests · 220 forks</td></tr><tr><th>Last commit</th><td>June 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/RunestoneInteractive/RunestoneComponents" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/runestoneinteractive/runestonecomponents" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/runestone-petljadoc/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/runestone-petljadoc" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "Sphinx extensions for writing interactive documents."
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

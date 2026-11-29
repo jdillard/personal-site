@@ -25,10 +25,11 @@ description: "Compile structured data into deterministic, accessible static char
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>November 2026 (1 release)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a>, <a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>November 2026 (1 release)</td></tr><tr><th>GitHub</th><td>4 open issues · 1 open pull request · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://casoon.github.io/chartlet/docs/guides/python/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/casoon/chartlet" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/chartlet/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/chartlet" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

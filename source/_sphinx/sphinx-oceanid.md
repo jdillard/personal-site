@@ -25,10 +25,11 @@ description: "Mermaid diagrams in Sphinx, powered by beautiful-mermaid"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.4</td></tr><tr><th>Python</th><td>&gt;=3.13</td></tr><tr><th>License</th><td>BSD-3-Clause</td></tr><tr><th>First released</th><td>March 2026 (4 releases)</td></tr><tr><th>Last commit</th><td>April 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>First released</th><td>March 2026 (4 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>April 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://drillan.github.io/sphinx-oceanid/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/drillan/sphinx-oceanid" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-oceanid/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-oceanid" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

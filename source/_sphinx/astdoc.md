@@ -25,11 +25,21 @@ description: "A lightweight Python library for parsing AST and extracting docstr
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Python</th><td>&gt;=3.10</td></tr><tr><th>First released</th><td>January 2025 (18 releases)</td></tr><tr><th>Last commit</th><td>August 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>January 2025 (18 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>August 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://daizutabi.github.io/astdoc/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/daizutabi/astdoc" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/astdoc/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/astdoc" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Declare the license.</strong> The license field holds the full license text instead of a license name. An SPDX expression (PEP 639) is the current way to declare it.
+      <pre><code>license = &quot;&lt;SPDX identifier&gt;&quot;
+license-files = [&quot;LICENSE&quot;]</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

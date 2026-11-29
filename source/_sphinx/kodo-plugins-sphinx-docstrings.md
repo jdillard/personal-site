@@ -25,10 +25,11 @@ description: "A Sphinx extension to enhance the autodoc extension without pollut
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>~=9.0</td></tr><tr><th>Python</th><td>~=3.12</td></tr><tr><th>License</th><td>Mozilla Public 2.0 (MPL 2.0)</td></tr><tr><th>First released</th><td>April 2026 (3 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>April 2026 (3 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://code.kodo.org.uk/dom/sphinx-docstrings" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/kodo-plugins-sphinx-docstrings/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/kodo-plugins-sphinx-docstrings" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

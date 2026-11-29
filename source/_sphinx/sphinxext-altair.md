@@ -25,10 +25,11 @@ description: "sphinxext-altair: Sphinx extension for embedding Altair charts"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.7</td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>May 2023 (3 releases)</td></tr><tr><th>Last commit</th><td>August 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>May 2023 (3 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 1 open pull request · 4 forks</td></tr><tr><th>Last commit</th><td>August 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/altair-viz/sphinxext-altair" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxext-altair/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxext-altair" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

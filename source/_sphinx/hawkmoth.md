@@ -25,10 +25,11 @@ description: "Hawkmoth - Sphinx Autodoc for C"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=3</td></tr><tr><th>Python</th><td>~=3.9</td></tr><tr><th>License</th><td>BSD-2-Clause</td></tr><tr><th>First released</th><td>December 2018 (22 releases)</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>December 2018 (22 releases)</td></tr><tr><th>GitHub</th><td>10 open issues · 6 open pull requests · 16 forks</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://jnikula.github.io/hawkmoth/stable/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/jnikula/hawkmoth" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/hawkmoth/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/hawkmoth" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

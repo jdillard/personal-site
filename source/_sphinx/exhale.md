@@ -25,10 +25,11 @@ description: "Automatic C++ library API documentation generator using Doxygen, S
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=4.3.2</td></tr><tr><th>Python</th><td>&gt;=3.8</td></tr><tr><th>License</th><td>BSD 3-Clause License</td></tr><tr><th>First released</th><td>September 2017 (21 releases)</td></tr><tr><th>Last commit</th><td>August 2024</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>September 2017 (21 releases)</td></tr><tr><th>GitHub</th><td>56 open issues · 11 open pull requests · 50 forks</td></tr><tr><th>Last commit</th><td>August 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://exhale.readthedocs.io/en/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/svenevs/exhale" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/exhale/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/exhale" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

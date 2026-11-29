@@ -18,17 +18,18 @@ description: "Sitemap generator for Sphinx"
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>486.9k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>64</dd></div>
-    <div><dt>Latest</dt><dd>2.9.0<small>Oct 2025</small></dd></div>
-    <div><dt>Score</dt><dd>7<small>/10</small></dd></div>
+    <div><dt>Latest</dt><dd>2.9.1<small>Nov 2026</small></dd></div>
+    <div><dt>Score</dt><dd>8<small>/10</small></dd></div>
   </dl>
 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>November 2017 (20 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>First released</th><td>November 2017 (21 releases)</td></tr><tr><th>GitHub</th><td>9 open issues · 4 open pull requests · 24 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-sitemap.readthedocs.io/en/latest/index.html" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/jdillard/sphinx-sitemap" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-sitemap/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-sitemap" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -55,7 +56,7 @@ description: "Sitemap generator for Sphinx"
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to enable OGP support</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>541.5k<small>/mo</small></dd></div>
@@ -85,7 +86,7 @@ description: "Sitemap generator for Sphinx"
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx Extension that redirects non-existent pages to working pages</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>272.4k<small>/mo</small></dd></div>
@@ -138,8 +139,8 @@ description: "Sitemap generator for Sphinx"
   "codeRepository": "https://github.com/jdillard/sphinx-sitemap",
   "url": "https://sphinx-sitemap.readthedocs.io/en/latest/index.html",
   "license": "MIT",
-  "version": "2.9.0",
-  "dateModified": "2025-10-06",
+  "version": "2.9.1",
+  "dateModified": "2026-11-29",
   "keywords": [
     "Sphinx",
     "Sphinx extension",

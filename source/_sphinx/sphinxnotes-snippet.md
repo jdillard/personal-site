@@ -25,10 +25,11 @@ description: "Sphinx documentation snippets manager"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.0</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>BSD-3-Clause</td></tr><tr><th>First released</th><td>February 2021 (13 releases)</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>February 2021 (13 releases)</td></tr><tr><th>GitHub</th><td>6 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx.silverrainz.me/snippet" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-notes/snippet" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxnotes-snippet/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxnotes-snippet" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

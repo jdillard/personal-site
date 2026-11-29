@@ -25,10 +25,11 @@ description: "Sphinx \"ER diagram\" extension"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>May 2016 (2 releases)</td></tr><tr><th>Last commit</th><td>March 2021</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>First released</th><td>May 2016 (2 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 1 open pull request · 3 forks</td></tr><tr><th>Last commit</th><td>March 2021</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/myyasuda/sphinx_erdiagram" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-erdiagram/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-erdiagram" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

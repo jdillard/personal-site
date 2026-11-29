@@ -25,10 +25,11 @@ description: "Obsolete - use sphinxcontrib-autoyaml instead"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>March 2017 (1 release)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>March 2017 (1 release)</td></tr><tr><th>GitHub</th><td>2 open issues · 8 open pull requests · 14 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/Rayvenden/sphinxcontrib-yaml" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/rayvenden/sphinxcontrib-yaml" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-yaml/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-yaml" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

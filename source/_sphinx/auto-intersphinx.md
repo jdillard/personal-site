@@ -25,10 +25,11 @@ description: "Automatic links direct project dependencies to the intersphinx cat
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>Sphinx</th><td>any version</td></tr><tr><th>Python</th><td>&gt;=3.11</td></tr><tr><th>License</th><td>BSD-3-Clause</td></tr><tr><th>First released</th><td>February 2023 (9 releases)</td></tr><tr><th>Last commit</th><td>November 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/references">References &amp; Linking</a></td></tr><tr><th>First released</th><td>February 2023 (9 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 1 open pull request · 0 forks</td></tr><tr><th>Last commit</th><td>November 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://auto-intersphinx.readthedocs.io/en/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/idiap/auto-intersphinx" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/auto-intersphinx/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/auto-intersphinx" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

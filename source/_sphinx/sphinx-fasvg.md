@@ -25,10 +25,11 @@ description: "A Sphinx fontawesome wrapper for SVG format"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>Sphinx</th><td>&gt;=7.0.0</td></tr><tr><th>Python</th><td>&gt;=3.8</td></tr><tr><th>License</th><td>European Union Public Licence 1.2 (EUPL 1.2)</td></tr><tr><th>First released</th><td>May 2020 (9 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>May 2020 (9 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
-    <a class="brutal-button" href="https://pypi.org/project/sphinx-fasvg/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://www.nerv-project.eu" rel="noopener">Docs</a><a class="brutal-button" href="https://procrastinator.nerv-project.eu/nerv-project/sphinx_fasvg" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-fasvg/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-fasvg" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar themes</h2>
@@ -74,7 +75,7 @@ description: "A Sphinx fontawesome wrapper for SVG format"
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>786</dd></div>
+        <div><dt>Stars</dt><dd>789</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
@@ -89,7 +90,7 @@ description: "A Sphinx fontawesome wrapper for SVG format"
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>494</dd></div>
+        <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>
@@ -135,7 +136,8 @@ description: "A Sphinx fontawesome wrapper for SVG format"
   "name": "sphinx-fasvg",
   "description": "A Sphinx fontawesome wrapper for SVG format",
   "programmingLanguage": "Python",
-  "url": "https://pypi.org/project/sphinx-fasvg/",
+  "codeRepository": "https://procrastinator.nerv-project.eu/nerv-project/sphinx_fasvg",
+  "url": "https://www.nerv-project.eu",
   "license": "European Union Public Licence 1.2 (EUPL 1.2)",
   "version": "2.0.2",
   "dateModified": "2024-07-29",

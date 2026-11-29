@@ -25,10 +25,11 @@ description: "Sphinx extension for TypeScript documentation using Tree-sitter"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&gt;=5.0.0</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>September 2025 (4 releases)</td></tr><tr><th>Last commit</th><td>August 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>September 2025 (4 releases)</td></tr><tr><th>GitHub</th><td>3 open issues · 7 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>August 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-ts.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/snus-kin/sphinx-ts" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-ts/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-ts" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

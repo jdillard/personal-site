@@ -25,10 +25,11 @@ description: "Lasso domain for Sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>September 2013 (5 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>First released</th><td>September 2013 (5 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="http://bitbucket.org/birkenfeld/sphinx-contrib" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-lassodomain/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-lassodomain" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

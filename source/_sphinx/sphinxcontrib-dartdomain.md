@@ -27,10 +27,11 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>License</th><td>BSD</td></tr><tr><th>First released</th><td>January 2023 (1 release)</td></tr><tr><th>Last commit</th><td>January 2023</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a></td></tr><tr><th>First released</th><td>January 2023 (1 release)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>January 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="http://github.com/danhunsaker/sphinxcontrib-dartdomain" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/danhunsaker/sphinxcontrib-dartdomain" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-dartdomain/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinxcontrib-dartdomain" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

@@ -25,10 +25,11 @@ description: "Compiler-backed Java API documentation in native Sphinx nodes"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>Sphinx</th><td>&lt;9.2,&gt;=8.2</td></tr><tr><th>Python</th><td>&gt;=3.12</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>October 2026 (7 releases)</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>October 2026 (7 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 3 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://r4sky0.github.io/sphinx-java-autodoc/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/r4sky0/sphinx-java-autodoc" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-java-autodoc/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-java-autodoc" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>

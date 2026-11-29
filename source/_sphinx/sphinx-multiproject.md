@@ -25,10 +25,11 @@ description: "Build multiple Sphinx projects from a single repository on Read th
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Python</th><td>&gt;=3.7</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>First released</th><td>March 2022 (2 releases)</td></tr><tr><th>Last commit</th><td>October 2024</td></tr>  </table>
+<tr><th>First released</th><td>March 2022 (2 releases)</td></tr><tr><th>GitHub</th><td>4 open issues · 0 open pull requests · 3 forks</td></tr><tr><th>Last commit</th><td>October 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-multiproject.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/readthedocs/sphinx-multiproject" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-multiproject/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-multiproject" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar packages</h2>
@@ -41,7 +42,7 @@ description: "Build multiple Sphinx projects from a single repository on Read th
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">An extended [CommonMark](https://spec.commonmark.org/) compliant parser,</p>
+      <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>

@@ -76,7 +76,7 @@ permalink: /sphinx/output
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>531</dd></div>
+        <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>
@@ -147,7 +147,7 @@ permalink: /sphinx/output
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp documents</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
@@ -162,7 +162,7 @@ permalink: /sphinx/output
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-devhelp is a sphinx extension which outputs Devhelp documents</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
@@ -177,7 +177,7 @@ permalink: /sphinx/output
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-htmlhelp is a sphinx extension which renders HTML help files</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
@@ -192,7 +192,7 @@ permalink: /sphinx/output
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-applehelp is a Sphinx extension which outputs Apple help books</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
@@ -826,7 +826,7 @@ permalink: /sphinx/output
       <p class="sphinx-summary">Sphinx builder specialized for fast incremental HTML build</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>157<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2024</dd></div>
       </dl>
     </li>
