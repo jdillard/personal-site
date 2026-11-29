@@ -150,7 +150,7 @@ def supported_pythons(today):
             if date.fromisoformat(released) <= today < date.fromisoformat(eol)]
 
 
-def maintainer_tips(pkg, row, today):
+def maintainer_tips(pkg, row, today, override_type=None):
     """Metadata fixes that would improve the package's listing here and on PyPI:
     a list of {"title", "text", "snippet"} (snippet is pyproject.toml)."""
     if pkg["archived"]:
@@ -175,10 +175,19 @@ def maintainer_tips(pkg, row, today):
             "snippet": f'classifiers = [\n    "Framework :: Sphinx :: {specific}",\n]',
         })
     elif not specific and "Framework :: Sphinx" not in classifiers:
+        lines = ['    "Framework :: Sphinx",']
+        text = "Without it, the package doesn't show up in PyPI's Sphinx listings."
+        # a tool by override (sphinx-lint) only needs the plain one; otherwise the type is
+        # unknown for lack of classifiers, and most packages here are extensions or themes
+        if not override_type:
+            guess = "Theme" if re.search(r"theme", pkg["slug"]) else "Extension"
+            lines.append(f'    "Framework :: Sphinx :: {guess}",')
+            text = ("Without these, the package doesn't show up in PyPI's Sphinx listings. "
+                    "The second says what kind of package it is: Extension, Theme, or Domain.")
         tips.append({
-            "title": "Add the Sphinx classifier",
-            "text": "Without it, the package doesn't show up in PyPI's Sphinx listings.",
-            "snippet": 'classifiers = [\n    "Framework :: Sphinx",\n]',
+            "title": "Add the Sphinx classifier" + ("s" if len(lines) > 1 else ""),
+            "text": text,
+            "snippet": "classifiers = [\n" + "\n".join(lines) + "\n]",
         })
 
     raw_license = (row.get("license") or "").strip()
@@ -291,7 +300,7 @@ def build_packages(config, metadata, downloads, github, today):
         pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
         pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)
         pkg["indexable"] = indexable(pkg)
-        pkg["tips"] = maintainer_tips(pkg, row, today)
+        pkg["tips"] = maintainer_tips(pkg, row, today, ov.get("type"))
         packages.append(pkg)
 
     packages.sort(key=rank_key)

@@ -190,7 +190,7 @@ def test_history_series():
 def tip_titles(row, ptype="extension", archived=False, today=TODAY):
     row = {"project": "x", "project_urls": [], **row}
     pkg = {
-        "type": ptype, "archived": archived, "classifiers": row.get("classifiers") or [],
+        "slug": "x", "type": ptype, "archived": archived, "classifiers": row.get("classifiers") or [],
         "license": build.clean_license(row), "links": build.links(row, "x", github_repo(row)),
     }
     return [t["title"] for t in build.maintainer_tips(pkg, row, today)]
@@ -217,13 +217,26 @@ def test_tips_source_link():
 @pytest.mark.parametrize("ptype, classifiers, expected", [
     ("extension", ["Framework :: Sphinx"], "Add the Sphinx extension classifier"),
     ("theme", [], "Add the Sphinx theme classifier"),
-    ("other", [], "Add the Sphinx classifier"),
+    ("other", [], "Add the Sphinx classifiers"),
     ("other", ["Framework :: Sphinx"], None),
     ("domain", ["Framework :: Sphinx :: Extension"], None),
 ])
 def test_tips_sphinx_classifier(ptype, classifiers, expected):
     titles = tip_titles({**GOOD, "classifiers": classifiers + ["Programming Language :: Python :: 3.13"]}, ptype)
     assert (expected in titles) if expected else not any("classifier" in t for t in titles)
+
+
+@pytest.mark.parametrize("slug, override, expected", [
+    ("m2r2", None, ['"Framework :: Sphinx",', '"Framework :: Sphinx :: Extension",']),
+    ("ou-book-theme", None, ['"Framework :: Sphinx",', '"Framework :: Sphinx :: Theme",']),
+    ("sphinx-lint", "other", ['"Framework :: Sphinx",']),
+])
+def test_tips_sphinx_classifier_guess(slug, override, expected):
+    row = {"project": slug, **GOOD, "classifiers": ["Programming Language :: Python :: 3.13"]}
+    pkg = {"slug": slug, "type": "other", "archived": False, "classifiers": row["classifiers"],
+           "license": "MIT", "links": build.links(row, slug, "a/x")}
+    tip = build.maintainer_tips(pkg, row, TODAY, override)[0]
+    assert [line.strip() for line in tip["snippet"].splitlines()[1:-1]] == expected
 
 
 def test_tips_license():
