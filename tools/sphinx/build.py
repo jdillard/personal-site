@@ -158,9 +158,15 @@ def maintainer_tips(pkg, row, today, override_type=None):
         return []
     tips = []
 
+    if pkg.get("repo_gone"):
+        tips.append({
+            "title": "Fix the source link",
+            "text": "The GitHub repository linked from PyPI doesn't exist or isn't public.",
+            "snippet": '[project.urls]\nSource = "https://<host>/<owner>/<repo>"',
+        })
     # download.py repairs label-only project_urls; if that failed, the link exists on PyPI,
     # so don't claim it's missing
-    if not urls_missing(row) and "repo" not in pkg["links"]:
+    elif not urls_missing(row) and "repo" not in pkg["links"]:
         tips.append({
             "title": "Link the source code",
             "text": "PyPI lists no repository URL, so stars, activity, and the Source link can't be shown.",
@@ -319,6 +325,8 @@ def build_packages(config, metadata, downloads, github, today):
             "type_label": TYPE_LABELS[ptype],
             "license": clean_license(row),
             "links": links(row, slug, repo),
+            # GitHub said NOT_FOUND: deleted, or private (download.py)
+            "repo_gone": gh.get("gone", False),
             "downloads": downloads.get(slug, 0),
             "stars": gh.get("stars"),
             "forks": gh.get("forks"),
@@ -332,6 +340,8 @@ def build_packages(config, metadata, downloads, github, today):
             "first_released": parse_time(row.get("first_upload")),
             "release_count": row.get("release_count") or 1,
         }
+        if pkg["repo_gone"]:
+            del pkg["links"]["repo"]
         pkg["score"] = score(pkg["downloads"], pkg["stars"], released, pkg["archived"], today)
         pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
         pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)

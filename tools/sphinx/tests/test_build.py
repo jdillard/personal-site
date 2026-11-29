@@ -374,3 +374,41 @@ def test_dependencies(packages):
     assert [p["slug"] for p in packages["furo"]["used_by"]] == \
         [p["slug"] for p in sorted([packages["sphinx-autobuild"], packages["sphinxcontrib-mermaid"]], key=build.rank_key)]
     assert packages["myst-parser"]["used_by"] == [] and packages["furo"]["depends_on"] == []
+
+
+def test_fetch_github_marks_not_found(monkeypatch):
+    import download
+
+    node = {"stargazerCount": 5, "forkCount": 1, "issues": {"totalCount": 2}, "pullRequests": {"totalCount": 0},
+            "isArchived": False, "pushedAt": "2026-01-01T00:00:00Z", "repositoryTopics": {"nodes": []}}
+
+    class Resp:
+        status_code = 200
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            # sorted: a/deleted (r0), a/flaky (r1), a/live (r2)
+            return {"data": {"r0": None, "r1": None, "r2": node},
+                    "errors": [{"type": "NOT_FOUND", "path": ["r0"]}, {"type": "INTERNAL", "path": ["r1"]}]}
+
+    monkeypatch.setenv("GITHUB_TOKEN", "x")
+    monkeypatch.setattr(download.requests, "post", lambda url, json, headers, timeout: Resp())
+    out = download.fetch_github({"a/live", "a/deleted", "a/flaky"})
+    assert out["a/live"]["stars"] == 5
+    assert out["a/deleted"] == {"gone": True}
+    # other errors aren't proof the repo is gone
+    assert "a/flaky" not in out
+
+
+def test_gone_repos(config):
+    metadata, downloads, github, _ = build.load_raw(FIXTURES)
+    github = {**github, "mgaitan/sphinxcontrib-mermaid": {"gone": True}}
+    pkgs = {p["slug"]: p for p in build.build_packages(config, metadata, downloads, github, TODAY)}
+    # no Source button, and a tip to fix the link instead of adding one
+    mermaid = pkgs["sphinxcontrib-mermaid"]
+    assert "repo" not in mermaid["links"] and mermaid["stars"] is None
+    titles = [t["title"] for t in mermaid["tips"]]
+    assert "Fix the source link" in titles and "Link the source code" not in titles
+    assert "repo" in pkgs["furo"]["links"]

@@ -174,15 +174,23 @@ def fetch_downloads(projects):
 
 
 def fetch_github(repos):
-    """Stars, forks, open issues/PRs, archived, last push, and topics for each "owner/name"."""
+    """Stars, forks, open issues/PRs, archived, last push, and topics for each "owner/name".
+    Repos GitHub reports as NOT_FOUND (deleted, or private) are recorded as {"gone": true}."""
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
         print("GITHUB_TOKEN not set; skipping GitHub data")
         return {}
-
     repos = sorted(repos)
-    results = {}
     print(f"github: {len(repos)} repos")
+    results = query_github(repos, {"Authorization": f"bearer {token}"})
+    print(f"  not found: {sum(1 for r in results.values() if r.get('gone'))}")
+    return results
+
+
+def query_github(repos, headers):
+    """Batched GraphQL lookups. A repo GitHub can't resolve comes back null with a
+    NOT_FOUND error naming its alias; any other failure leaves the repo out."""
+    results = {}
     for start in range(0, len(repos), GITHUB_BATCH):
         batch = repos[start:start + GITHUB_BATCH]
         fields = []
@@ -197,16 +205,20 @@ def fetch_github(repos):
         query = "query {\n" + "\n".join(fields) + "\n}"
         for attempt in range(3):
             resp = requests.post("https://api.github.com/graphql", json={"query": query},
-                                 headers={"Authorization": f"bearer {token}"}, timeout=60)
+                                 headers=headers, timeout=60)
             if resp.status_code == 200:
                 break
             time.sleep(5 * (attempt + 1))
         resp.raise_for_status()
-        # missing/renamed repos come back as null with an error entry; skip them
-        data = resp.json().get("data") or {}
+        body = resp.json()
+        data = body.get("data") or {}
+        not_found = {err["path"][0] for err in body.get("errors") or []
+                     if err.get("type") == "NOT_FOUND" and err.get("path")}
         for i, repo in enumerate(batch):
             node = data.get(f"r{i}")
             if not node:
+                if f"r{i}" in not_found:
+                    results[repo.lower()] = {"gone": True}
                 continue
             results[repo.lower()] = {
                 "stars": node["stargazerCount"],
