@@ -470,17 +470,26 @@ function populateHourlyForecasts(crag_index, week_start_time, data) {
 }
 
 function populateObservations(crag, data = []) {
+  if (!data || !data.length) {
+    console.warn('No observations available for ' + crag.station);
+    document.getElementById("observation-"+crag.number).innerHTML = '<div class="tw-w-full tw-border tw-border-solid tw-border-light-gray tw-px-4 tw-py-8 tw-text-center tw-text-gray tw-text-base">Current and past observations not available at this time.</div>';
+    return;
+  }
+
   let observations = [];
+  // Latest report can be missing fields (e.g. temperature), so use the most recent one that has a temperature
+  const latest = data.find(d => d.properties.temperature?.value != null) || data[0];
+  const props = latest.properties;
 
   observations.name = crag.name;
   observations.crag_index = crag.number;
-  observations.distance = getDistanceFromLatLonInMi(crag.coordinates[1], crag.coordinates[0], data[0].geometry.coordinates[1], data[0].geometry.coordinates[0]).toFixed(2);
-  observations.curr_timestamp = timeSince(new Date(data[0].properties.timestamp));
-  observations.curr_temp = (data[0].properties.temperature.value*(9/5)+32).toFixed(0);
-  observations.curr_heat_index = (data[0].properties.heatIndex.value && observations.curr_temp != (data[0].properties.heatIndex.value*(9/5)+32).toFixed(0)) ? (data[0].properties.heatIndex.value*(9/5)+32).toFixed(0) : null;
-  observations.curr_wind = (data[0].properties.windSpeed.value) ? (data[0].properties.windSpeed.value * 2.23694).toFixed(0) + "mph " + getDirection(data[0].properties.windDirection.value) : null;
-  observations.curr_wind_chill = (data[0].properties.windChill.value) ? (data[0].properties.windChill.value*(9/5)+32).toFixed(0) : null;
-  observations.curr_humidity = (data[0].properties.relativeHumidity.value) ? data[0].properties.relativeHumidity.value.toFixed(0) : null;
+  observations.distance = getDistanceFromLatLonInMi(crag.coordinates[1], crag.coordinates[0], latest.geometry.coordinates[1], latest.geometry.coordinates[0]).toFixed(2);
+  observations.curr_timestamp = timeSince(new Date(props.timestamp));
+  observations.curr_temp = (props.temperature?.value != null) ? (props.temperature.value*(9/5)+32).toFixed(0) : '--';
+  observations.curr_heat_index = (props.heatIndex?.value && observations.curr_temp != (props.heatIndex.value*(9/5)+32).toFixed(0)) ? (props.heatIndex.value*(9/5)+32).toFixed(0) : null;
+  observations.curr_wind = (props.windSpeed?.value) ? (props.windSpeed.value * 2.23694).toFixed(0) + "mph " + getDirection(props.windDirection?.value) : null;
+  observations.curr_wind_chill = (props.windChill?.value) ? (props.windChill.value*(9/5)+32).toFixed(0) : null;
+  observations.curr_humidity = (props.relativeHumidity?.value) ? props.relativeHumidity.value.toFixed(0) : null;
 
   let times = SunCalc.getTimes(new Date(), crag.coordinates[1], crag.coordinates[0]);
   observations.sunrise = moment(times.sunrise).tz(tzlookup(crag.coordinates[1], crag.coordinates[0])).format('h:mma');
@@ -505,7 +514,7 @@ function populateObservations(crag, data = []) {
     };
   });
 
-  if(data[0].properties.precipitationLastHour && data[0].properties.precipitationLastHour.value > 0) {
+  if(data[0].properties.precipitationLastHour?.value > 0) {
     observations.border_class = 'tw-border-light-red';
   } else if(total_inches > 0) {
     observations.border_class = 'tw-border-yellow';
