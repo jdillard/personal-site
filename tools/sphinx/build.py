@@ -25,7 +25,7 @@ from common import RAW_DIR, PROJECTS_FILE, TOOL_DIR, normalize, parse_project_ur
 REPO_ROOT = TOOL_DIR.parent.parent
 SOURCE = REPO_ROOT / "source"
 
-TYPE_LABELS = {"extension": "extension", "theme": "theme", "other": "tool"}
+TYPE_LABELS = {"extension": "extension", "theme": "theme", "domain": "domain", "other": "tool"}
 # packages with only the bare "Framework :: Sphinx" classifier are often projects
 # that merely document themselves with Sphinx; keep them only if they say otherwise
 RELEVANT_RE = re.compile(r"sphinx|docutils|restructured|\brst\b|\brest\b|docstrings?|theme", re.I)
@@ -36,14 +36,16 @@ RELATED = 6
 
 # --- per-package fields -------------------------------------------------------
 
-def package_type(classifiers, override=None):
+def package_type(classifiers, override=None, slug=""):
     if override:
         return override
     if any(c.startswith("Framework :: Sphinx :: Theme") for c in classifiers):
         return "theme"
+    # domains are extensions too, but the more specific label is more useful.
+    # The Domain classifier is newer, so older domains only say so in their name.
+    if any(c.startswith("Framework :: Sphinx :: Domain") for c in classifiers) or re.search(r"domain$", slug):
+        return "domain"
     if any(c.startswith("Framework :: Sphinx :: Extension") for c in classifiers):
-        return "extension"
-    if any(c.startswith("Framework :: Sphinx :: Domain") for c in classifiers):
         return "extension"
     return "other"
 
@@ -100,7 +102,7 @@ def conf_module(slug, ptype, override=None):
     """Name to put in conf.py. Only guessed for naming patterns that reliably map."""
     if override:
         return override
-    if ptype != "extension":
+    if ptype not in ("extension", "domain"):
         return None
     if slug.startswith("sphinxcontrib-"):
         return "sphinxcontrib." + slug[len("sphinxcontrib-"):].replace("-", "_")
@@ -174,7 +176,7 @@ def build_packages(config, metadata, downloads, github, today):
         repo = github_repo(row)
         gh = github.get(repo, {}) if repo else {}
         classifiers = row.get("classifiers") or []
-        ptype = package_type(classifiers, ov.get("type"))
+        ptype = package_type(classifiers, ov.get("type"), slug)
         released = parse_time(row.get("upload_time"))
         if ptype == "other" and slug not in extra and slug not in overrides \
                 and not RELEVANT_RE.search(f"{slug} {row.get('summary') or ''}"):

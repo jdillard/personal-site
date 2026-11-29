@@ -78,6 +78,17 @@ categories:
       type: theme
       names: ['dark-mode']
 
+  - slug: domains
+    name: Domains
+    title: Sphinx Domains for Other Languages
+    description: >-
+      A domain teaches Sphinx how to document objects in a particular language or
+      system, with its own directives, roles, cross-references, and index entries.
+      Sphinx ships domains for Python, C, C++, JavaScript, and reStructuredText;
+      these add HTTP APIs, Rust, MATLAB, CMake, PHP, Chapel, and more.
+    match:
+      type: domain
+
   - slug: markdown
     name: Markdown & Notebooks
     title: Markdown and Notebook Support for Sphinx
@@ -97,7 +108,7 @@ categories:
       and API docs for Python and other languages. Most build on or replace
       Sphinx's built-in <code>autodoc</code>.
     match:
-      names: ['autodoc', 'autoapi', 'apidoc', 'numpydoc', 'napoleon', 'breathe', 'exhale', 'doxy', 'typehints', 'automodapi', '^sphinx-js$', 'domain', 'click', 'argparse', 'typer', 'openapi', 'swagger', 'jsonschema', 'pydantic', 'programoutput', 'autosummary', 'packagesummary', 'trio', 'enum-tools', 'lua']
+      names: ['autodoc', 'autoapi', 'apidoc', 'numpydoc', 'napoleon', 'breathe', 'exhale', 'doxy', 'typehints', 'automodapi', '^sphinx-js$', 'click', 'argparse', 'typer', 'openapi', 'swagger', 'jsonschema', 'pydantic', 'programoutput', 'autosummary', 'packagesummary', 'trio', 'enum-tools', 'lua']
       keywords: ['autodoc', 'docstrings?', 'api (reference|documentation|docs)', 'type hints', 'doxygen', 'argparse', 'click', 'command[- ]line', 'cli', 'openapi', 'json schema', 'autosummary']
 
   - slug: diagrams

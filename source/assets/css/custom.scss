@@ -1276,6 +1276,11 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     color: #FF725C;
 }
 
+.sphinx-chip-domain {
+    color: #fff;
+    background: $avy-gray;
+}
+
 .sphinx-score {
     margin-left: auto;
     min-width: 1.75rem;

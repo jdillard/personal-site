@@ -39,14 +39,17 @@ def test_github_repo(row, expected):
     assert github_repo(row) == expected
 
 
-@pytest.mark.parametrize("classifiers, override, expected", [
-    (["Framework :: Sphinx :: Theme"], None, "theme"),
-    (["Framework :: Sphinx :: Extension"], None, "extension"),
-    (["Framework :: Sphinx"], None, "other"),
-    (["Framework :: Sphinx :: Extension"], "theme", "theme"),
+@pytest.mark.parametrize("classifiers, override, slug, expected", [
+    (["Framework :: Sphinx :: Theme"], None, "", "theme"),
+    (["Framework :: Sphinx :: Extension"], None, "", "extension"),
+    (["Framework :: Sphinx :: Domain", "Framework :: Sphinx :: Extension"], None, "", "domain"),
+    (["Framework :: Sphinx :: Extension"], None, "sphinxcontrib-dartdomain", "domain"),
+    (["Framework :: Sphinx :: Extension"], None, "domain-hijacking", "extension"),
+    (["Framework :: Sphinx"], None, "", "other"),
+    (["Framework :: Sphinx :: Extension"], "theme", "", "theme"),
 ])
-def test_package_type(classifiers, override, expected):
-    assert build.package_type(classifiers, override) == expected
+def test_package_type(classifiers, override, slug, expected):
+    assert build.package_type(classifiers, override, slug) == expected
 
 
 @pytest.mark.parametrize("reqs, expected", [
@@ -67,6 +70,7 @@ def test_sphinx_requirement(reqs, expected):
     ("sphinx-tabs", "extension", "sphinx_tabs.tabs", "sphinx_tabs.tabs"),
     ("furo", "theme", None, None),  # theme names aren't guessable
     ("myst-parser", "extension", None, None),
+    ("sphinxcontrib-httpdomain", "domain", None, "sphinxcontrib.httpdomain"),
 ])
 def test_conf_module(slug, ptype, override, expected):
     assert build.conf_module(slug, ptype, override) == expected

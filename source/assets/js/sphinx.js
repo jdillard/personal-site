@@ -6,7 +6,7 @@ import axios from 'axios';
 const template = require("./templates/sphinx_packages.hbs");
 
 const PAGE = 50;
-const TYPE_LABELS = { extension: "extension", theme: "theme", other: "tool" };
+const TYPE_LABELS = { extension: "extension", theme: "theme", domain: "domain", other: "tool" };
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 const els = {
