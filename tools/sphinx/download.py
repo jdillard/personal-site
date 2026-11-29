@@ -25,33 +25,22 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import RAW_DIR, PROJECTS_FILE, normalize, github_repo  # noqa: E402
 
 # refuse to run a query whose dry-run estimate is above this (GB); override with SPHINX_MAX_GB
-MAX_GB = float(os.environ.get("SPHINX_MAX_GB", "200"))
+MAX_GB = float(os.environ.get("SPHINX_MAX_GB", "100"))
 GITHUB_BATCH = 50
 
 METADATA_SQL = """
-WITH releases AS (
-  SELECT
-    LOWER(REGEXP_REPLACE(name, r'[-_.]+', '-')) AS project,
-    name, version, summary, keywords, classifiers, home_page, project_urls,
-    requires_dist, requires_python, license, upload_time
-  FROM `bigquery-public-data.pypi.distribution_metadata`
-),
-sphinx AS (
-  SELECT DISTINCT project FROM releases
-  WHERE EXISTS (SELECT 1 FROM UNNEST(classifiers) c WHERE STARTS_WITH(c, 'Framework :: Sphinx'))
-  UNION DISTINCT
-  SELECT project FROM UNNEST(@extra) AS project
-)
 SELECT
-  project,
+  LOWER(REGEXP_REPLACE(name, r'[-_.]+', '-')) AS project,
   ARRAY_AGG(STRUCT(name, version, summary, keywords, classifiers, home_page, project_urls,
                    requires_dist, requires_python, license, upload_time)
             ORDER BY upload_time DESC LIMIT 1)[OFFSET(0)] AS latest,
   MIN(upload_time) AS first_upload,
   COUNT(DISTINCT version) AS release_count
-FROM releases
-WHERE project IN (SELECT project FROM sphinx)
+FROM `bigquery-public-data.pypi.distribution_metadata`
 GROUP BY project
+-- any release with a Sphinx classifier, or listed in projects.yaml extra
+HAVING LOGICAL_OR(ARRAY_TO_STRING(classifiers, '|') LIKE '%Framework :: Sphinx%')
+    OR project IN UNNEST(@extra)
 """
 
 DOWNLOADS_SQL = """
