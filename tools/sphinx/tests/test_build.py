@@ -106,6 +106,11 @@ def test_categories(packages):
     assert "authoring" in packages["sphinx-autobuild"]["categories"]
 
 
+def test_card_category_skips_type_category(packages):
+    assert packages["furo"]["card_category"] is None
+    assert packages["myst-parser"]["card_category"] == "markdown"
+
+
 def test_indexable(packages):
     assert packages["furo"]["indexable"]
     # no summary, 20 downloads, 2 stars

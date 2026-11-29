@@ -1228,25 +1228,65 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     cursor: text;
 }
 
-.sphinx-list {
+// package cards (tools/sphinx/templates/card.html.j2 + js/templates/sphinx_packages.hbs)
+.sphinx-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin: 1rem 0;
+    padding: 0 6px 6px 0; // room for the offset shadow
     list-style: none;
-    margin: 0;
-    padding: 0;
 }
 
-.sphinx-row {
-    padding: .75rem 0;
-    border-bottom: 1px solid #eee;
+@media screen and (min-width: 30em) {
+    .sphinx-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (min-width: 60em) {
+    .sphinx-results .sphinx-cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.sphinx-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: .9rem 1rem .75rem;
+    background: #fff;
+    border: 3px solid $avy-gray;
+    box-shadow: 5px 5px 0 $avy-gray;
+    transition: transform .08s ease-out, box-shadow .08s ease-out;
+}
+
+.sphinx-card:hover,
+.sphinx-card:focus-within {
+    box-shadow: 7px 7px 0 #FF725C;
+}
+
+.sphinx-card:active {
+    transform: translate(3px, 3px);
+    box-shadow: 2px 2px 0 #FF725C;
 }
 
 .sphinx-archived {
     opacity: .6;
 }
 
-.sphinx-row-head {
+.sphinx-card-head {
     display: flex;
-    align-items: baseline;
+    align-items: flex-start;
     gap: .5rem;
+}
+
+.sphinx-card-title {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.3;
 }
 
 .sphinx-name {
@@ -1256,9 +1296,38 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     overflow-wrap: anywhere;
 }
 
-.sphinx-name:hover,
+// the name link covers the whole card
+.sphinx-name::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.sphinx-name:focus-visible {
+    outline: none;
+}
+
+.sphinx-card:hover .sphinx-name,
 .sphinx-name:focus-visible {
     color: #FF725C;
+}
+
+.sphinx-score {
+    flex: none;
+    min-width: 1.75rem;
+    padding: .1rem 0;
+    text-align: center;
+    font-size: .875rem;
+    font-weight: 700;
+    color: #fff;
+    background: $avy-gray;
+}
+
+.sphinx-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+    margin: .5rem 0 0;
 }
 
 .sphinx-chip {
@@ -1267,6 +1336,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     font-weight: 700;
     letter-spacing: .1em;
     text-transform: uppercase;
+    white-space: nowrap;
     border: 2px solid $avy-gray;
     color: $avy-gray;
 }
@@ -1281,17 +1351,63 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     background: $avy-gray;
 }
 
-.sphinx-score {
-    margin-left: auto;
-    min-width: 1.75rem;
-    text-align: center;
-    font-weight: 700;
-    color: #fff;
-    background: $avy-gray;
+.sphinx-chip-cat {
+    border-color: #ccc;
+    color: #777;
+}
+
+.sphinx-chip-archived {
+    border-color: #ffb700;
+    color: #a07300;
 }
 
 .sphinx-summary {
-    margin: .25rem 0;
+    flex: 1;
+    margin: .6rem 0 .75rem;
+    font-size: .875rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.sphinx-card-stats {
+    display: flex;
+    justify-content: space-between;
+    gap: .75rem;
+    margin: 0;
+    padding-top: .5rem;
+    border-top: 1px solid #eee;
+}
+
+.sphinx-card-stats dt {
+    font-size: .6rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #999;
+}
+
+.sphinx-card-stats dd {
+    margin: 0;
+    font-size: .875rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.sphinx-card-stats small {
+    font-weight: 400;
+    color: #999;
+}
+
+.sphinx-empty {
+    grid-column: 1 / -1;
+    padding: 2rem;
+    text-align: center;
+    color: #999;
+    border: 1px solid #eee;
 }
 
 .sphinx-meta,
@@ -1327,9 +1443,4 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 // .brutal-button sets display, which beats the hidden attribute
 .sphinx-results [hidden] {
     display: none;
-}
-
-.sphinx-prose .sphinx-list li {
-    padding: .4rem 0;
-    border-bottom: 1px solid #eee;
 }

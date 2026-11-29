@@ -19,9 +19,9 @@ permalink: /sphinx/{{ cat.slug }}
 
 <section class="sphinx-results">
   <p class="sphinx-count">{{ packages | length }} package{{ "s" if packages | length != 1 }} &middot; <a class="fancy-link" href="/sphinx/#cat={{ cat.slug }}">filter and sort in the explorer</a></p>
-  <ol class="sphinx-list">
+  <ol class="sphinx-cards">
     {% for p in packages %}
-    {% include "row.html.j2" %}
+    {% include "card.html.j2" %}
     {% endfor %}
   </ol>
 </section>

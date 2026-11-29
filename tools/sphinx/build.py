@@ -26,6 +26,8 @@ REPO_ROOT = TOOL_DIR.parent.parent
 SOURCE = REPO_ROOT / "source"
 
 TYPE_LABELS = {"extension": "extension", "theme": "theme", "domain": "domain", "other": "tool"}
+# categories that just restate a type; cards show the next category instead
+TYPE_CATEGORIES = {"theme": "themes", "domain": "domains"}
 # packages with only the bare "Framework :: Sphinx" classifier are often projects
 # that merely document themselves with Sphinx; keep them only if they say otherwise
 RELEVANT_RE = re.compile(r"sphinx|docutils|restructured|\brst\b|\brest\b|docstrings?|theme", re.I)
@@ -206,6 +208,7 @@ def build_packages(config, metadata, downloads, github, today):
         }
         pkg["score"] = score(pkg["downloads"], pkg["stars"], released, pkg["archived"], today)
         pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
+        pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)
         pkg["indexable"] = indexable(pkg)
         packages.append(pkg)
 

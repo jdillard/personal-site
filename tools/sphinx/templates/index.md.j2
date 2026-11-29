@@ -57,9 +57,9 @@ js_includes:
 
 <section class="sphinx-results">
   <p id="sphinx-count" class="sphinx-count" aria-live="polite">Top {{ top | length }} of {{ total }} packages</p>
-  <ol id="sphinx-list" class="sphinx-list">
+  <ol id="sphinx-list" class="sphinx-cards">
     {% for p in top %}
-    {% include "row.html.j2" %}
+    {% include "card.html.j2" %}
     {% endfor %}
   </ol>
   <p class="tw-text-center"><button id="sphinx-more" class="brutal-button" type="button" hidden>Show more</button></p>

@@ -63,9 +63,9 @@ robots: noindex
 
   {% if pkg.related %}
   <h2>Similar {{ "themes" if pkg.categories and pkg.categories[0] == "themes" else "packages" }}</h2>
-  <ul class="sphinx-list">
+  <ul class="sphinx-cards">
     {% for p in pkg.related %}
-    <li><a class="sphinx-name" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a> <span class="sphinx-meta">{{ p.downloads | human }}/mo</span><br />{{ p.summary | text }}</li>
+    {% include "card.html.j2" %}
     {% endfor %}
   </ul>
   {% endif %}

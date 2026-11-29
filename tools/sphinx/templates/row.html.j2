@@ -1,9 +1,0 @@
-    <li class="sphinx-row{{ ' sphinx-archived' if p.archived }}">
-      <div class="sphinx-row-head">
-        <a class="sphinx-name" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>
-        <span class="sphinx-chip sphinx-chip-{{ p.type }}">{{ p.type_label }}</span>
-        <span class="sphinx-score" title="score out of 10">{{ p.score }}</span>
-      </div>
-      {% if p.summary %}<p class="sphinx-summary">{{ p.summary | text }}</p>{% endif %}
-      <p class="sphinx-meta">{{ p.downloads | human }} downloads/mo{% if p.stars is not none %} &middot; {{ p.stars | human }} stars{% endif %}{% if p.released %} &middot; released {{ p.released.strftime("%b %Y") }}{% endif %}{% if p.archived %} &middot; archived{% endif %}</p>
-    </li>

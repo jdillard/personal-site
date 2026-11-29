@@ -7,6 +7,8 @@ const template = require("./templates/sphinx_packages.hbs");
 
 const PAGE = 50;
 const TYPE_LABELS = { extension: "extension", theme: "theme", domain: "domain", other: "tool" };
+// categories that just restate a type; cards show the next category instead (as in build.py)
+const TYPE_CATEGORIES = { theme: "themes", domain: "domains" };
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 const els = {
@@ -29,15 +31,10 @@ function human(n) {
   return String(n);
 }
 
-function meta(p) {
-  const parts = [`${human(p.dl)} downloads/mo`];
-  if (p.st !== null && p.st !== undefined) parts.push(`${human(p.st)} stars`);
-  if (p.r) {
-    const [y, m] = p.r.split("-");
-    parts.push(`released ${MONTHS[Number(m) - 1]} ${y}`);
-  }
-  if (p.a) parts.push("archived");
-  return parts.join(" · ");
+function monthYear(date) {
+  if (!date) return "-";
+  const [y, m] = date.split("-");
+  return `${MONTHS[Number(m) - 1]} ${y}`;
 }
 
 const SORTS = {
@@ -84,7 +81,7 @@ function render() {
 
   els.list.innerHTML = page.length
     ? template(page)
-    : '<li class="sphinx-row tw-text-center tw-text-silver">No packages match.</li>';
+    : '<li class="sphinx-empty">No packages match.</li>';
   els.count.textContent = results.length === packages.length
     ? `${results.length} packages`
     : `${results.length} of ${packages.length} packages`;
@@ -102,7 +99,10 @@ axios.get('/assets/json/sphinx.json').then(response => {
   packages = response.data.packages.map(p => ({
     ...p,
     typeLabel: TYPE_LABELS[p.t],
-    meta: meta(p),
+    catName: catNames[p.c.find(c => c !== TYPE_CATEGORIES[p.t])],
+    downloads: human(p.dl),
+    stars: human(p.st),
+    released: monthYear(p.r),
     // search name, summary, type, and category names ("diagram", "theme")
     hay: [p.n, p.s, p.d, TYPE_LABELS[p.t], ...p.c.map(c => catNames[c] || "")].join(" ").toLowerCase(),
   }));
