@@ -493,10 +493,10 @@ def test_recent_push_counts_as_activity(packages, config):
 
 
 def test_score_parts_explain_the_score():
-    parts = build.score_parts(5_000, date(2025, 1, 1), TODAY, "release")
+    parts = build.score_parts(5_000, date(2024, 6, 1), TODAY, "release")
     assert [(p["points"], p["max"]) for p in parts] == [(2, 5), (3, 4), (1, 1)]
     assert parts[0]["next"] == "10k+ downloads for the next point"
-    assert parts[1]["value"] == "Release in Jan 2025"
+    assert parts[1]["value"] == "Release in Jun 2024"
     assert parts[1]["next"] == "a release or push to earn all 4 points"
     missing = build.score_parts(5_000, None, TODAY, missing=["Sphinx classifier", "source link"])[2]
     assert (missing["points"], missing["value"]) == (0, "No Sphinx classifier or source link")

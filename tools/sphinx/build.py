@@ -125,8 +125,9 @@ def links(row, slug, repo):
     return out
 
 
-DOWNLOAD_POINTS = ((500_000, 5), (100_000, 4), (10_000, 3), (1_000, 2), (100, 1))
-ACTIVITY_POINTS = ((182, 4), (365, 3), (730, 2), (1460, 1))  # days since the latest release or push
+DOWNLOAD_POINTS = ((500_000, 5), (100_000, 4), (10_000, 3), (1_000, 2), (300, 1))
+# days since the latest release or push: going quiet costs little at first, then a lot
+ACTIVITY_POINTS = ((365, 4), (730, 3), (1460, 1))
 
 
 SPHINX_CLASSIFIERS = {"extension": "Extension", "theme": "Theme", "domain": "Domain"}
