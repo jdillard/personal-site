@@ -51,6 +51,16 @@ robots: noindex
     <a class="brutal-button" href="{{ pkg.links.pepy }}" rel="noopener">Download stats</a>
   </p>
 
+  {% if not pkg.bundled %}
+  <h2 id="score">Score</h2>
+  <p>{{ pkg.score }} out of 10.{% if pkg.rank %} Ranked {{ pkg.rank }} of {{ pkg.rank_of }} {{ pkg.type_label }}s, by score and then downloads.{% elif pkg.archived %} Archived packages aren't ranked.{% endif %}</p>
+  <table class="sphinx-details sphinx-score-table">
+    {% for part in pkg.score_parts %}
+    <tr><th>{{ part.label }}</th><td>{{ part.value | text }}{% if part.next %}<br><small>{{ part.next }}</small>{% endif %}</td><td>{{ part.points }}/{{ part.max }}</td></tr>
+    {% endfor %}
+  </table>
+
+  {% endif %}
   {% if pkg.tips %}
   <h2 id="maintainer-tips">Listing tips for maintainers</h2>
   <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find

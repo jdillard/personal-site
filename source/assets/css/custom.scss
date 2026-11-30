@@ -1178,6 +1178,17 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     font-weight: 700;
 }
 
+.sphinx-score-table td:last-child {
+    width: 3rem;
+    text-align: right;
+    white-space: nowrap;
+    font-weight: 700;
+}
+
+.sphinx-score-table small {
+    color: #777;
+}
+
 .sphinx-links {
     display: flex;
     flex-wrap: wrap;

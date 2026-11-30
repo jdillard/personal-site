@@ -477,3 +477,26 @@ def test_inactive_packages_are_dropped(config):
     row = {"project": "sphinx-done", "name": "sphinx-done", "summary": "A Sphinx extension",
            "classifiers": ["Framework :: Sphinx :: Extension", build.INACTIVE]}
     assert build.build_packages(config, [row], {}, {}, TODAY) == []
+
+
+def test_recent_push_counts_as_activity(packages, config):
+    row = {"project": "sphinx-stable", "name": "sphinx-stable", "summary": "A Sphinx extension",
+           "classifiers": ["Framework :: Sphinx :: Extension"], "upload_time": "2020-01-01T00:00:00+00:00",
+           "project_urls": ["Repository, https://github.com/me/sphinx-stable"]}
+    github = {"me/sphinx-stable": {"pushed_at": "2025-11-01T00:00:00Z"}}
+    assert build.build_packages(config, [row], {}, {}, TODAY)[0]["score"] == 0
+    assert build.build_packages(config, [row], {}, github, TODAY)[0]["score"] == 3
+
+
+def test_score_parts_explain_the_score():
+    parts = build.score_parts(5_000, 150, date(2025, 1, 1), False, TODAY, "release")
+    assert [(p["points"], p["max"]) for p in parts] == [(2, 4), (2, 3), (3, 3)]
+    assert parts[0]["next"] == "10k+ downloads for the next point"
+    assert parts[1]["next"] == "1k+ stars for the next point"
+    assert parts[2]["value"] == "Release in Jan 2025" and parts[2]["next"] is None
+
+
+def test_rank_within_type(packages):
+    ranked = [p for p in packages.values() if p.get("rank")]
+    assert all(p["rank"] <= p["rank_of"] for p in ranked)
+    assert not any(p.get("rank") for p in packages.values() if p["bundled"] or p["archived"])

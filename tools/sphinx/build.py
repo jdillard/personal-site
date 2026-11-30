@@ -122,15 +122,44 @@ def links(row, slug, repo):
     return out
 
 
-def score(downloads, stars, released, archived, today):
-    """0-10: downloads (0-4) + stars (0-3) + release recency (0-3). Documented on /sphinx."""
-    pts = 0
-    pts += next((p for limit, p in ((100_000, 4), (10_000, 3), (1_000, 2), (100, 1)) if downloads >= limit), 0)
-    pts += next((p for limit, p in ((1_000, 3), (100, 2), (10, 1)) if (stars or 0) >= limit), 0)
-    if released and not archived:
-        days = (today - released).days
-        pts += next((p for limit, p in ((365, 3), (730, 2), (1460, 1)) if days < limit), 0)
-    return pts
+DOWNLOAD_POINTS = ((100_000, 4), (10_000, 3), (1_000, 2), (100, 1))
+STAR_POINTS = ((1_000, 3), (100, 2), (10, 1))
+ACTIVITY_POINTS = ((365, 3), (730, 2), (1460, 1))  # days since the latest release or push
+
+
+def score_parts(downloads, stars, active, archived, today, active_kind="activity"):
+    """The score's three signals, as shown on each package page. Documented on /sphinx."""
+    def points(value, table, better=lambda v, limit: v >= limit):
+        return next((p for limit, p in table if better(value, limit)), 0)
+
+    def next_step(value, table, noun):
+        limit = next((limit for limit, p in reversed(table) if value < limit), None)
+        return f"{human(limit)}+ {noun} for the next point" if limit else None
+
+    stars = stars or 0
+    dl = points(downloads, DOWNLOAD_POINTS)
+    st = points(stars, STAR_POINTS)
+    days = (today - active).days if active else None
+    act = 0 if archived or days is None else points(days, ACTIVITY_POINTS, lambda v, limit: v < limit)
+    if archived:
+        act_value = "Repository archived"
+    elif active:
+        act_value = f"{active_kind.capitalize()} in {active.strftime('%b %Y')}"
+    else:
+        act_value = "No release date"
+    return [
+        {"label": "Downloads", "value": f"{human(downloads)} in the last 30 days", "points": dl, "max": 4,
+         "next": next_step(downloads, DOWNLOAD_POINTS, "downloads")},
+        {"label": "GitHub stars", "value": human(stars), "points": st, "max": 3,
+         "next": next_step(stars, STAR_POINTS, "stars")},
+        {"label": "Latest activity", "value": act_value, "points": act, "max": 3,
+         "next": None if archived or act == 3 else "a release or push to earn all 3 points"},
+    ]
+
+
+def score(downloads, stars, active, archived, today):
+    """0-10: downloads (0-4) + stars (0-3) + recency of the latest release or push (0-3)."""
+    return sum(p["points"] for p in score_parts(downloads, stars, active, archived, today))
 
 
 def indexable(pkg):
@@ -337,7 +366,10 @@ def build_packages(config, metadata, downloads, github, today):
         }
         if pkg["repo_gone"]:
             del pkg["links"]["repo"]
-        pkg["score"] = score(pkg["downloads"], pkg["stars"], released, pkg["archived"], today)
+        active = max(filter(None, (released, pkg["pushed"])), default=None)
+        kind = "push" if pkg["pushed"] and active == pkg["pushed"] and active != released else "release"
+        pkg["score_parts"] = score_parts(pkg["downloads"], pkg["stars"], active, pkg["archived"], today, kind)
+        pkg["score"] = sum(p["points"] for p in pkg["score_parts"])
         pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
         pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)
         pkg["indexable"] = indexable(pkg)
@@ -347,6 +379,10 @@ def build_packages(config, metadata, downloads, github, today):
 
     packages.sort(key=rank_key)
     link_dependencies(packages, requires)
+    for ptype in TYPE_LABELS:
+        ranked = [p for p in packages if p["type"] == ptype and not p["bundled"] and not p["archived"]]
+        for i, pkg in enumerate(ranked, 1):
+            pkg["rank"], pkg["rank_of"] = i, len(ranked)
     by_cat = {}
     for pkg in packages:
         for c in pkg["categories"]:
