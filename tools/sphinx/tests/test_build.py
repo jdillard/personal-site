@@ -1,6 +1,6 @@
 import json
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import pytest
@@ -639,3 +639,16 @@ def test_same_owner(config):
     assert [p["slug"] for p in pkgs["sphinx-c"]["same_owner"]] == ["sphinx-b", "sphinx-a"]
     assert pkgs["sphinx-d"]["same_owner"] == []  # not on GitHub
     assert pkgs["sphinx-e"]["same_owner"] == []  # shared org
+
+
+def test_growing_packages():
+    def pkg(slug, counts, bundled=False, age=400):
+        return {"slug": slug, "bundled": bundled, "first_released": TODAY - timedelta(days=age),
+                "weekly": {"counts": counts}}
+    flat = [2_000] * 16
+    rising = [2_000] * 12 + [4_000] * 4  # 8.7k -> 17.3k a month
+    pkgs = [pkg("flat", flat), pkg("rising", rising), pkg("small", [10] * 12 + [100] * 4),
+            pkg("young", rising, age=60), pkg("bundled", rising, bundled=True), pkg("none", None)]
+    rows = build.growing_packages(pkgs, TODAY)
+    assert [p["slug"] for p in rows] == ["rising"]  # flat didn't grow; the rest are filtered out
+    assert rows[0]["growth"] == 100 and (rows[0]["before"], rows[0]["after"]) == (8667, 17333)

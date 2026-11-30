@@ -48,25 +48,36 @@ permalink: /sphinx/
 <section class="sphinx-results sphinx-results-full">
   <h2 class="sphinx-section-title" id="leaderboards">Leaderboards</h2>
   <div class="sphinx-top">
-  {% for id, heading, href, count, noun, top in [
-    ("top-extensions", "Top extensions", "/sphinx/packages/#type=extension", type_counts.extension, "extensions", top_extensions),
-    ("top-themes", "Top themes", "/sphinx/themes", cat_counts.themes, "themes", top_themes),
-    ("new-this-year", "New this year", None, None, None, new_packages)] %}
+  {% set ranked_note = " Ranked by score out of 10, then by PyPI downloads over the last 30 days. Packages Sphinx installs as its own dependencies aren't ranked. <a class=\"fancy-link\" href=\"#how-its-ranked\">How it's ranked</a> explains the score." %}
+  {% for id, heading, href, count, noun, top, note in [
+    ("top-extensions", "Top extensions", "/sphinx/packages/#type=extension", type_counts.extension, "extensions", top_extensions,
+     "Sphinx extensions." ~ ranked_note),
+    ("top-themes", "Top themes", "/sphinx/themes", cat_counts.themes, "themes", top_themes,
+     "Sphinx HTML themes." ~ ranked_note),
+    ("new-this-year", "New this year", None, "First released in the last year", None, new_packages,
+     "Packages first released on PyPI in the last 12 months, most downloaded over the last 30 days first. They aren't ordered by score: a new package always gets full points for recent activity."),
+    ("growing-fastest", "Growing fastest", None, "Last " ~ growth_rules.recent ~ " weeks", None, growing,
+     "Average monthly downloads over the last " ~ growth_rules.recent ~ " weeks against the " ~ growth_rules.prior ~ " weeks before, biggest increase first. The small numbers show the change in downloads a month. Only packages with at least " ~ (growth_rules.floor | human) ~ " downloads a month that were first released over " ~ growth_rules.months ~ " months ago are included, so a one-off spike in a small package or a brand-new release doesn't top the list. Growth isn't part of the score.")] %}
   {% if top %}
   <div class="sphinx-top-panel avy-map-card avy-map-framed">
     <h2 class="avy-layer-title" id="{{ id }}">{{ heading }}</h2>
-    {% if href %}<a class="avy-map-tip sphinx-view-all" href="{{ href }}">View all {{ count }} {{ noun }}</a>{% else %}<span class="avy-map-tip sphinx-view-all">First released in the last year</span>{% endif %}
+    {% if href %}<a class="avy-map-tip sphinx-view-all" href="{{ href }}">View all {{ count }} {{ noun }}</a>{% else %}<span class="avy-map-tip sphinx-view-all">{{ count }}</span>{% endif %}
     <table class="sphinx-top-table" aria-labelledby="{{ id }}">
-      <thead><tr><th scope="col">Package</th><th scope="col">Downloads</th></tr></thead>
+      <thead><tr><th scope="col">Package</th><th scope="col">{{ "Growth" if id == "growing-fastest" else "Downloads" }}</th></tr></thead>
       <tbody>
         {% for p in top %}
         <tr>
           <th scope="row"><a href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{% if id == "top-extensions" %}{% if p.card_category %}<small>{{ cat_names[p.card_category] | text }}</small>{% endif %}{% elif p.summary %}<small class="sphinx-top-desc" title="{{ p.summary | text }}">{{ p.summary | text }}</small>{% endif %}</th>
+          {% if id == "growing-fastest" %}
+          <td>+{{ p.growth }}%<small class="sphinx-top-change">{{ p.before | human }} &rarr; {{ p.after | human }}</small></td>
+          {% else %}
           <td>{{ p.downloads | human }}<small>/mo</small></td>
+          {% endif %}
         </tr>
         {% endfor %}
       </tbody>
     </table>
+    <details class="avy-howto"><summary>How to read this table</summary><div class="avy-howto-body"><p>{{ note }}</p></div></details>
   </div>
   {% endif %}
   {% endfor %}

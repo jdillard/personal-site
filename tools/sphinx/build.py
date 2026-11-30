@@ -36,10 +36,15 @@ TYPE_CATEGORIES = {"theme": "themes", "domain": "domains"}
 # that merely document themselves with Sphinx; keep them only if they say otherwise
 RELEVANT_RE = re.compile(r"sphinx|docutils|restructured|\brst\b|\brest\b|docstrings?|theme", re.I)
 INACTIVE = "Development Status :: 7 - Inactive"
-# rows in the top extensions, top themes, and new this year tables on /sphinx
+# rows in each leaderboard table on /sphinx
 INDEX_TOP = 8
 # "new this year": first released within this many days
 NEW_DAYS = 365
+# "growing fastest": the last GROWTH_RECENT weeks against the GROWTH_PRIOR weeks before, for packages
+# at GROWTH_FLOOR+ downloads a month that are at least GROWTH_MIN_AGE days old
+GROWTH_RECENT, GROWTH_PRIOR = 4, 12
+GROWTH_FLOOR = 5_000
+GROWTH_MIN_AGE = 182
 # packages /sphinx/packages renders before sphinx.js loads and lists them all
 EXPLORER_TOP = 48
 # top packages named on each category card on /sphinx
@@ -675,6 +680,26 @@ def new_packages(packages, today, days=NEW_DAYS):
     return sorted(new, key=lambda p: (-p["downloads"], p["slug"]))
 
 
+def growing_packages(packages, today):
+    """Packages whose average monthly downloads over the last GROWTH_RECENT weeks grew the most
+    against the GROWTH_PRIOR weeks before, as copies with "growth" (percent), "before", and "after"
+    (downloads a month). Small and new packages are left out: a mirror spike or a first release
+    would top the list."""
+    month = 52 / 12  # weeks
+    rows = []
+    for p in packages:
+        counts = (p.get("weekly") or {}).get("counts") or []
+        if p["bundled"] or len(counts) < GROWTH_RECENT + GROWTH_PRIOR \
+                or not p["first_released"] or (today - p["first_released"]).days < GROWTH_MIN_AGE:
+            continue
+        after = sum(counts[-GROWTH_RECENT:]) / GROWTH_RECENT * month
+        before = sum(counts[-GROWTH_RECENT - GROWTH_PRIOR:-GROWTH_RECENT]) / GROWTH_PRIOR * month
+        if after >= GROWTH_FLOOR and before and after > before:
+            rows.append({**p, "growth": round(100 * (after / before - 1)),
+                         "before": round(before), "after": round(after)})
+    return sorted(rows, key=lambda p: (-p["growth"], p["slug"]))
+
+
 def check_collisions(packages, categories):
     clash = {p["slug"] for p in packages} & ({c["slug"] for c in categories} | {"index", "packages", "stats"})
     if clash:
@@ -729,6 +754,9 @@ def render(packages, config, out_root, generated, history=None):
         top_extensions=[p for p in ranked if p["type"] == "extension"][:INDEX_TOP],
         top_themes=[p for p in ranked if p["type"] == "theme"][:INDEX_TOP], categories=categories,
         new_packages=new_packages(packages, date.fromisoformat(generated))[:INDEX_TOP],
+        growing=growing_packages(packages, date.fromisoformat(generated))[:INDEX_TOP],
+        growth_rules={"recent": GROWTH_RECENT, "prior": GROWTH_PRIOR, "floor": GROWTH_FLOOR,
+                      "months": round(GROWTH_MIN_AGE / 30.4)},
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
         cat_top={k: [p for p in v if not p["bundled"]][:CATEGORY_TOP] for k, v in by_cat.items()},
         **common))
