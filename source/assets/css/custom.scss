@@ -2353,12 +2353,12 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 
 .sphinx-history-issues { color: #FF725C; }
 .sphinx-history-prs { color: #333; }
-.sphinx-type-extension { color: #FF725C; }
-.sphinx-type-theme { color: #333; }
+.sphinx-type-extension { color: #9a9a9a; }
+.sphinx-type-theme { color: #357edd; }
 .sphinx-type-domain { color: #ffb700; }
-.sphinx-type-other { color: #9a9a9a; }
+.sphinx-type-other { color: #FF725C; }
 
-.sphinx-score-bar { color: #FF725C; }
+.sphinx-score-bar { color: #9a9a9a; }
 // points earned: one hue, light to dark, so more points reads as more
 .sphinx-points-0 { color: #e4e4e4; }
 .sphinx-points-1 { color: #ffe0da; }

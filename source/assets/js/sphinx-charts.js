@@ -212,16 +212,21 @@ function renderGrowth(packages) {
 
 // --- stars against downloads ---------------------------------------------------
 
-function renderScatter(packages) {
+function renderScatter(packages, generated) {
   const chart = document.getElementById("sphinx-scatter-chart");
   if (!chart) return;
   const info = document.getElementById("sphinx-scatter-info");
+  const note = document.getElementById("sphinx-scatter-note");
+  const buttons = document.querySelectorAll("#sphinx-scatter-ranges button");
   const hint = info.textContent;
+  const asOf = utcParse("%Y-%m-%d")(generated.slice(0, 10));
+  let years = 0;
   // log scales can't show 0; those sit on the axis at 1
-  const points = packages
+  const all = packages
     // bundled with Sphinx: their downloads are Sphinx's, so they'd only skew the chart
     .filter(p => p.st !== null && p.st !== undefined && !p.b)
-    .map(p => ({ ...p, x: Math.max(p.dl, 1), y: Math.max(p.st, 1) }));
+    .map(p => ({ ...p, x: Math.max(p.dl, 1), y: Math.max(p.st, 1), active: p.a ? utcParse("%Y-%m-%d")(p.a) : null }));
+  let points = all;
   const powers = (lo, hi) => {
     const out = [];
     for (let v = 1; v <= hi; v *= 10) if (v >= lo) out.push(v);
@@ -242,10 +247,14 @@ function renderScatter(packages) {
   }
 
   function draw() {
+    const from = years ? new Date(asOf.getTime() - years * 365.25 * DAY) : null;
+    points = from ? all.filter(p => p.active && p.active >= from) : all;
+    note.textContent = `${points.length.toLocaleString()} packages`;
     const { svg, width, height } = svgFor(chart);
     const margin = { ...MARGIN, bottom: 36, left: 46 };
-    const x = scaleLog().domain([1, max(points, p => p.x)]).nice().range([margin.left, width - margin.right]);
-    const y = scaleLog().domain([1, max(points, p => p.y)]).nice().range([height - margin.bottom, margin.top]);
+    // scales from every package, so the axes stay put when the filter changes
+    const x = scaleLog().domain([1, max(all, p => p.x)]).nice().range([margin.left, width - margin.right]);
+    const y = scaleLog().domain([1, max(all, p => p.y)]).nice().range([height - margin.bottom, margin.top]);
     const xTicks = powers(...x.domain()).filter((v, i, all) => width > 480 || i % 2 === 0 || i === all.length - 1);
 
     svg.append("g")
@@ -291,6 +300,7 @@ function renderScatter(packages) {
       .attr("width", width - margin.left - margin.right)
       .attr("height", height - margin.top - margin.bottom)
       .on("pointermove pointerdown", function (event) {
+        if (!points.length) return;
         const [mx, my] = pointer(event, svg.node());
         current = points[delaunay.find(mx, my)];
         ring.style("display", null).attr("cx", x(current.x)).attr("cy", y(current.y));
@@ -308,6 +318,13 @@ function renderScatter(packages) {
         if (current && event.pointerType === "mouse") window.location.href = `/sphinx/${current.s}`;
       });
   }
+
+  buttons.forEach(button => button.addEventListener("click", () => {
+    years = +button.dataset.years;
+    buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+    show(null);
+    draw();
+  }));
 
   responsive(chart, draw);
 }
@@ -450,7 +467,7 @@ export default function renderCharts(data) {
   [
     () => renderHistory(data.history),
     () => renderGrowth(data.packages),
-    () => renderScatter(data.packages),
+    () => renderScatter(data.packages, data.generated),
     () => renderScores(data.scores),
     () => renderPoints(data.scores),
   ].forEach(render => {

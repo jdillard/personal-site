@@ -457,7 +457,7 @@ def build_packages(config, metadata, downloads, github, today):
         }
         if pkg["repo_gone"]:
             del pkg["links"]["repo"]
-        active = max(filter(None, (released, pkg["pushed"])), default=None)
+        active = latest_activity(pkg)
         kind = "push" if pkg["pushed"] and active == pkg["pushed"] and active != released else "release"
         pkg["score_parts"] = score_parts(pkg["downloads"], active, today, kind, missing_metadata(pkg, row))
         pkg["score"] = sum(p["points"] for p in pkg["score_parts"])
@@ -576,6 +576,11 @@ def score_distribution(packages):
     return {"count": len(scored), "total": total, "parts": parts}
 
 
+def latest_activity(pkg):
+    """The package's latest release or push to its repository, whichever is newer."""
+    return max(filter(None, (pkg["released"], pkg["pushed"])), default=None)
+
+
 def explorer_json(packages, categories, generated, history=None):
     return {
         "generated": generated,
@@ -587,6 +592,8 @@ def explorer_json(packages, categories, generated, history=None):
                 "n": p["name"], "s": p["slug"], "t": p["type"], "d": p["summary"],
                 "c": p["categories"], "dl": p["downloads"], "st": p["stars"],
                 "r": p["released"].isoformat() if p["released"] else None,
+                # latest release or push: the stars/downloads chart's recency filter
+                "a": active.isoformat() if (active := latest_activity(p)) else None,
                 "sc": p["score"], "o": p["official"],
                 # no working source link (the explorer's "No source link" filter)
                 **({"ns": True} if "repo" not in p["links"] else {}),
