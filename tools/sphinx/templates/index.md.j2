@@ -48,23 +48,25 @@ permalink: /sphinx/
 <section class="sphinx-results sphinx-results-full sphinx-top">
   {% for id, heading, href, count, noun, top in [
     ("top-extensions", "Top extensions", "/sphinx/packages/#type=extension", type_counts.extension, "extensions", top_extensions),
-    ("top-themes", "Top themes", "/sphinx/themes", cat_counts.themes, "themes", top_themes)] %}
+    ("top-themes", "Top themes", "/sphinx/themes", cat_counts.themes, "themes", top_themes),
+    ("new-this-year", "New this year", None, None, None, new_packages)] %}
+  {% if top %}
   <div class="sphinx-top-panel avy-map-card avy-map-framed">
     <h2 class="avy-layer-title" id="{{ id }}">{{ heading }}</h2>
-    <a class="avy-map-tip sphinx-view-all" href="{{ href }}">View all {{ count }} {{ noun }}</a>
+    {% if href %}<a class="avy-map-tip sphinx-view-all" href="{{ href }}">View all {{ count }} {{ noun }}</a>{% else %}<span class="avy-map-tip sphinx-view-all">First released in the last year</span>{% endif %}
     <table class="sphinx-top-table" aria-labelledby="{{ id }}">
-      <thead><tr><th scope="col">Package</th><th scope="col">Downloads</th><th scope="col">Stars</th></tr></thead>
+      <thead><tr><th scope="col">Package</th><th scope="col">Downloads</th></tr></thead>
       <tbody>
         {% for p in top %}
         <tr>
           <th scope="row"><a href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{% if id == "top-extensions" %}{% if p.card_category %}<small>{{ cat_names[p.card_category] | text }}</small>{% endif %}{% elif p.summary %}<small class="sphinx-top-desc" title="{{ p.summary | text }}">{{ p.summary | text }}</small>{% endif %}</th>
           <td>{{ p.downloads | human }}<small>/mo</small></td>
-          <td>{{ p.stars | human }}</td>
         </tr>
         {% endfor %}
       </tbody>
     </table>
   </div>
+  {% endif %}
   {% endfor %}
 </section>
 
@@ -81,14 +83,14 @@ permalink: /sphinx/
   <table class="sphinx-details">
     <tr><th>Downloads</th><td>up to 4 points: 100+, 1k+, 10k+, or 100k+ PyPI downloads in the last 30 days</td></tr>
     <tr><th>GitHub stars</th><td>up to 3 points: 5+, 50+, or 250+ stars</td></tr>
-    <tr><th>Latest activity</th><td>up to 3 points: a release or a push to the GitHub repository within 4 years, 2 years, or 1 year; none if the repository is archived</td></tr>
+    <tr><th>Latest activity</th><td>up to 3 points: a release or a push to the GitHub repository within 4 years, 2 years, or 1 year</td></tr>
   </table>
 
   <h2>Where the data comes from</h2>
   <p>Packages are found by their <code>Framework :: Sphinx</code> classifiers on PyPI, plus a short hand-kept list of
     packages that don't declare one. Metadata and download counts come from PyPI's public BigQuery dataset, and stars
     and activity come from GitHub. Categories are assigned from package names, descriptions, and topics, so a few land
-    in the wrong place.</p>
+    in the wrong place. Packages whose GitHub repository is archived, or that PyPI marks as inactive, are left out.</p>
   <p>Missing a package, or found one in the wrong category?
     <a class="fancy-link" href="https://github.com/jdillard/personal-site/blob/master/tools/sphinx/projects.yaml" rel="noopener">Suggest a change</a>.</p>
 

@@ -1,5 +1,5 @@
 {"pradyunsg/furo": {"stars": 3000, "forks": 1200, "open_issues": 1, "open_prs": 15, "archived": false, "pushed_at": "2025-10-01T00:00:00Z", "topics": ["sphinx-theme"]},
  "executablebooks/myst-parser": {"stars": 800, "archived": false, "pushed_at": "2025-10-01T00:00:00Z", "topics": []},
  "mgaitan/sphinxcontrib-mermaid": {"stars": 350, "archived": false, "pushed_at": "2025-01-01T00:00:00Z", "topics": []},
- "someone/sphinx-old-thing": {"stars": 2, "archived": true, "pushed_at": "2015-01-01T00:00:00Z", "topics": []},
+ "someone/sphinx-old-thing": {"stars": 2, "archived": false, "pushed_at": "2015-01-01T00:00:00Z", "topics": []},
  "sphinx-doc/sphinx-autobuild": {"stars": 600, "archived": false, "pushed_at": "2025-01-01T00:00:00Z", "topics": []}}

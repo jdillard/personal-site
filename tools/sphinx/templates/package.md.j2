@@ -22,7 +22,6 @@ robots: noindex
   {% if pkg.summary %}<p class="sphinx-lede">{{ pkg.summary | text }}</p>{% endif %}
   {% if pkg.official %}<p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>{% endif %}
   {% if pkg.bundled %}<p class="sphinx-note">Sphinx installs this {{ pkg.type_label }} as one of its own dependencies, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>{% endif %}
-  {% if pkg.archived %}<p class="sphinx-note">The GitHub repository is archived, so this {{ pkg.type_label }} is likely no longer maintained.</p>{% endif %}
 
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>{{ pkg.downloads | human }}<small>/month</small></dd></div>
@@ -53,7 +52,7 @@ robots: noindex
 
   {% if not pkg.bundled %}
   <h2 id="score">Score</h2>
-  <p>{{ pkg.score }} out of 10.{% if pkg.rank %} Ranked {{ pkg.rank }} of {{ pkg.rank_of }} {{ pkg.type_label }}s, by score and then downloads.{% elif pkg.archived %} Archived packages aren't ranked.{% endif %}</p>
+  <p>{{ pkg.score }} out of 10.{% if pkg.rank %} Ranked {{ pkg.rank }} of {{ pkg.rank_of }} {{ pkg.type_label }}s, by score and then downloads.{% endif %}</p>
   <table class="sphinx-details sphinx-score-table">
     {% for part in pkg.score_parts %}
     <tr><th>{{ part.label }}</th><td>{{ part.value | text }}{% if part.next %}<br><small>{{ part.next }}</small>{% endif %}</td><td>{{ part.points }}/{{ part.max }}</td></tr>

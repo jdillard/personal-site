@@ -1637,10 +1637,6 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     box-shadow: 2px 2px 0 #dcdcdc;
 }
 
-.sphinx-archived {
-    opacity: .6;
-}
-
 .sphinx-card-head {
     display: flex;
     align-items: flex-start;
@@ -1742,11 +1738,6 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     justify-content: center;
 }
 
-.sphinx-chip-archived {
-    border-color: #ffb700;
-    color: #a07300;
-}
-
 // installed with Sphinx itself, so not ranked
 .sphinx-chip-bundled {
     border-color: #999;
@@ -1825,6 +1816,21 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 @media screen and (min-width: 48em) {
     .sphinx-top {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    // a third table takes the whole row until there's room for three across
+    .sphinx-top-panel:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+    }
+}
+
+@media screen and (min-width: 80em) {
+    .sphinx-top {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .sphinx-top-panel:last-child:nth-child(odd) {
+        grid-column: auto;
     }
 }
 

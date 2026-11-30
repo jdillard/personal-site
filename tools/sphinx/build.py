@@ -36,8 +36,10 @@ TYPE_CATEGORIES = {"theme": "themes", "domain": "domains"}
 # that merely document themselves with Sphinx; keep them only if they say otherwise
 RELEVANT_RE = re.compile(r"sphinx|docutils|restructured|\brst\b|\brest\b|docstrings?|theme", re.I)
 INACTIVE = "Development Status :: 7 - Inactive"
-# rows in the top extensions and top themes tables on /sphinx
+# rows in the top extensions, top themes, and new this year tables on /sphinx
 INDEX_TOP = 8
+# "new this year": first released within this many days
+NEW_DAYS = 365
 # packages /sphinx/packages renders before sphinx.js loads and lists them all
 EXPLORER_TOP = 48
 # top packages named on each category card on /sphinx
@@ -128,7 +130,7 @@ STAR_POINTS = ((250, 3), (50, 2), (5, 1))
 ACTIVITY_POINTS = ((365, 3), (730, 2), (1460, 1))  # days since the latest release or push
 
 
-def score_parts(downloads, stars, active, archived, today, active_kind="activity"):
+def score_parts(downloads, stars, active, today, active_kind="activity"):
     """The score's three signals, as shown on each package page. Documented on /sphinx."""
     def points(value, table, better=lambda v, limit: v >= limit):
         return next((p for limit, p in table if better(value, limit)), 0)
@@ -141,10 +143,8 @@ def score_parts(downloads, stars, active, archived, today, active_kind="activity
     dl = points(downloads, DOWNLOAD_POINTS)
     st = points(stars, STAR_POINTS)
     days = (today - active).days if active else None
-    act = 0 if archived or days is None else points(days, ACTIVITY_POINTS, lambda v, limit: v < limit)
-    if archived:
-        act_value = "Repository archived"
-    elif active:
+    act = 0 if days is None else points(days, ACTIVITY_POINTS, lambda v, limit: v < limit)
+    if active:
         act_value = f"{active_kind.capitalize()} in {active.strftime('%b %Y')}"
     else:
         act_value = "No release date"
@@ -154,13 +154,13 @@ def score_parts(downloads, stars, active, archived, today, active_kind="activity
         {"label": "GitHub stars", "value": human(stars), "points": st, "max": 3,
          "next": next_step(stars, STAR_POINTS, "stars")},
         {"label": "Latest activity", "value": act_value, "points": act, "max": 3,
-         "next": None if archived or act == 3 else "a release or push to earn all 3 points"},
+         "next": None if act == 3 else "a release or push to earn all 3 points"},
     ]
 
 
-def score(downloads, stars, active, archived, today):
+def score(downloads, stars, active, today):
     """0-10: downloads (0-4) + stars (0-3) + recency of the latest release or push (0-3)."""
-    return sum(p["points"] for p in score_parts(downloads, stars, active, archived, today))
+    return sum(p["points"] for p in score_parts(downloads, stars, active, today))
 
 
 def indexable(pkg):
@@ -176,8 +176,6 @@ SPHINX_CLASSIFIERS = {"extension": "Extension", "theme": "Theme", "domain": "Dom
 def maintainer_tips(pkg, row, override_type=None):
     """Metadata fixes that would improve the package's listing here and on PyPI:
     a list of {"title", "text", "snippet"} (snippet is pyproject.toml)."""
-    if pkg["archived"]:
-        return []
     tips = []
 
     if pkg.get("repo_gone") or pkg.get("pypi_repo_gone"):
@@ -346,6 +344,8 @@ def build_packages(config, metadata, downloads, github, today):
         classifiers = row.get("classifiers") or []
         if INACTIVE in classifiers:  # the maintainer says it's done
             continue
+        if gh.get("archived"):  # the repository is read-only: no longer maintained
+            continue
         ptype = package_type(classifiers, ov.get("type"), slug)
         released = parse_time(row.get("upload_time"))
         if ptype == "other" and slug not in extra and slug not in overrides \
@@ -374,7 +374,6 @@ def build_packages(config, metadata, downloads, github, today):
             "forks": gh.get("forks"),
             "open_issues": gh.get("open_issues"),
             "open_prs": gh.get("open_prs"),
-            "archived": gh.get("archived", False),
             "official": official(slug, repo, ov.get("official")),
             "bundled": slug in bundled,
             "pushed": parse_time(gh.get("pushed_at")),
@@ -390,7 +389,7 @@ def build_packages(config, metadata, downloads, github, today):
             del pkg["links"]["repo"]
         active = max(filter(None, (released, pkg["pushed"])), default=None)
         kind = "push" if pkg["pushed"] and active == pkg["pushed"] and active != released else "release"
-        pkg["score_parts"] = score_parts(pkg["downloads"], pkg["stars"], active, pkg["archived"], today, kind)
+        pkg["score_parts"] = score_parts(pkg["downloads"], pkg["stars"], active, today, kind)
         pkg["score"] = sum(p["points"] for p in pkg["score_parts"])
         pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
         pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)
@@ -402,7 +401,7 @@ def build_packages(config, metadata, downloads, github, today):
     packages.sort(key=rank_key)
     link_dependencies(packages, requires)
     for ptype in TYPE_LABELS:
-        ranked = [p for p in packages if p["type"] == ptype and not p["bundled"] and not p["archived"]]
+        ranked = [p for p in packages if p["type"] == ptype and not p["bundled"]]
         for i, pkg in enumerate(ranked, 1):
             pkg["rank"], pkg["rank_of"] = i, len(ranked)
     by_cat = {}
@@ -514,7 +513,7 @@ def explorer_json(packages, categories, generated, history=None):
                 "n": p["name"], "s": p["slug"], "t": p["type"], "d": p["summary"],
                 "c": p["categories"], "dl": p["downloads"], "st": p["stars"],
                 "r": p["released"].isoformat() if p["released"] else None,
-                "sc": p["score"], "a": p["archived"], "o": p["official"],
+                "sc": p["score"], "o": p["official"],
                 # no working source link (the explorer's "No source link" filter)
                 **({"ns": True} if "repo" not in p["links"] else {}),
                 # installed with Sphinx: sorted last and left off the stars/downloads chart
@@ -539,6 +538,14 @@ def growth_summary(packages):
         return None
     peak = max(years, key=lambda y: (years[y], y))
     return {"first": min(years), "last": max(years), "peak": peak, "peak_count": years[peak]}
+
+
+def new_packages(packages, today, days=NEW_DAYS):
+    """Ranked packages first released in the last `days`, most downloaded first. Scores don't order these
+    well: every one gets full activity points, and some link a bigger project's repo and borrow its stars."""
+    new = [p for p in packages if not p["bundled"]
+           and p["first_released"] and (today - p["first_released"]).days < days]
+    return sorted(new, key=lambda p: (-p["downloads"], p["slug"]))
 
 
 def check_collisions(packages, categories):
@@ -586,19 +593,19 @@ def render(packages, config, out_root, generated, history=None):
         (page_dir / f"{cat['slug']}.md").write_text(
             template.render(cat=cat, packages=by_cat[cat["slug"]], **common))
 
-    live = [p for p in packages if not p["archived"]]
-    ranked = [p for p in live if not p["bundled"]]
+    ranked = [p for p in packages if not p["bundled"]]
     (page_dir / "stats.md").write_text(env.get_template("stats.md.j2").render(
         history=history, growth=growth_summary(packages), scores=score_distribution(packages),
         starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"]), **common))
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
         top_extensions=[p for p in ranked if p["type"] == "extension"][:INDEX_TOP],
         top_themes=[p for p in ranked if p["type"] == "theme"][:INDEX_TOP], categories=categories,
+        new_packages=new_packages(packages, date.fromisoformat(generated))[:INDEX_TOP],
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
-        cat_top={k: [p for p in v if not p["archived"] and not p["bundled"]][:CATEGORY_TOP] for k, v in by_cat.items()},
+        cat_top={k: [p for p in v if not p["bundled"]][:CATEGORY_TOP] for k, v in by_cat.items()},
         **common))
     (page_dir / "packages.md").write_text(env.get_template("explorer.md.j2").render(
-        top=live[:EXPLORER_TOP], categories=categories, total=len(packages),
+        top=packages[:EXPLORER_TOP], categories=categories, total=len(packages),
         release_years=release_years(packages), **common))
 
     with open(json_path, "w") as f:

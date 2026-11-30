@@ -78,10 +78,8 @@ def test_official(slug, repo, override, expected):
 
 
 def test_score_bounds():
-    assert build.score(0, None, None, False, TODAY) == 0
-    assert build.score(10**6, 10**4, TODAY, False, TODAY) == 10
-    # archived repos get no recency points
-    assert build.score(10**6, 10**4, TODAY, True, TODAY) == 7
+    assert build.score(0, None, None, TODAY) == 0
+    assert build.score(10**6, 10**4, TODAY, TODAY) == 10
 
 
 def test_license_expression_wins():
@@ -219,10 +217,10 @@ def test_history_series():
     assert build.history_series({"repo": "a/b", "issues": [], "prs": []}, TODAY) is None
 
 
-def tip_titles(row, ptype="extension", archived=False):
+def tip_titles(row, ptype="extension"):
     row = {"project": "x", "project_urls": [], **row}
     pkg = {
-        "slug": "x", "type": ptype, "archived": archived, "classifiers": row.get("classifiers") or [],
+        "slug": "x", "type": ptype, "classifiers": row.get("classifiers") or [],
         "license": build.clean_license(row), "links": build.links(row, "x", github_repo(row)),
     }
     return [t["title"] for t in build.maintainer_tips(pkg, row)]
@@ -237,7 +235,6 @@ GOOD = {
 
 def test_tips_none_when_complete():
     assert tip_titles(GOOD) == []
-    assert tip_titles({}, archived=True) == []
 
 
 def test_tips_source_link():
@@ -265,7 +262,7 @@ def test_tips_sphinx_classifier(ptype, classifiers, expected):
 ])
 def test_tips_sphinx_classifier_guess(slug, override, expected):
     row = {"project": slug, **GOOD, "classifiers": ["Programming Language :: Python :: 3.13"]}
-    pkg = {"slug": slug, "type": "other", "archived": False, "classifiers": row["classifiers"],
+    pkg = {"slug": slug, "type": "other", "classifiers": row["classifiers"],
            "license": "MIT", "links": build.links(row, slug, "a/x")}
     tip = build.maintainer_tips(pkg, row, override)[0]
     assert [line.strip() for line in tip["snippet"].splitlines()[1:-1]] == expected
@@ -277,7 +274,7 @@ def test_tips_license():
     pasted = {**no_license, "license": "MIT License\n\nPermission is hereby granted...",
               "classifiers": GOOD["classifiers"] + ["License :: OSI Approved :: MIT License"]}
     row = {"project": "x", **pasted}
-    pkg = {"type": "extension", "archived": False, "classifiers": pasted["classifiers"],
+    pkg = {"type": "extension", "classifiers": pasted["classifiers"],
            "license": build.clean_license(row), "links": build.links(row, "x", "a/x")}
     tip = [t for t in build.maintainer_tips(pkg, row) if t["title"] == "Declare the license"][0]
     assert "full license text" in tip["text"] and 'license = "MIT"' in tip["snippet"]
@@ -495,7 +492,7 @@ def test_recent_push_counts_as_activity(packages, config):
 
 
 def test_score_parts_explain_the_score():
-    parts = build.score_parts(5_000, 150, date(2025, 1, 1), False, TODAY, "release")
+    parts = build.score_parts(5_000, 150, date(2025, 1, 1), TODAY, "release")
     assert [(p["points"], p["max"]) for p in parts] == [(2, 4), (2, 3), (3, 3)]
     assert parts[0]["next"] == "10k+ downloads for the next point"
     assert parts[1]["next"] == "250+ stars for the next point"
@@ -505,7 +502,7 @@ def test_score_parts_explain_the_score():
 def test_rank_within_type(packages):
     ranked = [p for p in packages.values() if p.get("rank")]
     assert all(p["rank"] <= p["rank_of"] for p in ranked)
-    assert not any(p.get("rank") for p in packages.values() if p["bundled"] or p["archived"])
+    assert not any(p.get("rank") for p in packages.values() if p["bundled"])
 
 
 def test_score_distribution(packages):
@@ -536,3 +533,22 @@ def test_renamed_repo(repo, renamed_to, expected):
 ])
 def test_stale_override(override, pypi_repo, gone, expected):
     assert build.stale_override(override, pypi_repo, gone) == expected
+
+
+def test_new_packages_are_recent_and_by_downloads(packages):
+    today = TODAY
+    new = build.new_packages(list(packages.values()), today)
+    assert all((today - p["first_released"]).days < build.NEW_DAYS for p in new)
+    assert not any(p["bundled"] for p in new)
+    assert [p["downloads"] for p in new] == sorted((p["downloads"] for p in new), reverse=True)
+    # everything is new if the window covers all of history
+    old = [p for p in packages.values() if p["first_released"] and not p["bundled"]]
+    assert len(build.new_packages(list(packages.values()), today, days=10**5)) == len(old)
+
+
+def test_archived_packages_are_dropped(config):
+    row = {"project": "sphinx-old", "name": "sphinx-old", "summary": "A Sphinx extension",
+           "classifiers": ["Framework :: Sphinx :: Extension"],
+           "project_urls": ["Source, https://github.com/me/sphinx-old"]}
+    assert build.build_packages(config, [row], {}, {}, TODAY)
+    assert build.build_packages(config, [row], {}, {"me/sphinx-old": {"archived": True}}, TODAY) == []

@@ -15,7 +15,6 @@ const els = {
   type: document.getElementById("sphinxType"),
   cat: document.getElementById("sphinxCat"),
   sort: document.getElementById("sphinxSort"),
-  archived: document.getElementById("sphinxArchived"),
   official: document.getElementById("sphinxOfficial"),
   noSource: document.getElementById("sphinxNoSource"),
   reset: document.getElementById("sphinx-reset"),
@@ -158,8 +157,6 @@ function readHash() {
     if (els[el].tagName === "SELECT" && els[el].selectedIndex < 0) els[el].value = "";
   }
   ranges.forEach(range => range.read(params.get(range.key)));
-  // archived packages are hidden unless asked for (older links: archived=only)
-  els.archived.checked = ["1", "only"].includes(params.get("archived"));
   els.official.checked = params.get("official") === "1";
   els.noSource.checked = params.get("nosource") === "1";
   // older links: since=YYYY or since=YYYY-MM-DD meant "released in or after that year"
@@ -179,7 +176,6 @@ function writeHash() {
     const value = range.write();
     if (value) params.set(range.key, value);
   });
-  if (els.archived.checked) params.set("archived", "1");
   if (els.official.checked) params.set("official", "1");
   if (els.noSource.checked) params.set("nosource", "1");
   if (els.sort.value !== "score") params.set("sort", els.sort.value);
@@ -190,21 +186,20 @@ function writeHash() {
 
 // filters in the collapsible panel that are set (search and sort don't count)
 function activeFilters() {
-  return [els.type.value, els.cat.value, els.archived.checked, els.official.checked, els.noSource.checked]
+  return [els.type.value, els.cat.value, els.official.checked, els.noSource.checked]
     .filter(Boolean).length
     + ranges.filter(range => range.active).length;
 }
 
 function filtered() {
   return Object.keys(FILTERS).some(el => els[el].value.trim()) || ranges.some(range => range.active)
-    || els.archived.checked || els.official.checked || els.noSource.checked;
+    || els.official.checked || els.noSource.checked;
 }
 
 function matches(p, terms) {
   if (els.type.value && p.t !== els.type.value) return false;
   if (els.cat.value && !p.c.includes(els.cat.value)) return false;
   if (!ranges.every(range => range.matches(p))) return false;
-  if (p.a && !els.archived.checked) return false;
   if (els.official.checked && !p.o) return false;
   // no working source link: none on PyPI or in projects.yaml, or its GitHub repo is gone
   if (els.noSource.checked && !p.ns) return false;
@@ -217,8 +212,7 @@ function render() {
   els.list.innerHTML = results.length
     ? template(results)
     : '<li class="sphinx-empty">No packages match.</li>';
-  // archived packages are hidden by default, so they only count once shown
-  const total = els.archived.checked ? packages.length : packages.filter(p => !p.a).length;
+  const total = packages.length;
   els.count.textContent = results.length === total
     ? `${results.length} packages`
     : `${results.length} of ${total} packages`;
@@ -260,7 +254,7 @@ axios.get('/assets/json/sphinx.json').then(response => {
   render();
 
   els.q.addEventListener("input", update);
-  [els.type, els.cat, els.sort, els.archived, els.official, els.noSource]
+  [els.type, els.cat, els.sort, els.official, els.noSource]
     .forEach(el => el.addEventListener("change", update));
   // filter while dragging; the list is small enough to re-render per step
   ranges.forEach(range => [range.min, range.max].forEach(input => input.addEventListener("input", update)));
@@ -271,7 +265,6 @@ axios.get('/assets/json/sphinx.json').then(response => {
   });
   els.reset.addEventListener("click", () => {
     Object.keys(FILTERS).forEach(el => { els[el].value = ""; });
-    els.archived.checked = false;
     els.official.checked = false;
     els.noSource.checked = false;
     ranges.forEach(range => range.reset());
