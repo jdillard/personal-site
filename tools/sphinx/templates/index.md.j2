@@ -5,7 +5,7 @@ tool: sphinx
 width: full
 title: Sphinx Extensions and Themes
 title_override: Sphinx Ecosystem
-description: {{ ("The top Sphinx extensions, themes, domains, and tools among " ~ total ~ " on PyPI, ranked by downloads, GitHub stars, and recent activity.") | yaml_str }}
+description: {{ ("The top Sphinx extensions, themes, domains, and tools among " ~ total ~ " on PyPI, ranked by downloads and recent activity.") | yaml_str }}
 permalink: /sphinx/
 ---
 
@@ -77,19 +77,18 @@ permalink: /sphinx/
     Sphinx itself: <a class="fancy-link" href="/sphinx/stats">see the charts</a>.</p>
 
   <h2 id="how-its-ranked">How it's ranked</h2>
-  <p>Each package gets a score out of 10 from three public signals. It's a rough guide to how widely used and
+  <p>Each package gets a score out of 10 from two public signals. It's a rough guide to how widely used and
     actively maintained a package is, not a review of its quality. Packages that Sphinx installs as its own
     dependencies, such as alabaster, aren't scored: most of their downloads come from Sphinx itself.</p>
   <table class="sphinx-details">
-    <tr><th>Downloads</th><td>up to 4 points: 100+, 1k+, 10k+, or 100k+ PyPI downloads in the last 30 days</td></tr>
-    <tr><th>GitHub stars</th><td>up to 3 points: 5+, 50+, or 250+ stars</td></tr>
-    <tr><th>Latest activity</th><td>up to 3 points: a release or a push to the GitHub repository within 4 years, 2 years, or 1 year</td></tr>
+    <tr><th>Downloads</th><td>up to 6 points: 100+, 1k+, 10k+, 100k+, 500k+, or 1M+ PyPI downloads in the last 30 days</td></tr>
+    <tr><th>Latest activity</th><td>up to 4 points: a release or a push to the GitHub repository within 4 years, 2 years, 1 year, or 6 months</td></tr>
   </table>
 
   <h2>Where the data comes from</h2>
   <p>Packages are found by their <code>Framework :: Sphinx</code> classifiers on PyPI, plus a short hand-kept list of
-    packages that don't declare one. Metadata and download counts come from PyPI's public BigQuery dataset, and stars
-    and activity come from GitHub. Categories are assigned from package names, descriptions, and topics, so a few land
+    packages that don't declare one. Metadata and download counts come from PyPI's public BigQuery dataset, and
+    activity comes from GitHub. Categories are assigned from package names, descriptions, and topics, so a few land
     in the wrong place. Packages whose GitHub repository is archived, or that PyPI marks as inactive, are left out.</p>
   <p>Missing a package, or found one in the wrong category?
     <a class="fancy-link" href="https://github.com/jdillard/personal-site/blob/master/tools/sphinx/projects.yaml" rel="noopener">Suggest a change</a>.</p>

@@ -1117,15 +1117,9 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 
 .sphinx-stats {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: .75rem;
     margin: 1.5rem 0;
-}
-
-@media screen and (min-width: 30em) {
-    .sphinx-stats {
-        grid-template-columns: repeat(4, 1fr);
-    }
 }
 
 .sphinx-stats div {
@@ -2066,10 +2060,12 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 .sphinx-score-bar { color: #FF725C; }
 // points earned: one hue, light to dark, so more points reads as more
 .sphinx-points-0 { color: #e4e4e4; }
-.sphinx-points-1 { color: #ffd0c7; }
-.sphinx-points-2 { color: #ffa08f; }
-.sphinx-points-3 { color: #FF725C; }
-.sphinx-points-4 { color: #b8402c; }
+.sphinx-points-1 { color: #ffe0da; }
+.sphinx-points-2 { color: #ffc0b3; }
+.sphinx-points-3 { color: #ff9a87; }
+.sphinx-points-4 { color: #FF725C; }
+.sphinx-points-5 { color: #d9533e; }
+.sphinx-points-6 { color: #a8372a; }
 
 .sphinx-chart-short {
     height: 150px;
@@ -2088,7 +2084,8 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     pointer-events: none;
 }
 
-.sphinx-points-4 .sphinx-chart-segment-label {
+.sphinx-points-5 .sphinx-chart-segment-label,
+.sphinx-points-6 .sphinx-chart-segment-label {
     fill: #fff;
 }
 

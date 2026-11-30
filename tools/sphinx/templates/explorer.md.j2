@@ -4,7 +4,7 @@ layout: page
 tool: sphinx
 width: full
 title: All Sphinx Packages
-description: {{ ("Search and filter all " ~ total ~ " Sphinx extensions, themes, domains, and tools from PyPI by type, category, downloads, GitHub stars, and release date.") | yaml_str }}
+description: {{ ("Search and filter all " ~ total ~ " Sphinx extensions, themes, domains, and tools from PyPI by type, category, downloads, and release date.") | yaml_str }}
 permalink: /sphinx/packages/
 js_includes:
   - sphinx.js
@@ -50,7 +50,7 @@ js_includes:
     </select>
   </span>
   <br class="sphinx-break">
-  {% for id, label in [("sphinxStars", "Stars"), ("sphinxDownloads", "Downloads/mo"), ("sphinxReleased", "Released")] %}
+  {% for id, label in [("sphinxDownloads", "Downloads/mo"), ("sphinxReleased", "Released")] %}
   <span class="avy-picker sphinx-range" id="{{ id }}"{% if id == "sphinxReleased" %} data-years="{{ release_years | join(',') }}"{% endif %}>
     <label for="{{ id }}Min">{{ label }} <output class="sphinx-range-value" for="{{ id }}Min {{ id }}Max">Any</output></label>
     <span class="sphinx-range-track">
@@ -76,7 +76,6 @@ js_includes:
       <select id="sphinxSort">
         <option value="score">Score</option>
         <option value="downloads">Downloads</option>
-        <option value="stars">Stars</option>
         <option value="released">Latest release</option>
         <option value="name">Name</option>
       </select>

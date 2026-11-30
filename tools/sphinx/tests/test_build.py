@@ -78,8 +78,8 @@ def test_official(slug, repo, override, expected):
 
 
 def test_score_bounds():
-    assert build.score(0, None, None, TODAY) == 0
-    assert build.score(10**6, 10**4, TODAY, TODAY) == 10
+    assert build.score(0, None, TODAY) == 0
+    assert build.score(10**6, TODAY, TODAY) == 10
 
 
 def test_license_expression_wins():
@@ -112,7 +112,7 @@ def test_card_category_skips_type_category(packages):
 
 def test_indexable(packages):
     assert packages["furo"]["indexable"]
-    # no summary, 20 downloads, 2 stars
+    # no summary, 20 downloads
     assert not packages["sphinx-old-thing"]["indexable"]
 
 
@@ -189,7 +189,7 @@ def test_render(tmp_path, config, packages):
     explorer = (tmp_path / "sphinx" / "packages.md").read_text()
     assert "permalink: /sphinx/packages/" in explorer and 'id="sphinxQuery"' in explorer
     assert 'id="sphinx-more"' not in explorer
-    # new-packages and stars/downloads charts, and the first-release year they need
+    # new-packages, score, and stars/downloads charts, and the first-release year they need
     assert all(f'id="sphinx-{c}"' in stats for c in ("growth", "scores", "points", "scatter"))
     # only packages without a working source link carry "ns"
     assert all("ns" not in p for p in data["packages"])
@@ -421,7 +421,7 @@ def test_gone_repos(config):
     pkgs = {p["slug"]: p for p in build.build_packages(config, metadata, downloads, github, TODAY)}
     # no Source button, and a tip to fix the link instead of adding one
     mermaid = pkgs["sphinxcontrib-mermaid"]
-    assert "repo" not in mermaid["links"] and mermaid["stars"] is None
+    assert "repo" not in mermaid["links"] and mermaid["pushed"] is None
     titles = [t["title"] for t in mermaid["tips"]]
     assert "Fix the source link" in titles and "Link the source code" not in titles
     assert "repo" in pkgs["furo"]["links"]
@@ -444,7 +444,7 @@ def test_repo_override(config):
     metadata = [{**r, "project_urls": [], "home_page": None} if r["project"] == "furo" else r for r in metadata]
     furo = {p["slug"]: p for p in build.build_packages(config, metadata, downloads, github, TODAY)}["furo"]
     assert furo["links"]["repo"] == "https://github.com/pradyunsg/furo"
-    assert furo["stars"] == github["pradyunsg/furo"]["stars"]
+    assert furo["pushed"] == date(2025, 10, 1)
     # PyPI still lacks the link, so the tip stays
     tip = next(t for t in furo["tips"] if t["title"] == "Link the source code")
     assert tip["text"] == "PyPI lists no repository URL."
@@ -454,9 +454,9 @@ def test_moved_repo(config):
     # PyPI links a repo that's gone; projects.yaml says where the project moved
     config = {**config, "overrides": {**config["overrides"], "sphinxcontrib-mermaid": {"repo": "new-org/mermaid"}}}
     metadata, downloads, github, _ = build.load_raw(FIXTURES)
-    github = {**github, "mgaitan/sphinxcontrib-mermaid": {"gone": True}, "new-org/mermaid": {"stars": 9}}
+    github = {**github, "mgaitan/sphinxcontrib-mermaid": {"gone": True}, "new-org/mermaid": {"pushed_at": "2025-06-01T00:00:00Z"}}
     mermaid = {p["slug"]: p for p in build.build_packages(config, metadata, downloads, github, TODAY)}["sphinxcontrib-mermaid"]
-    assert mermaid["links"]["repo"] == "https://github.com/new-org/mermaid" and mermaid["stars"] == 9
+    assert mermaid["links"]["repo"] == "https://github.com/new-org/mermaid" and mermaid["pushed"] == date(2025, 6, 1)
     tip = next(t for t in mermaid["tips"] if t["title"] == "Fix the source link")
     assert "now lives" in tip["text"] and 'Source = "https://github.com/new-org/mermaid"' in tip["snippet"]
 
@@ -488,15 +488,17 @@ def test_recent_push_counts_as_activity(packages, config):
            "project_urls": ["Repository, https://github.com/me/sphinx-stable"]}
     github = {"me/sphinx-stable": {"pushed_at": "2025-11-01T00:00:00Z"}}
     assert build.build_packages(config, [row], {}, {}, TODAY)[0]["score"] == 0
-    assert build.build_packages(config, [row], {}, github, TODAY)[0]["score"] == 3
+    assert build.build_packages(config, [row], {}, github, TODAY)[0]["score"] == 4
 
 
 def test_score_parts_explain_the_score():
-    parts = build.score_parts(5_000, 150, date(2025, 1, 1), TODAY, "release")
-    assert [(p["points"], p["max"]) for p in parts] == [(2, 4), (2, 3), (3, 3)]
+    parts = build.score_parts(5_000, date(2025, 1, 1), TODAY, "release")
+    assert [(p["points"], p["max"]) for p in parts] == [(2, 6), (3, 4)]
     assert parts[0]["next"] == "10k+ downloads for the next point"
-    assert parts[1]["next"] == "250+ stars for the next point"
-    assert parts[2]["value"] == "Release in Jan 2025" and parts[2]["next"] is None
+    assert parts[1]["value"] == "Release in Jan 2025"
+    assert parts[1]["next"] == "a release or push to earn all 4 points"
+    top = build.score_parts(2_000_000, TODAY, TODAY, "push")
+    assert [p["points"] for p in top] == [6, 4] and all(p["next"] is None for p in top)
 
 
 def test_rank_within_type(packages):
@@ -509,9 +511,9 @@ def test_score_distribution(packages):
     dist = build.score_distribution(list(packages.values()))
     scored = [p for p in packages.values() if not p["bundled"]]
     assert dist["count"] == len(scored) == sum(dist["total"])
-    assert [p["label"] for p in dist["parts"]] == ["Downloads", "GitHub stars", "Latest activity"]
+    assert [p["label"] for p in dist["parts"]] == ["Downloads", "Latest activity"]
     assert all(sum(p["counts"]) == len(scored) for p in dist["parts"])
-    assert [len(p["counts"]) for p in dist["parts"]] == [5, 4, 4]
+    assert [len(p["counts"]) for p in dist["parts"]] == [7, 5]
 
 
 @pytest.mark.parametrize("repo, renamed_to, expected", [
@@ -552,3 +554,13 @@ def test_archived_packages_are_dropped(config):
            "project_urls": ["Source, https://github.com/me/sphinx-old"]}
     assert build.build_packages(config, [row], {}, {}, TODAY)
     assert build.build_packages(config, [row], {}, {"me/sphinx-old": {"archived": True}}, TODAY) == []
+
+
+def test_stars_are_chart_data_not_score(config):
+    row = {"project": "sphinx-x", "name": "sphinx-x", "summary": "A Sphinx extension",
+           "classifiers": ["Framework :: Sphinx :: Extension"],
+           "project_urls": ["Source, https://github.com/me/sphinx-x"]}
+    few = build.build_packages(config, [row], {}, {"me/sphinx-x": {"stars": 1}}, TODAY)[0]
+    many = build.build_packages(config, [row], {}, {"me/sphinx-x": {"stars": 10**5}}, TODAY)[0]
+    assert many["stars"] == 10**5 and many["score"] == few["score"]
+    assert build.explorer_json([many], [], "2025-11-24")["packages"][0]["st"] == 10**5

@@ -45,7 +45,6 @@ const unranked = (a, b) => (a.b ? 1 : 0) - (b.b ? 1 : 0);
 const SORTS = {
   score: (a, b) => unranked(a, b) || b.sc - a.sc || b.dl - a.dl,
   downloads: (a, b) => unranked(a, b) || b.dl - a.dl,
-  stars: (a, b) => unranked(a, b) || (b.st || 0) - (a.st || 0) || b.dl - a.dl,
   released: (a, b) => (b.r || "").localeCompare(a.r || ""),
   name: (a, b) => a.s.localeCompare(b.s),
 };
@@ -142,7 +141,6 @@ class RangeFilter {
 const releaseYears = document.getElementById("sphinxReleased").dataset.years.split(",").map(Number);
 
 const ranges = [
-  new RangeFilter("sphinxStars", "stars", p => p.st || 0, [0, 5, 10, 25, 50, 100, 250, 500, 1000, 2500, 5000]),
   new RangeFilter("sphinxDownloads", "dl", p => p.dl,
     [0, 10, 100, 500, 1000, 5000, 10000, 50000, 100000, 500000, 1000000, 5000000]),
   // packages with no known release drop out once a year range is set
@@ -161,7 +159,7 @@ function readHash() {
   els.noSource.checked = params.get("nosource") === "1";
   // older links: since=YYYY or since=YYYY-MM-DD meant "released in or after that year"
   const since = /^(\d{4})/.exec(params.get("since") || "");
-  if (since && !params.get("released")) ranges[2].read(`${since[1]}-`);
+  if (since && !params.get("released")) ranges[1].read(`${since[1]}-`);
   els.sort.value = SORTS[params.get("sort")] ? params.get("sort") : "score";
 }
 
@@ -245,7 +243,6 @@ axios.get('/assets/json/sphinx.json').then(response => {
     typeLabel: TYPE_LABELS[p.t],
     catName: catNames[p.c.find(c => c !== TYPE_CATEGORIES[p.t])],
     downloads: human(p.dl),
-    stars: human(p.st),
     released: monthYear(p.r),
     // search name, summary, type, and category names ("diagram", "theme")
     hay: [p.n, p.s, p.d, TYPE_LABELS[p.t], ...p.c.map(c => catNames[c] || "")].join(" ").toLowerCase(),

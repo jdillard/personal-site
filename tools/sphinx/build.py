@@ -125,13 +125,12 @@ def links(row, slug, repo):
     return out
 
 
-DOWNLOAD_POINTS = ((100_000, 4), (10_000, 3), (1_000, 2), (100, 1))
-STAR_POINTS = ((250, 3), (50, 2), (5, 1))
-ACTIVITY_POINTS = ((365, 3), (730, 2), (1460, 1))  # days since the latest release or push
+DOWNLOAD_POINTS = ((1_000_000, 6), (500_000, 5), (100_000, 4), (10_000, 3), (1_000, 2), (100, 1))
+ACTIVITY_POINTS = ((182, 4), (365, 3), (730, 2), (1460, 1))  # days since the latest release or push
 
 
-def score_parts(downloads, stars, active, today, active_kind="activity"):
-    """The score's three signals, as shown on each package page. Documented on /sphinx."""
+def score_parts(downloads, active, today, active_kind="activity"):
+    """The score's two signals, as shown on each package page. Documented on /sphinx."""
     def points(value, table, better=lambda v, limit: v >= limit):
         return next((p for limit, p in table if better(value, limit)), 0)
 
@@ -139,33 +138,26 @@ def score_parts(downloads, stars, active, today, active_kind="activity"):
         limit = next((limit for limit, p in reversed(table) if value < limit), None)
         return f"{human(limit)}+ {noun} for the next point" if limit else None
 
-    stars = stars or 0
     dl = points(downloads, DOWNLOAD_POINTS)
-    st = points(stars, STAR_POINTS)
     days = (today - active).days if active else None
     act = 0 if days is None else points(days, ACTIVITY_POINTS, lambda v, limit: v < limit)
-    if active:
-        act_value = f"{active_kind.capitalize()} in {active.strftime('%b %Y')}"
-    else:
-        act_value = "No release date"
+    act_value = f"{active_kind.capitalize()} in {active.strftime('%b %Y')}" if active else "No release date"
     return [
-        {"label": "Downloads", "value": f"{human(downloads)} in the last 30 days", "points": dl, "max": 4,
+        {"label": "Downloads", "value": f"{human(downloads)} in the last 30 days", "points": dl, "max": 6,
          "next": next_step(downloads, DOWNLOAD_POINTS, "downloads")},
-        {"label": "GitHub stars", "value": human(stars), "points": st, "max": 3,
-         "next": next_step(stars, STAR_POINTS, "stars")},
-        {"label": "Latest activity", "value": act_value, "points": act, "max": 3,
-         "next": None if act == 3 else "a release or push to earn all 3 points"},
+        {"label": "Latest activity", "value": act_value, "points": act, "max": 4,
+         "next": None if act == 4 else "a release or push to earn all 4 points"},
     ]
 
 
-def score(downloads, stars, active, today):
-    """0-10: downloads (0-4) + stars (0-3) + recency of the latest release or push (0-3)."""
-    return sum(p["points"] for p in score_parts(downloads, stars, active, today))
+def score(downloads, active, today):
+    """0-10: downloads (0-6) + recency of the latest release or push (0-4)."""
+    return sum(p["points"] for p in score_parts(downloads, active, today))
 
 
 def indexable(pkg):
     """Whether the package page is worth a search engine's time."""
-    return bool(pkg["summary"]) and (pkg["downloads"] >= 100 or (pkg["stars"] or 0) >= 10)
+    return bool(pkg["summary"]) and pkg["downloads"] >= 100
 
 
 # --- maintainer tips ------------------------------------------------------------
@@ -192,7 +184,7 @@ def maintainer_tips(pkg, row, override_type=None):
         tips.append({
             "title": "Link the source code",
             "text": "PyPI lists no repository URL"
-                    + ("." if pkg.get("repo_override") else ", so stars, activity, and the Source link can't be shown."),
+                    + ("." if pkg.get("repo_override") else ", so activity and the Source link can't be shown."),
             "snippet": '[project.urls]\nSource = "https://github.com/<owner>/<repo>"',
         })
 
@@ -301,7 +293,7 @@ def match_categories(pkg, categories):
 
 def renamed_repo(repo, renamed_to):
     """Where the repo now redirects, if its name changed and not just its owner or case:
-    then it may be a different project, whose stars and activity the package would borrow."""
+    then it may be a different project, whose activity and archived status the package would borrow."""
     if not (repo and renamed_to):
         return None
     name = lambda r: re.sub(r"[-_.]", "", r.split("/")[-1].lower())
@@ -370,13 +362,14 @@ def build_packages(config, metadata, downloads, github, today):
             "pypi_repo_gone": bool(github_repo(row) and github_repo(row) != repo
                                    and github.get(github_repo(row), {}).get("gone")),
             "downloads": downloads.get(slug, 0),
-            "stars": gh.get("stars"),
             "forks": gh.get("forks"),
             "open_issues": gh.get("open_issues"),
             "open_prs": gh.get("open_prs"),
             "official": official(slug, repo, ov.get("official")),
             "bundled": slug in bundled,
             "pushed": parse_time(gh.get("pushed_at")),
+            # only for the stars vs downloads chart on /sphinx/stats; not part of the score
+            "stars": gh.get("stars"),
             "topics": gh.get("topics", []),
             "repo_renamed": renamed_repo(repo, gh.get("renamed_to")),
             "override_stale": stale_override(repos.get(slug), github_repo(row),
@@ -389,7 +382,7 @@ def build_packages(config, metadata, downloads, github, today):
             del pkg["links"]["repo"]
         active = max(filter(None, (released, pkg["pushed"])), default=None)
         kind = "push" if pkg["pushed"] and active == pkg["pushed"] and active != released else "release"
-        pkg["score_parts"] = score_parts(pkg["downloads"], pkg["stars"], active, today, kind)
+        pkg["score_parts"] = score_parts(pkg["downloads"], active, today, kind)
         pkg["score"] = sum(p["points"] for p in pkg["score_parts"])
         pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
         pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)
@@ -542,7 +535,7 @@ def growth_summary(packages):
 
 def new_packages(packages, today, days=NEW_DAYS):
     """Ranked packages first released in the last `days`, most downloaded first. Scores don't order these
-    well: every one gets full activity points, and some link a bigger project's repo and borrow its stars."""
+    well: every one gets full activity points."""
     new = [p for p in packages if not p["bundled"]
            and p["first_released"] and (today - p["first_released"]).days < days]
     return sorted(new, key=lambda p: (-p["downloads"], p["slug"]))

@@ -4,7 +4,7 @@ import {
 } from 'd3';
 
 // Charts on /sphinx, drawn from sphinx.json (build.py): open issues/PRs in sphinx-doc/sphinx
-// over time, new packages per year, and stars against downloads. Loaded as its own chunk.
+// over time, new packages per year, stars against downloads, and how packages score. Loaded as its own chunk.
 // Hovering shows a point's values; on touch, a tap selects and the selection stays until the next tap.
 
 const DAY = 864e5;

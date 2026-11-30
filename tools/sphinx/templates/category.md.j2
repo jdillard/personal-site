@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: {{ cat.title | yaml_str }}
-description: {{ ("The " ~ packages | length ~ " " ~ cat.title ~ " on PyPI, ranked by downloads, GitHub stars, and recent releases.") | yaml_str }}
+description: {{ ("The " ~ packages | length ~ " " ~ cat.title ~ " on PyPI, ranked by downloads and recent releases.") | yaml_str }}
 permalink: /sphinx/{{ cat.slug }}
 ---
 

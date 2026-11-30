@@ -13,7 +13,6 @@
       <p class="sphinx-summary">{{ p.summary | text if p.summary else "No description on PyPI." }}</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>{{ p.downloads | human }}<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>{{ p.stars | human }}</dd></div>
         <div><dt>Released</dt><dd>{{ p.released.strftime("%b %Y") if p.released else "-" }}</dd></div>
       </dl>
     </li>

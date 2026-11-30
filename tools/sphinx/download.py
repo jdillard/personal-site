@@ -3,7 +3,7 @@
 One BigQuery query against PyPI's public dataset (package metadata), one query
 against ClickHouse's public PyPI mirror (30-day downloads; the same data in
 BigQuery scans ~450 GB per run), plus batched GitHub GraphQL lookups (stars,
-activity) and the open/close dates of every sphinx-doc/sphinx issue and PR. Writes JSON to tools/sphinx/raw/ for build.py, which runs offline.
+archived, activity) and the open/close dates of every sphinx-doc/sphinx issue and PR. Writes JSON to tools/sphinx/raw/ for build.py, which runs offline.
 
 Hits external services: BigQuery (needs GOOGLE_APPLICATION_CREDENTIALS or
 another ADC login, and GCP_PROJECT), ClickHouse's public SQL endpoint (no

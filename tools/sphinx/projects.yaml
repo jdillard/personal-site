@@ -29,7 +29,7 @@ ignore:
   - gxsphinx  # a fork of Sphinx itself
   # republished copies of other packages
   - ashk-sphinx-theme  # sphinx-rtd-theme
-  # abandoned, and the repo now redirects to an unrelated project whose stars and pushes it'd borrow
+  # abandoned, and the repo now redirects to an unrelated project whose pushes it'd borrow
   - sphinx-fossasia-theme  # last release 2017; repo became fossasia/eventyay-plugin-cookiecutter
   # general-purpose libraries that happen to ship a small Sphinx helper
   - humanfriendly
@@ -41,7 +41,7 @@ ignore:
 #   summary:    replace a missing or unhelpful PyPI summary
 #   official:   true/false to override the sphinx-doc badge (normally: the repo is
 #               sphinx-doc/<package name>)
-#   repo:       GitHub "owner/name" when PyPI's metadata names none (stars, activity,
+#   repo:       GitHub "owner/name" when PyPI's metadata names none (activity,
 #               archived status, and the Source link come from it)
 overrides:
   sphinx-autobuild: {type: other}
@@ -74,7 +74,7 @@ categories:
       HTML themes change how a Sphinx site looks and how readers move through it:
       layout, navigation, search, dark mode, and mobile support. Set one with
       <code>html_theme</code> in <code>conf.py</code>. The list below is ranked by
-      monthly downloads, GitHub stars, and how recently each theme shipped a release.
+      monthly downloads and how recently each theme shipped a release.
     match:
       type: theme
       names: ['dark-mode']

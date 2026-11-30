@@ -25,7 +25,6 @@ robots: noindex
 
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>{{ pkg.downloads | human }}<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>{{ pkg.stars | human }}</dd></div>
     <div><dt>Latest</dt><dd>{{ pkg.version | text }}<small>{{ pkg.released.strftime("%b %Y") if pkg.released else "" }}</small></dd></div>
     <div><dt>Score</dt><dd>{% if pkg.bundled %}-<small>bundled</small>{% else %}{{ pkg.score }}<small>/10</small>{% endif %}</dd></div>
   </dl>
