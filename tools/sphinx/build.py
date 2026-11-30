@@ -468,10 +468,24 @@ def jsonld(pkg, cat_names):
     return out.replace("<", "\\u003c").replace("{{", "{\\u007b").replace("{%", "{\\u0025")
 
 
+def score_distribution(packages):
+    """How many scored packages land on each total score, and on each point level of each signal."""
+    scored = [p for p in packages if not p["bundled"]]
+    total = [0] * 11
+    parts = [{"label": part["label"], "counts": [0] * (part["max"] + 1)} for part in scored[0]["score_parts"]] \
+        if scored else []
+    for pkg in scored:
+        total[pkg["score"]] += 1
+        for out, part in zip(parts, pkg["score_parts"]):
+            out["counts"][part["points"]] += 1
+    return {"count": len(scored), "total": total, "parts": parts}
+
+
 def explorer_json(packages, categories, generated, history=None):
     return {
         "generated": generated,
         **({"history": history} if history else {}),
+        "scores": score_distribution(packages),
         "categories": [{"slug": c["slug"], "name": c["name"]} for c in categories],
         "packages": [
             {
@@ -557,7 +571,7 @@ def render(packages, config, out_root, generated, history=None):
         top_themes=[p for p in ranked if p["type"] == "theme"][:INDEX_TOP], categories=categories,
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
         cat_top={k: [p for p in v if not p["archived"] and not p["bundled"]][:CATEGORY_TOP] for k, v in by_cat.items()},
-        history=history, growth=growth_summary(packages),
+        history=history, growth=growth_summary(packages), scores=score_distribution(packages),
         starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"]), **common))
     (page_dir / "packages.md").write_text(env.get_template("explorer.md.j2").render(
         top=live[:EXPLORER_TOP], categories=categories, total=len(packages),

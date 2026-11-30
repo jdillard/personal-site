@@ -500,3 +500,12 @@ def test_rank_within_type(packages):
     ranked = [p for p in packages.values() if p.get("rank")]
     assert all(p["rank"] <= p["rank_of"] for p in ranked)
     assert not any(p.get("rank") for p in packages.values() if p["bundled"] or p["archived"])
+
+
+def test_score_distribution(packages):
+    dist = build.score_distribution(list(packages.values()))
+    scored = [p for p in packages.values() if not p["bundled"]]
+    assert dist["count"] == len(scored) == sum(dist["total"])
+    assert [p["label"] for p in dist["parts"]] == ["Downloads", "GitHub stars", "Latest activity"]
+    assert all(sum(p["counts"]) == len(scored) for p in dist["parts"])
+    assert [len(p["counts"]) for p in dist["parts"]] == [5, 4, 4]

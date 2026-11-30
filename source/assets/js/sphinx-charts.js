@@ -312,11 +312,146 @@ function renderScatter(packages) {
   responsive(chart, draw);
 }
 
+// --- packages by total score ---------------------------------------------------
+
+function renderScores(scores) {
+  const chart = document.getElementById("sphinx-scores-chart");
+  if (!chart || !scores) return;
+  const countEl = document.getElementById("sphinx-scores-count");
+  const noteEl = document.getElementById("sphinx-scores-note");
+  const rows = scores.total.map((count, score) => ({ score, count }));
+
+  function show(row) {
+    countEl.textContent = (row ? row.count : scores.count).toLocaleString();
+    noteEl.textContent = row ? `Score ${row.score}` : "All scores";
+  }
+
+  function draw() {
+    const { svg, width, height } = svgFor(chart);
+    const x = scaleBand().domain(rows.map(r => r.score)).range([MARGIN.left, width - MARGIN.right]).padding(0.15);
+    const y = scaleLinear()
+      .domain([0, max(rows, r => r.count)]).nice()
+      .range([height - MARGIN.bottom, MARGIN.top]);
+
+    svg.append("g")
+      .attr("class", "sphinx-chart-axis")
+      .attr("transform", `translate(0,${height - MARGIN.bottom})`)
+      .call(axisBottom(x).tickSizeOuter(0));
+    yAxis(svg, y, width, 5);
+
+    const bars = svg.append("g").attr("class", "sphinx-chart-bars sphinx-score-bar");
+    bars.selectAll("rect")
+      .data(rows)
+      .join("rect")
+      .attr("x", r => x(r.score))
+      .attr("y", r => y(r.count))
+      .attr("width", x.bandwidth())
+      .attr("height", r => y(0) - y(r.count));
+
+    overlay(svg, width, height)
+      .on("pointermove pointerdown", event => {
+        const [mx] = pointer(event, svg.node());
+        const i = Math.max(0, Math.min(rows.length - 1, Math.floor((mx - x.range()[0]) / x.step())));
+        bars.selectAll("rect").classed("is-dim", r => r.score !== i);
+        show(rows[i]);
+      })
+      .on("pointerleave", event => {
+        if (event.pointerType !== "mouse") return;
+        bars.selectAll("rect").classed("is-dim", false);
+        show(null);
+      });
+  }
+
+  show(null);
+  responsive(chart, draw);
+}
+
+// --- points earned per signal --------------------------------------------------
+
+function renderPoints(scores) {
+  const chart = document.getElementById("sphinx-points-chart");
+  if (!chart || !scores) return;
+  const info = document.getElementById("sphinx-points-info");
+  const hint = info.textContent;
+  const segments = scores.parts.flatMap(part => {
+    let start = 0;
+    return part.counts.map((count, points) => {
+      const seg = { label: part.label, points, max: part.counts.length - 1, count, start };
+      start += count;
+      return seg;
+    });
+  }).filter(seg => seg.count);
+
+  function show(seg) {
+    info.textContent = seg
+      ? `${seg.label}: ${seg.count.toLocaleString()} packages (${Math.round(100 * seg.count / scores.count)}%) earn ${seg.points} of ${seg.max} points`
+      : hint;
+  }
+
+  function draw() {
+    const { svg, width, height } = svgFor(chart);
+    const margin = { ...MARGIN, left: 96, bottom: 4 };
+    const x = scaleLinear().domain([0, scores.count]).range([margin.left, width - margin.right]);
+    const y = scaleBand().domain(scores.parts.map(p => p.label)).range([margin.top, height - margin.bottom])
+      .padding(0.3);
+
+    svg.append("g")
+      .attr("class", "sphinx-chart-axis")
+      .attr("transform", `translate(${margin.left},0)`)
+      .call(axisLeft(y).tickSize(0).tickPadding(8))
+      .call(g => g.select(".domain").remove());
+
+    const bars = svg.append("g").attr("class", "sphinx-chart-bars sphinx-chart-segments");
+    const groups = bars.selectAll("g")
+      .data(segments)
+      .join("g")
+      .attr("class", seg => `sphinx-points-${seg.points}`);
+    groups.append("rect")
+      .attr("x", seg => x(seg.start))
+      .attr("y", seg => y(seg.label))
+      .attr("width", seg => x(seg.start + seg.count) - x(seg.start))
+      .attr("height", y.bandwidth());
+    // counts only where they fit
+    groups.filter(seg => x(seg.start + seg.count) - x(seg.start) > 34)
+      .append("text")
+      .attr("class", "sphinx-chart-segment-label")
+      .attr("x", seg => x(seg.start + seg.count / 2))
+      .attr("y", seg => y(seg.label) + y.bandwidth() / 2)
+      .attr("dy", "0.35em")
+      .attr("text-anchor", "middle")
+      .text(seg => human(seg.count));
+
+    svg.append("rect")
+      .attr("class", "sphinx-chart-overlay")
+      .attr("x", margin.left)
+      .attr("y", margin.top)
+      .attr("width", width - margin.left - margin.right)
+      .attr("height", height - margin.top - margin.bottom)
+      .on("pointermove pointerdown", event => {
+        const [mx, my] = pointer(event, svg.node());
+        const label = y.domain().find(l => my >= y(l) - y.step() * y.paddingInner() / 2 && my < y(l) + y.step());
+        const value = x.invert(mx);
+        const seg = segments.find(s => s.label === label && value >= s.start && value < s.start + s.count);
+        bars.selectAll("rect").classed("is-dim", s => seg && s !== seg);
+        show(seg);
+      })
+      .on("pointerleave", event => {
+        if (event.pointerType !== "mouse") return;
+        bars.selectAll("rect").classed("is-dim", false);
+        show(null);
+      });
+  }
+
+  responsive(chart, draw);
+}
+
 export default function renderCharts(data) {
   [
     () => renderHistory(data.history),
     () => renderGrowth(data.packages),
     () => renderScatter(data.packages),
+    () => renderScores(data.scores),
+    () => renderPoints(data.scores),
   ].forEach(render => {
     // one broken chart shouldn't take the others down
     try { render(); } catch (error) { console.log(error); }

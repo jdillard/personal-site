@@ -2062,6 +2062,35 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 .sphinx-type-domain { color: #ffb700; }
 .sphinx-type-other { color: #9a9a9a; }
 
+.sphinx-score-bar { color: #FF725C; }
+// points earned: one hue, light to dark, so more points reads as more
+.sphinx-points-0 { color: #e4e4e4; }
+.sphinx-points-1 { color: #ffd0c7; }
+.sphinx-points-2 { color: #ffa08f; }
+.sphinx-points-3 { color: #FF725C; }
+.sphinx-points-4 { color: #b8402c; }
+
+.sphinx-chart-short {
+    height: 150px;
+}
+
+// a surface gap between stacked segments
+.sphinx-chart-segments rect {
+    stroke: #fff;
+    stroke-width: 2px;
+}
+
+.sphinx-chart-segment-label {
+    font-size: 11px;
+    font-weight: 700;
+    fill: #333;
+    pointer-events: none;
+}
+
+.sphinx-points-4 .sphinx-chart-segment-label {
+    fill: #fff;
+}
+
 .sphinx-chart-legend .sphinx-history-issues,
 .sphinx-chart-legend .sphinx-history-prs {
     height: 3px;

@@ -115,6 +115,41 @@ js_includes:
   </div>
 
   {% endif %}
+  {% if scores.count %}
+  {% set peak = scores.total.index(scores.total | max) %}
+  <div class="sphinx-chart-panel">
+  <figure class="sphinx-chart avy-map-card avy-map-framed" id="sphinx-scores" aria-labelledby="sphinx-scores-heading">
+    <h2 class="avy-layer-title" id="sphinx-scores-heading">Packages by score</h2>
+    <div class="sphinx-chart-bar">
+      <ul class="sphinx-chart-legend">
+        <li><span class="sphinx-chart-swatch sphinx-score-bar"></span> Packages <b id="sphinx-scores-count">{{ scores.count }}</b></li>
+        <li class="sphinx-chart-note" id="sphinx-scores-note">All scores</li>
+      </ul>
+    </div>
+    <div class="sphinx-chart-plot" id="sphinx-scores-chart" role="img"
+      aria-label="Bar chart of {{ scores.count }} packages by score out of 10; the most common score is {{ peak }}, with {{ scores.total[peak] }} packages, and {{ scores.total[9] + scores.total[10] }} score 9 or 10."></div>
+    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>How many packages get each score out of 10. <a class="fancy-link" href="#how-its-ranked">How it's ranked</a> explains the points. Packages Sphinx installs as its own dependencies aren't scored.</p></div></details>
+  </figure>
+  </div>
+
+  <div class="sphinx-chart-panel">
+  <figure class="sphinx-chart avy-map-card avy-map-framed" id="sphinx-points" aria-labelledby="sphinx-points-heading">
+    <h2 class="avy-layer-title" id="sphinx-points-heading">Points earned per signal</h2>
+    <div class="sphinx-chart-bar">
+      <ul class="sphinx-chart-legend">
+        {% for n in range(5) %}
+        <li><span class="sphinx-chart-swatch sphinx-points-{{ n }}"></span> {{ n }}{{ " points" if n == 4 }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <p class="sphinx-chart-info" id="sphinx-points-info" aria-live="polite">Point at a bar to see how many packages earn those points.</p>
+    <div class="sphinx-chart-plot sphinx-chart-short" id="sphinx-points-chart" role="img"
+      aria-label="Stacked bar chart of the points packages earn from each signal: {% for part in scores.parts %}{{ part.label }}, {% for c in part.counts %}{{ c }} with {{ loop.index0 }}{{ "; " if not loop.last }}{% endfor %}{{ ". " if not loop.last else "." }}{% endfor %}"></div>
+    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each bar is one of the three signals in the score, split by how many points packages earn from it. Darker means more points. Downloads are worth up to 4 points, stars and latest activity up to 3.</p></div></details>
+  </figure>
+  </div>
+
+  {% endif %}
   {% if starred %}
   <div class="sphinx-chart-panel">
   <figure class="sphinx-chart avy-map-card avy-map-framed" id="sphinx-scatter" aria-labelledby="sphinx-scatter-heading">
