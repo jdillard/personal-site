@@ -78,8 +78,9 @@ def test_official(slug, repo, override, expected):
 
 
 def test_score_bounds():
-    assert build.score(0, None, TODAY) == 0
+    assert build.score(0, None, TODAY, ["source link"]) == 0
     assert build.score(10**6, TODAY, TODAY) == 10
+    assert build.score(10**6, TODAY, TODAY, ["source link"]) == 9
 
 
 def test_license_expression_wins():
@@ -487,18 +488,20 @@ def test_recent_push_counts_as_activity(packages, config):
            "classifiers": ["Framework :: Sphinx :: Extension"], "upload_time": "2020-01-01T00:00:00+00:00",
            "project_urls": ["Repository, https://github.com/me/sphinx-stable"]}
     github = {"me/sphinx-stable": {"pushed_at": "2025-11-01T00:00:00Z"}}
-    assert build.build_packages(config, [row], {}, {}, TODAY)[0]["score"] == 0
-    assert build.build_packages(config, [row], {}, github, TODAY)[0]["score"] == 4
+    assert build.build_packages(config, [row], {}, {}, TODAY)[0]["score"] == 1
+    assert build.build_packages(config, [row], {}, github, TODAY)[0]["score"] == 5
 
 
 def test_score_parts_explain_the_score():
     parts = build.score_parts(5_000, date(2025, 1, 1), TODAY, "release")
-    assert [(p["points"], p["max"]) for p in parts] == [(2, 6), (3, 4)]
+    assert [(p["points"], p["max"]) for p in parts] == [(2, 5), (3, 4), (1, 1)]
     assert parts[0]["next"] == "10k+ downloads for the next point"
     assert parts[1]["value"] == "Release in Jan 2025"
     assert parts[1]["next"] == "a release or push to earn all 4 points"
+    missing = build.score_parts(5_000, None, TODAY, missing=["Sphinx classifier", "source link"])[2]
+    assert (missing["points"], missing["value"]) == (0, "No Sphinx classifier or source link")
     top = build.score_parts(2_000_000, TODAY, TODAY, "push")
-    assert [p["points"] for p in top] == [6, 4] and all(p["next"] is None for p in top)
+    assert [p["points"] for p in top] == [5, 4, 1] and all(p["next"] is None for p in top)
 
 
 def test_rank_within_type(packages):
@@ -511,9 +514,9 @@ def test_score_distribution(packages):
     dist = build.score_distribution(list(packages.values()))
     scored = [p for p in packages.values() if not p["bundled"]]
     assert dist["count"] == len(scored) == sum(dist["total"])
-    assert [p["label"] for p in dist["parts"]] == ["Downloads", "Latest activity"]
+    assert [p["label"] for p in dist["parts"]] == ["Downloads", "Latest activity", "PyPI metadata"]
     assert all(sum(p["counts"]) == len(scored) for p in dist["parts"])
-    assert [len(p["counts"]) for p in dist["parts"]] == [7, 5]
+    assert [len(p["counts"]) for p in dist["parts"]] == [6, 5, 2]
 
 
 @pytest.mark.parametrize("repo, renamed_to, expected", [
@@ -576,3 +579,13 @@ def test_same_repo(config):
     assert [p["slug"] for p in pkgs["sphinx-a"]["same_repo"]] == ["sphinx-b"]
     assert [p["slug"] for p in pkgs["sphinx-b"]["same_repo"]] == ["sphinx-a"]
     assert pkgs["sphinx-c"]["same_repo"] == []
+
+
+def test_metadata_point_needs_classifier_and_source(config):
+    row = {"project": "sphinx-meta", "name": "sphinx-meta", "summary": "A Sphinx extension",
+           "classifiers": ["Framework :: Sphinx :: Extension"]}
+    linked = {**row, "project_urls": ["Source, https://github.com/me/sphinx-meta"]}
+    unclassified = {**linked, "classifiers": []}
+    points = [build.build_packages(config, [r], {}, {}, TODAY)[0]["score_parts"][2]["points"]
+              for r in (row, linked, unclassified)]
+    assert points == [0, 1, 0]

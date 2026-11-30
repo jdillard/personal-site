@@ -82,15 +82,13 @@ js_includes:
     <h2 class="avy-layer-title" id="sphinx-points-heading">Points earned per signal</h2>
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
-        {% for n in range(7) %}
-        <li><span class="sphinx-chart-swatch sphinx-points-{{ n }}"></span> {{ n }}{{ " points" if n == 6 }}</li>
-        {% endfor %}
+        <li>No points {% for n in range(6) %}<span class="sphinx-chart-swatch sphinx-points-{{ n }}"></span>{% endfor %} All points</li>
       </ul>
     </div>
     <p class="sphinx-chart-info" id="sphinx-points-info" aria-live="polite">Point at a bar to see how many packages earn those points.</p>
     <div class="sphinx-chart-plot sphinx-chart-short" id="sphinx-points-chart" role="img"
       aria-label="Stacked bar chart of the points packages earn from each signal: {% for part in scores.parts %}{{ part.label }}, {% for c in part.counts %}{{ c }} with {{ loop.index0 }}{{ "; " if not loop.last }}{% endfor %}{{ ". " if not loop.last else "." }}{% endfor %}"></div>
-    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each bar is one of the two signals in the score, split by how many points packages earn from it. Darker means more points. Downloads are worth up to 6 points and latest activity up to 4.</p></div></details>
+    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each bar is one of the three signals in the score, split by how many points packages earn from it. Darker means a larger share of that signal's points. Downloads are worth up to 5 points, latest activity up to 4, and PyPI metadata 1.</p></div></details>
   </figure>
   </div>
 

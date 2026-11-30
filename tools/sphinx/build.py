@@ -125,12 +125,44 @@ def links(row, slug, repo):
     return out
 
 
-DOWNLOAD_POINTS = ((1_000_000, 6), (500_000, 5), (100_000, 4), (10_000, 3), (1_000, 2), (100, 1))
+DOWNLOAD_POINTS = ((500_000, 5), (100_000, 4), (10_000, 3), (1_000, 2), (100, 1))
 ACTIVITY_POINTS = ((182, 4), (365, 3), (730, 2), (1460, 1))  # days since the latest release or push
 
 
-def score_parts(downloads, active, today, active_kind="activity"):
-    """The score's two signals, as shown on each package page. Documented on /sphinx."""
+SPHINX_CLASSIFIERS = {"extension": "Extension", "theme": "Theme", "domain": "Domain"}
+
+
+def sphinx_classifier(ptype, classifiers):
+    """The Sphinx classifier the package should declare for its type, and whether it does."""
+    specific = SPHINX_CLASSIFIERS.get(ptype)
+    if specific:
+        return f"Framework :: Sphinx :: {specific}", any(c.startswith("Framework :: Sphinx :: ") for c in classifiers)
+    return "Framework :: Sphinx", "Framework :: Sphinx" in classifiers
+
+
+def source_problem(pkg, row):
+    """"gone" if PyPI's repository link is dead, "missing" if PyPI has none, else None."""
+    if pkg.get("repo_gone") or pkg.get("pypi_repo_gone"):
+        return "gone"
+    # download.py repairs label-only project_urls; if that failed, the link exists on PyPI,
+    # so don't claim it's missing
+    if not urls_missing(row) and ("repo" not in pkg["links"] or pkg.get("repo_override")):
+        return "missing"
+    return None
+
+
+def missing_metadata(pkg, row):
+    """What the package lacks on PyPI for the metadata point."""
+    missing = []
+    if not sphinx_classifier(pkg["type"], pkg["classifiers"])[1]:
+        missing.append("Sphinx classifier")
+    if source_problem(pkg, row):
+        missing.append("source link")
+    return missing
+
+
+def score_parts(downloads, active, today, active_kind="activity", missing=()):
+    """The score's three signals, as shown on each package page. Documented on /sphinx."""
     def points(value, table, better=lambda v, limit: v >= limit):
         return next((p for limit, p in table if better(value, limit)), 0)
 
@@ -143,16 +175,20 @@ def score_parts(downloads, active, today, active_kind="activity"):
     act = 0 if days is None else points(days, ACTIVITY_POINTS, lambda v, limit: v < limit)
     act_value = f"{active_kind.capitalize()} in {active.strftime('%b %Y')}" if active else "No release date"
     return [
-        {"label": "Downloads", "value": f"{human(downloads)} in the last 30 days", "points": dl, "max": 6,
+        {"label": "Downloads", "value": f"{human(downloads)} in the last 30 days", "points": dl, "max": 5,
          "next": next_step(downloads, DOWNLOAD_POINTS, "downloads")},
         {"label": "Latest activity", "value": act_value, "points": act, "max": 4,
          "next": None if act == 4 else "a release or push to earn all 4 points"},
+        {"label": "PyPI metadata", "value": "No " + " or ".join(missing) if missing
+         else "Sphinx classifier and source link", "points": int(not missing), "max": 1,
+         "next": "the listing tips below show how to earn the point" if missing else None},
     ]
 
 
-def score(downloads, active, today):
-    """0-10: downloads (0-6) + recency of the latest release or push (0-4)."""
-    return sum(p["points"] for p in score_parts(downloads, active, today))
+def score(downloads, active, today, missing=()):
+    """0-10: downloads (0-5) + recency of the latest release or push (0-4)
+    + a Sphinx classifier and source link on PyPI (0-1)."""
+    return sum(p["points"] for p in score_parts(downloads, active, today, missing=missing))
 
 
 def indexable(pkg):
@@ -162,15 +198,14 @@ def indexable(pkg):
 
 # --- maintainer tips ------------------------------------------------------------
 
-SPHINX_CLASSIFIERS = {"extension": "Extension", "theme": "Theme", "domain": "Domain"}
-
 
 def maintainer_tips(pkg, row, override_type=None):
     """Metadata fixes that would improve the package's listing here and on PyPI:
     a list of {"title", "text", "snippet"} (snippet is pyproject.toml)."""
     tips = []
 
-    if pkg.get("repo_gone") or pkg.get("pypi_repo_gone"):
+    source = source_problem(pkg, row)
+    if source == "gone":
         tips.append({
             "title": "Fix the source link",
             "text": "The GitHub repository linked from PyPI doesn't exist or isn't public."
@@ -178,9 +213,7 @@ def maintainer_tips(pkg, row, override_type=None):
             "snippet": '[project.urls]\nSource = "'
                        + (pkg["links"]["repo"] if pkg.get("pypi_repo_gone") else "https://<host>/<owner>/<repo>") + '"',
         })
-    # download.py repairs label-only project_urls; if that failed, the link exists on PyPI,
-    # so don't claim it's missing
-    elif not urls_missing(row) and ("repo" not in pkg["links"] or pkg.get("repo_override")):
+    elif source == "missing":
         tips.append({
             "title": "Link the source code",
             "text": "PyPI lists no repository URL"
@@ -188,15 +221,15 @@ def maintainer_tips(pkg, row, override_type=None):
             "snippet": '[project.urls]\nSource = "https://github.com/<owner>/<repo>"',
         })
 
-    classifiers = pkg["classifiers"]
     specific = SPHINX_CLASSIFIERS.get(pkg["type"])
-    if specific and not any(c.startswith("Framework :: Sphinx :: ") for c in classifiers):
+    classified = sphinx_classifier(pkg["type"], pkg["classifiers"])[1]
+    if specific and not classified:
         tips.append({
             "title": f"Add the Sphinx {specific.lower()} classifier",
             "text": f"Without it, PyPI and this explorer can't tell the package is a Sphinx {specific.lower()}.",
             "snippet": f'classifiers = [\n    "Framework :: Sphinx :: {specific}",\n]',
         })
-    elif not specific and "Framework :: Sphinx" not in classifiers:
+    elif not specific and not classified:
         lines = ['    "Framework :: Sphinx",']
         text = "Without it, the package doesn't show up in PyPI's Sphinx listings."
         # a tool by override (sphinx-lint) only needs the plain one; otherwise the type is
@@ -395,7 +428,7 @@ def build_packages(config, metadata, downloads, github, today):
             del pkg["links"]["repo"]
         active = max(filter(None, (released, pkg["pushed"])), default=None)
         kind = "push" if pkg["pushed"] and active == pkg["pushed"] and active != released else "release"
-        pkg["score_parts"] = score_parts(pkg["downloads"], active, today, kind)
+        pkg["score_parts"] = score_parts(pkg["downloads"], active, today, kind, missing_metadata(pkg, row))
         pkg["score"] = sum(p["points"] for p in pkg["score_parts"])
         pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
         pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)

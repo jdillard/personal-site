@@ -384,7 +384,7 @@ function renderPoints(scores) {
 
   function show(seg) {
     info.textContent = seg
-      ? `${seg.label}: ${seg.count.toLocaleString()} packages (${Math.round(100 * seg.count / scores.count)}%) earn ${seg.points} of ${seg.max} points`
+      ? `${seg.label}: ${seg.count.toLocaleString()} packages (${Math.round(100 * seg.count / scores.count)}%) earn ${seg.points} of ${seg.max} point${seg.max === 1 ? "" : "s"}`
       : hint;
   }
 
@@ -405,7 +405,8 @@ function renderPoints(scores) {
     const groups = bars.selectAll("g")
       .data(segments)
       .join("g")
-      .attr("class", seg => `sphinx-points-${seg.points}`);
+      // shade by share of the signal's points, so 1 of 1 reads as full
+      .attr("class", seg => `sphinx-points-${Math.round(5 * seg.points / seg.max)}`);
     groups.append("rect")
       .attr("x", seg => x(seg.start))
       .attr("y", seg => y(seg.label))
