@@ -1425,9 +1425,10 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 }
 
 // package page: the score framed and tab-labeled like the /sphinx/stats charts
+// no vertical padding: the rows reach the frame, so the column rules run its full height
 .sphinx-score-card {
-    margin-top: 3.5rem; // room above for the tab, clear of the buttons' shadows
-    padding: .75rem 1rem;
+    margin: 2.75rem 0 1.5rem; // room above for the tab
+    padding: 0 0 0 1rem;
     background: #fff;
 }
 
@@ -1445,7 +1446,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
-// big total on the left, one row per signal: name, point blocks, value
+// big total on the left, one row per signal
 .sphinx-scorecard {
     display: flex;
     align-items: center;
@@ -1481,13 +1482,13 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     margin: 0;
 }
 
+// a table row: name, scale | value | points. The cells carry the padding, so the rules between
+// the last three columns join up from row to row into lines down the whole card
 .sphinx-score-row {
     display: grid;
-    // the blocks column fits the widest meter (5 points), so every value starts at the same place
-    grid-template-columns: 6.5rem auto 1fr;
-    align-items: center;
-    gap: .75rem;
-    padding: .35rem 0;
+    // the label column just fits "LATEST ACTIVITY"
+    grid-template-columns: 7.75rem 1fr 5rem 2.5rem;
+    grid-template-areas: "label meter short points";
     font-size: .8rem;
     border-bottom: 1px solid #eee;
 }
@@ -1496,8 +1497,60 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     border-bottom: 0;
 }
 
+.sphinx-score-row > * {
+    display: flex;
+    align-items: center;
+    padding: .45rem .75rem;
+}
+
+.sphinx-score-row:first-child > * {
+    padding-top: .8rem;
+}
+
+.sphinx-score-row:last-child > * {
+    padding-bottom: .8rem;
+}
+
+// small caps like the breadcrumb above the page title (.sphinx-crumbs)
 .sphinx-score-row dt {
+    grid-area: label;
+    padding-left: 0;
+    padding-right: .5rem;
+    white-space: nowrap;
+    font-size: .7rem;
     font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #777;
+}
+
+.sphinx-score-short,
+.sphinx-score-points {
+    border-left: 1px solid #e4e4e4;
+    font-weight: 700;
+    white-space: nowrap;
+    color: #666;
+}
+
+.sphinx-score-short {
+    grid-area: short;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: .75rem;
+}
+
+.sphinx-score-meter {
+    grid-area: meter;
+}
+
+.sphinx-score-points {
+    grid-area: points;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+// beside the check box
+.sphinx-score-note small {
+    color: #777;
 }
 
 .sphinx-score-row dd {
@@ -1507,24 +1560,13 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 .sphinx-score-meter {
     display: flex;
     align-items: center;
-    gap: 2px;
+    gap: .4rem;
 }
 
 
-// empty block: a gray outline; earned: filled with its .sphinx-points-N shade
-.sphinx-score-block {
-    width: .75rem;
-    height: .75rem;
-    border: 1px solid #ccc;
-}
-
-.sphinx-score-block[class*="sphinx-points-"] {
-    background: currentColor;
-    border-color: currentColor;
-}
 
 // downloads and activity: a number line with a tick at each point threshold (labels under it),
-// each tier shaded by its points (faded above the package's tier), and a marker where it stands
+// each tier shaded by its points, and a marker where the package stands
 // single-point signals: an empty gray box, or filled with a white check when earned
 .sphinx-score-check {
     display: block;
@@ -1548,16 +1590,11 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     stroke-linejoin: round;
 }
 
-// a number line runs across the blocks and value columns
-.sphinx-score-meter-wide {
-    grid-column: 2 / -1;
-}
-
 .sphinx-score-track {
     position: relative;
     flex: 1;
     height: 6px;
-    margin: .25rem .75rem 1rem 0; // room under for the tick labels, and right for the last one
+    margin: .25rem .25rem 1rem 0; // room under for the tick labels, and right for the last one
 }
 
 .sphinx-score-seg {
@@ -1567,16 +1604,12 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     background: currentColor;
 }
 
-// on the line, the lightest shades are too pale to tell from a faded tier, so the scoring tiers
-// start stronger here than in the stats chart's ramp
+// on the line, the scoring tiers start stronger than the stats chart's ramp, so the first tier
+// stands out from the gray stretch before it
 .sphinx-score-seg.sphinx-points-1 { color: #ffab99; }
 .sphinx-score-seg.sphinx-points-2 { color: #ff9a87; }
 .sphinx-score-seg.sphinx-points-3 { color: #ff8670; }
 
-// tiers above the package's: same color, faded
-.sphinx-score-seg.is-unreached {
-    opacity: .25;
-}
 
 .sphinx-score-tick {
     position: absolute;
@@ -1610,11 +1643,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     transform: translate(-50%, -50%);
 }
 
-.sphinx-score-value small {
-    color: #777;
-}
-
-// phones: the total above the rows, each row's line, blocks, or value under its name
+// phones: the total above the rows; each row's scale under its name, value, and points
 @media screen and (max-width: 30em) {
     .sphinx-scorecard {
         flex-direction: column;
@@ -1632,13 +1661,8 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 
     .sphinx-score-row {
-        grid-template-columns: 1fr;
-        gap: .25rem .75rem;
-    }
-
-    .sphinx-score-value,
-    .sphinx-score-meter-wide {
-        grid-column: 1 / -1;
+        grid-template-columns: 1fr auto 2.5rem;
+        grid-template-areas: "label short points" "meter meter meter";
     }
 }
 

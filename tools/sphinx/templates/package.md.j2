@@ -27,11 +27,48 @@ robots: noindex
   {% if pkg.official %}<p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>{% endif %}
   {% if pkg.bundled %}<p class="sphinx-note">Sphinx installs this {{ pkg.type_label }} as one of its own dependencies, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>{% endif %}
 
+  {% if pkg.bundled %}
+  {# not scored, so the plain numbers instead of the scorecard #}
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>{{ pkg.downloads | human }}<small>/month</small></dd></div>
     <div><dt>Latest</dt><dd>{{ pkg.version | text }}<small>{{ pkg.released.strftime("%b %Y") if pkg.released else "" }}</small></dd></div>
-    <div><dt>Score</dt><dd>{% if pkg.bundled %}-<small>bundled</small>{% else %}{{ pkg.score }}<small>/10</small>{% endif %}</dd></div>
+    <div><dt>Score</dt><dd>-<small>bundled</small></dd></div>
   </dl>
+  {% else %}
+  <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
+    <h2 class="avy-layer-title" id="score">Score</h2>
+    {% if pkg.rank %}<span class="avy-map-tip" title="Ranked by score, then downloads">#{{ pkg.rank }} of {{ pkg.rank_of }} {{ pkg.type_label }}s</span>{% endif %}
+    <div class="sphinx-scorecard">
+      <p class="sphinx-score-total"><b>{{ pkg.score }}</b><small>/10</small></p>
+      {# a table of the signals: name, where it sits on its scale, value, and points earned #}
+      <dl class="sphinx-score-rows">
+        {% for part in pkg.score_parts %}
+        <div class="sphinx-score-row">
+          <dt>{{ part.label }}</dt>
+          <dd class="sphinx-score-meter" role="img"
+            aria-label="{{ part.points }} of {{ part.max }} point{{ 's' if part.max != 1 }}: {{ part.value | text }}"{% if part.scale %} title="{{ part.value | text }}"{% endif %}>
+            {% if part.scale %}
+            {# a number line: ticks at each point threshold, tiers shaded the same on every page, a marker
+               for the package #}
+            <span class="sphinx-score-track">
+              {% for s in part.scale.segments %}<span class="sphinx-score-seg sphinx-points-{{ s.shade }}" style="left: {{ s.from }}%; width: {{ s.width }}%"></span>{% endfor %}
+              {% for t in part.scale.ticks %}<span class="sphinx-score-tick" style="left: {{ t.pos }}%"><span>{{ t.label }}</span></span>{% endfor %}
+              {% if part.scale.marker is not none %}<span class="sphinx-score-marker" style="left: {{ part.scale.marker }}%"></span>{% endif %}
+            </span>
+            {% else %}
+            {# a single point: a (non-interactive) check box, checked when earned, and what it's for #}
+            <svg class="sphinx-score-check{% if part.points %} sphinx-points-5{% endif %}" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x=".5" y=".5" width="15" height="15" rx="2"/>{% if part.points %}<path d="M4 8.3 6.8 11 12 5.3"/>{% endif %}</svg>
+            <span class="sphinx-score-note">{{ part.value | text }}{% if part.next %}<small> &middot; {{ part.next }}</small>{% endif %}</span>
+            {% endif %}
+          </dd>
+          <dd class="sphinx-score-short">{{ part.short or "" }}</dd>
+          <dd class="sphinx-score-points" aria-hidden="true">{{ part.points }}</dd>
+        </div>
+        {% endfor %}
+      </dl>
+    </div>
+  </section>
+  {% endif %}
 
   {% if pkg.weekly %}
   <figure class="sphinx-weekly" data-start="{{ pkg.weekly.start.isoformat() }}" data-counts="{{ pkg.weekly.counts | join(",") }}">
@@ -51,6 +88,7 @@ robots: noindex
     {% if pkg.official %}<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr>{% endif %}
     {% if pkg.categories %}<tr><th>Categories</th><td>{% for c in pkg.categories %}<a class="fancy-link" href="/sphinx/{{ c }}">{{ cat_names[c] | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
     {% if pkg.topics %}<tr><th>GitHub topics</th><td>{% for t in pkg.topics %}<a class="fancy-link" href="https://github.com/topics/{{ t | urlencode }}" rel="noopener">{{ t | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
+    {% if pkg.version %}<tr><th>Latest release</th><td>{{ pkg.version | text }}{% if pkg.released %} ({{ pkg.released.strftime("%B %Y") }}){% endif %}</td></tr>{% endif %}
     {% if pkg.first_released %}<tr><th>First released</th><td>{{ pkg.first_released.strftime("%B %Y") }} ({{ pkg.release_count }} release{{ "s" if pkg.release_count != 1 }})</td></tr>{% endif %}
     {% if pkg.depends_on %}<tr><th>Depends on</th><td>{% for p in pkg.depends_on %}<a class="fancy-link" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
     {% if pkg.used_by %}<tr><th>Used by</th><td>{% for p in pkg.used_by[:used_by_shown] %}<a class="fancy-link" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}{% if pkg.used_by | length > used_by_shown %} and {{ pkg.used_by | length - used_by_shown }} more{% endif %}</td></tr>{% endif %}
@@ -66,44 +104,6 @@ robots: noindex
     <a class="brutal-button" href="{{ pkg.links.pypi }}" target="_blank" rel="noopener">PyPI</a>
   </p>
 
-  {% if not pkg.bundled %}
-  <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
-    <h2 class="avy-layer-title" id="score">Score</h2>
-    {% if pkg.rank %}<span class="avy-map-tip" title="Ranked by score, then downloads">#{{ pkg.rank }} of {{ pkg.rank_of }} {{ pkg.type_label }}s</span>{% endif %}
-    <div class="sphinx-scorecard">
-      <p class="sphinx-score-total"><b>{{ pkg.score }}</b><small>/10</small></p>
-      <dl class="sphinx-score-rows">
-        {% for part in pkg.score_parts %}
-        <div class="sphinx-score-row">
-          <dt>{{ part.label }}</dt>
-          {# number lines show the value by position, so they take the row's full width and keep the
-             value only as hover text and for screen readers #}
-          <dd class="sphinx-score-meter{% if part.scale %} sphinx-score-meter-wide{% endif %}" role="img"
-            aria-label="{{ part.points }} of {{ part.max }} point{{ 's' if part.max != 1 }}{% if part.scale %}: {{ part.value | text }}{% endif %}"{% if part.scale %} title="{{ part.value | text }}"{% endif %}>
-            {% if part.scale %}
-            {# a number line: ticks at each point threshold, tiers shaded the same on every page (the ones
-               above the package's tier faded), a marker for the package #}
-            <span class="sphinx-score-track">
-              {% for s in part.scale.segments %}<span class="sphinx-score-seg sphinx-points-{{ s.shade }}{% if not s.reached %} is-unreached{% endif %}" style="left: {{ s.from }}%; width: {{ s.width }}%"></span>{% endfor %}
-              {% for t in part.scale.ticks %}<span class="sphinx-score-tick" style="left: {{ t.pos }}%"><span>{{ t.label }}</span></span>{% endfor %}
-              {% if part.scale.marker is not none %}<span class="sphinx-score-marker" style="left: {{ part.scale.marker }}%"></span>{% endif %}
-            </span>
-            {% elif part.max == 1 %}
-            {# a single point: a (non-interactive) check box, checked when earned #}
-            <svg class="sphinx-score-check{% if part.points %} sphinx-points-5{% endif %}" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x=".5" y=".5" width="15" height="15" rx="2"/>{% if part.points %}<path d="M4 8.3 6.8 11 12 5.3"/>{% endif %}</svg>
-            {% else %}
-            {# one block per possible point; filled ones darken toward the last, like the stats chart's shades #}
-            {% for i in range(part.max) %}<span class="sphinx-score-block{% if i < part.points %} sphinx-points-{{ ((i + 1) * 5 / part.max) | round | int }}{% endif %}"></span>{% endfor %}
-            {% endif %}
-          </dd>
-          {% if not part.scale %}<dd class="sphinx-score-value">{{ part.value | text }}{% if part.next %}<small> &middot; {{ part.next }}</small>{% endif %}</dd>{% endif %}
-        </div>
-        {% endfor %}
-      </dl>
-    </div>
-  </section>
-
-  {% endif %}
   {% if pkg.tips %}
   <h2 id="maintainer-tips">Listing tips for maintainers</h2>
   <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find

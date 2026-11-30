@@ -173,18 +173,16 @@ DOWNLOAD_SCALE = (100, 2_000_000)  # the downloads number line's ends (log scale
 ACTIVITY_SCALE = 6 * 365  # the activity number line spans this many days back to today
 
 
-def score_scale(table, position, earned, labels):
+def score_scale(table, position, labels):
     """A number line for a score signal on its package page: ticks at each point threshold,
     track segments between them (each shaded by its tier's share of the signal's points, the same
-    on every page, with "reached" false for the tiers above the package's, which are faded), and
-    the package's marker. `position` maps a threshold or the
+    on every page), and the package's marker. `position` maps a threshold or the
     package's value to 0-100 (left to right); `table` is ((threshold, points), ...)."""
     top = max(p for _, p in table)
     stops = sorted((position(limit), p) for limit, p in table)
     edges = [0] + [pos for pos, _ in stops] + [100]
     tiers = [0] + [p for _, p in stops]
-    segments = [{"from": round(a, 1), "width": round(b - a, 1), "shade": round(5 * p / top),
-                 "reached": p <= earned}
+    segments = [{"from": round(a, 1), "width": round(b - a, 1), "shade": round(5 * p / top)}
                 for a, b, p in zip(edges, edges[1:], tiers)]
     ticks = [{"pos": round(pos, 1), "label": labels[p]} for pos, p in stops]
     return {"segments": segments, "ticks": ticks}
@@ -206,17 +204,19 @@ def score_parts(downloads, active, today, active_kind="activity", missing=()):
 
     lo, hi = (math.log10(v) for v in DOWNLOAD_SCALE)
     dl_pos = lambda v: 100 * min(1, max(0, (math.log10(max(v, 1)) - lo) / (hi - lo)))
-    dl_scale = score_scale(DOWNLOAD_POINTS, dl_pos, dl, {p: human(limit) for limit, p in DOWNLOAD_POINTS})
+    dl_scale = score_scale(DOWNLOAD_POINTS, dl_pos, {p: human(limit) for limit, p in DOWNLOAD_POINTS})
     dl_scale["marker"] = round(dl_pos(downloads), 1)
     # right is now: days back from today, so a smaller threshold sits further right
     act_pos = lambda d: 100 * (1 - min(d, ACTIVITY_SCALE) / ACTIVITY_SCALE)
-    act_scale = score_scale(ACTIVITY_POINTS, act_pos, act, {p: f"{d // 365}y" for d, p in ACTIVITY_POINTS})
+    act_scale = score_scale(ACTIVITY_POINTS, act_pos, {p: f"{d // 365}y" for d, p in ACTIVITY_POINTS})
     act_scale["ticks"].append({"pos": 100, "label": "now"})
     act_scale["marker"] = None if days is None else round(act_pos(days), 1)
     return [
-        {"label": "Downloads", "value": f"{human(downloads)} in the last 30 days", "points": dl, "max": 5,
+        {"label": "Downloads", "value": f"{human(downloads)} in the last 30 days", "short": human(downloads),
+         "points": dl, "max": 5,
          "next": next_step(downloads, DOWNLOAD_POINTS, "downloads"), "scale": dl_scale},
-        {"label": "Latest activity", "value": act_value, "points": act, "max": 4,
+        {"label": "Latest activity", "value": act_value, "short": active.strftime("%b %Y") if active else "-",
+         "points": act, "max": 4,
          "next": None if act == 4 else "a release or push to earn all 4 points", "scale": act_scale},
         {"label": "PyPI metadata", "value": "No " + " or ".join(missing) if missing
          else "Sphinx classifier and source link", "points": int(not missing), "max": 1,
