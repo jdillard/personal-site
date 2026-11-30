@@ -308,6 +308,30 @@ def link_shared_repos(packages):
         pkg["same_repo"] = sorted((p for p in group if p is not pkg), key=rank_key)
 
 
+# shared community orgs whose packages have unrelated maintainers
+SHARED_OWNER_SKIP = {"sphinx-contrib"}
+
+
+def github_owner(pkg):
+    """The GitHub user or org of the package's source link; None off GitHub."""
+    m = re.match(r"https://github\.com/([^/]+)/", pkg["links"].get("repo", "") + "/")
+    return m.group(1) if m and m.group(1).lower() not in SHARED_OWNER_SKIP else None
+
+
+def link_shared_owners(packages):
+    """Other packages from the same GitHub user or org, in rank order, leaving out the ones
+    already listed as sharing the repository."""
+    by_owner = {}
+    for pkg in packages:
+        if owner := github_owner(pkg):
+            by_owner.setdefault(owner.lower(), []).append(pkg)
+    for pkg in packages:
+        owner = github_owner(pkg)
+        same = [p for p in by_owner.get(owner.lower(), []) if p is not pkg and p not in pkg["same_repo"]] \
+            if owner else []
+        pkg["same_owner"] = sorted(same, key=rank_key)
+
+
 def compile_categories(config):
     cats = []
     for cat in config.get("categories", []):
@@ -441,6 +465,7 @@ def build_packages(config, metadata, downloads, github, today):
     packages.sort(key=rank_key)
     link_dependencies(packages, requires)
     link_shared_repos(packages)
+    link_shared_owners(packages)
     for ptype in TYPE_LABELS:
         ranked = [p for p in packages if p["type"] == ptype and not p["bundled"]]
         for i, pkg in enumerate(ranked, 1):

@@ -623,3 +623,18 @@ def test_category_trend():
     assert (trend["peak"], trend["shown"]) == (30, 1)
     assert json.loads(trend["json"])["series"][0]["counts"] == [10, 30, 5]
     assert build.category_trend(pkgs[:1]) is None  # nothing to compare
+
+
+def test_same_owner(config):
+    def row(name, url):
+        return {"project": name, "name": name, "summary": "A Sphinx extension",
+                "classifiers": ["Framework :: Sphinx :: Extension"], "project_urls": [f"Source, {url}"]}
+    rows = [row("sphinx-a", "https://github.com/me/mono"), row("sphinx-b", "https://github.com/me/mono"),
+            row("sphinx-c", "https://github.com/Me/other"), row("sphinx-d", "https://gitlab.com/me/x"),
+            row("sphinx-e", "https://github.com/sphinx-contrib/e"), row("sphinx-f", "https://github.com/sphinx-contrib/f")]
+    pkgs = {p["slug"]: p for p in build.build_packages(config, rows, {"sphinx-b": 50}, {}, TODAY)}
+    # the same repo is listed on its own row, not again here
+    assert [p["slug"] for p in pkgs["sphinx-a"]["same_owner"]] == ["sphinx-c"]
+    assert [p["slug"] for p in pkgs["sphinx-c"]["same_owner"]] == ["sphinx-b", "sphinx-a"]
+    assert pkgs["sphinx-d"]["same_owner"] == []  # not on GitHub
+    assert pkgs["sphinx-e"]["same_owner"] == []  # shared org
