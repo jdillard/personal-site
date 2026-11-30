@@ -45,10 +45,10 @@ robots: noindex
   </table>
 
   <p class="sphinx-links">
-    {% if pkg.links.docs %}<a class="brutal-button" href="{{ pkg.links.docs }}" rel="noopener">Docs</a>{% endif %}
-    {% if pkg.links.repo %}<a class="brutal-button" href="{{ pkg.links.repo }}" rel="noopener">Source</a>{% endif %}
-    <a class="brutal-button" href="{{ pkg.links.pypi }}" rel="noopener">PyPI</a>
-    <a class="brutal-button" href="{{ pkg.links.pepy }}" rel="noopener">Download stats</a>
+    {% if pkg.links.docs %}<a class="brutal-button" href="{{ pkg.links.docs }}" target="_blank" rel="noopener">Docs</a>{% endif %}
+    {% if pkg.links.repo %}<a class="brutal-button" href="{{ pkg.links.repo }}" target="_blank" rel="noopener">Source</a>{% endif %}
+    <a class="brutal-button" href="{{ pkg.links.pypi }}" target="_blank" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="{{ pkg.links.pepy }}" target="_blank" rel="noopener">Download stats</a>
   </p>
 
   {% if not pkg.bundled %}

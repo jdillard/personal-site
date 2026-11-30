@@ -1923,14 +1923,9 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     color: #999;
 }
 
-// phones: drop stars so package names get the room
 @media screen and (max-width: 30em) {
     .sphinx-top-panel {
         padding: .25rem .75rem .25rem;
-    }
-
-    .sphinx-top-stars {
-        display: none;
     }
 }
 

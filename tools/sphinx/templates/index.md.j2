@@ -55,14 +55,13 @@ js_includes:
     <h2 class="avy-layer-title" id="{{ id }}">{{ heading }}</h2>
     <a class="avy-map-tip sphinx-view-all" href="{{ href }}">View all {{ count }} {{ noun }}</a>
     <table class="sphinx-top-table" aria-labelledby="{{ id }}">
-      <thead><tr><th scope="col">Package</th><th scope="col">Downloads</th><th scope="col" class="sphinx-top-stars">Stars</th><th scope="col" title="score out of 10">Score</th></tr></thead>
+      <thead><tr><th scope="col">Package</th><th scope="col">Downloads</th><th scope="col">Stars</th></tr></thead>
       <tbody>
         {% for p in top %}
         <tr>
           <th scope="row"><a href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{% if id == "top-extensions" %}{% if p.card_category %}<small>{{ cat_names[p.card_category] | text }}</small>{% endif %}{% elif p.summary %}<small class="sphinx-top-desc" title="{{ p.summary | text }}">{{ p.summary | text }}</small>{% endif %}</th>
           <td>{{ p.downloads | human }}<small>/mo</small></td>
-          <td class="sphinx-top-stars">{{ p.stars | human }}</td>
-          <td>{{ p.score }}</td>
+          <td>{{ p.stars | human }}</td>
         </tr>
         {% endfor %}
       </tbody>
