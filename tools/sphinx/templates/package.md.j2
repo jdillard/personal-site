@@ -68,13 +68,40 @@ robots: noindex
   </p>
 
   {% if not pkg.bundled %}
-  <h2 id="score">Score</h2>
-  <p>{{ pkg.score }} out of 10.{% if pkg.rank %} Ranked {{ pkg.rank }} of {{ pkg.rank_of }} {{ pkg.type_label }}s, by score and then downloads.{% endif %}</p>
-  <table class="sphinx-details sphinx-score-table">
-    {% for part in pkg.score_parts %}
-    <tr><th>{{ part.label }}</th><td>{{ part.value | text }}{% if part.next %}<br><small>{{ part.next }}</small>{% endif %}</td><td>{{ part.points }}/{{ part.max }}</td></tr>
-    {% endfor %}
-  </table>
+  <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
+    <h2 class="avy-layer-title" id="score">Score</h2>
+    {% if pkg.rank %}<span class="avy-map-tip" title="Ranked by score, then downloads">#{{ pkg.rank }} of {{ pkg.rank_of }} {{ pkg.type_label }}s</span>{% endif %}
+    <div class="sphinx-scorecard">
+      <p class="sphinx-score-total"><b>{{ pkg.score }}</b><small>/10</small></p>
+      <dl class="sphinx-score-rows">
+        {% for part in pkg.score_parts %}
+        <div class="sphinx-score-row">
+          <dt>{{ part.label }}</dt>
+          {# number lines show the value by position, so they take the row's full width and keep the
+             value only as hover text and for screen readers #}
+          <dd class="sphinx-score-meter{% if part.scale %} sphinx-score-meter-wide{% endif %}" role="img"
+            aria-label="{{ part.points }} of {{ part.max }} point{{ 's' if part.max != 1 }}{% if part.scale %}: {{ part.value | text }}{% endif %}"{% if part.scale %} title="{{ part.value | text }}"{% endif %}>
+            {% if part.scale %}
+            {# a number line: ticks at each point threshold, reached tiers shaded, a marker for the package #}
+            <span class="sphinx-score-track">
+              {% for s in part.scale.segments %}<span class="sphinx-score-seg sphinx-points-{{ s.shade }}" style="left: {{ s.from }}%; width: {{ s.width }}%"></span>{% endfor %}
+              {% for t in part.scale.ticks %}<span class="sphinx-score-tick" style="left: {{ t.pos }}%"><span>{{ t.label }}</span></span>{% endfor %}
+              {% if part.scale.marker is not none %}<span class="sphinx-score-marker" style="left: {{ part.scale.marker }}%"></span>{% endif %}
+            </span>
+            {% elif part.max == 1 %}
+            {# a single point: a (non-interactive) check box, checked when earned #}
+            <svg class="sphinx-score-check{% if part.points %} sphinx-points-5{% endif %}" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x=".5" y=".5" width="15" height="15" rx="2"/>{% if part.points %}<path d="M4 8.3 6.8 11 12 5.3"/>{% endif %}</svg>
+            {% else %}
+            {# one block per possible point; filled ones darken toward the last, like the stats chart's shades #}
+            {% for i in range(part.max) %}<span class="sphinx-score-block{% if i < part.points %} sphinx-points-{{ ((i + 1) * 5 / part.max) | round | int }}{% endif %}"></span>{% endfor %}
+            {% endif %}
+          </dd>
+          {% if not part.scale %}<dd class="sphinx-score-value">{{ part.value | text }}{% if part.next %}<small> &middot; {{ part.next }}</small>{% endif %}</dd>{% endif %}
+        </div>
+        {% endfor %}
+      </dl>
+    </div>
+  </section>
 
   {% endif %}
   {% if pkg.tips %}

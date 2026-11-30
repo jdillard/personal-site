@@ -1424,15 +1424,211 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     font-weight: 700;
 }
 
-.sphinx-score-table td:last-child {
-    width: 3rem;
-    text-align: right;
+// package page: the score framed and tab-labeled like the /sphinx/stats charts
+.sphinx-score-card {
+    margin-top: 3.5rem; // room above for the tab, clear of the buttons' shadows
+    padding: .75rem 1rem;
+    background: #fff;
+}
+
+// the tab is the card's h2: undo the prose heading styles
+.sphinx-prose .sphinx-score-card .avy-layer-title {
+    margin: 0;
+    font-size: .85rem;
+    border-bottom: 0;
+}
+
+// rank across from the tab; unlike the avy map hint, it stays on touch screens
+.sphinx-score-card .avy-map-tip {
+    @media (hover: none) {
+        display: inline;
+    }
+}
+
+// big total on the left, one row per signal: name, point blocks, value
+.sphinx-scorecard {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+}
+
+// centered in a box about as wide as the three rows beside it are tall
+.sphinx-score-total {
+    display: flex;
+    flex: none;
+    align-self: stretch;
+    align-items: center;
+    justify-content: center;
+    width: 5.75rem;
+    margin: 0;
+    line-height: 1;
     white-space: nowrap;
+    color: #333;
+}
+
+.sphinx-score-total b {
+    font-size: 2.75rem;
+}
+
+.sphinx-score-total small {
+    font-size: 1rem;
+    color: #999;
+}
+
+.sphinx-score-rows {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+.sphinx-score-row {
+    display: grid;
+    // the blocks column fits the widest meter (5 points), so every value starts at the same place
+    grid-template-columns: 6.5rem auto 1fr;
+    align-items: center;
+    gap: .75rem;
+    padding: .35rem 0;
+    font-size: .8rem;
+    border-bottom: 1px solid #eee;
+}
+
+.sphinx-score-row:last-child {
+    border-bottom: 0;
+}
+
+.sphinx-score-row dt {
     font-weight: 700;
 }
 
-.sphinx-score-table small {
+.sphinx-score-row dd {
+    margin: 0;
+}
+
+.sphinx-score-meter {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+
+// empty block: a gray outline; earned: filled with its .sphinx-points-N shade
+.sphinx-score-block {
+    width: .75rem;
+    height: .75rem;
+    border: 1px solid #ccc;
+}
+
+.sphinx-score-block[class*="sphinx-points-"] {
+    background: currentColor;
+    border-color: currentColor;
+}
+
+// downloads and activity: a number line with a tick at each point threshold (labels under it),
+// the tiers reached shaded like the blocks, and a marker where the package stands
+// single-point signals: an empty gray box, or filled with a white check when earned
+.sphinx-score-check {
+    display: block;
+}
+
+.sphinx-score-check rect {
+    fill: none;
+    stroke: #ccc;
+}
+
+.sphinx-score-check.sphinx-points-5 rect {
+    fill: currentColor;
+    stroke: currentColor;
+}
+
+.sphinx-score-check path {
+    fill: none;
+    stroke: #fff;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+// a number line runs across the blocks and value columns
+.sphinx-score-meter-wide {
+    grid-column: 2 / -1;
+}
+
+.sphinx-score-track {
+    position: relative;
+    flex: 1;
+    height: 6px;
+    margin: .25rem .75rem 1rem 0; // room under for the tick labels, and right for the last one
+}
+
+.sphinx-score-seg {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background: currentColor;
+}
+
+.sphinx-score-tick {
+    position: absolute;
+    top: -3px;
+    width: 1px;
+    height: 12px;
+    background: #999;
+}
+
+.sphinx-score-tick span {
+    position: absolute;
+    top: 13px;
+    left: 0;
+    transform: translateX(-50%);
+    font-size: .6rem;
+    line-height: 1;
+    white-space: nowrap;
+    color: #999;
+}
+
+.sphinx-score-marker {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    width: 10px;
+    height: 10px;
+    background: #333;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #333;
+    transform: translate(-50%, -50%);
+}
+
+.sphinx-score-value small {
     color: #777;
+}
+
+// phones: the total above the rows, each row's line, blocks, or value under its name
+@media screen and (max-width: 30em) {
+    .sphinx-scorecard {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .5rem;
+    }
+
+    .sphinx-score-total {
+        align-self: flex-start;
+        width: auto;
+    }
+
+    .sphinx-score-rows {
+        width: 100%;
+    }
+
+    .sphinx-score-row {
+        grid-template-columns: 1fr;
+        gap: .25rem .75rem;
+    }
+
+    .sphinx-score-value,
+    .sphinx-score-meter-wide {
+        grid-column: 1 / -1;
+    }
 }
 
 .sphinx-links {
