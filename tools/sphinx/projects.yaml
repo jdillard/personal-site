@@ -51,6 +51,8 @@ overrides:
   numpydoc: {type: extension}
   sphinxcontrib-bibtex: {type: extension}
   sphinx-immaterial: {type: theme}
+  sponge-docs-theme: {type: theme}
+  readonly-docs-theme: {type: theme}
   sphinxcontrib-napoleon: {repo: sphinx-contrib/napoleon}
   sphinx-simplepdf: {repo: useblocks/sphinx-simplepdf}
   sunpy-sphinx-theme: {repo: sunpy/sunpy-sphinx-theme}
@@ -78,6 +80,8 @@ categories:
     match:
       type: theme
       names: ['dark-mode']
+      # extensions that restyle an existing theme
+      packages: [sphinx-rtd-theme-ext-color-contrast, furo50]
 
   - slug: domains
     name: Domains
