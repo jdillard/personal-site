@@ -37,8 +37,7 @@ description: "Sphinx collections extension for mapping directories and services 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/autodocsumm">autodocsumm</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -52,8 +51,7 @@ description: "Sphinx collections extension for mapping directories and services 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput">sphinxcontrib-programoutput</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -67,8 +65,7 @@ description: "Sphinx collections extension for mapping directories and services 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-external-toc">sphinx_external_toc</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -82,8 +79,7 @@ description: "Sphinx collections extension for mapping directories and services 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-jsonschema">sphinx-jsonschema</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -96,9 +92,22 @@ description: "Sphinx collections extension for mapping directories and services 
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-autoyaml">sphinxcontrib-autoyaml</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Sphinx autodoc extension for documenting YAML files from comments</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>30.8k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>13</dd></div>
+        <div><dt>Released</dt><dd>May 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-remoteliteralinclude">sphinxext-remoteliteralinclude</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -109,24 +118,9 @@ description: "Sphinx collections extension for mapping directories and services 
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
     </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-jquery">sphinxcontrib-jquery</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Extension to include jQuery on newer Sphinx releases</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>5.9M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>13</dd></div>
-        <div><dt>Released</dt><dd>Mar 2023</dd></div>
-      </dl>
-    </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

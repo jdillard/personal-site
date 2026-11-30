@@ -18,13 +18,12 @@ permalink: /sphinx/authoring
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">14 packages &middot; <a class="fancy-link" href="/sphinx/#cat=authoring">filter and sort in the explorer</a></p>
+  <p class="sphinx-count">14 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=authoring">filter and sort in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autobuild">sphinx-autobuild</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
@@ -38,8 +37,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-lint">sphinx-lint</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -53,8 +51,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphobjinv">sphobjinv</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -68,8 +65,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-spelling">sphinxcontrib-spelling</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -83,8 +79,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-theme-builder">sphinx-theme-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -98,8 +93,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-linklint">sphinx-linklint</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
@@ -113,8 +107,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-pyproject">sphinx-pyproject</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -128,8 +121,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxawesome-codelinter">sphinxawesome-codelinter</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -143,8 +135,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxnotes-incrbuild">sphinxnotes-incrbuild</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -158,8 +149,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-revealjs-quickstart">sphinx-revealjs-quickstart</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -173,8 +163,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-shellcheck">sphinxcontrib-shellcheck</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -188,8 +177,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-watch">sphinx-watch</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -203,8 +191,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-quickstart-plus">sphinx-quickstart-plus</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -218,8 +205,7 @@ permalink: /sphinx/authoring
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/ohnoyoudidnt">ohnoyoudidnt</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -233,4 +219,4 @@ permalink: /sphinx/authoring
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

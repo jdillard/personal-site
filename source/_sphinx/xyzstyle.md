@@ -25,7 +25,7 @@ description: "xyzstyle 主题 - 基于 sphinx-book-theme 的现代 Sphinx 文档
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a>, <a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>First released</th><td>March 2022 (15 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a>, <a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/book" rel="noopener">book</a>, <a class="fancy-link" href="https://github.com/topics/deep-learning" rel="noopener">deep-learning</a>, <a class="fancy-link" href="https://github.com/topics/jupyter-notebook" rel="noopener">jupyter-notebook</a>, <a class="fancy-link" href="https://github.com/topics/python" rel="noopener">python</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a>, <a class="fancy-link" href="https://github.com/topics/ai" rel="noopener">ai</a>, <a class="fancy-link" href="https://github.com/topics/mystx" rel="noopener">mystx</a></td></tr><tr><th>First released</th><td>March 2022 (15 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://xyzstyle.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/xinetzone/xyzstyle" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/xyzstyle/" rel="noopener">PyPI</a>
@@ -51,8 +51,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-parser">myst-parser</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -66,8 +65,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-nb">myst-nb</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -81,8 +79,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/m2r2">m2r2</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -96,8 +93,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/nbsphinx">nbsphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -111,8 +107,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-markdown-builder">sphinx-markdown-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -126,8 +121,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-docutils">myst-docutils</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -140,7 +134,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

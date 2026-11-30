@@ -27,7 +27,7 @@ robots: noindex
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>February 2026 (2 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>February 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a>, <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/documentation" rel="noopener">documentation</a>, <a class="fancy-link" href="https://github.com/topics/object-type" rel="noopener">object-type</a>, <a class="fancy-link" href="https://github.com/topics/python" rel="noopener">python</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/table-of-contents" rel="noopener">table-of-contents</a>, <a class="fancy-link" href="https://github.com/topics/toc" rel="noopener">toc</a>, <a class="fancy-link" href="https://github.com/topics/localtoc" rel="noopener">localtoc</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>February 2026 (2 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>February 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/kmcasi/sphinx-localtoc" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-localtoc/" rel="noopener">PyPI</a>
@@ -48,8 +48,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-design">sphinx-design</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -63,8 +62,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-tabs">sphinx-tabs</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -78,8 +76,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gallery">sphinx-gallery</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -93,8 +90,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-copybutton">sphinx-copybutton</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -108,8 +104,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-prompt">sphinx-prompt</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -123,8 +118,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-new-tab-link">sphinx-new-tab-link</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -137,7 +131,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

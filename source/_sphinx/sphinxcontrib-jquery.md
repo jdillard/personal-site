@@ -25,7 +25,7 @@ description: "Extension to include jQuery on newer Sphinx releases"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>October 2022 (5 releases)</td></tr><tr><th>GitHub</th><td>7 open issues · 1 open pull request · 9 forks</td></tr><tr><th>Last commit</th><td>July 2024</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>October 2022 (5 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-needs">sphinx-needs</a>, <a class="fancy-link" href="/sphinx/sphinx-datatables">sphinx-datatables</a>, <a class="fancy-link" href="/sphinx/mlx-traceability">mlx.traceability</a>, <a class="fancy-link" href="/sphinx/sphinx-hoverxref">sphinx-hoverxref</a>, <a class="fancy-link" href="/sphinx/ulwazi">ulwazi</a>, <a class="fancy-link" href="/sphinx/domdf-sphinx-theme">domdf-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-idf-theme">sphinx-idf-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-evas-theme">sphinx-evas-theme</a>, <a class="fancy-link" href="/sphinx/coeus-sphinx-theme">coeus-sphinx-theme</a></td></tr><tr><th>GitHub</th><td>7 open issues · 1 open pull request · 9 forks</td></tr><tr><th>Last commit</th><td>July 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/sphinx-contrib/jquery" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-jquery/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "Extension to include jQuery on newer Sphinx releases"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/autodocsumm">autodocsumm</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -52,8 +51,7 @@ description: "Extension to include jQuery on newer Sphinx releases"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput">sphinxcontrib-programoutput</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -67,8 +65,7 @@ description: "Extension to include jQuery on newer Sphinx releases"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-external-toc">sphinx_external_toc</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -82,8 +79,7 @@ description: "Extension to include jQuery on newer Sphinx releases"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-jsonschema">sphinx-jsonschema</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -96,9 +92,22 @@ description: "Extension to include jQuery on newer Sphinx releases"
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-autoyaml">sphinxcontrib-autoyaml</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Sphinx autodoc extension for documenting YAML files from comments</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>30.8k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>13</dd></div>
+        <div><dt>Released</dt><dd>May 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-collections">sphinx-collections</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -109,24 +118,9 @@ description: "Extension to include jQuery on newer Sphinx releases"
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
     </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-remoteliteralinclude">sphinxext-remoteliteralinclude</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Extending literalinclude to include remote URLs</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>11.8k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>17</dd></div>
-        <div><dt>Released</dt><dd>Mar 2026</dd></div>
-      </dl>
-    </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

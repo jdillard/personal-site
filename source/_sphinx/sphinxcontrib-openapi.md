@@ -25,7 +25,7 @@ description: "OpenAPI (fka Swagger) spec renderer for Sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>October 2016 (17 releases)</td></tr><tr><th>GitHub</th><td>41 open issues · 13 open pull requests · 89 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/python" rel="noopener">python</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/openapi" rel="noopener">openapi</a>, <a class="fancy-link" href="https://github.com/topics/swagger" rel="noopener">swagger</a>, <a class="fancy-link" href="https://github.com/topics/extension" rel="noopener">extension</a>, <a class="fancy-link" href="https://github.com/topics/openapi3" rel="noopener">openapi3</a>, <a class="fancy-link" href="https://github.com/topics/openapi2" rel="noopener">openapi2</a>, <a class="fancy-link" href="https://github.com/topics/oas" rel="noopener">oas</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a>, <a class="fancy-link" href="https://github.com/topics/hacktoberfest" rel="noopener">hacktoberfest</a></td></tr><tr><th>First released</th><td>October 2016 (17 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/sphinxcontrib-httpdomain">sphinxcontrib-httpdomain</a>, <a class="fancy-link" href="/sphinx/sphinx-mdinclude">sphinx_mdinclude</a></td></tr><tr><th>GitHub</th><td>41 open issues · 13 open pull requests · 89 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxcontrib-openapi.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-contrib/openapi" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-openapi/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "OpenAPI (fka Swagger) spec renderer for Sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-typehints">sphinx-autodoc-typehints</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -52,8 +51,7 @@ description: "OpenAPI (fka Swagger) spec renderer for Sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-click">sphinx-click</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -67,8 +65,7 @@ description: "OpenAPI (fka Swagger) spec renderer for Sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/numpydoc">numpydoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -82,8 +79,7 @@ description: "OpenAPI (fka Swagger) spec renderer for Sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/breathe">breathe</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -97,8 +93,7 @@ description: "OpenAPI (fka Swagger) spec renderer for Sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autoapi">sphinx-autoapi</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -112,8 +107,7 @@ description: "OpenAPI (fka Swagger) spec renderer for Sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -126,7 +120,7 @@ description: "OpenAPI (fka Swagger) spec renderer for Sphinx"
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

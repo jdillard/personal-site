@@ -25,7 +25,7 @@ description: "Sphinx objects.inv Inspection/Manipulation Tool"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/authoring">Authoring &amp; Tooling</a></td></tr><tr><th>First released</th><td>May 2016 (20 releases)</td></tr><tr><th>GitHub</th><td>72 open issues · 0 open pull requests · 10 forks</td></tr><tr><th>Last commit</th><td>March 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/authoring">Authoring &amp; Tooling</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/python" rel="noopener">python</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-doc" rel="noopener">sphinx-doc</a>, <a class="fancy-link" href="https://github.com/topics/inventory" rel="noopener">inventory</a>, <a class="fancy-link" href="https://github.com/topics/inspector" rel="noopener">inspector</a>, <a class="fancy-link" href="https://github.com/topics/manager" rel="noopener">manager</a></td></tr><tr><th>First released</th><td>May 2016 (20 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/linksmith">linksmith</a></td></tr><tr><th>GitHub</th><td>72 open issues · 0 open pull requests · 10 forks</td></tr><tr><th>Last commit</th><td>March 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphobjinv.readthedocs.io/en/stable/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/bskinn/sphobjinv" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphobjinv/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "Sphinx objects.inv Inspection/Manipulation Tool"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autobuild">sphinx-autobuild</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
@@ -52,8 +51,7 @@ description: "Sphinx objects.inv Inspection/Manipulation Tool"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-lint">sphinx-lint</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -67,8 +65,7 @@ description: "Sphinx objects.inv Inspection/Manipulation Tool"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-spelling">sphinxcontrib-spelling</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -82,8 +79,7 @@ description: "Sphinx objects.inv Inspection/Manipulation Tool"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-theme-builder">sphinx-theme-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -97,8 +93,7 @@ description: "Sphinx objects.inv Inspection/Manipulation Tool"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-linklint">sphinx-linklint</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
@@ -112,8 +107,7 @@ description: "Sphinx objects.inv Inspection/Manipulation Tool"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-pyproject">sphinx-pyproject</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
@@ -126,7 +120,7 @@ description: "Sphinx objects.inv Inspection/Manipulation Tool"
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

@@ -17,18 +17,18 @@ description: "An easy to use PDF Builder for Sphinx with a modern PDF-Theme."
 <p class="sphinx-lede">An easy to use PDF Builder for Sphinx with a modern PDF-Theme.</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>65.2k<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>55</dd></div>
     <div><dt>Latest</dt><dd>1.7.0<small>Dec 2025</small></dd></div>
-    <div><dt>Score</dt><dd>6<small>/10</small></dd></div>
+    <div><dt>Score</dt><dd>7<small>/10</small></dd></div>
   </dl>
 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>August 2022 (8 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/pdf-generation" rel="noopener">pdf-generation</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-doc" rel="noopener">sphinx-doc</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>August 2022 (8 releases)</td></tr><tr><th>GitHub</th><td>48 open issues · 16 open pull requests · 30 forks</td></tr><tr><th>Last commit</th><td>April 2026</td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://sphinx-simplepdf.readthedocs.io" rel="noopener">Docs</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-simplepdf/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://sphinx-simplepdf.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/useblocks/sphinx-simplepdf" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-simplepdf/" rel="noopener">PyPI</a>
     <a class="brutal-button" href="https://pepy.tech/projects/sphinx-simplepdf" rel="noopener">Download stats</a>
   </p>
 
@@ -36,7 +36,7 @@ description: "An easy to use PDF Builder for Sphinx with a modern PDF-Theme."
   <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
     and evaluate the package, here and on PyPI.</p>
   <ul class="sphinx-tips">
-    <li><strong>Link the source code.</strong> PyPI lists no repository URL, so stars, activity, and the Source link can&#x27;t be shown.
+    <li><strong>Link the source code.</strong> PyPI lists no repository URL.
       <pre><code>[project.urls]
 Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
   </ul>
@@ -46,8 +46,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-confluencebuilder">sphinxcontrib-confluencebuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -61,8 +60,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-markdown-builder">sphinx-markdown-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -76,8 +74,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-svg2pdfconverter">sphinxcontrib-svg2pdfconverter</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -91,8 +88,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/rinohtype">rinohtype</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -106,8 +102,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-theme-builder">sphinx-theme-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -121,8 +116,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-revealjs">sphinx-revealjs</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -135,7 +129,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">
@@ -145,6 +139,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
   "name": "sphinx-simplepdf",
   "description": "An easy to use PDF Builder for Sphinx with a modern PDF-Theme.",
   "programmingLanguage": "Python",
+  "codeRepository": "https://github.com/useblocks/sphinx-simplepdf",
   "url": "https://sphinx-simplepdf.readthedocs.io",
   "license": "MIT",
   "version": "1.7.0",

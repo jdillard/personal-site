@@ -25,7 +25,7 @@ description: "Sphinx traceability extension (Melexis fork)"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>First released</th><td>May 2017 (113 releases)</td></tr><tr><th>GitHub</th><td>20 open issues · 2 open pull requests · 8 forks</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/requirements">Requirements &amp; Traceability</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>May 2017 (113 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/sphinxcontrib-jquery">sphinxcontrib-jquery</a></td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/mlx-jira-traceability">mlx.jira-traceability</a>, <a class="fancy-link" href="/sphinx/mlx-coverity">mlx.coverity</a></td></tr><tr><th>GitHub</th><td>20 open issues · 2 open pull requests · 8 forks</td></tr><tr><th>Last commit</th><td>October 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://melexis.github.io/sphinx-traceability-extension" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/melexis/sphinx-traceability-extension" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/mlx-traceability/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "Sphinx traceability extension (Melexis fork)"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-needs">sphinx-needs</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
@@ -52,8 +51,7 @@ description: "Sphinx traceability extension (Melexis fork)"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-mounts">sphinx-mounts</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
@@ -67,8 +65,7 @@ description: "Sphinx traceability extension (Melexis fork)"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-test-reports">sphinx-test-reports</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
@@ -82,8 +79,7 @@ description: "Sphinx traceability extension (Melexis fork)"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/swagger-plugin-for-sphinx">swagger-plugin-for-sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -97,8 +93,7 @@ description: "Sphinx traceability extension (Melexis fork)"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-ai-index">sphinx-ai-index</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
@@ -112,8 +107,7 @@ description: "Sphinx traceability extension (Melexis fork)"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-ub-directives">sphinx-ub-directives</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -126,7 +120,7 @@ description: "Sphinx traceability extension (Melexis fork)"
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

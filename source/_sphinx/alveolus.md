@@ -25,10 +25,10 @@ description: "Alveolus Docs,provides a very simple way, to create read the docs 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx tool</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>August 2020 (2 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>August 2020 (2 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/breathe">breathe</a></td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://github.com/johnkozaris/alveolus" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/alveolus/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pypi.org/project/alveolus/" rel="noopener">PyPI</a>
     <a class="brutal-button" href="https://pepy.tech/projects/alveolus" rel="noopener">Download stats</a>
   </p>
 
@@ -36,14 +36,9 @@ description: "Alveolus Docs,provides a very simple way, to create read the docs 
   <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
     and evaluate the package, here and on PyPI.</p>
   <ul class="sphinx-tips">
-    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.3, which reached end of life in September 2017. If it runs on newer versions, say so.
-      <pre><code>classifiers = [
-    &quot;Programming Language :: Python :: 3.11&quot;,
-    &quot;Programming Language :: Python :: 3.12&quot;,
-    &quot;Programming Language :: Python :: 3.13&quot;,
-    &quot;Programming Language :: Python :: 3.14&quot;,
-    &quot;Programming Language :: Python :: 3.15&quot;,
-]</code></pre></li>
+    <li><strong>Fix the source link.</strong> The GitHub repository linked from PyPI doesn&#x27;t exist or isn&#x27;t public.
+      <pre><code>[project.urls]
+Source = &quot;https://&lt;host&gt;/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
   </ul>
 
   <h2>Similar packages</h2>
@@ -51,8 +46,7 @@ description: "Alveolus Docs,provides a very simple way, to create read the docs 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-typehints">sphinx-autodoc-typehints</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -66,8 +60,7 @@ description: "Alveolus Docs,provides a very simple way, to create read the docs 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-click">sphinx-click</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -81,8 +74,7 @@ description: "Alveolus Docs,provides a very simple way, to create read the docs 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/numpydoc">numpydoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -96,8 +88,7 @@ description: "Alveolus Docs,provides a very simple way, to create read the docs 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/breathe">breathe</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -111,8 +102,7 @@ description: "Alveolus Docs,provides a very simple way, to create read the docs 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autoapi">sphinx-autoapi</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -126,8 +116,7 @@ description: "Alveolus Docs,provides a very simple way, to create read the docs 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-openapi">sphinxcontrib-openapi</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -140,7 +129,7 @@ description: "Alveolus Docs,provides a very simple way, to create read the docs 
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">
@@ -150,7 +139,6 @@ description: "Alveolus Docs,provides a very simple way, to create read the docs 
   "name": "alveolus",
   "description": "Alveolus Docs,provides a very simple way, to create read the docs alike documentation for c++ projects.With the help of breathe and exhale it combines Doxygen and sphinx to enable tou to createcode documentation as well as custom documentation files",
   "programmingLanguage": "Python",
-  "codeRepository": "https://github.com/johnkozaris/alveolus",
   "url": "https://pypi.org/project/alveolus/",
   "license": "MIT",
   "version": "0.1.2",

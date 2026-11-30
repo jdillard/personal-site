@@ -25,7 +25,7 @@ description: "A responsive Sphinx theme with dark mode, instant search, and read
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>First released</th><td>April 2026 (99 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 2 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/i18n">Translation &amp; Search</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/alpinejs" rel="noopener">alpinejs</a>, <a class="fancy-link" href="https://github.com/topics/dark-mode" rel="noopener">dark-mode</a>, <a class="fancy-link" href="https://github.com/topics/documentation" rel="noopener">documentation</a>, <a class="fancy-link" href="https://github.com/topics/python" rel="noopener">python</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a>, <a class="fancy-link" href="https://github.com/topics/tailwindcss" rel="noopener">tailwindcss</a></td></tr><tr><th>First released</th><td>April 2026 (99 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/sphinx-design">sphinx-design</a>, <a class="fancy-link" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a></td></tr><tr><th>GitHub</th><td>0 open issues · 2 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://r4sky0.github.io/sphinx-lumina-theme/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/r4sky0/sphinx-lumina-theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-lumina-theme/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "A responsive Sphinx theme with dark mode, instant search, and read
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -52,8 +51,7 @@ description: "A responsive Sphinx theme with dark mode, instant search, and read
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -67,8 +65,7 @@ description: "A responsive Sphinx theme with dark mode, instant search, and read
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -82,8 +79,7 @@ description: "A responsive Sphinx theme with dark mode, instant search, and read
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -97,8 +93,7 @@ description: "A responsive Sphinx theme with dark mode, instant search, and read
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -112,8 +107,7 @@ description: "A responsive Sphinx theme with dark mode, instant search, and read
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -126,7 +120,7 @@ description: "A responsive Sphinx theme with dark mode, instant search, and read
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

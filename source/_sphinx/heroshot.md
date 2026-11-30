@@ -25,7 +25,7 @@ description: "Screenshot automation integrations for Python documentation tools"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>January 2026 (27 releases)</td></tr><tr><th>GitHub</th><td>4 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/automation" rel="noopener">automation</a>, <a class="fancy-link" href="https://github.com/topics/cli" rel="noopener">cli</a>, <a class="fancy-link" href="https://github.com/topics/documentation" rel="noopener">documentation</a>, <a class="fancy-link" href="https://github.com/topics/playwright" rel="noopener">playwright</a>, <a class="fancy-link" href="https://github.com/topics/screenshot" rel="noopener">screenshot</a>, <a class="fancy-link" href="https://github.com/topics/typescript" rel="noopener">typescript</a>, <a class="fancy-link" href="https://github.com/topics/developer-tools" rel="noopener">developer-tools</a>, <a class="fancy-link" href="https://github.com/topics/docusaurus" rel="noopener">docusaurus</a>, <a class="fancy-link" href="https://github.com/topics/mkdocs" rel="noopener">mkdocs</a>, <a class="fancy-link" href="https://github.com/topics/vitepress" rel="noopener">vitepress</a>, <a class="fancy-link" href="https://github.com/topics/technical-writing" rel="noopener">technical-writing</a></td></tr><tr><th>First released</th><td>January 2026 (27 releases)</td></tr><tr><th>GitHub</th><td>4 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>June 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://heroshot.dev/docs/integrations/mkdocs" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/omachala/heroshot" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/heroshot/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "Screenshot automation integrations for Python documentation tools"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-typehints">sphinx-autodoc-typehints</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -52,8 +51,7 @@ description: "Screenshot automation integrations for Python documentation tools"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-click">sphinx-click</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -67,8 +65,7 @@ description: "Screenshot automation integrations for Python documentation tools"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/numpydoc">numpydoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -82,8 +79,7 @@ description: "Screenshot automation integrations for Python documentation tools"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/breathe">breathe</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -97,8 +93,7 @@ description: "Screenshot automation integrations for Python documentation tools"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autoapi">sphinx-autoapi</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -112,8 +107,7 @@ description: "Screenshot automation integrations for Python documentation tools"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-openapi">sphinxcontrib-openapi</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -126,7 +120,7 @@ description: "Screenshot automation integrations for Python documentation tools"
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

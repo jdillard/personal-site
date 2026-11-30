@@ -18,13 +18,12 @@ permalink: /sphinx/project-info
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">31 packages &middot; <a class="fancy-link" href="/sphinx/#cat=project-info">filter and sort in the explorer</a></p>
+  <p class="sphinx-count">31 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=project-info">filter and sort in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-issues">sphinx-issues</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -38,8 +37,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-github-changelog">sphinx-github-changelog</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -53,8 +51,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-contributors">sphinx_contributors</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -68,8 +65,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-last-updated-by-git">sphinx-last-updated-by-git</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -82,9 +78,22 @@ permalink: /sphinx/project-info
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-multiversion">sphinx-multiversion</a></h3>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
+      <p class="sphinx-summary">Add support for multiple versions to sphinx</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>96.2k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>187</dd></div>
+        <div><dt>Released</dt><dd>Oct 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-towncrier">sphinxcontrib-towncrier</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -98,8 +107,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jaraco-packaging">jaraco.packaging</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -113,8 +121,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/gp-sphinx">gp-sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -128,8 +135,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/gp-furo-theme">gp-furo-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -143,8 +149,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gp-theme">sphinx-gp-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -158,8 +163,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/docput">docput</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -173,8 +177,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-log-cabinet">sphinxcontrib-log-cabinet</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -188,8 +191,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-removed-in">sphinx-removed-in</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -203,8 +205,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-github-style">sphinx-github-style</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -218,8 +219,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gitstamp">sphinx-gitstamp</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -233,8 +233,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/chango">chango</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -248,8 +247,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pytooling-gitlab">pyTooling.GitLab</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -263,8 +261,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pytooling-github">pyTooling.GitHub</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -278,8 +275,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxnotes-recentupdate">sphinxnotes-recentupdate</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -293,8 +289,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-packaging">sphinx-packaging</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -308,8 +303,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-changelog-timeline">sphinx-changelog-timeline</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -322,24 +316,8 @@ permalink: /sphinx/project-info
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gptheme">sphinx-gptheme</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-theme">theme</span>
-<span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
-      <p class="sphinx-summary">Furo child theme for git-pull project documentation</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>2</dd></div>
-        <div><dt>Released</dt><dd>Apr 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-github-alt">sphinxcontrib_github_alt</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -353,8 +331,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-toptranslators">sphinxext-toptranslators</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -368,8 +345,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gitref">sphinx-gitref</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -383,8 +359,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/giit">giit</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -398,8 +373,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-github-role">sphinx-github-role</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
@@ -413,8 +387,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/gitinclude">gitinclude</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -428,8 +401,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-github-ribbon">sphinxcontrib-github_ribbon</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -443,8 +415,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-gitloginfo">sphinxcontrib-gitloginfo</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
@@ -458,8 +429,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-vcs-changelog">sphinx-vcs-changelog</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -473,8 +443,7 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-gitinclude">sphinxcontrib-gitinclude</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -488,4 +457,4 @@ permalink: /sphinx/project-info
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

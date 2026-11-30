@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Sphinx Extensions for API Reference Docs"
-description: "The 135 Sphinx Extensions for API Reference Docs on PyPI, ranked by downloads, GitHub stars, and recent releases."
+description: "The 130 Sphinx Extensions for API Reference Docs on PyPI, ranked by downloads, GitHub stars, and recent releases."
 permalink: /sphinx/api-docs
 ---
 
@@ -18,13 +18,12 @@ permalink: /sphinx/api-docs
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">135 packages &middot; <a class="fancy-link" href="/sphinx/#cat=api-docs">filter and sort in the explorer</a></p>
+  <p class="sphinx-count">130 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=api-docs">filter and sort in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-typehints">sphinx-autodoc-typehints</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -38,8 +37,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-click">sphinx-click</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -53,8 +51,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/numpydoc">numpydoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -68,8 +65,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/breathe">breathe</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -83,8 +79,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autoapi">sphinx-autoapi</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -98,8 +93,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-openapi">sphinxcontrib-openapi</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -113,8 +107,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -128,8 +121,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-argparse">sphinx-argparse</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
@@ -143,8 +135,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/autodocsumm">autodocsumm</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -158,8 +149,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput">sphinxcontrib-programoutput</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -173,8 +163,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-jsonschema">sphinx-jsonschema</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -188,8 +177,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-js">sphinx-js</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -203,8 +191,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/enum-tools">enum-tools</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -218,8 +205,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/autodoc-pydantic">autodoc_pydantic</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -233,8 +219,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc2">sphinx-autodoc2</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -248,8 +233,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/exhale">exhale</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -263,8 +247,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-apidoc">sphinxcontrib-apidoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -278,8 +261,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-typer">sphinxcontrib-typer</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -293,8 +275,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/swagger-plugin-for-sphinx">swagger-plugin-for-sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -308,8 +289,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-argparse-cli">sphinx-argparse-cli</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -322,9 +302,22 @@ permalink: /sphinx/api-docs
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-autoyaml">sphinxcontrib-autoyaml</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Sphinx autodoc extension for documenting YAML files from comments</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>30.8k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>13</dd></div>
+        <div><dt>Released</dt><dd>May 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxysphinx">doxysphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -338,8 +331,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-trio">sphinxcontrib-trio</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -353,8 +345,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-lua-ls">sphinx-lua-ls</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -368,8 +359,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-breeze-theme">sphinx-breeze-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -380,26 +370,24 @@ permalink: /sphinx/api-docs
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
     </li>
-    <li class="sphinx-card">
+    <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-autoyaml">sphinxcontrib-autoyaml</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-napoleon">sphinxcontrib-napoleon</a></h3>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Sphinx autodoc extension for documenting YAML files from comments</p>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
+      <p class="sphinx-summary">Sphinx &quot;napoleon&quot; extension.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>30.8k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>May 2026</dd></div>
+        <div><dt>Downloads</dt><dd>244.7k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>152</dd></div>
+        <div><dt>Released</dt><dd>Sep 2018</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/hawkmoth">hawkmoth</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -413,8 +401,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autopackagesummary">sphinx-autopackagesummary</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -428,8 +415,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-c-autodoc">sphinx-c-autodoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -443,8 +429,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-csharp">sphinx-csharp</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -458,8 +443,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-django">sphinxcontrib-django</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -473,8 +457,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-autoprogram">sphinxcontrib-autoprogram</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -488,8 +471,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/docdata">docdata</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -503,8 +485,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-examples-as-code">sphinx-examples-as-code</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -518,8 +499,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-typehints-gp">sphinx-autodoc-typehints-gp</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -533,8 +513,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-api-style">sphinx-autodoc-api-style</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -548,8 +527,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-ux-autodoc-layout">sphinx-ux-autodoc-layout</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -563,8 +541,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-ux-badges">sphinx-ux-badges</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -578,8 +555,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-pytest-fixtures">sphinx-autodoc-pytest-fixtures</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -593,8 +569,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-click-rst-to-ansi-formatter">sphinx-click-rst-to-ansi-formatter</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -608,8 +583,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-argparse">sphinx-autodoc-argparse</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -623,8 +597,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-config-schema">sphinx-config-schema</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -638,8 +611,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-fastmcp">sphinx-autodoc-fastmcp</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -653,8 +625,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/markwork">markwork</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -668,8 +639,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-systemverilog">sphinx-systemverilog</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -683,8 +653,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-sphinx">sphinx-autodoc-sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -698,8 +667,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-docutils">sphinx-autodoc-docutils</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -713,8 +681,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gp-mermaid">sphinx-gp-mermaid</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -728,8 +695,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-waterloo-docstrings">sphinxcontrib-waterloo-docstrings</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -743,8 +709,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/heroshot">heroshot</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -757,24 +722,8 @@ permalink: /sphinx/api-docs
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-napoleon">sphinxcontrib-napoleon</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Sphinx &quot;napoleon&quot; extension.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>244.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Sep 2018</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/docrepr">docrepr</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -788,8 +737,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-json-schema-spec">sphinx-json-schema-spec</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -803,8 +751,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/astdoc">astdoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -818,8 +765,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodocgen">sphinx-autodocgen</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -833,8 +779,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/docleaf">docleaf</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -848,8 +793,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-toml">sphinx-autodoc-toml</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -863,8 +807,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sc-oa">sc-oa</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -878,8 +821,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-java-autodoc">sphinx-java-autodoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -893,8 +835,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/mdoctest">mdoctest</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -908,8 +849,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/invoke-plugin-for-sphinx">invoke-plugin-for-sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -923,8 +863,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/chartlet">chartlet</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -938,8 +877,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-nixdomain">sphinxcontrib-nixdomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -953,8 +891,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-doclang">sphinx-doclang</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -968,8 +905,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxysip">doxysip</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -983,8 +919,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-vitepress">sphinx-vitepress</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -998,8 +933,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-interrogatedb">sphinx-interrogatedb</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1013,8 +947,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/kodo-plugins-sphinx-docstrings">kodo.plugins.sphinx-docstrings</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1028,8 +961,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-argparse-neo">sphinx-argparse-neo</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1043,8 +975,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-revealjs-quickstart">sphinx-revealjs-quickstart</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1058,8 +989,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-javadoc-xml">sphinx-javadoc-xml</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1073,8 +1003,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-lightbox">sphinx-lightbox</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1088,8 +1017,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-pss">sphinx-pss</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1103,8 +1031,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autostub">sphinx-autostub</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1118,8 +1045,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-django2">sphinxcontrib-django2</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
@@ -1133,8 +1059,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-a4doc">sphinx-a4doc</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
@@ -1148,8 +1073,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-openapi">sphinx-openapi</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1163,8 +1087,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput-rai">sphinxcontrib-programoutput-rai</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1178,8 +1101,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-readme">sphinx-readme</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1193,8 +1115,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autoindex">sphinx-autoindex</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1208,8 +1129,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/metapensiero-sphinx-autodoc-sa">metapensiero.sphinx.autodoc-sa</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1223,8 +1143,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-ts">sphinx-ts</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1238,8 +1157,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jsoncrack-for-sphinx">jsoncrack-for-sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1253,8 +1171,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/urljsf">urljsf</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1268,8 +1185,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-algolia-crawler">sphinx-algolia-crawler</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1283,8 +1199,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-badges">sphinx-autodoc-badges</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1298,8 +1213,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-doxysummary">sphinx-doxysummary</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1313,8 +1227,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-openapi-renderer">sphinx-openapi-renderer</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1328,8 +1241,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/theoworks-sphinx">theoworks-sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1343,8 +1255,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autoapi2">sphinx-autoapi2</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1357,24 +1268,8 @@ permalink: /sphinx/api-docs
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxy-sip">doxy-sip</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">A Sphinx extension for semi-automatic class documentation from SIP bindings and Doxygen</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Oct 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-defaultargs">sphinx-autodoc-defaultargs</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1388,8 +1283,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-napoleon-typehints">sphinx-autodoc-napoleon-typehints</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1403,8 +1297,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-opendataservices-jsonschema">sphinxcontrib-opendataservices-jsonschema</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1418,8 +1311,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/omnicli-sphinx">omnicli-sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1433,8 +1325,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-swaggerui">sphinxcontrib-swaggerui</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1448,8 +1339,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-swagger">sphinx-swagger</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1463,8 +1353,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc2-fern">sphinx-autodoc2-fern</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1477,24 +1366,8 @@ permalink: /sphinx/api-docs
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-rapidoc">sphinxcontrib-rapidoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">RapiDoc powered OpenAPI spec renderer for Sphinx.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Dec 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-jsonschema">sphinxcontrib-jsonschema</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1508,8 +1381,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput2">sphinxcontrib-programoutput2</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1523,8 +1395,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-json-schema-formatter">sphinx-json-schema-formatter</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1538,8 +1409,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-watch">sphinx-watch</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1553,8 +1423,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jinjaapidoc">jinjaapidoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1568,8 +1437,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pygenstub">pygenstub</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
@@ -1583,8 +1451,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-argdoc">sphinxcontrib-argdoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1598,8 +1465,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pyterate">Pyterate</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1613,8 +1479,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/trait-documenter">trait_documenter</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1628,8 +1493,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-commandoutput">sphinxcontrib-commandoutput</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1643,8 +1507,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/ansible-keyring">ansible-keyring</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1658,8 +1521,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/chalicedoc">chalicedoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1673,8 +1535,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/antidox">antidox</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1688,8 +1549,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-future-annotations">sphinx-autodoc-future-annotations</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1703,8 +1563,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sinv-textconv">sinv-textconv</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
@@ -1718,8 +1577,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sinv">sinv</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
@@ -1733,8 +1591,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-napoleon2">sphinxcontrib-napoleon2</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1748,8 +1605,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-argparse-nni">sphinx-argparse-nni</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1763,8 +1619,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-json-schema">sphinx-json-schema</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1778,8 +1633,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-sphinx-swagger2-api-doc">sphinxcontrib-sphinx-swagger2-api-doc</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1793,8 +1647,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/alveolus">alveolus</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1808,8 +1661,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/py2annotate">py2annotate</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1823,8 +1675,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-apiblueprint">sphinxcontrib-apiblueprint</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1838,8 +1689,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxycast">doxycast</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1853,8 +1703,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxyphp2sphinx">doxyphp2sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1868,8 +1717,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-press-autodoc-theme">sphinx-press-autodoc-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1883,8 +1731,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/dewmoth">dewmoth</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1898,8 +1745,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-construct">sphinx-autodoc-construct</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1912,39 +1758,8 @@ permalink: /sphinx/api-docs
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-types">sphinx-autodoc-types</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">A package to prevent Dependency Confusion attacks against Yandex.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Feb 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-full-swaggerui">sphinx-full-swaggerui</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Sphinx plugin which renders a OpenAPI specification with Swagger</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>12</dd></div>
-        <div><dt>Released</dt><dd>Mar 2022</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-autox">sphinxext-autox</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1958,8 +1773,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-paradoxy">sphinxcontrib-paradoxy</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1973,8 +1787,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-kissapi">sphinxcontrib-kissapi</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -1988,8 +1801,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-variants">sphinx-autodoc-variants</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -2003,8 +1815,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-argparse-ru">sphinx-argparse-ru</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -2018,8 +1829,7 @@ permalink: /sphinx/api-docs
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/waeup-sphinx-autodoc">waeup.sphinx.autodoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -2030,22 +1840,7 @@ permalink: /sphinx/api-docs
         <div><dt>Released</dt><dd>Nov 2015</dd></div>
       </dl>
     </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxnotes-khufu">sphinxnotes-khufu</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Command line toolset for Sphinx documentation</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>1</dd></div>
-        <div><dt>Released</dt><dd>Feb 2021</dd></div>
-      </dl>
-    </li>
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

@@ -25,7 +25,7 @@ description: "Sphinx extension to build a 404 page with absolute URLs"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>First released</th><td>February 2019 (18 releases)</td></tr><tr><th>GitHub</th><td>6 open issues · 3 open pull requests · 37 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/404" rel="noopener">404</a>, <a class="fancy-link" href="https://github.com/topics/readthedocs" rel="noopener">readthedocs</a>, <a class="fancy-link" href="https://github.com/topics/notfound" rel="noopener">notfound</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>February 2019 (18 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/pallets-sphinx-themes">Pallets-Sphinx-Themes</a>, <a class="fancy-link" href="/sphinx/ulwazi">ulwazi</a>, <a class="fancy-link" href="/sphinx/kedro-sphinx-theme">kedro-sphinx-theme</a></td></tr><tr><th>GitHub</th><td>6 open issues · 3 open pull requests · 37 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-notfound-page.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/readthedocs/sphinx-notfound-page" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-notfound-page/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "Sphinx extension to build a 404 page with absolute URLs"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-reredirects">sphinx-reredirects</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
@@ -52,8 +51,7 @@ description: "Sphinx extension to build a 404 page with absolute URLs"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
@@ -67,8 +65,7 @@ description: "Sphinx extension to build a 404 page with absolute URLs"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
@@ -82,8 +79,7 @@ description: "Sphinx extension to build a 404 page with absolute URLs"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-rediraffe">sphinxext-rediraffe</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
@@ -97,8 +93,7 @@ description: "Sphinx extension to build a 404 page with absolute URLs"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-llms-txt">sphinx-llms-txt</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
@@ -112,8 +107,7 @@ description: "Sphinx extension to build a 404 page with absolute URLs"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-ai-index">sphinx-ai-index</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
@@ -126,7 +120,7 @@ description: "Sphinx extension to build a 404 page with absolute URLs"
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

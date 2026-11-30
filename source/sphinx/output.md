@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Sphinx Builders for PDF, Slides, and Other Outputs"
-description: "The 71 Sphinx Builders for PDF, Slides, and Other Outputs on PyPI, ranked by downloads, GitHub stars, and recent releases."
+description: "The 69 Sphinx Builders for PDF, Slides, and Other Outputs on PyPI, ranked by downloads, GitHub stars, and recent releases."
 permalink: /sphinx/output
 ---
 
@@ -18,13 +18,12 @@ permalink: /sphinx/output
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">71 packages &middot; <a class="fancy-link" href="/sphinx/#cat=output">filter and sort in the explorer</a></p>
+  <p class="sphinx-count">69 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=output">filter and sort in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-confluencebuilder">sphinxcontrib-confluencebuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -38,8 +37,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-markdown-builder">sphinx-markdown-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -53,8 +51,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-svg2pdfconverter">sphinxcontrib-svg2pdfconverter</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -68,8 +65,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/rinohtype">rinohtype</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -82,9 +78,22 @@ permalink: /sphinx/output
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-simplepdf">sphinx-simplepdf</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
+      <p class="sphinx-summary">An easy to use PDF Builder for Sphinx with a modern PDF-Theme.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>65.2k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>55</dd></div>
+        <div><dt>Released</dt><dd>Dec 2025</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-theme-builder">sphinx-theme-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -98,8 +107,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-revealjs">sphinx-revealjs</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -112,24 +120,8 @@ permalink: /sphinx/output
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-simplepdf">sphinx-simplepdf</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
-      <p class="sphinx-summary">An easy to use PDF Builder for Sphinx with a modern PDF-Theme.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>65.2k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Dec 2025</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/typsphinx">typsphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -142,69 +134,8 @@ permalink: /sphinx/output
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-qthelp">sphinxcontrib-qthelp</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
-      <p class="sphinx-summary">sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp documents</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>2</dd></div>
-        <div><dt>Released</dt><dd>Jul 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-devhelp">sphinxcontrib-devhelp</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
-      <p class="sphinx-summary">sphinxcontrib-devhelp is a sphinx extension which outputs Devhelp documents</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>4</dd></div>
-        <div><dt>Released</dt><dd>Jul 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-htmlhelp">sphinxcontrib-htmlhelp</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
-      <p class="sphinx-summary">sphinxcontrib-htmlhelp is a sphinx extension which renders HTML help files</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>2</dd></div>
-        <div><dt>Released</dt><dd>Jul 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-applehelp">sphinxcontrib-applehelp</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
-      <p class="sphinx-summary">sphinxcontrib-applehelp is a Sphinx extension which outputs Apple help books</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>3</dd></div>
-        <div><dt>Released</dt><dd>Jul 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/atsphinx-mini18n">atsphinx-mini18n</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -218,8 +149,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-typst-render">sphinx-typst-render</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -233,8 +163,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-mintlify-output">sphinx-mintlify-output</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -248,8 +177,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-icon">sphinx-icon</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -263,8 +191,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-modern-pdf-style">sphinx-modern-pdf-style</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -278,8 +205,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/rst-package-refs">rst-package-refs</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -293,8 +219,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/ipypublish">ipypublish</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -308,8 +233,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx2word">sphinx2word</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -323,8 +247,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/spiri-docs">spiri-docs</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -338,8 +261,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-pdf-theme-core">doxtr-pdf-theme-core</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -353,8 +275,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-vite-builder">sphinx-vite-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -368,8 +289,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/nockmark">nockmark</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -383,8 +303,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/atsphinx-typst">atsphinx-typst</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -398,8 +317,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-vitepress">sphinx-vitepress</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -413,8 +331,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-pseudocode2">sphinxcontrib-pseudocode2</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -428,8 +345,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-d2">doxtr-d2</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -443,8 +359,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-revealjs-quickstart">sphinx-revealjs-quickstart</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -458,8 +373,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-music">doxtr-music</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -473,8 +387,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-dynamic-command-builder">sphinx-dynamic-command-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -488,8 +401,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-typstbuilder">sphinxcontrib-typstbuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -503,8 +415,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-revealjs-ext-codeblock">sphinx-revealjs-ext-codeblock</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -518,8 +429,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-hugo">doxtr-hugo</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -533,8 +443,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-docx">sphinx-docx</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -548,8 +457,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-markdown-builder-reloaded">sphinx-markdown-builder-reloaded</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -563,8 +471,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-restbuilder">sphinxcontrib-restbuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -578,8 +485,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/docxbuilder">docxbuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -593,8 +499,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gemini-builder">sphinx_gemini_builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -608,8 +513,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-revealjs-copycode">sphinx-revealjs-copycode</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -623,8 +527,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-longmd">sphinx-longmd</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -637,24 +540,22 @@ permalink: /sphinx/output
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-typst">sphinxcontrib-typst</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a></h3>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
-      <p class="sphinx-summary">Sphinx extension for Typst output</p>
+      <p class="sphinx-summary">Universal theme core foundation (palettes, color DSL, dark mode, fonts, stylebox, brand orchestration) across HTML, PDF, and future renderers.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>14</dd></div>
-        <div><dt>Released</dt><dd>Oct 2025</dd></div>
+        <div><dt>Downloads</dt><dd>0<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rst-builder">sphinx-rst-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -668,8 +569,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-ssmlbuilder">sphinxcontrib-ssmlbuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -683,8 +583,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-minipres">sphinx-minipres</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -698,8 +597,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-btn">sphinx-btn</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -713,8 +611,7 @@ permalink: /sphinx/output
     <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupinx">jupinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
@@ -728,8 +625,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-evas-theme">sphinx-evas-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -743,8 +639,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-pdf-generate">sphinx-pdf-generate</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -758,8 +653,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxjp-themes-revealjs">sphinxjp.themes.revealjs</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -773,8 +667,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/bdp">bdp</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -788,8 +681,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/atsphinx-revealjs-rtd">atsphinx-revealjs-rtd</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -803,8 +695,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-business-theme">sphinx-business-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -818,8 +709,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxnotes-fasthtml">sphinxnotes-fasthtml</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -833,8 +723,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-presentations">sphinxext-presentations</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -848,8 +737,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-mdxbuilder">sphinxcontrib-mdxbuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -863,8 +751,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/html-section">html-section</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -878,8 +765,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pyterate">Pyterate</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -893,8 +779,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-weasyprint-builder">sphinx-weasyprint-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -908,8 +793,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-docxbuilder">sphinx-docxbuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -923,8 +807,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxjp-themes-gopher">sphinxjp.themes.gopher</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -938,8 +821,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxience">sphinxience</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -953,8 +835,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-matlabdoc-builder">sphinx-matlabdoc-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -968,8 +849,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-scalebybuilder">sphinxcontrib-scalebybuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -983,8 +863,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-pyppeteer-builder">sphinx_pyppeteer_builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -998,8 +877,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/picklebuilder">picklebuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -1012,24 +890,8 @@ permalink: /sphinx/output
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/rst-multi-refs">rst-multi-refs</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
-      <p class="sphinx-summary">reStrucuturedText&#x27;s custom roles and role builder kit for package registries of any languages.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Feb 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-dashdomain">sphinxcontrib-dashdomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -1043,8 +905,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/bfabio-sphinx-rst-builder">bfabio.sphinx-rst-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -1058,8 +919,7 @@ permalink: /sphinx/output
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-multilatex">sphinxcontrib-multilatex</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -1072,20 +932,61 @@ permalink: /sphinx/output
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/kirlent-sphinx">kirlent-sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-qthelp">sphinxcontrib-qthelp</a></h3>
       </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Sphinx extension for slides and extended tables.</p>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span><span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>      </p>
+      <p class="sphinx-summary">sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp documents</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Mar 2019</dd></div>
+        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>2</dd></div>
+        <div><dt>Released</dt><dd>Jul 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-devhelp">sphinxcontrib-devhelp</a></h3>
+      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span><span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>      </p>
+      <p class="sphinx-summary">sphinxcontrib-devhelp is a sphinx extension which outputs Devhelp documents</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>4</dd></div>
+        <div><dt>Released</dt><dd>Jul 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-htmlhelp">sphinxcontrib-htmlhelp</a></h3>
+      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span><span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>      </p>
+      <p class="sphinx-summary">sphinxcontrib-htmlhelp is a sphinx extension which renders HTML help files</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>2</dd></div>
+        <div><dt>Released</dt><dd>Jul 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-applehelp">sphinxcontrib-applehelp</a></h3>
+      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span><span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>      </p>
+      <p class="sphinx-summary">sphinxcontrib-applehelp is a Sphinx extension which outputs Apple help books</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>3</dd></div>
+        <div><dt>Released</dt><dd>Jul 2024</dd></div>
       </dl>
     </li>
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

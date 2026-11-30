@@ -28,17 +28,25 @@ description: "Neon Wave Sphinx theme with neon grid styling"
 <tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>First released</th><td>January 2026 (2 releases)</td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://github.com/nutsloop/neon-wave#readme" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/nutsloop/neon-wave" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/neon-wave/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://github.com/nutsloop/neon-wave#readme" rel="noopener">Docs</a>    <a class="brutal-button" href="https://pypi.org/project/neon-wave/" rel="noopener">PyPI</a>
     <a class="brutal-button" href="https://pepy.tech/projects/neon-wave" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Fix the source link.</strong> The GitHub repository linked from PyPI doesn&#x27;t exist or isn&#x27;t public.
+      <pre><code>[project.urls]
+Source = &quot;https://&lt;host&gt;/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
+  </ul>
 
   <h2>Similar themes</h2>
   <ul class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -52,8 +60,7 @@ description: "Neon Wave Sphinx theme with neon grid styling"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -67,8 +74,7 @@ description: "Neon Wave Sphinx theme with neon grid styling"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -82,8 +88,7 @@ description: "Neon Wave Sphinx theme with neon grid styling"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -97,8 +102,7 @@ description: "Neon Wave Sphinx theme with neon grid styling"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -112,8 +116,7 @@ description: "Neon Wave Sphinx theme with neon grid styling"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -126,7 +129,7 @@ description: "Neon Wave Sphinx theme with neon grid styling"
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">
@@ -136,7 +139,6 @@ description: "Neon Wave Sphinx theme with neon grid styling"
   "name": "neon-wave",
   "description": "Neon Wave Sphinx theme with neon grid styling",
   "programmingLanguage": "Python",
-  "codeRepository": "https://github.com/nutsloop/neon-wave",
   "url": "https://github.com/nutsloop/neon-wave#readme",
   "license": "Apache-2.0",
   "version": "1.0.1",

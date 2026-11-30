@@ -25,10 +25,10 @@ description: "Sea-Bird Scientific Docs Theme"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>July 2026 (2 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>July 2026 (2 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/furo">furo</a></td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://github.com/sea-birdscientific/sbsfuro" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sbsfuro/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pypi.org/project/sbsfuro/" rel="noopener">PyPI</a>
     <a class="brutal-button" href="https://pepy.tech/projects/sbsfuro" rel="noopener">Download stats</a>
   </p>
 
@@ -36,6 +36,9 @@ description: "Sea-Bird Scientific Docs Theme"
   <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
     and evaluate the package, here and on PyPI.</p>
   <ul class="sphinx-tips">
+    <li><strong>Fix the source link.</strong> The GitHub repository linked from PyPI doesn&#x27;t exist or isn&#x27;t public.
+      <pre><code>[project.urls]
+Source = &quot;https://&lt;host&gt;/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
     <li><strong>Declare the license.</strong> PyPI lists no license. An SPDX expression (PEP 639) is the current way to declare it.
       <pre><code>license = &quot;&lt;SPDX identifier&gt;&quot;
 license-files = [&quot;LICENSE&quot;]</code></pre></li>
@@ -46,8 +49,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -61,8 +63,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -76,8 +77,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -91,8 +91,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -106,8 +105,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -121,8 +119,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -135,7 +132,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">
@@ -145,7 +142,6 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
   "name": "sbsfuro",
   "description": "Sea-Bird Scientific Docs Theme",
   "programmingLanguage": "Python",
-  "codeRepository": "https://github.com/sea-birdscientific/sbsfuro",
   "url": "https://pypi.org/project/sbsfuro/",
   "version": "0.1.2",
   "dateModified": "2026-11-20",

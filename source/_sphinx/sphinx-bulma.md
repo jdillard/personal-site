@@ -25,7 +25,7 @@ description: "A Sphinx theme using Bulma"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>First released</th><td>October 2021 (7 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 6 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>October 2023</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/html" rel="noopener">html</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/theme" rel="noopener">theme</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a>, <a class="fancy-link" href="https://github.com/topics/bulma" rel="noopener">bulma</a>, <a class="fancy-link" href="https://github.com/topics/css" rel="noopener">css</a>, <a class="fancy-link" href="https://github.com/topics/scss" rel="noopener">scss</a>, <a class="fancy-link" href="https://github.com/topics/sass" rel="noopener">sass</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-doc" rel="noopener">sphinx-doc</a>, <a class="fancy-link" href="https://github.com/topics/restructuredtext" rel="noopener">restructuredtext</a>, <a class="fancy-link" href="https://github.com/topics/markdown" rel="noopener">markdown</a>, <a class="fancy-link" href="https://github.com/topics/python-documentation" rel="noopener">python-documentation</a>, <a class="fancy-link" href="https://github.com/topics/cpp" rel="noopener">cpp</a>, <a class="fancy-link" href="https://github.com/topics/cplusplus" rel="noopener">cplusplus</a></td></tr><tr><th>First released</th><td>October 2021 (7 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 6 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>October 2023</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://oagoulart.github.io/sphinx-bulma/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/oagoulart/sphinx-bulma" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-bulma/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "A Sphinx theme using Bulma"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -52,8 +51,7 @@ description: "A Sphinx theme using Bulma"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -67,8 +65,7 @@ description: "A Sphinx theme using Bulma"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -82,8 +79,7 @@ description: "A Sphinx theme using Bulma"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -97,8 +93,7 @@ description: "A Sphinx theme using Bulma"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -112,8 +107,7 @@ description: "A Sphinx theme using Bulma"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -126,7 +120,7 @@ description: "A Sphinx theme using Bulma"
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

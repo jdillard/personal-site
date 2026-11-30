@@ -25,7 +25,7 @@ description: "A Jupyter Notebook Sphinx reader built on top of the MyST markdown
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>First released</th><td>March 2020 (49 releases)</td></tr><tr><th>GitHub</th><td>140 open issues · 12 open pull requests · 96 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/jupyter-notebooks" rel="noopener">jupyter-notebooks</a>, <a class="fancy-link" href="https://github.com/topics/markdown" rel="noopener">markdown</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>March 2020 (49 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/myst-parser">myst-parser</a>, <a class="fancy-link" href="/sphinx/jupyter-cache">jupyter-cache</a></td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-lesson">sphinx-lesson</a>, <a class="fancy-link" href="/sphinx/sphinx-exec-jupyter">sphinx-exec-jupyter</a>, <a class="fancy-link" href="/sphinx/myst-sphinx-gallery">myst-sphinx-gallery</a>, <a class="fancy-link" href="/sphinx/sphinx-tojupyter">sphinx-tojupyter</a>, <a class="fancy-link" href="/sphinx/xara-sphinx-gallery">xara-sphinx-gallery</a>, <a class="fancy-link" href="/sphinx/myst-nb-json">myst-nb-json</a>, <a class="fancy-link" href="/sphinx/myst-nb-bokeh">myst-nb-bokeh</a>, <a class="fancy-link" href="/sphinx/etched-sphinx-theme">etched-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/pyos-sphinx-theme">pyos-sphinx-theme</a></td></tr><tr><th>GitHub</th><td>140 open issues · 12 open pull requests · 96 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://myst-nb.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/executablebooks/myst-nb" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/myst-nb/" rel="noopener">PyPI</a>
@@ -46,8 +46,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-parser">myst-parser</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -61,8 +60,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/m2r2">m2r2</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -76,8 +74,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/nbsphinx">nbsphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -91,8 +88,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-markdown-builder">sphinx-markdown-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -106,8 +102,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-docutils">myst-docutils</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -121,8 +116,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupyter-cache">jupyter-cache</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -135,7 +129,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

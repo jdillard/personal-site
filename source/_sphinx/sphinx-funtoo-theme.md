@@ -30,7 +30,7 @@ robots: noindex
 <tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>October 2020 (1 release)</td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://github.com/readthedocs/sphinx_funtoo_theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-funtoo-theme/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pypi.org/project/sphinx-funtoo-theme/" rel="noopener">PyPI</a>
     <a class="brutal-button" href="https://pepy.tech/projects/sphinx-funtoo-theme" rel="noopener">Download stats</a>
   </p>
 
@@ -38,14 +38,9 @@ robots: noindex
   <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
     and evaluate the package, here and on PyPI.</p>
   <ul class="sphinx-tips">
-    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.6, which reached end of life in December 2021. If it runs on newer versions, say so.
-      <pre><code>classifiers = [
-    &quot;Programming Language :: Python :: 3.11&quot;,
-    &quot;Programming Language :: Python :: 3.12&quot;,
-    &quot;Programming Language :: Python :: 3.13&quot;,
-    &quot;Programming Language :: Python :: 3.14&quot;,
-    &quot;Programming Language :: Python :: 3.15&quot;,
-]</code></pre></li>
+    <li><strong>Fix the source link.</strong> The GitHub repository linked from PyPI doesn&#x27;t exist or isn&#x27;t public.
+      <pre><code>[project.urls]
+Source = &quot;https://&lt;host&gt;/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
   </ul>
 
   <h2>Similar themes</h2>
@@ -53,8 +48,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -68,8 +62,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -83,8 +76,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -98,8 +90,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -113,8 +104,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -128,8 +118,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -142,7 +131,7 @@ robots: noindex
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">
@@ -152,7 +141,6 @@ robots: noindex
   "name": "sphinx-funtoo-theme",
   "description": "Funtoo theme for Sphinx",
   "programmingLanguage": "Python",
-  "codeRepository": "https://github.com/readthedocs/sphinx_funtoo_theme",
   "url": "https://pypi.org/project/sphinx-funtoo-theme/",
   "license": "MIT",
   "version": "0.1",

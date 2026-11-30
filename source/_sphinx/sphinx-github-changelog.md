@@ -25,7 +25,7 @@ description: "Build a sphinx changelog from GitHub Releases"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>July 2020 (27 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 6 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>July 2020 (27 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/myst-parser">myst-parser</a></td></tr><tr><th>GitHub</th><td>1 open issue · 0 open pull requests · 6 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-github-changelog.readthedocs.io/en/latest/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/ewjoachim/sphinx-github-changelog" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-github-changelog/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "Build a sphinx changelog from GitHub Releases"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-issues">sphinx-issues</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -52,8 +51,7 @@ description: "Build a sphinx changelog from GitHub Releases"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-contributors">sphinx_contributors</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -67,8 +65,7 @@ description: "Build a sphinx changelog from GitHub Releases"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-last-updated-by-git">sphinx-last-updated-by-git</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -81,9 +78,22 @@ description: "Build a sphinx changelog from GitHub Releases"
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-multiversion">sphinx-multiversion</a></h3>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
+      <p class="sphinx-summary">Add support for multiple versions to sphinx</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>96.2k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>187</dd></div>
+        <div><dt>Released</dt><dd>Oct 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-towncrier">sphinxcontrib-towncrier</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -97,8 +107,7 @@ description: "Build a sphinx changelog from GitHub Releases"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jaraco-packaging">jaraco.packaging</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -109,24 +118,9 @@ description: "Build a sphinx changelog from GitHub Releases"
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
     </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/gp-sphinx">gp-sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
-      <p class="sphinx-summary">Shared Sphinx documentation platform for git-pull projects</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>9.4k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>2</dd></div>
-        <div><dt>Released</dt><dd>Sep 2026</dd></div>
-      </dl>
-    </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

@@ -25,34 +25,19 @@ description: "Sphinx extension to build versionsed docs."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>First released</th><td>May 2023 (7 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 3 open pull requests · 4 forks</td></tr><tr><th>Last commit</th><td>August 2024</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/seo">SEO &amp; Publishing</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>May 2023 (7 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 3 open pull requests · 4 forks</td></tr><tr><th>Last commit</th><td>August 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/devanshshukla99/sphinx-versioned-docs" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-versioned-docs/" rel="noopener">PyPI</a>
     <a class="brutal-button" href="https://pepy.tech/projects/sphinx-versioned-docs" rel="noopener">Download stats</a>
   </p>
 
-  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
-  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
-    and evaluate the package, here and on PyPI.</p>
-  <ul class="sphinx-tips">
-    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.10, which reached end of life in October 2026. If it runs on newer versions, say so.
-      <pre><code>classifiers = [
-    &quot;Programming Language :: Python :: 3.11&quot;,
-    &quot;Programming Language :: Python :: 3.12&quot;,
-    &quot;Programming Language :: Python :: 3.13&quot;,
-    &quot;Programming Language :: Python :: 3.14&quot;,
-    &quot;Programming Language :: Python :: 3.15&quot;,
-]</code></pre></li>
-  </ul>
-
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-reredirects">sphinx-reredirects</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
@@ -66,8 +51,7 @@ description: "Sphinx extension to build versionsed docs."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
@@ -81,8 +65,7 @@ description: "Sphinx extension to build versionsed docs."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
@@ -96,8 +79,7 @@ description: "Sphinx extension to build versionsed docs."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-notfound-page">sphinx-notfound-page</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
@@ -111,8 +93,7 @@ description: "Sphinx extension to build versionsed docs."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-rediraffe">sphinxext-rediraffe</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
@@ -126,8 +107,7 @@ description: "Sphinx extension to build versionsed docs."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-llms-txt">sphinx-llms-txt</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
@@ -140,7 +120,7 @@ description: "Sphinx extension to build versionsed docs."
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

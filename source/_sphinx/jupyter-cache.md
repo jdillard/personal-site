@@ -25,7 +25,7 @@ description: "A defined interface for working with a cache of jupyter notebooks.
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a>, <a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>First released</th><td>March 2020 (16 releases)</td></tr><tr><th>GitHub</th><td>25 open issues · 1 open pull request · 13 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a>, <a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/jupyter-notebooks" rel="noopener">jupyter-notebooks</a>, <a class="fancy-link" href="https://github.com/topics/jupyter-cache" rel="noopener">jupyter-cache</a>, <a class="fancy-link" href="https://github.com/topics/executed-notebooks" rel="noopener">executed-notebooks</a>, <a class="fancy-link" href="https://github.com/topics/cached-notebooks" rel="noopener">cached-notebooks</a>, <a class="fancy-link" href="https://github.com/topics/jupyter" rel="noopener">jupyter</a></td></tr><tr><th>First released</th><td>March 2020 (16 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/myst-nb">myst-nb</a></td></tr><tr><th>GitHub</th><td>25 open issues · 1 open pull request · 13 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://jupyter-cache.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/executablebooks/jupyter-cache" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/jupyter-cache/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "A defined interface for working with a cache of jupyter notebooks.
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-parser">myst-parser</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -52,8 +51,7 @@ description: "A defined interface for working with a cache of jupyter notebooks.
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-nb">myst-nb</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -67,8 +65,7 @@ description: "A defined interface for working with a cache of jupyter notebooks.
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/m2r2">m2r2</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -82,8 +79,7 @@ description: "A defined interface for working with a cache of jupyter notebooks.
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/nbsphinx">nbsphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -97,8 +93,7 @@ description: "A defined interface for working with a cache of jupyter notebooks.
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-markdown-builder">sphinx-markdown-builder</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -112,8 +107,7 @@ description: "A defined interface for working with a cache of jupyter notebooks.
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-docutils">myst-docutils</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -126,7 +120,7 @@ description: "A defined interface for working with a cache of jupyter notebooks.
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

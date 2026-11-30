@@ -14,18 +14,18 @@ description: "sphinxcontrib-serializinghtml is a sphinx extension which outputs 
 / <a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">sphinxcontrib-serializinghtml is a sphinx extension which outputs &quot;serialized&quot; HTML files (json and pickle)</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p>
+<p class="sphinx-lede">sphinxcontrib-serializinghtml is a sphinx extension which outputs &quot;serialized&quot; HTML files (json and pickle)</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p><p class="sphinx-note">Sphinx installs this extension as one of its own dependencies, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>17.9M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>4</dd></div>
     <div><dt>Latest</dt><dd>2.0.0<small>Jul 2024</small></dd></div>
-    <div><dt>Score</dt><dd>5<small>/10</small></dd></div>
+    <div><dt>Score</dt><dd>-<small>bundled</small></dd></div>
   </dl>
 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>February 2019 (12 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 3 open pull requests · 16 forks</td></tr><tr><th>Last commit</th><td>October 2024</td></tr>  </table>
+<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>February 2019 (12 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinxcontrib-websupport">sphinxcontrib-websupport</a>, <a class="fancy-link" href="/sphinx/sphinx-daisyui">sphinx-daisyui</a>, <a class="fancy-link" href="/sphinx/beanbag-docutils">beanbag-docutils</a></td></tr><tr><th>GitHub</th><td>0 open issues · 3 open pull requests · 16 forks</td></tr><tr><th>Last commit</th><td>October 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://www.sphinx-doc.org/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/sphinxcontrib-serializinghtml" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-serializinghtml/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "sphinxcontrib-serializinghtml is a sphinx extension which outputs 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/autodocsumm">autodocsumm</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -52,8 +51,7 @@ description: "sphinxcontrib-serializinghtml is a sphinx extension which outputs 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput">sphinxcontrib-programoutput</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -67,8 +65,7 @@ description: "sphinxcontrib-serializinghtml is a sphinx extension which outputs 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-external-toc">sphinx_external_toc</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -82,8 +79,7 @@ description: "sphinxcontrib-serializinghtml is a sphinx extension which outputs 
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-jsonschema">sphinx-jsonschema</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -96,9 +92,22 @@ description: "sphinxcontrib-serializinghtml is a sphinx extension which outputs 
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-autoyaml">sphinxcontrib-autoyaml</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Sphinx autodoc extension for documenting YAML files from comments</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>30.8k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>13</dd></div>
+        <div><dt>Released</dt><dd>May 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-collections">sphinx-collections</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -109,24 +118,9 @@ description: "sphinxcontrib-serializinghtml is a sphinx extension which outputs 
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
     </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-remoteliteralinclude">sphinxext-remoteliteralinclude</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Extending literalinclude to include remote URLs</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>11.8k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>17</dd></div>
-        <div><dt>Released</dt><dd>Mar 2026</dd></div>
-      </dl>
-    </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

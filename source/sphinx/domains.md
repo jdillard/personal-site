@@ -18,13 +18,12 @@ permalink: /sphinx/domains
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">33 packages &middot; <a class="fancy-link" href="/sphinx/#cat=domains">filter and sort in the explorer</a></p>
+  <p class="sphinx-count">33 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=domains">filter and sort in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-httpdomain">sphinxcontrib-httpdomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -38,8 +37,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-js">sphinx-js</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -53,8 +51,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-phpdomain">sphinxcontrib-phpdomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -68,8 +65,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-moderncmakedomain">sphinxcontrib-moderncmakedomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -83,8 +79,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-lua-ls">sphinx-lua-ls</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -98,8 +93,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-chapeldomain">sphinxcontrib-chapeldomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -113,8 +107,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pytooling-sphinx">pyTooling.Sphinx</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -128,8 +121,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-rust">sphinxcontrib-rust</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -143,8 +135,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-argparse">sphinx-autodoc-argparse</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -158,8 +149,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-reports">sphinx-reports</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -173,8 +163,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-fortran-domain">sphinx-fortran-domain</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -188,8 +177,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/vhdldomain">VHDLDomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -203,8 +191,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-matlabdomain">sphinxcontrib-matlabdomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -218,8 +205,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxnotes-any">sphinxnotes-any</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -233,8 +219,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-java-autodoc">sphinx-java-autodoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -248,8 +233,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-mcp">sphinx-mcp</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -263,8 +247,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pytooling-gitlab">pyTooling.GitLab</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -278,8 +261,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pytooling-github">pyTooling.GitHub</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
@@ -293,8 +275,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-nixdomain">sphinxcontrib-nixdomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -308,8 +289,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/collective-sphinxextexternalpackageversion">collective-sphinxextexternalpackageversion</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -323,8 +303,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/graphqldomain">graphqldomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -338,8 +317,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/py-tree-sitter-epics">py-tree-sitter-epics</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -353,8 +331,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-typstbuilder">sphinxcontrib-typstbuilder</a></h3>
-        <span class="sphinx-score" title="score out of 10">4</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -368,8 +345,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-a4doc">sphinx-a4doc</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
@@ -383,8 +359,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-vb-domain">sphinx-vb-domain</a></h3>
-        <span class="sphinx-score" title="score out of 10">3</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -398,8 +373,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-verilog-domain">sphinx-verilog-domain</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -413,8 +387,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/inline-reference">inline-reference</a></h3>
-        <span class="sphinx-score" title="score out of 10">2</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
@@ -428,8 +401,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-jsondomain">sphinx-jsondomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -443,8 +415,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-lassodomain">sphinxcontrib-lassodomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -458,8 +429,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-operationdomain">sphinxcontrib-operationdomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -473,8 +443,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-data-pipeline">sphinxcontrib-data-pipeline</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -488,8 +457,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-dartdomain">sphinxcontrib-dartdomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">1</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
       </p>
@@ -503,8 +471,7 @@ permalink: /sphinx/domains
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-dashdomain">sphinxcontrib-dashdomain</a></h3>
-        <span class="sphinx-score" title="score out of 10">0</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-domain">domain</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
@@ -518,4 +485,4 @@ permalink: /sphinx/domains
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

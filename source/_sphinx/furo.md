@@ -25,7 +25,7 @@ description: "A clean customisable Sphinx documentation theme."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>September 2020 (79 releases)</td></tr><tr><th>GitHub</th><td>20 open issues · 34 open pull requests · 394 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx-doc" rel="noopener">sphinx-doc</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a>, <a class="fancy-link" href="https://github.com/topics/clean" rel="noopener">clean</a>, <a class="fancy-link" href="https://github.com/topics/minimal" rel="noopener">minimal</a>, <a class="fancy-link" href="https://github.com/topics/three-column" rel="noopener">three-column</a>, <a class="fancy-link" href="https://github.com/topics/customizable" rel="noopener">customizable</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/theme" rel="noopener">theme</a>, <a class="fancy-link" href="https://github.com/topics/furo" rel="noopener">furo</a>, <a class="fancy-link" href="https://github.com/topics/documentation" rel="noopener">documentation</a></td></tr><tr><th>First released</th><td>September 2020 (79 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/sphinx-basic-ng">sphinx-basic-ng</a></td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/qiskit-sphinx-theme">qiskit-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/markwork">markwork</a>, <a class="fancy-link" href="/sphinx/sphinx-skos">sphinx-skos</a>, <a class="fancy-link" href="/sphinx/sbsfuro">sbsfuro</a>, <a class="fancy-link" href="/sphinx/lhzn-sphinx-theme">lhzn-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-evita">sphinx-evita</a>, <a class="fancy-link" href="/sphinx/sphinx-ts">sphinx-ts</a>, <a class="fancy-link" href="/sphinx/furo50">furo50</a>, <a class="fancy-link" href="/sphinx/furo-tb">furo_tb</a></td></tr><tr><th>GitHub</th><td>20 open issues · 34 open pull requests · 394 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/pradyunsg/furo" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/furo/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "A clean customisable Sphinx documentation theme."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -52,8 +51,7 @@ description: "A clean customisable Sphinx documentation theme."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -67,8 +65,7 @@ description: "A clean customisable Sphinx documentation theme."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -82,8 +79,7 @@ description: "A clean customisable Sphinx documentation theme."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -97,8 +93,7 @@ description: "A clean customisable Sphinx documentation theme."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -112,8 +107,7 @@ description: "A clean customisable Sphinx documentation theme."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-immaterial">sphinx-immaterial</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -126,7 +120,7 @@ description: "A clean customisable Sphinx documentation theme."
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

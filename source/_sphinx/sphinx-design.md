@@ -25,7 +25,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>First released</th><td>July 2021 (23 releases)</td></tr><tr><th>GitHub</th><td>16 open issues · 5 open pull requests · 77 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>July 2021 (23 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-lumina-theme">sphinx-lumina-theme</a>, <a class="fancy-link" href="/sphinx/mpl-sphinx-theme">mpl-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/gp-sphinx">gp-sphinx</a>, <a class="fancy-link" href="/sphinx/sphinx-design-elements">sphinx-design-elements</a>, <a class="fancy-link" href="/sphinx/ccpbiosim-sphinx-theme">ccpbiosim-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/ou-book-theme">ou-book-theme</a>, <a class="fancy-link" href="/sphinx/t-doc-common">t-doc-common</a>, <a class="fancy-link" href="/sphinx/sphinx-icalendar">sphinx-icalendar</a>, <a class="fancy-link" href="/sphinx/myst-sphinx-gallery">myst-sphinx-gallery</a>, <a class="fancy-link" href="/sphinx/sphinxnotes-project">sphinxnotes-project</a>, <a class="fancy-link" href="/sphinx/xara-sphinx-gallery">xara-sphinx-gallery</a>, <a class="fancy-link" href="/sphinx/mr-theme">mr-theme</a> and 3 more</td></tr><tr><th>GitHub</th><td>16 open issues · 5 open pull requests · 77 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-design.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/executablebooks/sphinx-design" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-design/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-tabs">sphinx-tabs</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -52,8 +51,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gallery">sphinx-gallery</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -67,8 +65,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-copybutton">sphinx-copybutton</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -82,8 +79,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-prompt">sphinx-prompt</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -97,8 +93,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-new-tab-link">sphinx-new-tab-link</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -112,8 +107,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupyter-cache">jupyter-cache</a></h3>
-        <span class="sphinx-score" title="score out of 10">6</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -126,7 +120,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

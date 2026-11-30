@@ -25,34 +25,19 @@ description: "Interactive charts, graphs and figures for Sphinx HTML docs."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>First released</th><td>September 2020 (10 releases)</td></tr><tr><th>GitHub</th><td>11 open issues · 6 open pull requests · 4 forks</td></tr><tr><th>Last commit</th><td>January 2024</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/interactive" rel="noopener">interactive</a>, <a class="fancy-link" href="https://github.com/topics/charts" rel="noopener">charts</a>, <a class="fancy-link" href="https://github.com/topics/figures" rel="noopener">figures</a>, <a class="fancy-link" href="https://github.com/topics/graphs" rel="noopener">graphs</a>, <a class="fancy-link" href="https://github.com/topics/plotly" rel="noopener">plotly</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a></td></tr><tr><th>First released</th><td>September 2020 (10 releases)</td></tr><tr><th>GitHub</th><td>11 open issues · 6 open pull requests · 4 forks</td></tr><tr><th>Last commit</th><td>January 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/thclark/sphinx-charts" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-charts/" rel="noopener">PyPI</a>
     <a class="brutal-button" href="https://pepy.tech/projects/sphinx-charts" rel="noopener">Download stats</a>
   </p>
 
-  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
-  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
-    and evaluate the package, here and on PyPI.</p>
-  <ul class="sphinx-tips">
-    <li><strong>Update the Python classifiers.</strong> The newest Python listed is 3.10, which reached end of life in October 2026. If it runs on newer versions, say so.
-      <pre><code>classifiers = [
-    &quot;Programming Language :: Python :: 3.11&quot;,
-    &quot;Programming Language :: Python :: 3.12&quot;,
-    &quot;Programming Language :: Python :: 3.13&quot;,
-    &quot;Programming Language :: Python :: 3.14&quot;,
-    &quot;Programming Language :: Python :: 3.15&quot;,
-]</code></pre></li>
-  </ul>
-
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-mermaid">sphinxcontrib-mermaid</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -66,8 +51,7 @@ description: "Interactive charts, graphs and figures for Sphinx HTML docs."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-plantuml">sphinxcontrib-plantuml</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -81,8 +65,7 @@ description: "Interactive charts, graphs and figures for Sphinx HTML docs."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-svgbob">sphinxcontrib-svgbob</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -96,8 +79,7 @@ description: "Interactive charts, graphs and figures for Sphinx HTML docs."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-drawio">sphinxcontrib-drawio</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -111,8 +93,7 @@ description: "Interactive charts, graphs and figures for Sphinx HTML docs."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-bitfield">sphinxcontrib-bitfield</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -126,8 +107,7 @@ description: "Interactive charts, graphs and figures for Sphinx HTML docs."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gp-mermaid">sphinx-gp-mermaid</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -140,7 +120,7 @@ description: "Interactive charts, graphs and figures for Sphinx HTML docs."
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

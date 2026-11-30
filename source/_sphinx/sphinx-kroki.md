@@ -25,7 +25,7 @@ description: "Kroki integration into sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>First released</th><td>April 2026 (1 release)</td></tr><tr><th>GitHub</th><td>14 open issues · 7 open pull requests · 18 forks</td></tr><tr><th>Last commit</th><td>May 2024</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx-doc" rel="noopener">sphinx-doc</a>, <a class="fancy-link" href="https://github.com/topics/plantuml" rel="noopener">plantuml</a>, <a class="fancy-link" href="https://github.com/topics/kroki" rel="noopener">kroki</a>, <a class="fancy-link" href="https://github.com/topics/diagram" rel="noopener">diagram</a>, <a class="fancy-link" href="https://github.com/topics/graphviz" rel="noopener">graphviz</a>, <a class="fancy-link" href="https://github.com/topics/umlet" rel="noopener">umlet</a>, <a class="fancy-link" href="https://github.com/topics/dot" rel="noopener">dot</a>, <a class="fancy-link" href="https://github.com/topics/svgbob" rel="noopener">svgbob</a>, <a class="fancy-link" href="https://github.com/topics/erd" rel="noopener">erd</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>April 2026 (1 release)</td></tr><tr><th>GitHub</th><td>14 open issues · 7 open pull requests · 18 forks</td></tr><tr><th>Last commit</th><td>May 2024</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/sphinx-contrib/kroki" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-kroki/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "Kroki integration into sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-mermaid">sphinxcontrib-mermaid</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -52,8 +51,7 @@ description: "Kroki integration into sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-plantuml">sphinxcontrib-plantuml</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -67,8 +65,7 @@ description: "Kroki integration into sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-svgbob">sphinxcontrib-svgbob</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -82,8 +79,7 @@ description: "Kroki integration into sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-drawio">sphinxcontrib-drawio</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -97,8 +93,7 @@ description: "Kroki integration into sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-bitfield">sphinxcontrib-bitfield</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -112,8 +107,7 @@ description: "Kroki integration into sphinx"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gp-mermaid">sphinx-gp-mermaid</a></h3>
-        <span class="sphinx-score" title="score out of 10">5</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -126,7 +120,7 @@ description: "Kroki integration into sphinx"
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

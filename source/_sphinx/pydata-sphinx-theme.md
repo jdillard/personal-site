@@ -25,7 +25,7 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>March 2020 (75 releases)</td></tr><tr><th>GitHub</th><td>136 open issues · 22 open pull requests · 401 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-doc" rel="noopener">sphinx-doc</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a>, <a class="fancy-link" href="https://github.com/topics/python" rel="noopener">python</a>, <a class="fancy-link" href="https://github.com/topics/pydata" rel="noopener">pydata</a>, <a class="fancy-link" href="https://github.com/topics/hacktoberfest" rel="noopener">hacktoberfest</a></td></tr><tr><th>First released</th><td>March 2020 (75 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a>, <a class="fancy-link" href="/sphinx/ansys-sphinx-theme">ansys-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/nvidia-sphinx-theme">nvidia-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/sunpy-sphinx-theme">sunpy-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/mpl-sphinx-theme">mpl-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/ccpbiosim-sphinx-theme">ccpbiosim-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/napari-sphinx-theme">napari-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/orangeqs-sphinx-extensions">orangeqs-sphinx-extensions</a>, <a class="fancy-link" href="/sphinx/makersquad-sphinx-theme">makersquad-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/conda-sphinx-theme">conda-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/obi-sphinx-theme">obi-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/zcnote-sphinx-theme">zcnote-sphinx-theme</a> and 7 more</td></tr><tr><th>GitHub</th><td>136 open issues · 22 open pull requests · 401 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/pydata/pydata-sphinx-theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/pydata-sphinx-theme/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -52,8 +51,7 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -67,8 +65,7 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -82,8 +79,7 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -97,8 +93,7 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -112,8 +107,7 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-immaterial">sphinx-immaterial</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -126,7 +120,7 @@ description: "Bootstrap-based Sphinx theme from the PyData community"
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

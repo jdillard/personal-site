@@ -25,7 +25,7 @@ description: "Embed Disqus comments in Sphinx documents/pages."
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>June 2021 (2 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 1 open pull request · 15 forks</td></tr><tr><th>Last commit</th><td>March 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a>, <a class="fancy-link" href="https://github.com/topics/disqus-comments" rel="noopener">disqus-comments</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/disqus" rel="noopener">disqus</a></td></tr><tr><th>First released</th><td>June 2021 (2 releases)</td></tr><tr><th>GitHub</th><td>2 open issues · 1 open pull request · 15 forks</td></tr><tr><th>Last commit</th><td>March 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-disqus.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/robpol86/sphinx-disqus" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-disqus/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "Embed Disqus comments in Sphinx documents/pages."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-video">sphinxcontrib-video</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -52,8 +51,7 @@ description: "Embed Disqus comments in Sphinx documents/pages."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-svg2pdfconverter">sphinxcontrib-svg2pdfconverter</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -67,8 +65,7 @@ description: "Embed Disqus comments in Sphinx documents/pages."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxemoji">sphinxemoji</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -82,8 +79,7 @@ description: "Embed Disqus comments in Sphinx documents/pages."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-youtube">sphinxcontrib-youtube</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -97,8 +93,7 @@ description: "Embed Disqus comments in Sphinx documents/pages."
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-favicon">sphinx-favicon</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -111,22 +106,21 @@ description: "Embed Disqus comments in Sphinx documents/pages."
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-jsmath">sphinxcontrib-jsmath</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-svgbob">sphinxcontrib-svgbob</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
-      <p class="sphinx-summary">sphinxcontrib-jsmath is a sphinx extension which renders displayed maths in HTML via JavaScript</p>
+<span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
+      <p class="sphinx-summary">A Sphinx extension to convert ASCII diagrams to SVGs with Svgbob.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>18.1M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>4</dd></div>
-        <div><dt>Released</dt><dd>Oct 2026</dd></div>
+        <div><dt>Downloads</dt><dd>15.2k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>13</dd></div>
+        <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

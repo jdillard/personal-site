@@ -25,7 +25,7 @@ description: "🌈 Drop-in replacement for Click to make user-friendly and color
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>First released</th><td>October 2021 (175 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 8 open pull requests · 14 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/api-docs">API Reference</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/click" rel="noopener">click</a>, <a class="fancy-link" href="https://github.com/topics/cloup" rel="noopener">cloup</a>, <a class="fancy-link" href="https://github.com/topics/colorization" rel="noopener">colorization</a>, <a class="fancy-link" href="https://github.com/topics/python-tabulate" rel="noopener">python-tabulate</a>, <a class="fancy-link" href="https://github.com/topics/ansi-colors" rel="noopener">ansi-colors</a>, <a class="fancy-link" href="https://github.com/topics/pygments" rel="noopener">pygments</a>, <a class="fancy-link" href="https://github.com/topics/ansi-escape-codes" rel="noopener">ansi-escape-codes</a>, <a class="fancy-link" href="https://github.com/topics/cli-framework" rel="noopener">cli-framework</a>, <a class="fancy-link" href="https://github.com/topics/config-file" rel="noopener">config-file</a>, <a class="fancy-link" href="https://github.com/topics/configuration-file" rel="noopener">configuration-file</a>, <a class="fancy-link" href="https://github.com/topics/hjson" rel="noopener">hjson</a>, <a class="fancy-link" href="https://github.com/topics/ini" rel="noopener">ini</a>, <a class="fancy-link" href="https://github.com/topics/json5" rel="noopener">json5</a>, <a class="fancy-link" href="https://github.com/topics/pytest-plugin" rel="noopener">pytest-plugin</a>, <a class="fancy-link" href="https://github.com/topics/python-cli" rel="noopener">python-cli</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a>, <a class="fancy-link" href="https://github.com/topics/tabulate" rel="noopener">tabulate</a>, <a class="fancy-link" href="https://github.com/topics/toml-parser" rel="noopener">toml-parser</a>, <a class="fancy-link" href="https://github.com/topics/click-extension" rel="noopener">click-extension</a>, <a class="fancy-link" href="https://github.com/topics/click-plugin" rel="noopener">click-plugin</a></td></tr><tr><th>First released</th><td>October 2021 (175 releases)</td></tr><tr><th>GitHub</th><td>1 open issue · 8 open pull requests · 14 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://kdeldycke.github.io/click-extra/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/kdeldycke/click-extra" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/click-extra/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "🌈 Drop-in replacement for Click to make user-friendly and color
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -52,8 +51,7 @@ description: "🌈 Drop-in replacement for Click to make user-friendly and color
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -67,8 +65,7 @@ description: "🌈 Drop-in replacement for Click to make user-friendly and color
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -82,8 +79,7 @@ description: "🌈 Drop-in replacement for Click to make user-friendly and color
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -97,8 +93,7 @@ description: "🌈 Drop-in replacement for Click to make user-friendly and color
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -112,8 +107,7 @@ description: "🌈 Drop-in replacement for Click to make user-friendly and color
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-immaterial">sphinx-immaterial</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -126,7 +120,7 @@ description: "🌈 Drop-in replacement for Click to make user-friendly and color
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

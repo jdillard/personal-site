@@ -25,7 +25,7 @@ description: "An extension to use emoji codes in your Sphinx documentation"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>First released</th><td>February 2019 (14 releases)</td></tr><tr><th>GitHub</th><td>6 open issues · 1 open pull request · 15 forks</td></tr><tr><th>Last commit</th><td>December 2025</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/media">Media, Math &amp; Icons</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinxcontrib" rel="noopener">sphinxcontrib</a>, <a class="fancy-link" href="https://github.com/topics/documentation" rel="noopener">documentation</a>, <a class="fancy-link" href="https://github.com/topics/python" rel="noopener">python</a>, <a class="fancy-link" href="https://github.com/topics/emoji" rel="noopener">emoji</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a>, <a class="fancy-link" href="https://github.com/topics/twemoji" rel="noopener">twemoji</a>, <a class="fancy-link" href="https://github.com/topics/hacktoberfest" rel="noopener">hacktoberfest</a></td></tr><tr><th>First released</th><td>February 2019 (14 releases)</td></tr><tr><th>GitHub</th><td>6 open issues · 1 open pull request · 15 forks</td></tr><tr><th>Last commit</th><td>December 2025</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinxemojicodes.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-contrib/emojicodes" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxemoji/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "An extension to use emoji codes in your Sphinx documentation"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-video">sphinxcontrib-video</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -52,8 +51,7 @@ description: "An extension to use emoji codes in your Sphinx documentation"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-svg2pdfconverter">sphinxcontrib-svg2pdfconverter</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -67,8 +65,7 @@ description: "An extension to use emoji codes in your Sphinx documentation"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-youtube">sphinxcontrib-youtube</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -82,8 +79,7 @@ description: "An extension to use emoji codes in your Sphinx documentation"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-favicon">sphinx-favicon</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
@@ -96,24 +92,8 @@ description: "An extension to use emoji codes in your Sphinx documentation"
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-jsmath">sphinxcontrib-jsmath</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
-      <p class="sphinx-summary">sphinxcontrib-jsmath is a sphinx extension which renders displayed maths in HTML via JavaScript</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>18.1M<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>4</dd></div>
-        <div><dt>Released</dt><dd>Oct 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-svgbob">sphinxcontrib-svgbob</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -124,9 +104,23 @@ description: "An extension to use emoji codes in your Sphinx documentation"
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
     </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-asciinema">sphinxcontrib.asciinema</a></h3>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
+      <p class="sphinx-summary">Embed asciinema casts in your Sphinx docs</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>23.7k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>23</dd></div>
+        <div><dt>Released</dt><dd>Nov 2025</dd></div>
+      </dl>
+    </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

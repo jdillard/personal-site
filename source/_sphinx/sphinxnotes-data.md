@@ -25,20 +25,28 @@ description: "Define, constrain, and render data in Sphinx documentation"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>January 2026 (38 releases)</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/content">Content Reuse &amp; Data</a></td></tr><tr><th>First released</th><td>January 2026 (38 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/sphinxnotes-render">sphinxnotes-render</a></td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://sphinx.silverrainz.me/data" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-notes/data" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxnotes-data/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://sphinx.silverrainz.me/data" rel="noopener">Docs</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxnotes-data/" rel="noopener">PyPI</a>
     <a class="brutal-button" href="https://pepy.tech/projects/sphinxnotes-data" rel="noopener">Download stats</a>
   </p>
+
+  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
+  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
+    and evaluate the package, here and on PyPI.</p>
+  <ul class="sphinx-tips">
+    <li><strong>Fix the source link.</strong> The GitHub repository linked from PyPI doesn&#x27;t exist or isn&#x27;t public.
+      <pre><code>[project.urls]
+Source = &quot;https://&lt;host&gt;/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre></li>
+  </ul>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/autodocsumm">autodocsumm</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -52,8 +60,7 @@ description: "Define, constrain, and render data in Sphinx documentation"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput">sphinxcontrib-programoutput</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -67,8 +74,7 @@ description: "Define, constrain, and render data in Sphinx documentation"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-external-toc">sphinx_external_toc</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -82,8 +88,7 @@ description: "Define, constrain, and render data in Sphinx documentation"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-jsonschema">sphinx-jsonschema</a></h3>
-        <span class="sphinx-score" title="score out of 10">8</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -96,9 +101,22 @@ description: "Define, constrain, and render data in Sphinx documentation"
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-autoyaml">sphinxcontrib-autoyaml</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Sphinx autodoc extension for documenting YAML files from comments</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>30.8k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>13</dd></div>
+        <div><dt>Released</dt><dd>May 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-collections">sphinx-collections</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
@@ -109,24 +127,9 @@ description: "Define, constrain, and render data in Sphinx documentation"
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
     </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-remoteliteralinclude">sphinxext-remoteliteralinclude</a></h3>
-        <span class="sphinx-score" title="score out of 10">7</span>
-      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Extending literalinclude to include remote URLs</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>11.8k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>17</dd></div>
-        <div><dt>Released</dt><dd>Mar 2026</dd></div>
-      </dl>
-    </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">
@@ -136,7 +139,6 @@ description: "Define, constrain, and render data in Sphinx documentation"
   "name": "sphinxnotes-data",
   "description": "Define, constrain, and render data in Sphinx documentation",
   "programmingLanguage": "Python",
-  "codeRepository": "https://github.com/sphinx-notes/data",
   "url": "https://sphinx.silverrainz.me/data",
   "license": "BSD-3-Clause",
   "version": "1.0b1",

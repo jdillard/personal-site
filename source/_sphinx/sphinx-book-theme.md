@@ -25,7 +25,7 @@ description: "A clean book theme for scientific explanations and documentation w
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>April 2020 (79 releases)</td></tr><tr><th>GitHub</th><td>101 open issues · 24 open pull requests · 217 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a></td></tr><tr><th>First released</th><td>April 2020 (79 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-exercise">sphinx-exercise</a>, <a class="fancy-link" href="/sphinx/quantecon-book-theme">quantecon-book-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-orange-book-theme">sphinx-orange-book-theme</a>, <a class="fancy-link" href="/sphinx/ou-book-theme">ou-book-theme</a>, <a class="fancy-link" href="/sphinx/t-doc-common">t-doc-common</a>, <a class="fancy-link" href="/sphinx/turingq-sphinx-theme">turingq-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/plone-sphinx-theme">plone-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/xyzstyle">xyzstyle</a></td></tr><tr><th>GitHub</th><td>101 open issues · 24 open pull requests · 217 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-book-theme.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/executablebooks/sphinx-book-theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-book-theme/" rel="noopener">PyPI</a>
@@ -37,8 +37,7 @@ description: "A clean book theme for scientific explanations and documentation w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -52,8 +51,7 @@ description: "A clean book theme for scientific explanations and documentation w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -67,8 +65,7 @@ description: "A clean book theme for scientific explanations and documentation w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -82,8 +79,7 @@ description: "A clean book theme for scientific explanations and documentation w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -97,8 +93,7 @@ description: "A clean book theme for scientific explanations and documentation w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -112,8 +107,7 @@ description: "A clean book theme for scientific explanations and documentation w
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-immaterial">sphinx-immaterial</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -126,7 +120,7 @@ description: "A clean book theme for scientific explanations and documentation w
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

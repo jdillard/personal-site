@@ -2,9 +2,9 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
-title: "sphinx-gptheme - Sphinx theme"
-title_override: "sphinx-gptheme<br /><small class=\"tw-text-2xl\">Sphinx theme</small>"
-description: "Furo child theme for git-pull project documentation"
+title: "doxtr-html-theme-core - Sphinx theme"
+title_override: "doxtr-html-theme-core<br /><small class=\"tw-text-2xl\">Sphinx theme</small>"
+description: "Core accessible Sphinx HTML theme powered by doxtr-theme-core and modern web standards."
 sitemap: false
 robots: noindex
 ---
@@ -16,22 +16,22 @@ robots: noindex
 / <a class="fancy-link" href="/sphinx/themes">Themes</a></nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">Furo child theme for git-pull project documentation</p>
+<p class="sphinx-lede">Core accessible Sphinx HTML theme powered by doxtr-theme-core and modern web standards.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>3<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>2</dd></div>
-    <div><dt>Latest</dt><dd>0.0.1a7<small>Apr 2026</small></dd></div>
+    <div><dt>Downloads</dt><dd>0<small>/month</small></dd></div>
+    <div><dt>Stars</dt><dd>0</dd></div>
+    <div><dt>Latest</dt><dd>0.1.0<small>Nov 2026</small></dd></div>
     <div><dt>Score</dt><dd>3<small>/10</small></dd></div>
   </dl>
 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a>, <a class="fancy-link" href="/sphinx/project-info">Changelogs &amp; Project Info</a></td></tr><tr><th>First released</th><td>April 2026 (8 releases)</td></tr><tr><th>GitHub</th><td>5 open issues · 2 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>First released</th><td>November 2026 (1 release)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a></td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://github.com/git-pull/gp-sphinx" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-gptheme/" rel="noopener">PyPI</a>
-    <a class="brutal-button" href="https://pepy.tech/projects/sphinx-gptheme" rel="noopener">Download stats</a>
+<a class="brutal-button" href="https://github.com/doxtr/doxtr-html-theme-core" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/doxtr-html-theme-core/" rel="noopener">PyPI</a>
+    <a class="brutal-button" href="https://pepy.tech/projects/doxtr-html-theme-core" rel="noopener">Download stats</a>
   </p>
 
   <h2>Similar themes</h2>
@@ -39,8 +39,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -54,8 +53,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
-        <span class="sphinx-score" title="score out of 10">10</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -69,8 +67,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -84,8 +81,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -99,8 +95,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
       </p>
@@ -114,8 +109,7 @@ robots: noindex
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/click-extra">click-extra</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-theme">theme</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -128,26 +122,25 @@ robots: noindex
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareSourceCode",
-  "name": "sphinx-gptheme",
-  "description": "Furo child theme for git-pull project documentation",
+  "name": "doxtr-html-theme-core",
+  "description": "Core accessible Sphinx HTML theme powered by doxtr-theme-core and modern web standards.",
   "programmingLanguage": "Python",
-  "codeRepository": "https://github.com/git-pull/gp-sphinx",
-  "url": "https://pypi.org/project/sphinx-gptheme/",
+  "codeRepository": "https://github.com/doxtr/doxtr-html-theme-core",
+  "url": "https://pypi.org/project/doxtr-html-theme-core/",
   "license": "MIT",
-  "version": "0.0.1a7",
-  "dateModified": "2026-04-11",
+  "version": "0.1.0",
+  "dateModified": "2026-11-29",
   "keywords": [
     "Sphinx",
     "Sphinx theme",
-    "Themes",
-    "Changelogs & Project Info"
+    "Themes"
   ]
 }
 </script>

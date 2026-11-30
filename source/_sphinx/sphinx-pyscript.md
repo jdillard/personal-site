@@ -17,18 +17,18 @@ description: "A sphinx extension for adding pyscript to a page"
 <p class="sphinx-lede">A sphinx extension for adding pyscript to a page</p>
   <dl class="sphinx-stats">
     <div><dt>Downloads</dt><dd>18.5k<small>/month</small></dd></div>
-    <div><dt>Stars</dt><dd>-</dd></div>
+    <div><dt>Stars</dt><dd>17</dd></div>
     <div><dt>Latest</dt><dd>0.1.0<small>Jan 2023</small></dd></div>
-    <div><dt>Score</dt><dd>4<small>/10</small></dd></div>
+    <div><dt>Score</dt><dd>5<small>/10</small></dd></div>
   </dl>
 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>First released</th><td>January 2023 (1 release)</td></tr>  </table>
+<tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/pyscript" rel="noopener">pyscript</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a></td></tr><tr><th>First released</th><td>January 2023 (1 release)</td></tr><tr><th>GitHub</th><td>2 open issues · 2 open pull requests · 4 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
-<a class="brutal-button" href="https://sphinx-pyscript.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/chrisjsewell/sphinx_pyscript" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-pyscript/" rel="noopener">PyPI</a>
+<a class="brutal-button" href="https://sphinx-pyscript.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-extensions2/sphinx-pyscript" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-pyscript/" rel="noopener">PyPI</a>
     <a class="brutal-button" href="https://pepy.tech/projects/sphinx-pyscript" rel="noopener">Download stats</a>
   </p>
 
@@ -37,8 +37,7 @@ description: "A sphinx extension for adding pyscript to a page"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-parser">myst-parser</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
@@ -52,8 +51,7 @@ description: "A sphinx extension for adding pyscript to a page"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-mermaid">sphinxcontrib-mermaid</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
@@ -67,8 +65,7 @@ description: "A sphinx extension for adding pyscript to a page"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-design">sphinx-design</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
@@ -82,8 +79,7 @@ description: "A sphinx extension for adding pyscript to a page"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-typehints">sphinx-autodoc-typehints</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -97,8 +93,7 @@ description: "A sphinx extension for adding pyscript to a page"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-click">sphinx-click</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -112,8 +107,7 @@ description: "A sphinx extension for adding pyscript to a page"
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/numpydoc">numpydoc</a></h3>
-        <span class="sphinx-score" title="score out of 10">9</span>
-      </div>
+<span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
@@ -126,7 +120,7 @@ description: "A sphinx extension for adding pyscript to a page"
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-29. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-11-30. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">
@@ -136,7 +130,7 @@ description: "A sphinx extension for adding pyscript to a page"
   "name": "sphinx_pyscript",
   "description": "A sphinx extension for adding pyscript to a page",
   "programmingLanguage": "Python",
-  "codeRepository": "https://github.com/chrisjsewell/sphinx_pyscript",
+  "codeRepository": "https://github.com/sphinx-extensions2/sphinx-pyscript",
   "url": "https://sphinx-pyscript.readthedocs.io",
   "license": "MIT",
   "version": "0.1.0",
