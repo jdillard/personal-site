@@ -521,3 +521,14 @@ def test_score_distribution(packages):
 ])
 def test_renamed_repo(repo, renamed_to, expected):
     assert build.renamed_repo(repo, renamed_to) == expected
+
+
+@pytest.mark.parametrize("override, pypi_repo, gone, expected", [
+    ("pyOpenSci/pyos-sphinx-theme", None, False, None),  # PyPI still names none
+    ("pyOpenSci/pyos-sphinx-theme", "pyopensci/pyos-sphinx-theme", False, "redundant"),
+    ("me/new-home", "me/old-home", False, "conflicts"),
+    ("me/new-home", "me/old-home", True, None),  # stands in for a deleted repo
+    (None, "me/thing", False, None),
+])
+def test_stale_override(override, pypi_repo, gone, expected):
+    assert build.stale_override(override, pypi_repo, gone) == expected

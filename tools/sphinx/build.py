@@ -309,6 +309,15 @@ def renamed_repo(repo, renamed_to):
     return renamed_to if name(repo) != name(renamed_to) else None
 
 
+def stale_override(override, pypi_repo, pypi_repo_gone):
+    """Whether a projects.yaml `repo` override is out of date now that PyPI names a repo:
+    "redundant" (same repo) or "conflicts" (a different one, which the override hides).
+    Overrides that stand in for a PyPI link to a deleted repo are deliberate."""
+    if not (override and pypi_repo) or pypi_repo_gone:
+        return None
+    return "redundant" if override.lower() == pypi_repo.lower() else "conflicts"
+
+
 def parse_time(value):
     return datetime.fromisoformat(value.replace("Z", "+00:00")).date() if value else None
 
@@ -370,6 +379,8 @@ def build_packages(config, metadata, downloads, github, today):
             "pushed": parse_time(gh.get("pushed_at")),
             "topics": gh.get("topics", []),
             "repo_renamed": renamed_repo(repo, gh.get("renamed_to")),
+            "override_stale": stale_override(repos.get(slug), github_repo(row),
+                                             github.get(github_repo(row) or "", {}).get("gone")),
             "released": released,
             "first_released": parse_time(row.get("first_upload")),
             "release_count": row.get("release_count") or 1,
@@ -627,6 +638,12 @@ def main():
         if pkg["repo_renamed"]:
             print(f"::warning title=Renamed repo::{pkg['slug']}: {pkg['links'].get('repo', '')} "
                   f"now redirects to {pkg['repo_renamed']}")
+        if pkg["override_stale"] == "redundant":
+            print(f"::warning title=Redundant repo override::{pkg['slug']}: PyPI now links the same repo; "
+                  "remove its repo override from projects.yaml")
+        elif pkg["override_stale"] == "conflicts":
+            print(f"::warning title=Conflicting repo override::{pkg['slug']}: PyPI links a different repo "
+                  "than its projects.yaml override; check which is right")
 
 
 if __name__ == "__main__":
