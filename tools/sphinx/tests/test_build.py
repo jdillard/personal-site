@@ -176,7 +176,11 @@ def test_render(tmp_path, config, packages):
     assert {c["slug"] for c in data["categories"]} >= {"themes", "markdown"}
     assert data["history"]["issues"] == history["issues"]
     index = (tmp_path / "sphinx" / "index.md").read_text()
-    assert 'id="sphinx-history"' in index
+    stats = (tmp_path / "sphinx" / "stats.md").read_text()
+    # the charts live on their own page; the overview links to it and keeps how it's ranked
+    assert "permalink: /sphinx/stats" in stats and 'id="sphinx-history"' in stats
+    assert 'class="sphinx-chart' not in index and 'href="/sphinx/stats"' in index
+    assert 'id="how-its-ranked"' in index
     # the overview previews the top packages and links to the explorer, which has the controls
     assert 'action="/sphinx/packages/"' in index and 'id="sphinxQuery"' not in index
     # top extensions and top themes get separate rows, each linking to the full list
@@ -188,7 +192,7 @@ def test_render(tmp_path, config, packages):
     assert "permalink: /sphinx/packages/" in explorer and 'id="sphinxQuery"' in explorer
     assert 'id="sphinx-more"' not in explorer
     # new-packages and stars/downloads charts, and the first-release year they need
-    assert 'id="sphinx-growth"' in index and 'id="sphinx-scatter"' in index
+    assert all(f'id="sphinx-{c}"' in stats for c in ("growth", "scores", "points", "scatter"))
     # only packages without a working source link carry "ns"
     assert all("ns" not in p for p in data["packages"])
     furo = next(p for p in data["packages"] if p["s"] == "furo")

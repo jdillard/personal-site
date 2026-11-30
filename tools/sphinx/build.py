@@ -4,7 +4,8 @@ Writes:
   source/assets/json/sphinx.json  explorer data (plus the sphinx-doc/sphinx issue/PR chart)
   source/_sphinx/<package>.md     one page per package (collection, /sphinx/<package>)
   source/sphinx/<category>.md     category landing pages
-  source/sphinx/index.md          overview: top packages, charts, categories
+  source/sphinx/index.md          overview: top packages, categories, how it's ranked
+  source/sphinx/stats.md          charts
   source/sphinx/packages.md       explorer: search and filter every package
 
     python tools/sphinx/build.py
@@ -541,7 +542,7 @@ def growth_summary(packages):
 
 
 def check_collisions(packages, categories):
-    clash = {p["slug"] for p in packages} & ({c["slug"] for c in categories} | {"index", "packages"})
+    clash = {p["slug"] for p in packages} & ({c["slug"] for c in categories} | {"index", "packages", "stats"})
     if clash:
         raise SystemExit(f"package slugs collide with category pages: {sorted(clash)}")
 
@@ -587,13 +588,15 @@ def render(packages, config, out_root, generated, history=None):
 
     live = [p for p in packages if not p["archived"]]
     ranked = [p for p in live if not p["bundled"]]
+    (page_dir / "stats.md").write_text(env.get_template("stats.md.j2").render(
+        history=history, growth=growth_summary(packages), scores=score_distribution(packages),
+        starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"]), **common))
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
         top_extensions=[p for p in ranked if p["type"] == "extension"][:INDEX_TOP],
         top_themes=[p for p in ranked if p["type"] == "theme"][:INDEX_TOP], categories=categories,
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
         cat_top={k: [p for p in v if not p["archived"] and not p["bundled"]][:CATEGORY_TOP] for k, v in by_cat.items()},
-        history=history, growth=growth_summary(packages), scores=score_distribution(packages),
-        starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"]), **common))
+        **common))
     (page_dir / "packages.md").write_text(env.get_template("explorer.md.j2").render(
         top=live[:EXPLORER_TOP], categories=categories, total=len(packages),
         release_years=release_years(packages), **common))
