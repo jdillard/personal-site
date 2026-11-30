@@ -16,7 +16,7 @@ description: "Sphinx extension that allows showing values, tables, and links fro
 <section class="sphinx-prose">
 <p class="sphinx-lede">Sphinx extension that allows showing values, tables, and links from CSV files. Instead of hard-coding values in the text, you write constants or queries replaced with value(s) from the CSV file. If the file contains language-depending strings, they can be translated with the rest of the Sphinx docs.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>272<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>288<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>-</dd></div>
     <div><dt>Latest</dt><dd>1.0.11<small>Jan 2022</small></dd></div>
     <div><dt>Score</dt><dd>1<small>/10</small></dd></div>
@@ -43,7 +43,7 @@ description: "Sphinx extension that allows showing values, tables, and links fro
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Extended sphinx autodoc including automatic autosummaries</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>480.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>470.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>53</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "Sphinx extension that allows showing values, tables, and links fro
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include program output</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>220.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>217.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>41</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "Sphinx extension that allows showing values, tables, and links fro
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A sphinx extension that allows the site-map to be defined in a single YAML file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>188.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>184k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>36</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "Sphinx extension that allows showing values, tables, and links fro
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to display JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>152.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>150.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>84</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "Sphinx extension that allows showing values, tables, and links fro
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx collections extension for mapping directories and services as document folders</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>20.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>20k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>26</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>

@@ -29,7 +29,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Sphinx extension for BibTeX style citations.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>609.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>599.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>193</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -43,7 +43,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A sphinx extension that allows the site-map to be defined in a single YAML file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>188.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>184k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>36</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for linking to your project&#x27;s issue tracker</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>179.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>179.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>62</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Automatic links from code examples to reference documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>63.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>61.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>72</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Open external links in new tabs of the browser in Sphinx HTML documents</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>26k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>25.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to omit needless links</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>29.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>28.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Allows param links in Sphinx function/method descriptions to be linkable</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>83.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>82.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>20</dd></div>
         <div><dt>Released</dt><dd>Aug 2023</dd></div>
       </dl>
@@ -127,7 +127,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Sphinx extension to show tooltips with content embedded when hover a reference.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>70.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>71.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>105</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
@@ -141,7 +141,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for rendering compact, semantic, accessible documentation link lists grouped by domain.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>7.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>7.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -155,7 +155,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Automatically add links to code blocks in Sphinx documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>5.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -183,7 +183,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A sphinx extension that allows the site-map to be defined in a single YAML file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -197,7 +197,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">GitHub source code links and syntax highlighting for Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>11.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>11.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>May 2024</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension for easily adding reusable external links.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>849<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>830<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -225,23 +225,9 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Sphinx/pybtex plugin for URN:NBN identifier support in bibliographies</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>476<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>475<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-xlink">doxtr-xlink</a></h3>
-<span class="sphinx-score" title="score out of 10">4</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
-      <p class="sphinx-summary">A Sphinx extension for external link management via .xlink files.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>176<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -253,37 +239,23 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to render Java API docs from XML doclet output, with OpenJDK cross-links</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>171<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>183<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-need-svg">sphinx-need-svg</a></h3>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-xlink">doxtr-xlink</a></h3>
 <span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
-      <p class="sphinx-summary">Sphinx-Needs extension for SVG diagrams with clickable need links</p>
+<span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
+      <p class="sphinx-summary">A Sphinx extension for external link management via .xlink files.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>132<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>170<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>May 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-friendlinks">sphinxcontrib-friendlinks</a></h3>
-<span class="sphinx-score" title="score out of 10">4</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
-      <p class="sphinx-summary">A Sphinx extension for rendering beautiful friend link cards</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>129<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Dec 2025</dd></div>
+        <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -295,9 +267,37 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A program for processing Hyperlinks, Sphinx references, and inventories.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>125<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>136<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-friendlinks">sphinxcontrib-friendlinks</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
+      <p class="sphinx-summary">A Sphinx extension for rendering beautiful friend link cards</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>136<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Dec 2025</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-need-svg">sphinx-need-svg</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
+      <p class="sphinx-summary">Sphinx-Needs extension for SVG diagrams with clickable need links</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>133<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -309,7 +309,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Automatic links direct project dependencies to the intersphinx catalog</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>459<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>477<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Oct 2025</dd></div>
       </dl>
@@ -323,7 +323,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Sphinx extension that rewrites GitHub-style links into proper Sphinx references.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>113<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>120<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -337,7 +337,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Link to GitHub issues, pull requests, commits and users from Sphinx docs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>5.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>Apr 2020</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">No description on PyPI.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>181<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>198<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2024</dd></div>
       </dl>
@@ -379,7 +379,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Sphinx extension for creating cross-reference links to arbitrary inline text</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>54<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>60<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Feb 2025</dd></div>
       </dl>
@@ -393,7 +393,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension that allows showing values, tables, and links from CSV files. Instead of hard-coding values in the text, you write constants or queries replaced with value(s) from the CSV file. If the file contains language-depending strings, they can be translated with the rest of the Sphinx docs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>272<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>288<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jan 2022</dd></div>
       </dl>
@@ -407,7 +407,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Link to Javadoc APIs from Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>156<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>162<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>8</dd></div>
         <div><dt>Released</dt><dd>Jan 2016</dd></div>
       </dl>
@@ -415,13 +415,13 @@ permalink: /sphinx/references
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-fakeinv">sphinx-fakeinv</a></h3>
-<span class="sphinx-score" title="score out of 10">0</span>      </div>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Generate fake Intersphinx inventory</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>98<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>101<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2016</dd></div>
       </dl>
@@ -435,7 +435,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to run diff-only linkchecks</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>86<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>89<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Aug 2020</dd></div>
       </dl>
@@ -449,7 +449,7 @@ permalink: /sphinx/references
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Adds links to Doxygen objects within Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>82<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>85<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Dec 2017</dd></div>
       </dl>

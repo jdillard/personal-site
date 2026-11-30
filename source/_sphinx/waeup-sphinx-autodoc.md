@@ -18,7 +18,7 @@ robots: noindex
 <section class="sphinx-prose">
 <p class="sphinx-lede">More Zope compatible autodocumenters for Sphinx.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>47<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>49<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>-</dd></div>
     <div><dt>Latest</dt><dd>0.1.1<small>Nov 2015</small></dd></div>
     <div><dt>Score</dt><dd>0<small>/10</small></dd></div>
@@ -54,7 +54,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Render Python type hints in Sphinx autodoc documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>588</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -68,7 +68,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension that automatically documents click applications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.6M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.5M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>223</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -96,7 +96,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx Doxygen renderer</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>895.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>871.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>814</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -110,7 +110,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx API documentation generator</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>563.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>551.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>497</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -124,7 +124,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">OpenAPI (fka Swagger) spec renderer for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>226.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>223.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>127</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>

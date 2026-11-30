@@ -29,7 +29,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A sphinx extension for designing beautiful, view size responsive web components.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.9M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>232</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A Sphinx extension that builds an HTML gallery of examples from any set of Python scripts.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>570.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>568.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>456</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Sphinx directive to add unselectable prompt</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>415.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>406k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>52</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Open external links in new tabs of the browser in Sphinx HTML documents</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>26k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>25.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A defined interface for working with a cache of jupyter notebooks.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>733.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>721.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>60</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
@@ -127,7 +127,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Get rich tool tips in your sphinx documentation!</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>46k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>43k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>41</dd></div>
         <div><dt>Released</dt><dd>Apr 2024</dd></div>
       </dl>
@@ -141,7 +141,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for enhanced autodoc API entry styling (badges and cards)</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -155,7 +155,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A collection of composite web elements based on components from sphinx-design.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx-Gallery support for Fortran examples that plot with fplotlib</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>902<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>912<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>40</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -225,7 +225,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A sphinx extension for creating panels in a grid layout.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>36.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>37.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>84</dd></div>
         <div><dt>Released</dt><dd>Jun 2021</dd></div>
       </dl>
@@ -239,7 +239,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension that builds galleries of examples from any set of myst-style markdown/notebook or rst files.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>11</dd></div>
         <div><dt>Released</dt><dd>Sep 2024</dd></div>
       </dl>
@@ -253,7 +253,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Pagefind search component for Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Mar 2025</dd></div>
       </dl>
@@ -267,7 +267,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for accessible, CSS-first filterable content tabs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>423<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>453<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -281,7 +281,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Generate social media cards for documentation pages with Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>348<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>372<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -295,7 +295,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension that builds galleries of examples from any set of myst-style markdown/notebook or rst files.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>139<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>149<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -309,7 +309,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for rendering beautiful friend link cards</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>129<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>136<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -323,7 +323,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Neon Wave Sphinx theme with neon grid styling</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>105<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>114<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -351,7 +351,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Add different Minecraft-oriented components to Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>235<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>251<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jun 2025</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Sphinx extension that extends local ToC with object type annotation and dropdown buttons.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>92<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>98<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -379,7 +379,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for creating slideshows using Bootstrap Carousels.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>4.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>May 2022</dd></div>
       </dl>
@@ -393,7 +393,7 @@ permalink: /sphinx/layout
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A sphinx extension for designing beautiful, view size responsive web components.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>178<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>170<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Feb 2023</dd></div>
       </dl>

@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Sphinx Builders for PDF, Slides, and Other Outputs"
-description: "The 69 Sphinx Builders for PDF, Slides, and Other Outputs on PyPI, ranked by downloads, GitHub stars, and recent releases."
+description: "The 70 Sphinx Builders for PDF, Slides, and Other Outputs on PyPI, ranked by downloads, GitHub stars, and recent releases."
 permalink: /sphinx/output
 ---
 
@@ -18,7 +18,7 @@ permalink: /sphinx/output
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">69 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=output">filter and sort in the explorer</a></p>
+  <p class="sphinx-count">70 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=output">filter and sort in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
@@ -29,7 +29,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to build Atlassian Confluence Storage Markup</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>256.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>248.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>352</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -43,7 +43,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>454.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>451.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>80</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx SVG to PDF or PNG converter extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>186.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>182.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>30</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>22.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">An easy to use PDF Builder for Sphinx with a modern PDF-Theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>65.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>63.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>55</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A tool for authoring Sphinx themes with a simple (opinionated) workflow.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>33</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -113,7 +113,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension with theme to generate Reveal.js presentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>129</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -183,7 +183,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A sphinx custom role to embed inline fontawesome incon in the latex and html outputs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Mar 2023</dd></div>
       </dl>
@@ -197,7 +197,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A modern PDF configuration</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2025</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">reStrucuturedText&#x27;s custom roles and role builder kit for package registries of any languages.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -225,7 +225,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A workflow for creating and editing publication ready scientific reports, from one or more Jupyter Notebooks</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>225</dd></div>
         <div><dt>Released</dt><dd>Aug 2020</dd></div>
       </dl>
@@ -239,7 +239,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx builder that writes Microsoft Word (.docx) documents directly, with native Word equations</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>864<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>884<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -253,7 +253,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension for Spiri controlled documents: revision control, PDF document control, and build-time validation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>815<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>821<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -267,9 +267,9 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Core PDF layout engine and AST flatteners for Doxtr themes.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>732<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>730<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Sep 2026</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -281,7 +281,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">PEP 517 build backend + Sphinx extension that orchestrates Vite via pnpm</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>636<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>638<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -295,7 +295,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Annotated code fragments (boxes, notes, arrows) for Sphinx and MyST, with a matching LaTeX package</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>513<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>515<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -309,9 +309,23 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Generate Typst sources and PDF from Sphinx document.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>392<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>404<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>8</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
+      <p class="sphinx-summary">Universal theme core foundation (palettes, color DSL, dark mode, fonts, stylebox, brand orchestration) across HTML, PDF, and future renderers.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>295<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -323,7 +337,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx builder that renders your documentation with VitePress.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>232<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>233<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -337,7 +351,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to render LaTeX-like pseudocode via pseudocode.js (Sphinx 7.1+/8.x compatible, MathJax 3 friendly, AMD-safe)</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>217<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>226<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -351,7 +365,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx extension that renders d2 diagrams, with first-class doxtr-pdf-theme-core PDF integration.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>201<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>202<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -365,7 +379,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Quickstart CLI to scaffold Sphinx + sphinx-revealjs presentation projects</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>174<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>184<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -393,7 +407,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Interactive command builders for Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>156<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>155<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -407,7 +421,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Build PDF from your Sphinx documentation using Typst</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>146<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>150<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -421,7 +435,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Extend code-block directive for sphinx-revealjs builder</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>144<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>148<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -435,7 +449,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx builder that generates Hugo-ready Markdown and assets from a Sphinx project.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>132<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>135<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -449,7 +463,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension that builds Word (.docx) documents</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>132<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>135<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -463,7 +477,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>83<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>97<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>80</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -477,7 +491,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to output reST files.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>7.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>31</dd></div>
         <div><dt>Released</dt><dd>Feb 2021</dd></div>
       </dl>
@@ -491,7 +505,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx docx builder extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>4.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>35</dd></div>
         <div><dt>Released</dt><dd>May 2020</dd></div>
       </dl>
@@ -505,7 +519,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Build gemini blog</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>591<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>604<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2025</dd></div>
       </dl>
@@ -519,7 +533,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to setup Reveal.js CopyCode plugin with sphinx-revealjs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>233<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>251<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Oct 2025</dd></div>
       </dl>
@@ -533,19 +547,19 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx builder that emits one long-form Markdown artifact from the assembled resolved doctree.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>76<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>79<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a></h3>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-pdf-theme-aubergine">doxtr-pdf-theme-aubergine</a></h3>
 <span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
-      <p class="sphinx-summary">Universal theme core foundation (palettes, color DSL, dark mode, fonts, stylebox, brand orchestration) across HTML, PDF, and future renderers.</p>
+      <p class="sphinx-summary">A warm, professional PDF theme for Doxtr featuring aubergine and orange tones with the Ubuntu font family.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>0<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
@@ -561,7 +575,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx reStructuredText builder</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>9</dd></div>
         <div><dt>Released</dt><dd>Jan 2020</dd></div>
       </dl>
@@ -589,7 +603,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to turn any web page into a lightweight presentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Oct 2020</dd></div>
       </dl>
@@ -603,23 +617,9 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A sphinx custom role to embed inline btn which is an icon in a guilabel in the latex and html outputs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>597<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>562<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Mar 2023</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card sphinx-archived">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupinx">jupinx</a></h3>
-<span class="sphinx-score" title="score out of 10">2</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
-      <p class="sphinx-summary">Jupinx extension: Convert your RST files into into different formats like notebook, pdf, html.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>322<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>21</dd></div>
-        <div><dt>Released</dt><dd>May 2020</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -631,9 +631,23 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">The perfect html and pdf style by using Sphinx and latex</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>321<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>349<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card sphinx-archived">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupinx">jupinx</a></h3>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
+      <p class="sphinx-summary">Jupinx extension: Convert your RST files into into different formats like notebook, pdf, html.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>301<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>21</dd></div>
+        <div><dt>Released</dt><dd>May 2020</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -645,7 +659,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to generate individual PDF files for each documentation page.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>279<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>289<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Feb 2024</dd></div>
       </dl>
@@ -659,7 +673,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A sphinx theme for generate reveal.js presentation. #sphinxjp</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>207<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>204<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>55</dd></div>
         <div><dt>Released</dt><dd>May 2015</dd></div>
       </dl>
@@ -673,7 +687,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Block Diagrams in Python</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>193<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>195<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>14</dd></div>
         <div><dt>Released</dt><dd>Oct 2018</dd></div>
       </dl>
@@ -687,7 +701,21 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Optimize for sphinx-revealjs on Read the Docs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>177<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>187<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>1</dd></div>
+        <div><dt>Released</dt><dd>Oct 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxnotes-fasthtml">sphinxnotes-fasthtml</a></h3>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
+      <p class="sphinx-summary">Sphinx builder specialized for fast incremental HTML build</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>173<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2024</dd></div>
       </dl>
@@ -701,23 +729,9 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A theme for Sphinx to generate PDF documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>161<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>163<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>33</dd></div>
         <div><dt>Released</dt><dd>Mar 2020</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxnotes-fasthtml">sphinxnotes-fasthtml</a></h3>
-<span class="sphinx-score" title="score out of 10">2</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
-      <p class="sphinx-summary">Sphinx builder specialized for fast incremental HTML build</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>157<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>1</dd></div>
-        <div><dt>Released</dt><dd>Oct 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -729,7 +743,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx Extension that turns documentation into presentations.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>146<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>159<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jun 2024</dd></div>
       </dl>
@@ -743,9 +757,23 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to build MDX files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>134<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>140<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-scalebybuilder">sphinxcontrib-scalebybuilder</a></h3>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
+      <p class="sphinx-summary">Sphinx scale image by builder extension</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>101<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Jan 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -757,7 +785,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to hide section headers with non-HTML builders.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>967<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>978<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Sep 2022</dd></div>
       </dl>
@@ -771,7 +799,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Pyterate is a Sphinx add-ons to generate API documentation using autogen and litterate programming documentation for Python projects.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>313<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>317<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Jun 2020</dd></div>
       </dl>
@@ -785,23 +813,9 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A Sphinx PDF builder using WeasyPrint</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>281<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>274<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jan 2021</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-docxbuilder">sphinx-docxbuilder</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
-      <p class="sphinx-summary">An extension for a docx file generation with Sphinx (Fork of https://bitbucket.org/haraisao/sphinx-docxbuilder)</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>182<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>4</dd></div>
-        <div><dt>Released</dt><dd>Jan 2019</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -813,9 +827,23 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A sphinx theme for generate gotalk style presentation. #sphinxjp</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>169<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>176<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Apr 2019</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-docxbuilder">sphinx-docxbuilder</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
+      <p class="sphinx-summary">An extension for a docx file generation with Sphinx (Fork of https://bitbucket.org/haraisao/sphinx-docxbuilder)</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>175<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>4</dd></div>
+        <div><dt>Released</dt><dd>Jan 2019</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -841,23 +869,9 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for generating Matlab HTML docs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>153<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>147<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Oct 2019</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-scalebybuilder">sphinxcontrib-scalebybuilder</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
-      <p class="sphinx-summary">Sphinx scale image by builder extension</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>96<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Jan 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -869,7 +883,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A Sphinx PDF builder using pyppeteer</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>92<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>99<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -883,7 +897,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to output pickle files.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>68<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>66<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jan 2023</dd></div>
       </dl>
@@ -897,7 +911,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;dash domain&quot; and &quot;builder&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>97<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>96<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2016</dd></div>
       </dl>
@@ -911,7 +925,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx reStructuredText builder</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>86<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>88<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jan 2020</dd></div>
       </dl>
@@ -925,7 +939,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension that allows LaTeX/PDF documents to be declared and parameterized within reStructuredText source files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>78<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>79<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jun 2016</dd></div>
       </dl>
@@ -939,7 +953,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span><span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp documents</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>17.5M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jul 2024</dd></div>
       </dl>
@@ -953,7 +967,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span><span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-devhelp is a sphinx extension which outputs Devhelp documents</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>17.5M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Jul 2024</dd></div>
       </dl>
@@ -967,7 +981,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span><span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-htmlhelp is a sphinx extension which renders HTML help files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>17.4M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jul 2024</dd></div>
       </dl>
@@ -981,7 +995,7 @@ permalink: /sphinx/output
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span><span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-applehelp is a Sphinx extension which outputs Apple help books</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>17.7M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>17.4M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Jul 2024</dd></div>
       </dl>

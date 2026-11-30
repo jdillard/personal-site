@@ -16,7 +16,7 @@ description: "Sphinx Extension that redirects non-existent pages to working page
 <section class="sphinx-prose">
 <p class="sphinx-lede">Sphinx Extension that redirects non-existent pages to working pages</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>32.8k<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>32.5k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>0</dd></div>
     <div><dt>Latest</dt><dd>0.1.0<small>Oct 2026</small></dd></div>
     <div><dt>Score</dt><dd>6<small>/10</small></dd></div>
@@ -43,7 +43,7 @@ description: "Sphinx Extension that redirects non-existent pages to working page
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">The extension for Sphinx documentation projects that handle redirects for moved pages. It generates HTML pages with meta refresh redirects to the new page location to prevent 404 errors if you rename or move your documents.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>666.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>654.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>16</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "Sphinx Extension that redirects non-existent pages to working page
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sitemap generator for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>486.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>479.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>64</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "Sphinx Extension that redirects non-existent pages to working page
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to enable OGP support</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>541.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>543k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>91</dd></div>
         <div><dt>Released</dt><dd>Aug 2025</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "Sphinx Extension that redirects non-existent pages to working page
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension to build a 404 page with absolute URLs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>508.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>501.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>74</dd></div>
         <div><dt>Released</dt><dd>Jan 2025</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "Sphinx Extension that redirects non-existent pages to working page
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx Extension that redirects non-existent pages to working pages</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>272.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>269.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>39</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "Sphinx Extension that redirects non-existent pages to working page
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">llms-full.txt generator for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>65.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>64.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>34</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>

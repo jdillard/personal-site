@@ -16,7 +16,7 @@ description: "Sphinx extension to enable search as you type for docs hosted on R
 <section class="sphinx-prose">
 <p class="sphinx-lede">Sphinx extension to enable search as you type for docs hosted on Read the Docs.</p><p class="sphinx-note">The GitHub repository is archived, so this extension is likely no longer maintained.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>51.2k<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>51.4k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>36</dd></div>
     <div><dt>Latest</dt><dd>0.3.2<small>Jan 2024</small></dd></div>
     <div><dt>Score</dt><dd>4<small>/10</small></dd></div>
@@ -43,7 +43,7 @@ description: "Sphinx extension to enable search as you type for docs hosted on R
 <span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx utility that make it easy to translate and to apply translation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>170.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>168.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>81</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "Sphinx extension to enable search as you type for docs hosted on R
 <span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for replacing the built-in search with Algolia DocSearch</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>22</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "Sphinx extension to enable search as you type for docs hosted on R
 <span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
       <p class="sphinx-summary">A responsive Sphinx theme with dark mode, instant search, and readable typography</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>12.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>11.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "Sphinx extension to enable search as you type for docs hosted on R
 <span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
       <p class="sphinx-summary">Sphinx extension for generating Mintlify-compatible MDX documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>

@@ -29,7 +29,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Sphinx extension that provides domains for documenting HTTP and WebSocket APIs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>581k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>571.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>62</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -43,7 +43,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Support for using Sphinx on JSDoc-documented JS code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>23.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>288</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Sphinx extension to enable documenting PHP code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>21.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>21.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>21</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Sphinx Domain for Modern CMake</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>16.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>15.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>33</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Automatic documentation generation via EmmyLua/LuaLs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>13.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>13.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>22</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Chapel domain for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>30.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>29.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>9</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">More Sphinx roles, directives and domains.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>5.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -141,7 +141,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Modern Sphinx extension for documenting argparse-based CLI tools</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -183,7 +183,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">A Sphinx domain providing VHDL language support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>694<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>258<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>22</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -197,7 +197,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Sphinx &quot;matlabdomain&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>8.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>88</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Sphinx domain for documenting anything</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>830<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>886<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -225,7 +225,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Compiler-backed Java API documentation in native Sphinx nodes</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>803<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>804<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -239,9 +239,23 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension for documenting MCP tools, prompts, resources and resource templates.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>496<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>511<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-nixdomain">sphinxcontrib-nixdomain</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-domain">domain</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Nix domain and autodoc for Sphinx</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>357<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>7</dd></div>
+        <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -253,7 +267,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Working with GitLab pipelines - pipeline configuration files, convert pipeline runs to (OTLP) traces.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>380<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>314<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -267,23 +281,9 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Working with GitHub pipelines - workflow files, action files, convert pipeline runs to (OTLP) traces.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>370<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>303<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-nixdomain">sphinxcontrib-nixdomain</a></h3>
-<span class="sphinx-score" title="score out of 10">4</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-domain">domain</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Nix domain and autodoc for Sphinx</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>345<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>7</dd></div>
-        <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -295,7 +295,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to show the version of an external package through a special syntax in the documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>277<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>271<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -309,7 +309,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">A GraphQL domain for Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>250<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>270<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -323,7 +323,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Facilitate tree-sitter-epics parsing in python</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>239<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>259<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -337,7 +337,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Build PDF from your Sphinx documentation using Typst</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>146<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>150<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Sphinx extension to handle Visual Basic Domain.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>365<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>397<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Aug 2025</dd></div>
       </dl>
@@ -379,9 +379,23 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Verilog Domain for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>678<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>671<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>27</dd></div>
         <div><dt>Released</dt><dd>Sep 2020</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-data-pipeline">sphinxcontrib-data-pipeline</a></h3>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-domain">domain</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">This extension allows you to document data processing pipelines that connect tools (&quot;drivers&quot;) and corresponding data products</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>101<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Apr 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -393,7 +407,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Sphinx extension for creating cross-reference links to arbitrary inline text</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>54<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>60<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Feb 2025</dd></div>
       </dl>
@@ -407,7 +421,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Describe JSON document structures in sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>504<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>512<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>9</dd></div>
         <div><dt>Released</dt><dd>Aug 2017</dd></div>
       </dl>
@@ -421,7 +435,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Lasso domain for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>339<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>338<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2016</dd></div>
       </dl>
@@ -435,23 +449,9 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Sphinx extension sphinxcontrib-operationdomain</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>108<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>106<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Feb 2018</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-data-pipeline">sphinxcontrib-data-pipeline</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-domain">domain</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">This extension allows you to document data processing pipelines that connect tools (&quot;drivers&quot;) and corresponding data products</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>96<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Apr 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -463,7 +463,7 @@ permalink: /sphinx/domains
       </p>
       <p class="sphinx-summary">Sphinx &quot;dartdomain&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>68<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>72<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jan 2023</dd></div>
       </dl>
@@ -477,7 +477,7 @@ permalink: /sphinx/domains
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;dash domain&quot; and &quot;builder&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>97<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>96<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2016</dd></div>
       </dl>

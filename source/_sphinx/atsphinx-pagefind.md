@@ -16,7 +16,7 @@ description: "Pagefind search component for Sphinx."
 <section class="sphinx-prose">
 <p class="sphinx-lede">Pagefind search component for Sphinx.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>3.1k<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>2.8k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>2</dd></div>
     <div><dt>Latest</dt><dd>0.1.2<small>Mar 2025</small></dd></div>
     <div><dt>Score</dt><dd>4<small>/10</small></dd></div>
@@ -43,7 +43,7 @@ description: "Pagefind search component for Sphinx."
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A sphinx extension for designing beautiful, view size responsive web components.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.9M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>232</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "Pagefind search component for Sphinx."
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A Sphinx extension that builds an HTML gallery of examples from any set of Python scripts.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>570.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>568.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>456</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "Pagefind search component for Sphinx."
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Sphinx directive to add unselectable prompt</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>415.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>406k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>52</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "Pagefind search component for Sphinx."
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Open external links in new tabs of the browser in Sphinx HTML documents</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>26k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>25.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>

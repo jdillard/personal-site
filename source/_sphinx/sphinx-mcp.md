@@ -16,7 +16,7 @@ description: "Sphinx extension for documenting MCP tools, prompts, resources and
 <section class="sphinx-prose">
 <p class="sphinx-lede">Sphinx extension for documenting MCP tools, prompts, resources and resource templates.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>496<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>511<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>-</dd></div>
     <div><dt>Latest</dt><dd>0.1.4<small>Sep 2026</small></dd></div>
     <div><dt>Score</dt><dd>4<small>/10</small></dd></div>
@@ -52,7 +52,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
       </p>
       <p class="sphinx-summary">Sphinx extension that provides domains for documenting HTTP and WebSocket APIs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>581k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>571.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>62</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -66,7 +66,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Support for using Sphinx on JSDoc-documented JS code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>23.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>288</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -80,7 +80,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
       </p>
       <p class="sphinx-summary">Sphinx extension to enable documenting PHP code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>21.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>21.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>21</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -94,7 +94,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
       </p>
       <p class="sphinx-summary">Sphinx Domain for Modern CMake</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>16.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>15.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>33</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Automatic documentation generation via EmmyLua/LuaLs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>13.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>13.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>22</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -122,7 +122,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
       </p>
       <p class="sphinx-summary">Chapel domain for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>30.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>29.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>9</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>

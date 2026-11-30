@@ -29,7 +29,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Allows embedding of HTML5 videos in sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>208.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>206.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>51</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -43,7 +43,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx SVG to PDF or PNG converter extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>186.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>182.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>30</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">An extension to use emoji codes in your Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>162.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>158.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>55</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;youtube&quot; extension.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>151.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>147.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>55</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx Extension adding support for custom favicons</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>138.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>134.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>25</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to convert ASCII diagrams to SVGs with Svgbob.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>15.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>15k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Embed asciinema casts in your Sphinx docs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>23.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>22.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>23</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -127,7 +127,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A sphinx role allowing you to embed icons from over 200,000 open-source vector icons.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>12.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>12.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -155,7 +155,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Automatic per-page Open Graph image and description selection for Sphinx, on top of sphinxext-opengraph.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>4.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -169,7 +169,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">oEmbed client for Python.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>8</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -197,7 +197,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for adding the Nekochan(cat) emoji to documents.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>502<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>528<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>33</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">MathJax offline support for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>13k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>12.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Dec 2022</dd></div>
       </dl>
@@ -225,7 +225,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A sphinx custom role to embed inline fontawesome incon in the latex and html outputs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Mar 2023</dd></div>
       </dl>
@@ -253,7 +253,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Embed Stlite frame into Sphinx documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>911<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>886<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -267,7 +267,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx builder that writes Microsoft Word (.docx) documents directly, with native Word equations</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>864<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>884<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -281,7 +281,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">This packages contains the Proof sphinx extension, which provides directives to typeset theorems, lemmas, proofs, etc.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>696<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>708<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -295,7 +295,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx extension for embedding LilyPond scores</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>501<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>544<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Oct 2025</dd></div>
       </dl>
@@ -309,7 +309,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include images and data files created by commands or code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>437<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>442<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -323,7 +323,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for embedding pyrepl-web Python REPLs in documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>388<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>387<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -337,7 +337,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add support for colorschemed images.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>358<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>379<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -351,7 +351,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Embed interactive LikeC4 architecture views (including dynamic-view sequences) in Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>347<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>315<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to embed images, download files, CSSs, and JSs into a single HTML file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>291<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>310<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -379,7 +379,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Resize images in Sphinx documents/pages to thumbnails</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>167<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>178<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -393,7 +393,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Click-to-enlarge images for Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>166<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>168<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -407,7 +407,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">The TheoWorks Sphinx extension that emits theoworks-schema.json and the optional diagram-image and computed-directive-result manifests</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>155<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>156<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -421,7 +421,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Render native Typst math as MathML in Sphinx HTML builds</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>142<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>141<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -435,7 +435,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx-Needs extension for SVG diagrams with clickable need links</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>132<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>133<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -449,7 +449,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx extension providing a zoomable-figure directive with pan, zoom, and fullscreen support</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>117<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>121<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -463,7 +463,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to integrate Viewer.js for image zooming into Sphinx documentation (designed for JupyterBook v1).</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>106<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>120<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -477,7 +477,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx extension to embed Pyxel apps in HTML docs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>102<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>105<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -491,7 +491,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to embed UMLet diagrams</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jan 2024</dd></div>
       </dl>
@@ -519,7 +519,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Render QR code image on Sphinx document.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>339<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>352<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -533,7 +533,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx extension to make svg images inline</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>337<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>352<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Apr 2025</dd></div>
       </dl>
@@ -547,7 +547,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Embed Disqus comments in Sphinx documents/pages.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>181<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>187<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Jul 2024</dd></div>
       </dl>
@@ -561,7 +561,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">This Sphinx extension allows for automatically minimizing build dir images, most useful when only used for CI.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>127<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>136<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jan 2025</dd></div>
       </dl>
@@ -617,7 +617,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;visio&quot; extension; embed MS-Visio file (.vsd, .vsdx)</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>859<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>861<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>10</dd></div>
         <div><dt>Released</dt><dd>May 2016</dd></div>
       </dl>
@@ -631,7 +631,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A sphinx custom role to embed inline btn which is an icon in a guilabel in the latex and html outputs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>597<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>562<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Mar 2023</dd></div>
       </dl>
@@ -645,7 +645,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to embed source code blocks directly into documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>205<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>222<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -659,23 +659,9 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx fontawesome wrapper for SVG format</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>192<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>199<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/atsphinx-pythontutor">atsphinx-pythontutor</a></h3>
-<span class="sphinx-score" title="score out of 10">2</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
-      <p class="sphinx-summary">Embedding iframe from https://pythontutor.com</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>181<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>1</dd></div>
-        <div><dt>Released</dt><dd>Sep 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -687,9 +673,23 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">No description on PyPI.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>181<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>198<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/atsphinx-pythontutor">atsphinx-pythontutor</a></h3>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
+      <p class="sphinx-summary">Embedding iframe from https://pythontutor.com</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>191<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>1</dd></div>
+        <div><dt>Released</dt><dd>Sep 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -701,9 +701,23 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Create image galleries with Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>136<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>145<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2023</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-scalebybuilder">sphinxcontrib-scalebybuilder</a></h3>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
+      <p class="sphinx-summary">Sphinx scale image by builder extension</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>101<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Jan 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -715,7 +729,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Embedding diagrams rendered with Graphviz.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>315<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>324<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jan 2020</dd></div>
       </dl>
@@ -729,7 +743,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">GraphML charts embedding extension for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>262<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>247<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2019</dd></div>
       </dl>
@@ -743,7 +757,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Embedding diagrams rendered with inheritance_diagram.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>168<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>177<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jan 2020</dd></div>
       </dl>
@@ -757,7 +771,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;cacoo&quot; extension; embed diagram from cacoo</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>151<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>154<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Apr 2018</dd></div>
       </dl>
@@ -771,7 +785,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Embed PlantUML, DOT, etc. diagrams in your documentation using Gravizo.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>144<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>143<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2020</dd></div>
       </dl>
@@ -785,7 +799,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for embedding interactive demo using The Python Playground</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>117<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>125<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jun 2021</dd></div>
       </dl>
@@ -799,7 +813,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;astah&quot; extension; embed diagram by using astah</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>113<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>116<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jun 2015</dd></div>
       </dl>
@@ -813,7 +827,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Embed HTML content by URL from eEmbed consumer</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>107<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>114<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2023</dd></div>
       </dl>
@@ -827,23 +841,9 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Embed images directly into generated html docs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>102<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>104<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2018</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-scalebybuilder">sphinxcontrib-scalebybuilder</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
-      <p class="sphinx-summary">Sphinx scale image by builder extension</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>96<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Jan 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -855,23 +855,9 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;Google Drive&quot; extension; embed images on Google Drive</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>90<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>92<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2018</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-embedding">sphinxcontrib.embedding</a></h3>
-<span class="sphinx-score" title="score out of 10">0</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
-      <p class="sphinx-summary">iframe embedding</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>87<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Sep 2021</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -883,9 +869,23 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Add your favorite vendor-ads embed code to your documentation pages.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>86<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>91<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2021</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-embedding">sphinxcontrib.embedding</a></h3>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
+      <p class="sphinx-summary">iframe embedding</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>90<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Released</dt><dd>Sep 2021</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -911,7 +911,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx extension that embeds Imgur images, albums, and their metadata in documents.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>70<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>72<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Oct 2016</dd></div>
       </dl>
@@ -925,7 +925,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Add your favorite vendor-analytics embed code to your documentation pages.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>63<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>68<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2021</dd></div>
       </dl>
@@ -939,7 +939,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Embed Imgur images and albums in Sphinx documents/pages.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>60<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>63<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Dec 2021</dd></div>
       </dl>
@@ -953,7 +953,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Add your favorite vendor comments embed code to your documentation pages.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>57<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>58<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Mar 2021</dd></div>
       </dl>
@@ -967,7 +967,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Add image/font responsive icons to your Sphinx sidebar toctree</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>55<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>56<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Mar 2021</dd></div>
       </dl>
@@ -981,7 +981,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">The Sphinx extension embedding a Sage cell into a webpage</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>46<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>47<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Dec 2015</dd></div>
       </dl>
@@ -995,7 +995,7 @@ permalink: /sphinx/media
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span><span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-jsmath is a sphinx extension which renders displayed maths in HTML via JavaScript</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>18.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>17.8M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>

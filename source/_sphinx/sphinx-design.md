@@ -16,7 +16,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
 <section class="sphinx-prose">
 <p class="sphinx-lede">A sphinx extension for designing beautiful, view size responsive web components.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>3M<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>2.9M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>232</dd></div>
     <div><dt>Latest</dt><dd>0.8.0<small>Nov 2026</small></dd></div>
     <div><dt>Score</dt><dd>9<small>/10</small></dd></div>
@@ -25,7 +25,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>July 2021 (23 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-lumina-theme">sphinx-lumina-theme</a>, <a class="fancy-link" href="/sphinx/mpl-sphinx-theme">mpl-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/gp-sphinx">gp-sphinx</a>, <a class="fancy-link" href="/sphinx/sphinx-design-elements">sphinx-design-elements</a>, <a class="fancy-link" href="/sphinx/ccpbiosim-sphinx-theme">ccpbiosim-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/ou-book-theme">ou-book-theme</a>, <a class="fancy-link" href="/sphinx/t-doc-common">t-doc-common</a>, <a class="fancy-link" href="/sphinx/sphinx-icalendar">sphinx-icalendar</a>, <a class="fancy-link" href="/sphinx/myst-sphinx-gallery">myst-sphinx-gallery</a>, <a class="fancy-link" href="/sphinx/sphinxnotes-project">sphinxnotes-project</a>, <a class="fancy-link" href="/sphinx/xara-sphinx-gallery">xara-sphinx-gallery</a>, <a class="fancy-link" href="/sphinx/mr-theme">mr-theme</a> and 3 more</td></tr><tr><th>GitHub</th><td>16 open issues · 5 open pull requests · 77 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/layout">Layout &amp; Components</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>July 2021 (23 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-lumina-theme">sphinx-lumina-theme</a>, <a class="fancy-link" href="/sphinx/mpl-sphinx-theme">mpl-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/gp-sphinx">gp-sphinx</a>, <a class="fancy-link" href="/sphinx/sphinx-design-elements">sphinx-design-elements</a>, <a class="fancy-link" href="/sphinx/t-doc-common">t-doc-common</a>, <a class="fancy-link" href="/sphinx/ou-book-theme">ou-book-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-icalendar">sphinx-icalendar</a>, <a class="fancy-link" href="/sphinx/ccpbiosim-sphinx-theme">ccpbiosim-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/myst-sphinx-gallery">myst-sphinx-gallery</a>, <a class="fancy-link" href="/sphinx/sphinxnotes-project">sphinxnotes-project</a>, <a class="fancy-link" href="/sphinx/xara-sphinx-gallery">xara-sphinx-gallery</a>, <a class="fancy-link" href="/sphinx/mr-theme">mr-theme</a> and 3 more</td></tr><tr><th>GitHub</th><td>16 open issues · 5 open pull requests · 77 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-design.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/executablebooks/sphinx-design" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-design/" rel="noopener">PyPI</a>
@@ -57,7 +57,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A Sphinx extension that builds an HTML gallery of examples from any set of Python scripts.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>570.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>568.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>456</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Sphinx directive to add unselectable prompt</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>415.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>406k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>52</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Open external links in new tabs of the browser in Sphinx HTML documents</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>26k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>25.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "A sphinx extension for designing beautiful, view size responsive w
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A defined interface for working with a cache of jupyter notebooks.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>733.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>721.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>60</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>

@@ -18,7 +18,7 @@ robots: noindex
 <section class="sphinx-prose">
 <p class="sphinx-lede">Sphinx extension that adds traceability within documentation</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>54<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>58<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>0</dd></div>
     <div><dt>Latest</dt><dd>0.2.0<small>Jul 2020</small></dd></div>
     <div><dt>Score</dt><dd>0<small>/10</small></dd></div>
@@ -45,7 +45,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx needs extension for managing needs/requirements and specifications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>292.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>284.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -59,7 +59,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Mount external sources into a Sphinx build without copying or symlinking</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>64.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>62.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -73,7 +73,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx extension for showing test results and test environment information inside sphinx documentations</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -87,7 +87,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx plugin which renders a OpenAPI specification with Swagger</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>56.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>55.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>12</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -115,7 +115,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx traceability extension (Melexis fork)</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>4.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>26</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>

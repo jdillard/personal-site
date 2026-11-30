@@ -52,7 +52,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Markdown to RST converter.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>183.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>178.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>115</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -80,7 +80,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Check for stylistic and formal issues in .rst and .py files included in the documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>476.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>465.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>105</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -94,7 +94,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx utility that make it easy to translate and to apply translation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>170.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>168.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>81</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Sphinx objects.inv Inspection/Manipulation Tool</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>123k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>120.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>91</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -122,7 +122,7 @@ Source = &quot;https://github.com/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre><
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A tool for authoring Sphinx themes with a simple (opinionated) workflow.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>33</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>

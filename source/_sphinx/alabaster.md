@@ -16,7 +16,7 @@ description: "A light, configurable Sphinx theme"
 <section class="sphinx-prose">
 <p class="sphinx-lede">A light, configurable Sphinx theme</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p><p class="sphinx-note">Sphinx installs this theme as one of its own dependencies, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>18.6M<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>18.3M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>781</dd></div>
     <div><dt>Latest</dt><dd>1.0.0<small>Jul 2024</small></dd></div>
     <div><dt>Score</dt><dd>-<small>bundled</small></dd></div>
@@ -43,7 +43,7 @@ description: "A light, configurable Sphinx theme"
       </p>
       <p class="sphinx-summary">Read the Docs theme for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5.1k</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "A light, configurable Sphinx theme"
       </p>
       <p class="sphinx-summary">A clean customisable Sphinx documentation theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.4M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3.6k</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "A light, configurable Sphinx theme"
       </p>
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>836.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "A light, configurable Sphinx theme"
       </p>
       <p class="sphinx-summary">A clean, responsive, and customizable Sphinx documentation theme with light/dark mode.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>180.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>177.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>322</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "A light, configurable Sphinx theme"
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">🌈 Drop-in replacement for Click to make user-friendly and colorful CLI</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>127.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>127k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>124</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>

@@ -18,7 +18,7 @@ robots: noindex
 <section class="sphinx-prose">
 <p class="sphinx-lede">Sphinx demo.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>30<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>32<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>0</dd></div>
     <div><dt>Latest</dt><dd>0.0.1<small>Apr 2022</small></dd></div>
     <div><dt>Score</dt><dd>0<small>/10</small></dd></div>
@@ -45,7 +45,7 @@ robots: noindex
       </p>
       <p class="sphinx-summary">Read the Docs theme for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5.1k</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -59,7 +59,7 @@ robots: noindex
       </p>
       <p class="sphinx-summary">A clean customisable Sphinx documentation theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.4M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3.6k</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -87,7 +87,7 @@ robots: noindex
       </p>
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>836.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -101,7 +101,7 @@ robots: noindex
       </p>
       <p class="sphinx-summary">A clean, responsive, and customizable Sphinx documentation theme with light/dark mode.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>180.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>177.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>322</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -115,7 +115,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">🌈 Drop-in replacement for Click to make user-friendly and colorful CLI</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>127.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>127k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>124</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>

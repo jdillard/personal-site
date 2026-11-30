@@ -29,7 +29,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for linking to your project&#x27;s issue tracker</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>179.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>179.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>62</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -43,7 +43,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Build a sphinx changelog from GitHub Releases</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>32.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>31.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>29</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Contributors extension for Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>11.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>11.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>10</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Get the &quot;last updated&quot; time for each Sphinx page from Git</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>467k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>458.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>58</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -85,7 +85,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Add support for multiple versions to sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>96.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>95.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>187</dd></div>
         <div><dt>Released</dt><dd>Oct 2024</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">An RST directive for injecting a Towncrier-generated changelog draft containing fragments for the unreleased (next) project version</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>94.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>91.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>20</dd></div>
         <div><dt>Released</dt><dd>Feb 2025</dd></div>
       </dl>
@@ -113,7 +113,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">tools to supplement packaging Python releases</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>36k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>35.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -121,13 +121,13 @@ permalink: /sphinx/project-info
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/gp-sphinx">gp-sphinx</a></h3>
-<span class="sphinx-score" title="score out of 10">5</span>      </div>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Shared Sphinx documentation platform for git-pull projects</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>9.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -141,7 +141,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Tailwind v4 port of the Furo Sphinx theme for git-pull project documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -155,7 +155,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Furo child theme for git-pull project documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -183,7 +183,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Organize changelog directives in Sphinx docs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>64.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>64.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>15</dd></div>
         <div><dt>Released</dt><dd>Jul 2019</dd></div>
       </dl>
@@ -197,7 +197,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">versionremoved and removed-in directives for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>14.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>14.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">GitHub source code links and syntax highlighting for Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>11.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>11.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>May 2024</dd></div>
       </dl>
@@ -239,9 +239,23 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">CHANgelog GOvernor for Your Project</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>878<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>985<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxnotes-recentupdate">sphinxnotes-recentupdate</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
+      <p class="sphinx-summary">Display recent document updates from Git in Sphinx documentation</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>330<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>3</dd></div>
+        <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -253,7 +267,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Working with GitLab pipelines - pipeline configuration files, convert pipeline runs to (OTLP) traces.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>380<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>314<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -267,23 +281,9 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Working with GitHub pipelines - workflow files, action files, convert pipeline runs to (OTLP) traces.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>370<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>303<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxnotes-recentupdate">sphinxnotes-recentupdate</a></h3>
-<span class="sphinx-score" title="score out of 10">4</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
-      <p class="sphinx-summary">Display recent document updates from Git in Sphinx documentation</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>313<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>3</dd></div>
-        <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -295,7 +295,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">A collection of Sphinx utilities related to Python packaging.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>484<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>494<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Aug 2025</dd></div>
       </dl>
@@ -309,7 +309,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to build changelog-style timelines</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>78<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>82<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -323,7 +323,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Link to GitHub issues, pull requests, commits and users from Sphinx docs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>5.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>Apr 2020</dd></div>
       </dl>
@@ -351,7 +351,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Keep your sphinx docs in sync with your code.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>341<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>343<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Jun 2024</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Wrapper git to automate running scripts.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>334<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>345<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>May 2022</dd></div>
       </dl>
@@ -379,7 +379,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">sphinx-github-role</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>237<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>251<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>Nov 2021</dd></div>
       </dl>
@@ -393,7 +393,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">literalinclude from git repository.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>215<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>225<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Oct 2021</dd></div>
       </dl>
@@ -407,7 +407,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Sphinx extension to put a GitHub Ribbon to each HTML pages</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>161<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>166<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Nov 2016</dd></div>
       </dl>
@@ -421,7 +421,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Sphinx extension to provide data obtained from &quot;git log&quot; in the Sphinx page rendering context.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>85<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>86<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Mar 2021</dd></div>
       </dl>
@@ -435,7 +435,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Project Git Changelog for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>62<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>63<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2019</dd></div>
       </dl>
@@ -449,7 +449,7 @@ permalink: /sphinx/project-info
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include code from git repository</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>37<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>39<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>May 2022</dd></div>
       </dl>

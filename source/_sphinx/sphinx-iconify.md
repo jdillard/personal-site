@@ -16,7 +16,7 @@ description: "A sphinx role allowing you to embed icons from over 200,000 open-s
 <section class="sphinx-prose">
 <p class="sphinx-lede">A sphinx role allowing you to embed icons from over 200,000 open-source vector icons.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>12.7k<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>12.3k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>6</dd></div>
     <div><dt>Latest</dt><dd>0.3.0<small>Dec 2025</small></dd></div>
     <div><dt>Score</dt><dd>6<small>/10</small></dd></div>
@@ -52,7 +52,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Allows embedding of HTML5 videos in sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>208.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>206.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>51</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -66,7 +66,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx SVG to PDF or PNG converter extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>186.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>182.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>30</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -80,7 +80,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">An extension to use emoji codes in your Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>162.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>158.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>55</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -94,7 +94,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;youtube&quot; extension.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>151.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>147.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>55</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx Extension adding support for custom favicons</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>138.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>134.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>25</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -122,7 +122,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to convert ASCII diagrams to SVGs with Svgbob.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>15.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>15k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>

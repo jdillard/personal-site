@@ -16,7 +16,7 @@ description: "Chalice route reStructuredText autodoc directive for docutils/Sphi
 <section class="sphinx-prose">
 <p class="sphinx-lede">Chalice route reStructuredText autodoc directive for docutils/Sphinx.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>224<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>239<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>-</dd></div>
     <div><dt>Latest</dt><dd>0.3<small>Feb 2018</small></dd></div>
     <div><dt>Score</dt><dd>1<small>/10</small></dd></div>
@@ -52,7 +52,7 @@ Source = &quot;https://&lt;host&gt;/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Render Python type hints in Sphinx autodoc documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>588</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -66,7 +66,7 @@ Source = &quot;https://&lt;host&gt;/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension that automatically documents click applications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.6M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.5M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>223</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -94,7 +94,7 @@ Source = &quot;https://&lt;host&gt;/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx Doxygen renderer</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>895.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>871.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>814</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ Source = &quot;https://&lt;host&gt;/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx API documentation generator</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>563.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>551.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>497</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -122,7 +122,7 @@ Source = &quot;https://&lt;host&gt;/&lt;owner&gt;/&lt;repo&gt;&quot;</code></pre
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">OpenAPI (fka Swagger) spec renderer for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>226.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>223.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>127</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>

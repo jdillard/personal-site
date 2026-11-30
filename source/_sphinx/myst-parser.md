@@ -16,7 +16,7 @@ description: "An extended CommonMark compliant parser,"
 <section class="sphinx-prose">
 <p class="sphinx-lede">An extended CommonMark compliant parser,</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>6.1M<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>6M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>907</dd></div>
     <div><dt>Latest</dt><dd>5.2.0<small>Nov 2026</small></dd></div>
     <div><dt>Score</dt><dd>9<small>/10</small></dd></div>
@@ -25,7 +25,7 @@ description: "An extended CommonMark compliant parser,"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/markdown-parser" rel="noopener">markdown-parser</a>, <a class="fancy-link" href="https://github.com/topics/docutils" rel="noopener">docutils</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>March 2020 (71 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/myst-nb">myst-nb</a>, <a class="fancy-link" href="/sphinx/rinohtype">rinohtype</a>, <a class="fancy-link" href="/sphinx/sphinx-github-changelog">sphinx-github-changelog</a>, <a class="fancy-link" href="/sphinx/runestone">runestone</a>, <a class="fancy-link" href="/sphinx/gp-sphinx">gp-sphinx</a>, <a class="fancy-link" href="/sphinx/sphinx-design-elements">sphinx-design-elements</a>, <a class="fancy-link" href="/sphinx/ou-book-theme">ou-book-theme</a>, <a class="fancy-link" href="/sphinx/t-doc-common">t-doc-common</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-rust">sphinxcontrib-rust</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-yamcs">sphinxcontrib-yamcs</a>, <a class="fancy-link" href="/sphinx/sphinx-external-toc-strict">sphinx-external-toc-strict</a>, <a class="fancy-link" href="/sphinx/kedro-sphinx-theme">kedro-sphinx-theme</a> and 14 more</td></tr><tr><th>GitHub</th><td>82 open issues · 24 open pull requests · 261 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/markdown">Markdown &amp; Notebooks</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/markdown-parser" rel="noopener">markdown-parser</a>, <a class="fancy-link" href="https://github.com/topics/docutils" rel="noopener">docutils</a>, <a class="fancy-link" href="https://github.com/topics/sphinx" rel="noopener">sphinx</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-extension" rel="noopener">sphinx-extension</a></td></tr><tr><th>First released</th><td>March 2020 (71 releases)</td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/myst-nb">myst-nb</a>, <a class="fancy-link" href="/sphinx/rinohtype">rinohtype</a>, <a class="fancy-link" href="/sphinx/sphinx-github-changelog">sphinx-github-changelog</a>, <a class="fancy-link" href="/sphinx/gp-sphinx">gp-sphinx</a>, <a class="fancy-link" href="/sphinx/runestone">runestone</a>, <a class="fancy-link" href="/sphinx/sphinx-design-elements">sphinx-design-elements</a>, <a class="fancy-link" href="/sphinx/t-doc-common">t-doc-common</a>, <a class="fancy-link" href="/sphinx/ou-book-theme">ou-book-theme</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-rust">sphinxcontrib-rust</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-yamcs">sphinxcontrib-yamcs</a>, <a class="fancy-link" href="/sphinx/sphinx-external-toc-strict">sphinx-external-toc-strict</a>, <a class="fancy-link" href="/sphinx/kedro-sphinx-theme">kedro-sphinx-theme</a> and 14 more</td></tr><tr><th>GitHub</th><td>82 open issues · 24 open pull requests · 261 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://myst-parser.readthedocs.io" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/executablebooks/myst-parser" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/myst-parser/" rel="noopener">PyPI</a>
@@ -43,7 +43,7 @@ description: "An extended CommonMark compliant parser,"
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Jupyter Notebook Sphinx reader built on top of the MyST markdown parser.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>700.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>690.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>242</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "An extended CommonMark compliant parser,"
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Markdown to RST converter.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>183.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>178.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>115</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "An extended CommonMark compliant parser,"
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Jupyter Notebook Tools for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>942.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>925.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>473</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "An extended CommonMark compliant parser,"
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>454.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>451.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>80</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "An extended CommonMark compliant parser,"
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>9.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "An extended CommonMark compliant parser,"
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A defined interface for working with a cache of jupyter notebooks.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>733.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>721.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>60</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>

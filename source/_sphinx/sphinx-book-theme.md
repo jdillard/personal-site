@@ -16,7 +16,7 @@ description: "A clean book theme for scientific explanations and documentation w
 <section class="sphinx-prose">
 <p class="sphinx-lede">A clean book theme for scientific explanations and documentation with Sphinx</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>858.7k<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>836.7k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>495</dd></div>
     <div><dt>Latest</dt><dd>1.4.0<small>Jul 2026</small></dd></div>
     <div><dt>Score</dt><dd>9<small>/10</small></dd></div>
@@ -25,7 +25,7 @@ description: "A clean book theme for scientific explanations and documentation w
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a></td></tr><tr><th>First released</th><td>April 2020 (79 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-exercise">sphinx-exercise</a>, <a class="fancy-link" href="/sphinx/quantecon-book-theme">quantecon-book-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-orange-book-theme">sphinx-orange-book-theme</a>, <a class="fancy-link" href="/sphinx/ou-book-theme">ou-book-theme</a>, <a class="fancy-link" href="/sphinx/t-doc-common">t-doc-common</a>, <a class="fancy-link" href="/sphinx/turingq-sphinx-theme">turingq-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/plone-sphinx-theme">plone-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/xyzstyle">xyzstyle</a></td></tr><tr><th>GitHub</th><td>101 open issues · 24 open pull requests · 217 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a></td></tr><tr><th>First released</th><td>April 2020 (79 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-exercise">sphinx-exercise</a>, <a class="fancy-link" href="/sphinx/quantecon-book-theme">quantecon-book-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-orange-book-theme">sphinx-orange-book-theme</a>, <a class="fancy-link" href="/sphinx/t-doc-common">t-doc-common</a>, <a class="fancy-link" href="/sphinx/ou-book-theme">ou-book-theme</a>, <a class="fancy-link" href="/sphinx/turingq-sphinx-theme">turingq-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/plone-sphinx-theme">plone-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/xyzstyle">xyzstyle</a></td></tr><tr><th>GitHub</th><td>101 open issues · 24 open pull requests · 217 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-book-theme.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/executablebooks/sphinx-book-theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-book-theme/" rel="noopener">PyPI</a>
@@ -43,7 +43,7 @@ description: "A clean book theme for scientific explanations and documentation w
       </p>
       <p class="sphinx-summary">Read the Docs theme for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5.1k</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "A clean book theme for scientific explanations and documentation w
       </p>
       <p class="sphinx-summary">A clean customisable Sphinx documentation theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.4M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3.6k</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "A clean book theme for scientific explanations and documentation w
       </p>
       <p class="sphinx-summary">A clean, responsive, and customizable Sphinx documentation theme with light/dark mode.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>180.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>177.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>322</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "A clean book theme for scientific explanations and documentation w
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">🌈 Drop-in replacement for Click to make user-friendly and colorful CLI</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>127.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>127k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>124</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "A clean book theme for scientific explanations and documentation w
       </p>
       <p class="sphinx-summary">Adaptation of mkdocs-material theme for the Sphinx documentation system</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>119.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>119.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>264</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>

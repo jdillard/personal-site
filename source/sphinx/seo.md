@@ -29,7 +29,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">The extension for Sphinx documentation projects that handle redirects for moved pages. It generates HTML pages with meta refresh redirects to the new page location to prevent 404 errors if you rename or move your documents.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>666.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>654.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>16</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -43,7 +43,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sitemap generator for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>486.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>479.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>64</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to enable OGP support</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>541.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>543k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>91</dd></div>
         <div><dt>Released</dt><dd>Aug 2025</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension to build a 404 page with absolute URLs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>508.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>501.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>74</dd></div>
         <div><dt>Released</dt><dd>Jan 2025</dd></div>
       </dl>
@@ -85,7 +85,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx Extension that redirects non-existent pages to working pages</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>272.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>269.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>39</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">llms-full.txt generator for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>65.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>64.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>34</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -127,7 +127,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Add support for multiple versions to sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>96.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>95.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>187</dd></div>
         <div><dt>Released</dt><dd>Oct 2024</dd></div>
       </dl>
@@ -141,7 +141,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">An RST directive for injecting a Towncrier-generated changelog draft containing fragments for the unreleased (next) project version</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>94.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>91.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>20</dd></div>
         <div><dt>Released</dt><dd>Feb 2025</dd></div>
       </dl>
@@ -155,7 +155,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx Extension that redirects non-existent pages to working pages</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>32.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>32.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -169,7 +169,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension to make documentation LLM-friendly</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>11k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -183,7 +183,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">A versions menu for Sphinx-based documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>30</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -197,7 +197,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sitemap generator for Sphinx — Sphinx 8.1+ idioms, parallel-build safe</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">OpenGraph and Twitter meta-tag emission for Sphinx — matplotlib-free</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -225,7 +225,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">LLM-friendly documentation outputs for Sphinx — llms.txt, llms-full.txt, docs.json, per-page Markdown</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -239,7 +239,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">An orange version of sphinx-book-theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>5.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -253,7 +253,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Automatic per-page Open Graph image and description selection for Sphinx, on top of sphinxext-opengraph.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>4.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -267,7 +267,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Ship entire project source code and directory tree with your Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -295,7 +295,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension for adding the European Commission&#x27;s AI-generated content labels to documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>532<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>533<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -309,23 +309,9 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">llms-full.txt generator for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>475<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>474<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-rag">doxtr-rag</a></h3>
-<span class="sphinx-score" title="score out of 10">4</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
-      <p class="sphinx-summary">Multi-tenant, fail-closed Sphinx RAG extension for the doxtr ecosystem (dual-store ChromaDB knowledge base with security-classified xlinks).</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>358<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -337,9 +323,23 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Generate social media cards for documentation pages with Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>348<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>372<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-rag">doxtr-rag</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
+      <p class="sphinx-summary">Multi-tenant, fail-closed Sphinx RAG extension for the doxtr ecosystem (dual-store ChromaDB knowledge base with security-classified xlinks).</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>356<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -351,7 +351,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">A clean Sphinx theme with phosphor-green / UV-violet dual-accent color system</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>315<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>323<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension that adds AI assistant features to documentation pages</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>312<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>321<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -379,7 +379,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to show the version of an external package through a special syntax in the documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>277<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>271<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -393,7 +393,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension that adds the cookieless Privatus Analytics tracking script to HTML builds.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>241<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>237<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -407,7 +407,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension that submits your docs to AgentReady after every build, making them instantly queryable by AI agents via MCP.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>161<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>157<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -435,7 +435,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension that sends doc usage events to an analytics system.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>117<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>115<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -449,7 +449,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension to build versionsed docs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -463,7 +463,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Feedback widget for Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>925<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>940<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2025</dd></div>
       </dl>
@@ -477,7 +477,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">xyzstyle 主题 - 基于 sphinx-book-theme 的现代 Sphinx 文档主题</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>356<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>389<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -491,37 +491,9 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Simple RSS feed generator based Open Graph.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>215<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>224<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Dec 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/omnes-flores">omnes-flores</a></h3>
-<span class="sphinx-score" title="score out of 10">3</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
-      <p class="sphinx-summary">omnes-flores: A Unified NLP Framework for LLMs</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>73<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>1</dd></div>
-        <div><dt>Released</dt><dd>Aug 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-phoebe-theme">sphinx-phoebe-theme</a></h3>
-<span class="sphinx-score" title="score out of 10">3</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-theme">theme</span>
-<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
-      <p class="sphinx-summary">Modern, responsive Sphinx theme with AI chat and feedback widgets</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>72<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -533,9 +505,37 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx client-side redirects for removed HTML anchors</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>70<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>74<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-phoebe-theme">sphinx-phoebe-theme</a></h3>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-theme">theme</span>
+<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
+      <p class="sphinx-summary">Modern, responsive Sphinx theme with AI chat and feedback widgets</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>73<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Feb 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/omnes-flores">omnes-flores</a></h3>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
+      <p class="sphinx-summary">omnes-flores: A Unified NLP Framework for LLMs</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>72<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>1</dd></div>
+        <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -561,7 +561,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension to render global site tag of Google.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Sep 2022</dd></div>
       </dl>
@@ -575,7 +575,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension for plausible.io analytics</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>4.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Oct 2022</dd></div>
       </dl>
@@ -603,7 +603,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension that allows building versioned docs for self-hosting.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>739<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>730<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>17</dd></div>
         <div><dt>Released</dt><dd>Jul 2019</dd></div>
       </dl>
@@ -631,7 +631,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension and command to add a versions menu to Doctr-deployed documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>323<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>347<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>30</dd></div>
         <div><dt>Released</dt><dd>Mar 2021</dd></div>
       </dl>
@@ -645,7 +645,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to manage versioned documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>305<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>323<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Dec 2023</dd></div>
       </dl>
@@ -659,7 +659,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Support article tpye&#x27;s properties of Open Graph for Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>269<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>277<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>May 2023</dd></div>
       </dl>
@@ -673,7 +673,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">道域</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>101<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>107<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Mar 2024</dd></div>
       </dl>
@@ -687,7 +687,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Apple Developer Connection theme for Sphinx, 2015 version.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>435<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>419<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Mar 2020</dd></div>
       </dl>
@@ -701,7 +701,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension to show commit history in version control system</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>125<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>127<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Apr 2020</dd></div>
       </dl>
@@ -715,9 +715,23 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Pangeo&#x27;s customized version of the Sphinx Book Theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>114<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>121<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Sep 2022</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-autox">sphinxext-autox</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Customised version of sphinx.ext.autodoc and sphinx.ext.autosummary</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>112<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Released</dt><dd>Apr 2021</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -729,23 +743,9 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">A sphinx extension for documenting IETF Internet-Draft versions</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>102<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>110<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jun 2021</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-autox">sphinxext-autox</a></h3>
-<span class="sphinx-score" title="score out of 10">0</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Customised version of sphinx.ext.autodoc and sphinx.ext.autosummary</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>86<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Apr 2021</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -757,7 +757,7 @@ permalink: /sphinx/seo
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Add your favorite vendor-analytics embed code to your documentation pages.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>63<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>68<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2021</dd></div>
       </dl>

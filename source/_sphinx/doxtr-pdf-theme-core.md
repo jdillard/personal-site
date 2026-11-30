@@ -16,16 +16,16 @@ description: "Core PDF layout engine and AST flatteners for Doxtr themes."
 <section class="sphinx-prose">
 <p class="sphinx-lede">Core PDF layout engine and AST flatteners for Doxtr themes.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>732<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>730<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>0</dd></div>
-    <div><dt>Latest</dt><dd>1.1.11<small>Sep 2026</small></dd></div>
+    <div><dt>Latest</dt><dd>2.0.0<small>Nov 2026</small></dd></div>
     <div><dt>Score</dt><dd>4<small>/10</small></dd></div>
   </dl>
 
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>August 2026 (17 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>September 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>First released</th><td>August 2026 (18 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a></td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/doxtr-pdf-theme-aubergine">doxtr-pdf-theme-aubergine</a></td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://github.com/doxtr/doxtr-pdf-theme-core" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/doxtr-pdf-theme-core/" rel="noopener">PyPI</a>
@@ -43,7 +43,7 @@ description: "Core PDF layout engine and AST flatteners for Doxtr themes."
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to build Atlassian Confluence Storage Markup</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>256.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>248.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>352</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "Core PDF layout engine and AST flatteners for Doxtr themes."
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>454.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>451.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>80</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "Core PDF layout engine and AST flatteners for Doxtr themes."
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx SVG to PDF or PNG converter extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>186.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>182.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>30</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "Core PDF layout engine and AST flatteners for Doxtr themes."
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>22.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>532</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "Core PDF layout engine and AST flatteners for Doxtr themes."
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">An easy to use PDF Builder for Sphinx with a modern PDF-Theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>65.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>63.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>55</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "Core PDF layout engine and AST flatteners for Doxtr themes."
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A tool for authoring Sphinx themes with a simple (opinionated) workflow.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>33</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -133,8 +133,8 @@ description: "Core PDF layout engine and AST flatteners for Doxtr themes."
   "codeRepository": "https://github.com/doxtr/doxtr-pdf-theme-core",
   "url": "https://pypi.org/project/doxtr-pdf-theme-core/",
   "license": "MIT",
-  "version": "1.1.11",
-  "dateModified": "2026-09-19",
+  "version": "2.0.0",
+  "dateModified": "2026-11-30",
   "keywords": [
     "Sphinx",
     "Sphinx extension",

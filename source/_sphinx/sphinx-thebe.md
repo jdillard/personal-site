@@ -16,7 +16,7 @@ description: "Integrate interactive code blocks into your documentation with The
 <section class="sphinx-prose">
 <p class="sphinx-lede">Integrate interactive code blocks into your documentation with Thebe and Binder.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>125.1k<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>122.3k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>30</dd></div>
     <div><dt>Latest</dt><dd>0.3.1<small>Feb 2024</small></dd></div>
     <div><dt>Score</dt><dd>6<small>/10</small></dd></div>
@@ -52,7 +52,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -66,7 +66,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Jupyter Notebook Sphinx reader built on top of the MyST markdown parser.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>700.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>690.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>242</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -80,7 +80,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Markdown to RST converter.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>183.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>178.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>115</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -94,7 +94,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Jupyter Notebook Tools for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>942.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>925.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>473</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -108,7 +108,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>454.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>451.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>80</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -122,7 +122,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>9.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>

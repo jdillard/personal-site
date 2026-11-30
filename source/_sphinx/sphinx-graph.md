@@ -16,7 +16,7 @@ description: "'Sphinx-Graph' is a plain-text, VCS-friendly, requirements managem
 <section class="sphinx-prose">
 <p class="sphinx-lede">&#x27;Sphinx-Graph&#x27; is a plain-text, VCS-friendly, requirements management tool.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>282<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>303<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>13</dd></div>
     <div><dt>Latest</dt><dd>0.3.4<small>Apr 2026</small></dd></div>
     <div><dt>Score</dt><dd>5<small>/10</small></dd></div>
@@ -43,7 +43,7 @@ description: "'Sphinx-Graph' is a plain-text, VCS-friendly, requirements managem
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx needs extension for managing needs/requirements and specifications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>292.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>284.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "'Sphinx-Graph' is a plain-text, VCS-friendly, requirements managem
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Mount external sources into a Sphinx build without copying or symlinking</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>64.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>62.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "'Sphinx-Graph' is a plain-text, VCS-friendly, requirements managem
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx extension for showing test results and test environment information inside sphinx documentations</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "'Sphinx-Graph' is a plain-text, VCS-friendly, requirements managem
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx plugin which renders a OpenAPI specification with Swagger</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>56.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>55.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>12</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "'Sphinx-Graph' is a plain-text, VCS-friendly, requirements managem
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx traceability extension (Melexis fork)</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>4.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>26</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>

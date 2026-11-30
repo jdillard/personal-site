@@ -16,7 +16,7 @@ description: "Sphinx \"astah\" extension; embed diagram by using astah"
 <section class="sphinx-prose">
 <p class="sphinx-lede">Sphinx &quot;astah&quot; extension; embed diagram by using astah</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>113<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>116<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>2</dd></div>
     <div><dt>Latest</dt><dd>1.0.0<small>Jun 2015</small></dd></div>
     <div><dt>Score</dt><dd>1<small>/10</small></dd></div>
@@ -57,7 +57,7 @@ description: "Sphinx \"astah\" extension; embed diagram by using astah"
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;plantuml&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>634.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>613.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>133</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "Sphinx \"astah\" extension; embed diagram by using astah"
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to convert ASCII diagrams to SVGs with Svgbob.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>15.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>15k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "Sphinx \"astah\" extension; embed diagram by using astah"
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to include draw.io files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>51.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>49.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>42</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "Sphinx \"astah\" extension; embed diagram by using astah"
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Build-time Mermaid diagrams for Sphinx — dual light/dark inline SVG rendered via mermaid-cli</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>

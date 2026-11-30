@@ -29,7 +29,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Extended sphinx autodoc including automatic autosummaries</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>480.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>470.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>53</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -43,7 +43,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include program output</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>220.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>217.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>41</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A sphinx extension that allows the site-map to be defined in a single YAML file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>188.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>184k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>36</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to display JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>152.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>150.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>84</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx collections extension for mapping directories and services as document folders</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>20.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>20k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>26</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -127,7 +127,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Extension to include jQuery on newer Sphinx releases</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>5.9M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.8M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Mar 2023</dd></div>
       </dl>
@@ -141,7 +141,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Markdown extension for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>346.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>338.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>22</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -155,7 +155,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">&quot;Sphinx extension to show data in an interactive list view.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>282.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>274.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -169,7 +169,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A sphinx extension to render jinja templates, using minijinja.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>26.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>25k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>8</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -183,21 +183,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Include selected sections of reStructuredText documents in Sphinx projects.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>21.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>1</dd></div>
-        <div><dt>Released</dt><dd>Nov 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-literalizer">sphinx-literalizer</a></h3>
-<span class="sphinx-score" title="score out of 10">6</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Sphinx extension for literalizer — convert JSON, YAML, TOML, and JSON5 to native language literals</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>21.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -211,9 +197,23 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Searchable and sortable tables in Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-literalizer">sphinx-literalizer</a></h3>
+<span class="sphinx-score" title="score out of 10">6</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">Sphinx extension for literalizer — convert JSON, YAML, TOML, and JSON5 to native language literals</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>18.8k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>1</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -225,7 +225,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to automatically generate autosummary tables for Python packages</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>14.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>14.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -239,7 +239,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Render Sphinx sources under scoped Jinja contexts.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>13.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>13.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -253,7 +253,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Define your own Sphinx directives: presets of existing directives, and Jinja template directives</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>865<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>871<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -267,7 +267,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to include draw.io files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>51.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>49.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>42</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -281,23 +281,9 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension for rendering data files as nice HTML</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>38.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>37.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>50</dd></div>
         <div><dt>Released</dt><dd>Dec 2023</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-globalsubs">sphinxcontrib-globalsubs</a></h3>
-<span class="sphinx-score" title="score out of 10">5</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Sphinx global substitutions extension</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.7k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>9</dd></div>
-        <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -309,9 +295,23 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">LLM-friendly documentation outputs for Sphinx — llms.txt, llms-full.txt, docs.json, per-page Markdown</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-globalsubs">sphinxcontrib-globalsubs</a></h3>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">Sphinx global substitutions extension</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>8.5k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>9</dd></div>
+        <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -323,7 +323,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A collection of composite web elements based on components from sphinx-design.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -337,7 +337,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">More Sphinx roles, directives and domains.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>5.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Render a JSON schema as a copyable TOML, YAML, or JSON example with tooltips in Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -379,23 +379,9 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A sphinx extension that allows the site-map to be defined in a single YAML file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-skos">sphinx-skos</a></h3>
-<span class="sphinx-score" title="score out of 10">5</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">A Sphinx extension that builds SKOS vocabularies into a documentation site, one page per concept</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -421,23 +407,23 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for documenting TOML configuration files with embedded directives</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-external-links">sphinxcontrib.external-links</a></h3>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-skos">sphinx-skos</a></h3>
 <span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Sphinx extension for easily adding reusable external links.</p>
+      <p class="sphinx-summary">A Sphinx extension that builds SKOS vocabularies into a documentation site, one page per concept</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>849<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>983<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Sep 2026</dd></div>
+        <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -449,9 +435,23 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Define, constrain, and render data in Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>773<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>852<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-external-links">sphinxcontrib.external-links</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">Sphinx extension for easily adding reusable external links.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>830<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -463,7 +463,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A Sphinx extension allowing to include Doorstop documents and items in your Sphinx build.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>683<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>706<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -477,7 +477,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx data-table extension for TOML, YAML, and JSON with Markdown cell parsing</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>512<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>513<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -491,7 +491,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension for documenting MCP tools, prompts, resources and resource templates.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>496<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>511<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -519,7 +519,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include images and data files created by commands or code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>437<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>442<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -533,7 +533,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx directives for CSV-powered tabular authoring.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>418<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>417<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -547,7 +547,21 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Compile structured data into deterministic, accessible static charts</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>383<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>399<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-needs-trace">sphinx-needs-trace</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">Traceability findings, totals, an interactive trace graph and a merge of needs.json files for sphinx-needs.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>320<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -561,7 +575,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx directive for documenting dataclass enums in tabular format, with support for enum-properties.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>322<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>320<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -575,7 +589,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx documentation snippets manager</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>299<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>320<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -589,7 +603,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Provides Sphinx directives for the documentation of the Open Contracting Data Standard</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>279<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>296<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -603,7 +617,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to show the version of an external package through a special syntax in the documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>277<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>271<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -617,7 +631,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Define, constrain, and render data in Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>250<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>258<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -631,7 +645,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">The TheoWorks Sphinx extension that emits theoworks-schema.json and the optional diagram-image and computed-directive-result manifests</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>155<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>156<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -659,7 +673,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A sphinx extension for making table from Excel file</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>Jul 2023</dd></div>
       </dl>
@@ -673,7 +687,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">This Sphinx extension by Xsolla Backend [XBE] automates the management of multiple documentation repositories as part of building a larger, unified documentation system. It facilitates multi-threaded cloning and updating of external repositories specified in a YAML manifest file before Sphinx builds.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>586<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>643<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jan 2025</dd></div>
       </dl>
@@ -687,7 +701,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include program output</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>523<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>494<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jun 2025</dd></div>
       </dl>
@@ -701,7 +715,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to generate JSON for Notion API from Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>245<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>256<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -715,7 +729,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx extension to render JSON and Excel data as tables with advanced processing features</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>160<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>168<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jul 2025</dd></div>
       </dl>
@@ -729,7 +743,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to generate a treemap of Cobertura data</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>155<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>161<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jul 2025</dd></div>
       </dl>
@@ -743,7 +757,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for automatically adding JSON and JSON Schema to documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>137<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>148<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jul 2025</dd></div>
       </dl>
@@ -757,9 +771,23 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Build declarative, interactive HTML forms with JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>126<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>138<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Dec 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-localtoc">sphinx-localtoc</a></h3>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
+      <p class="sphinx-summary">Sphinx extension that extends local ToC with object type annotation and dropdown buttons.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>98<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -778,20 +806,6 @@ permalink: /sphinx/content
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-localtoc">sphinx-localtoc</a></h3>
-<span class="sphinx-score" title="score out of 10">3</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
-      <p class="sphinx-summary">Sphinx extension that extends local ToC with object type annotation and dropdown buttons.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>92<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Feb 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxnotes-picker">sphinxnotes-picker</a></h3>
 <span class="sphinx-score" title="score out of 10">3</span>      </div>
       <p class="sphinx-chips">
@@ -799,7 +813,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx documentation snippets manager</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>58<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>60<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -816,20 +830,6 @@ permalink: /sphinx/content
         <div><dt>Downloads</dt><dd>58<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-needs-trace">sphinx-needs-trace</a></h3>
-<span class="sphinx-score" title="score out of 10">3</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Traceability findings, totals, an interactive trace graph and a merge of needs.json files for sphinx-needs.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>0<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -855,7 +855,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to include debugging information in the output.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>974<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>989<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2023</dd></div>
       </dl>
@@ -869,7 +869,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to define data structure using JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>739<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>750<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
@@ -883,7 +883,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension for substituting variables</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>353<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>362<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>Oct 2023</dd></div>
       </dl>
@@ -897,9 +897,37 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Implements a new reST include directive to translate relative paths.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>119<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>132<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Dec 2023</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-yaml-table">sphinx-yaml-table</a></h3>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">yaml-table directive for Sphinx/docutils</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>109<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Oct 2023</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-data-pipeline">sphinxcontrib-data-pipeline</a></h3>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-domain">domain</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">This extension allows you to document data processing pipelines that connect tools (&quot;drivers&quot;) and corresponding data products</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>101<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Apr 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -911,7 +939,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to list items such as figures, tables, versionadded, etc.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>67<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>70<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -925,23 +953,9 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to define data structure using JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>794<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>791<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Feb 2017</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput2">sphinxcontrib-programoutput2</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Sphinx extension to include program output</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>720<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>1</dd></div>
-        <div><dt>Released</dt><dd>Mar 2021</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -953,9 +967,23 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">JSON Schema renderer for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>705<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>724<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2021</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput2">sphinxcontrib-programoutput2</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Sphinx extension to include program output</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>721<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>1</dd></div>
+        <div><dt>Released</dt><dd>Mar 2021</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -967,23 +995,9 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A traits based data validation module for pandas data structures.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>590<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>584<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2015</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jinjaapidoc">jinjaapidoc</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Sphinx API Doc with Jinja2 templates</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>506<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Apr 2019</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -995,9 +1009,23 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Describe JSON document structures in sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>504<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>512<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>9</dd></div>
         <div><dt>Released</dt><dd>Aug 2017</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jinjaapidoc">jinjaapidoc</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Sphinx API Doc with Jinja2 templates</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>504<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Apr 2019</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1009,9 +1037,23 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">LSST Data Management technical note Sphinx theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>331<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>337<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2021</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-constdata">sphinxcontrib.constdata</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">Sphinx extension that allows showing values, tables, and links from CSV files. Instead of hard-coding values in the text, you write constants or queries replaced with value(s) from the CSV file. If the file contains language-depending strings, they can be translated with the rest of the Sphinx docs.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>288<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Released</dt><dd>Jan 2022</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1030,20 +1072,6 @@ permalink: /sphinx/content
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-constdata">sphinxcontrib.constdata</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Sphinx extension that allows showing values, tables, and links from CSV files. Instead of hard-coding values in the text, you write constants or queries replaced with value(s) from the CSV file. If the file contains language-depending strings, they can be translated with the rest of the Sphinx docs.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>272<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Jan 2022</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/odfi-templates">odfi-templates</a></h3>
 <span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
@@ -1051,7 +1079,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">ODFI Sphinx templates</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>216<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>265<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>May 2022</dd></div>
       </dl>
@@ -1065,7 +1093,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">literalinclude from git repository.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>215<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>225<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Oct 2021</dd></div>
       </dl>
@@ -1079,7 +1107,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">JSON Schema renderer for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>163<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>171<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Feb 2022</dd></div>
       </dl>
@@ -1093,7 +1121,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">A Sphinx theme to replicate the GOV.UK Tech Docs Template.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>153<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>162<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Jun 2021</dd></div>
       </dl>
@@ -1121,7 +1149,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Convertor for JSON database(s) to MAKO templated output</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>147<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>151<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Mar 2018</dd></div>
       </dl>
@@ -1149,7 +1177,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Support substitutions in Sphinx hyperlinks</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>124<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>128<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Dec 2017</dd></div>
       </dl>
@@ -1163,37 +1191,9 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Implement t3-field-list-table Directive for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>115<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>119<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Dec 2014</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-yaml-table">sphinx-yaml-table</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">yaml-table directive for Sphinx/docutils</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>99<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Oct 2023</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-data-pipeline">sphinxcontrib-data-pipeline</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-domain">domain</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">This extension allows you to document data processing pipelines that connect tools (&quot;drivers&quot;) and corresponding data products</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>96<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Apr 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1205,7 +1205,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Obsolete - use sphinxcontrib-autoyaml instead</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>76<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>78<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Mar 2017</dd></div>
       </dl>
@@ -1219,7 +1219,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Sphinx extension to provide data obtained from &quot;git log&quot; in the Sphinx page rendering context.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>85<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>86<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Mar 2021</dd></div>
       </dl>
@@ -1233,23 +1233,9 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Implement Sphinx transformation of &quot;table-row&quot; containers</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>79<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>81<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Dec 2014</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-lookup-yaml">sphinxcontrib-lookup-yaml</a></h3>
-<span class="sphinx-score" title="score out of 10">0</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Sphinx extension to lookup YAML values</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>68<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>May 2018</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1261,9 +1247,23 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx plugin to include MATLAB/Simulink models into .rst</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>67<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>70<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jun 2016</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-lookup-yaml">sphinxcontrib-lookup-yaml</a></h3>
+<span class="sphinx-score" title="score out of 10">0</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">Sphinx extension to lookup YAML values</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>70<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>May 2018</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1275,7 +1275,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include JSON-files in the documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>63<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>66<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2021</dd></div>
       </dl>
@@ -1289,7 +1289,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to generate a list or table from a sequence of items</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>58<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>62<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Mar 2022</dd></div>
       </dl>
@@ -1303,7 +1303,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Plugin for sphinx to use Jinja in documents</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>49<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>51<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2019</dd></div>
       </dl>
@@ -1331,7 +1331,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include code from git repository</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>37<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>39<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>May 2022</dd></div>
       </dl>
@@ -1345,7 +1345,7 @@ permalink: /sphinx/content
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span><span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>      </p>
       <p class="sphinx-summary">sphinxcontrib-serializinghtml is a sphinx extension which outputs &quot;serialized&quot; HTML files (json and pickle)</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>17.9M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>17.6M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Jul 2024</dd></div>
       </dl>

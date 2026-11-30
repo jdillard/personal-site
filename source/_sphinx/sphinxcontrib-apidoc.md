@@ -16,7 +16,7 @@ description: "A Sphinx extension for running 'sphinx-apidoc' on each build"
 <section class="sphinx-prose">
 <p class="sphinx-lede">A Sphinx extension for running &#x27;sphinx-apidoc&#x27; on each build</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>121.4k<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>116.4k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>65</dd></div>
     <div><dt>Latest</dt><dd>0.6.0<small>May 2025</small></dd></div>
     <div><dt>Score</dt><dd>7<small>/10</small></dd></div>
@@ -43,7 +43,7 @@ description: "A Sphinx extension for running 'sphinx-apidoc' on each build"
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Render Python type hints in Sphinx autodoc documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>588</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "A Sphinx extension for running 'sphinx-apidoc' on each build"
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension that automatically documents click applications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.6M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.5M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>223</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "A Sphinx extension for running 'sphinx-apidoc' on each build"
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx Doxygen renderer</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>895.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>871.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>814</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "A Sphinx extension for running 'sphinx-apidoc' on each build"
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx API documentation generator</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>563.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>551.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>497</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "A Sphinx extension for running 'sphinx-apidoc' on each build"
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">OpenAPI (fka Swagger) spec renderer for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>226.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>223.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>127</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>

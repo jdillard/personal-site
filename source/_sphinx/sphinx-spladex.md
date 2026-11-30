@@ -16,7 +16,7 @@ description: "Static hybrid SPLADE and BM25 search for Sphinx documentation."
 <section class="sphinx-prose">
 <p class="sphinx-lede">Static hybrid SPLADE and BM25 search for Sphinx documentation.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>814<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>820<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>2</dd></div>
     <div><dt>Latest</dt><dd>0.2.0<small>Nov 2026</small></dd></div>
     <div><dt>Score</dt><dd>4<small>/10</small></dd></div>
@@ -52,7 +52,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx utility that make it easy to translate and to apply translation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>170.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>168.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>81</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -66,7 +66,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for replacing the built-in search with Algolia DocSearch</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>22</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -80,7 +80,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
       <p class="sphinx-summary">A responsive Sphinx theme with dark mode, instant search, and readable typography</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>12.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>11.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ license-files = [&quot;LICENSE&quot;]</code></pre></li>
 <span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
       <p class="sphinx-summary">Sphinx extension for generating Mintlify-compatible MDX documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>

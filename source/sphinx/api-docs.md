@@ -29,7 +29,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Render Python type hints in Sphinx autodoc documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>588</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -43,7 +43,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension that automatically documents click applications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.6M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.5M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>223</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx Doxygen renderer</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>895.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>871.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>814</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx API documentation generator</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>563.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>551.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>497</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">OpenAPI (fka Swagger) spec renderer for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>226.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>223.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>127</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">🌈 Drop-in replacement for Click to make user-friendly and colorful CLI</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>127.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>127k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>124</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -127,7 +127,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">A sphinx extension that automatically documents argparse commands and options</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>905.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>871.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>38</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -141,7 +141,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Extended sphinx autodoc including automatic autosummaries</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>480.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>470.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>53</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -155,7 +155,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include program output</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>220.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>217.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>41</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -169,7 +169,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to display JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>152.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>150.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>84</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -183,7 +183,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Support for using Sphinx on JSDoc-documented JS code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>23.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>288</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -197,7 +197,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Tools to expand Python&#x27;s enum module.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.4M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.3M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>11</dd></div>
         <div><dt>Released</dt><dd>Apr 2025</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Seamlessly integrate pydantic models in your Sphinx documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>361.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>352.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>181</dd></div>
         <div><dt>Released</dt><dd>Apr 2024</dd></div>
       </dl>
@@ -225,7 +225,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Analyse a python project and create documentation for it.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>273.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>266.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>101</dd></div>
         <div><dt>Released</dt><dd>Nov 2023</dd></div>
       </dl>
@@ -239,7 +239,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Automatic C++ library API documentation generator using Doxygen, Sphinx, and</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>191k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>186.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>240</dd></div>
         <div><dt>Released</dt><dd>Jan 2024</dd></div>
       </dl>
@@ -253,7 +253,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for running &#x27;sphinx-apidoc&#x27; on each build</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>121.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>116.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>65</dd></div>
         <div><dt>Released</dt><dd>May 2025</dd></div>
       </dl>
@@ -267,7 +267,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Auto generate docs for typer commands.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>71.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>68.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>28</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -281,7 +281,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx plugin which renders a OpenAPI specification with Swagger</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>56.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>55.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>12</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -295,7 +295,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">render CLI arguments (sub-commands friendly) defined by argparse module</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>49.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>47k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>29</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -323,7 +323,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Integrates doxygen html documentation with sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>29.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>28.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>34</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -337,7 +337,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Make Sphinx better at documenting Python functions and methods</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>20.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>20.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>26</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -351,7 +351,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Automatic documentation generation via EmmyLua/LuaLs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>13.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>13.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>22</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">A clean and modern Sphinx theme with polished API docs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>12.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>12.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>11</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -379,7 +379,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;napoleon&quot; extension.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>244.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>239.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>152</dd></div>
         <div><dt>Released</dt><dd>Sep 2018</dd></div>
       </dl>
@@ -393,7 +393,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Hawkmoth - Sphinx Autodoc for C</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>24.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>24k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>93</dd></div>
         <div><dt>Released</dt><dd>Oct 2025</dd></div>
       </dl>
@@ -407,7 +407,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to automatically generate autosummary tables for Python packages</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>14.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>14.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -449,7 +449,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Improve the Sphinx autodoc for Django classes.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>69.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>67.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>53</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -463,7 +463,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Documenting CLI programs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>36.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>36.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>48</dd></div>
         <div><dt>Released</dt><dd>Mar 2024</dd></div>
       </dl>
@@ -477,7 +477,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Add structured information to the end of your python docstrings.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>14.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>13.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2025</dd></div>
       </dl>
@@ -491,7 +491,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for converting docstring examples into downloadable code.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>9.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -505,7 +505,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Cross-referenced type annotations for Sphinx autodoc</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -519,7 +519,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for enhanced autodoc API entry styling (badges and cards)</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -533,7 +533,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Componentized layout for Sphinx autodoc output</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -547,7 +547,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Shared badge node and CSS for Sphinx autodoc extensions</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -561,7 +561,21 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for documenting pytest fixtures as first-class objects</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>5.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.5k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>2</dd></div>
+        <div><dt>Released</dt><dd>Sep 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-argparse">sphinx-autodoc-argparse</a></h3>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-domain">domain</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Modern Sphinx extension for documenting argparse-based CLI tools</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>3.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -575,23 +589,9 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Convert reST formatted click help text to ANSI colored terminal text</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-argparse">sphinx-autodoc-argparse</a></h3>
-<span class="sphinx-score" title="score out of 10">5</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-domain">domain</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Modern Sphinx extension for documenting argparse-based CLI tools</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.1k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>2</dd></div>
-        <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -603,7 +603,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Render a JSON schema as a copyable TOML, YAML, or JSON example with tooltips in Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -631,7 +631,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx docs without autodoc: your source, made click-through.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -652,6 +652,20 @@ permalink: /sphinx/api-docs
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gp-mermaid">sphinx-gp-mermaid</a></h3>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Build-time Mermaid diagrams for Sphinx — dual light/dark inline SVG rendered via mermaid-cli</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>2</dd></div>
+        <div><dt>Released</dt><dd>Sep 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autodoc-sphinx">sphinx-autodoc-sphinx</a></h3>
 <span class="sphinx-score" title="score out of 10">5</span>      </div>
       <p class="sphinx-chips">
@@ -659,7 +673,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for documenting extension config values as first-class conf.py reference entries</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -672,20 +686,6 @@ permalink: /sphinx/api-docs
         <span class="sphinx-chip sphinx-chip-extension">extension</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for documenting docutils directives and roles as first-class reference entries</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.1k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>2</dd></div>
-        <div><dt>Released</dt><dd>Sep 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gp-mermaid">sphinx-gp-mermaid</a></h3>
-<span class="sphinx-score" title="score out of 10">5</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Build-time Mermaid diagrams for Sphinx — dual light/dark inline SVG rendered via mermaid-cli</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>1.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
@@ -715,7 +715,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Screenshot automation integrations for Python documentation tools</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>944<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>991<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>78</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -729,7 +729,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Renders Python docstrings to rich HTML</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>26</dd></div>
         <div><dt>Released</dt><dd>Jan 2022</dd></div>
       </dl>
@@ -785,7 +785,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Integrate your doxygen-generated technical documentation into Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>11</dd></div>
         <div><dt>Released</dt><dd>Aug 2023</dd></div>
       </dl>
@@ -799,7 +799,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for documenting TOML configuration files with embedded directives</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -813,7 +813,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Fork of the OpenAPI (fka Swagger) spec renderer for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>938<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>970<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -827,7 +827,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Compiler-backed Java API documentation in native Sphinx nodes</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>803<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>804<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -841,7 +841,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">doctest for Markdown, in any language: run the console sessions and code in your docs and verify (or auto-fix) their output. Zero dependencies.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>650<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>698<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -855,7 +855,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx plugin which can render invoke tasks with autodoc</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>406<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>492<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -869,7 +869,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Compile structured data into deterministic, accessible static charts</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>383<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>399<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -883,7 +883,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Nix domain and autodoc for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>345<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>357<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>7</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -897,7 +897,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension providing the custom DSL for generating structured documentation blocks.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>281<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>279<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -911,9 +911,23 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for semi-automatic class documentation from SIP bindings and Doxygen</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>243<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>234<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-argparse-neo">sphinx-argparse-neo</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Modern Sphinx extension for documenting argparse-based CLI tools</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>233<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>2</dd></div>
+        <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -925,7 +939,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx builder that renders your documentation with VitePress.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>232<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>233<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -939,7 +953,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to enhance autodoc for interrogated modules</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>227<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>232<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -953,23 +967,9 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to enhance the autodoc extension without polluting docstrings with RST markup</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>202<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>212<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-argparse-neo">sphinx-argparse-neo</a></h3>
-<span class="sphinx-score" title="score out of 10">4</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Modern Sphinx extension for documenting argparse-based CLI tools</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>202<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>2</dd></div>
-        <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -981,7 +981,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Quickstart CLI to scaffold Sphinx + sphinx-revealjs presentation projects</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>174<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>184<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -995,7 +995,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to render Java API docs from XML doclet output, with OpenJDK cross-links</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>171<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>183<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -1009,7 +1009,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Click-to-enlarge images for Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>166<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>168<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -1023,7 +1023,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx autodoc support for Accellera PSS (Portable Test and Stimulus Standard) source</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>157<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>155<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -1079,7 +1079,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for OpenAPI documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>690<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>692<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Mar 2025</dd></div>
       </dl>
@@ -1093,7 +1093,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include program output</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>523<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>494<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jun 2025</dd></div>
       </dl>
@@ -1107,7 +1107,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Generate Beautiful reStructuredText README.rst for GitHub, PyPi, GitLab, BitBucket</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>451<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>483<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>10</dd></div>
         <div><dt>Released</dt><dd>Feb 2024</dd></div>
       </dl>
@@ -1121,7 +1121,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to automatically index the source code for autodoc</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>421<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>433<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>May 2025</dd></div>
       </dl>
@@ -1135,7 +1135,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Autodoc extension to pretty print canned SA queries</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>304<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>321<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>May 2025</dd></div>
       </dl>
@@ -1149,7 +1149,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for TypeScript documentation using Tree-sitter</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>145<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>154<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -1163,7 +1163,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for automatically adding JSON and JSON Schema to documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>137<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>148<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jul 2025</dd></div>
       </dl>
@@ -1177,7 +1177,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Build declarative, interactive HTML forms with JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>126<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>138<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Dec 2024</dd></div>
       </dl>
@@ -1191,7 +1191,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">This Sphinx extension uses Algolia&#x27;s v1 Crawler API - and may even be run standalone via CLI (without Sphinx).</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>110<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>115<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jan 2025</dd></div>
       </dl>
@@ -1205,7 +1205,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Shared badge node and CSS for Sphinx autodoc extensions</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>89<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>94<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -1219,7 +1219,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for Doxygen entries.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>89<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>92<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -1233,9 +1233,23 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to render OpenAPI 3.1 Descriptions.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>76<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>80<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autoapi2">sphinx-autoapi2</a></h3>
+<span class="sphinx-score" title="score out of 10">3</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Sphinx API documentation generator</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>59<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>497</dd></div>
+        <div><dt>Released</dt><dd>Feb 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1250,20 +1264,6 @@ permalink: /sphinx/api-docs
         <div><dt>Downloads</dt><dd>58<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autoapi2">sphinx-autoapi2</a></h3>
-<span class="sphinx-score" title="score out of 10">3</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Sphinx API documentation generator</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>57<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>497</dd></div>
-        <div><dt>Released</dt><dd>Feb 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1289,7 +1289,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Type hints (PEP 484) support for the Sphinx autodoc extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>May 2017</dd></div>
       </dl>
@@ -1303,7 +1303,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to define data structure using JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>739<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>750<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
@@ -1317,7 +1317,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension for documenting Omni commands</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>452<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>458<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
@@ -1331,7 +1331,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Provides the swaggerui directive for reST files to build an interactive HTML page with your OpenAPI specification document.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>191<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>194<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2023</dd></div>
       </dl>
@@ -1345,7 +1345,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Generate swagger definitions from sphinx docs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>129<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>134<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>14</dd></div>
         <div><dt>Released</dt><dd>Jul 2017</dd></div>
       </dl>
@@ -1359,7 +1359,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Analyse a python project and create documentation for it.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>91<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>94<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2025</dd></div>
       </dl>
@@ -1373,23 +1373,9 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to define data structure using JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>794<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>791<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Feb 2017</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput2">sphinxcontrib-programoutput2</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Sphinx extension to include program output</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>720<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>1</dd></div>
-        <div><dt>Released</dt><dd>Mar 2021</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1401,9 +1387,23 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">JSON Schema renderer for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>705<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>724<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2021</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-programoutput2">sphinxcontrib-programoutput2</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Sphinx extension to include program output</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>721<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>1</dd></div>
+        <div><dt>Released</dt><dd>Mar 2021</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1415,7 +1415,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Helper CLI for Sphinx to realtime build</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>628<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>632<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2022</dd></div>
       </dl>
@@ -1429,7 +1429,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx API Doc with Jinja2 templates</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>506<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>504<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Apr 2019</dd></div>
       </dl>
@@ -1443,37 +1443,9 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Python stub file generator.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>505<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>460<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>9</dd></div>
         <div><dt>Released</dt><dd>Feb 2021</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-argdoc">sphinxcontrib-argdoc</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Sphinx</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>328<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Aug 2015</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pyterate">Pyterate</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Pyterate is a Sphinx add-ons to generate API documentation using autogen and litterate programming documentation for Python projects.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>313<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>6</dd></div>
-        <div><dt>Released</dt><dd>Jun 2020</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1485,9 +1457,37 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Autodoc extention for documenting traits</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>310<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>340<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2016</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pyterate">Pyterate</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Pyterate is a Sphinx add-ons to generate API documentation using autogen and litterate programming documentation for Python projects.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>317<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>6</dd></div>
+        <div><dt>Released</dt><dd>Jun 2020</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-argdoc">sphinxcontrib-argdoc</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Sphinx</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>299<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Released</dt><dd>Aug 2015</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1513,7 +1513,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">A CLI that extends ansible, ansible-playbook, and ansible-vault to use the system keyring for vault passwords</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>264<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>279<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Feb 2022</dd></div>
       </dl>
@@ -1527,7 +1527,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Chalice route reStructuredText autodoc directive for docutils/Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>224<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>239<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Feb 2018</dd></div>
       </dl>
@@ -1541,9 +1541,23 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to extract and insert Doxygen documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>208<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>218<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jan 2021</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card sphinx-archived">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sinv-textconv">sinv-textconv</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-other">tool</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
+      <p class="sphinx-summary">A CLI toolkit for handling Sphinx inventory files.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>201<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1562,20 +1576,6 @@ permalink: /sphinx/api-docs
     </li>
     <li class="sphinx-card sphinx-archived">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sinv-textconv">sinv-textconv</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
-      <p class="sphinx-summary">A CLI toolkit for handling Sphinx inventory files.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>199<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Aug 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card sphinx-archived">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sinv">sinv</a></h3>
 <span class="sphinx-score" title="score out of 10">1</span>      </div>
       <p class="sphinx-chips">
@@ -1583,7 +1583,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">A CLI toolkit for handling Sphinx inventory files.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>193<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>195<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -1597,23 +1597,9 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Modified Sphinx &quot;napoleon&quot; extension.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>183<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>185<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jan 2017</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-argparse-nni">sphinx-argparse-nni</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">A sphinx extension that automatically documents argparse commands and options, tailored for NNI</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>167<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Feb 2022</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1625,8 +1611,22 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">JSON Schema renderer for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>163<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>171<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
+        <div><dt>Released</dt><dd>Feb 2022</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-argparse-nni">sphinx-argparse-nni</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">A sphinx extension that automatically documents argparse commands and options, tailored for NNI</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>168<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Feb 2022</dd></div>
       </dl>
     </li>
@@ -1639,7 +1639,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">a tools for sphinx gen doc from swagger2 api</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>147<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>149<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2018</dd></div>
       </dl>
@@ -1653,7 +1653,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Alveolus Docs,provides a very simple way, to create read the docs alike documentation for c++ projects.With the help of breathe and exhale it combines Doxygen and sphinx to enable tou to createcode documentation as well as custom documentation files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>142<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>146<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2020</dd></div>
       </dl>
@@ -1667,9 +1667,23 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">An extension to Sphinx autodoc to augment Sphinx documentation with type annotations, when using Python 2 style type annotations.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>113<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>112<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Sep 2019</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-autox">sphinxext-autox</a></h3>
+<span class="sphinx-score" title="score out of 10">1</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Customised version of sphinx.ext.autodoc and sphinx.ext.autosummary</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>112<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>-</dd></div>
+        <div><dt>Released</dt><dd>Apr 2021</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1695,23 +1709,9 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Generate reStructuredText documentations from your C++ sources</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>103<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>104<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jan 2021</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxyphp2sphinx">doxyphp2sphinx</a></h3>
-<span class="sphinx-score" title="score out of 10">1</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-other">tool</span>
-<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">API Documentation generator for PHP projects which use Sphinx.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>103<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>2</dd></div>
-        <div><dt>Released</dt><dd>May 2018</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1737,7 +1737,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Dewmoth - Doxygen Support for Hawkmoth</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>68<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>69<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2024</dd></div>
       </dl>
@@ -1751,23 +1751,23 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to automatically document your Contruct structs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>42<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>45<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jul 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxext-autox">sphinxext-autox</a></h3>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxyphp2sphinx">doxyphp2sphinx</a></h3>
 <span class="sphinx-score" title="score out of 10">0</span>      </div>
       <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+        <span class="sphinx-chip sphinx-chip-other">tool</span>
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
-      <p class="sphinx-summary">Customised version of sphinx.ext.autodoc and sphinx.ext.autosummary</p>
+      <p class="sphinx-summary">API Documentation generator for PHP projects which use Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>86<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Apr 2021</dd></div>
+        <div><dt>Downloads</dt><dd>99<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>2</dd></div>
+        <div><dt>Released</dt><dd>May 2018</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -1779,7 +1779,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Adds links to Doxygen objects within Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>82<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>85<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Dec 2017</dd></div>
       </dl>
@@ -1793,7 +1793,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Simple and flexible python API documentation generation plugin for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>73<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>71<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Dec 2020</dd></div>
       </dl>
@@ -1807,7 +1807,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">An extension for sphinx to allow automatic documentation of variants functions.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>65<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>64<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>May 2018</dd></div>
       </dl>
@@ -1835,7 +1835,7 @@ permalink: /sphinx/api-docs
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">More Zope compatible autodocumenters for Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>47<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>49<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Nov 2015</dd></div>
       </dl>

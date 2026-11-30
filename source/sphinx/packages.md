@@ -4,7 +4,7 @@ layout: page
 tool: sphinx
 width: full
 title: All Sphinx Packages
-description: "Search and filter all 944 Sphinx extensions, themes, domains, and tools from PyPI by type, category, downloads, GitHub stars, and release date."
+description: "Search and filter all 946 Sphinx extensions, themes, domains, and tools from PyPI by type, category, downloads, GitHub stars, and release date."
 permalink: /sphinx/packages/
 js_includes:
   - sphinx.js
@@ -97,7 +97,7 @@ js_includes:
 
 <section class="sphinx-results sphinx-results-full">
   <div class="sphinx-count-row">
-    <p class="sphinx-count"><span id="sphinx-count" aria-live="polite">Top 48 of 944 packages</span>
+    <p class="sphinx-count"><span id="sphinx-count" aria-live="polite">Top 48 of 946 packages</span>
       <button id="sphinx-reset" class="sphinx-reset" type="button" hidden>Clear filters</button></p>
     <label class="sphinx-sort" for="sphinxSort">Sort
       <select id="sphinxSort">
@@ -119,7 +119,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">Read the Docs theme for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5.1k</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -133,7 +133,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">A clean customisable Sphinx documentation theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.4M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3.6k</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -147,7 +147,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -175,7 +175,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A sphinx extension for designing beautiful, view size responsive web components.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.9M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>232</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -203,7 +203,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Render Python type hints in Sphinx autodoc documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>588</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -217,7 +217,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension that automatically documents click applications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.6M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.5M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>223</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -259,7 +259,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx Doxygen renderer</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>895.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>871.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>814</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -273,7 +273,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>836.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -287,7 +287,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Jupyter Notebook Sphinx reader built on top of the MyST markdown parser.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>700.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>690.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>242</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -301,7 +301,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Sphinx extension for BibTeX style citations.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>609.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>599.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>193</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -315,7 +315,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A Sphinx extension that builds an HTML gallery of examples from any set of Python scripts.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>570.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>568.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>456</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -329,7 +329,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx API documentation generator</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>563.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>551.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>497</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -343,7 +343,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx needs extension for managing needs/requirements and specifications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>292.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>284.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -357,7 +357,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to build Atlassian Confluence Storage Markup</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>256.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>248.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>352</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -371,7 +371,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">OpenAPI (fka Swagger) spec renderer for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>226.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>223.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>127</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -385,7 +385,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Markdown to RST converter.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>183.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>178.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>115</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -399,7 +399,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">A clean, responsive, and customizable Sphinx documentation theme with light/dark mode.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>180.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>177.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>322</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -413,7 +413,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">🌈 Drop-in replacement for Click to make user-friendly and colorful CLI</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>127.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>127k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>124</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -427,7 +427,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">Adaptation of mkdocs-material theme for the Sphinx documentation system</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>119.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>119.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>264</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -455,7 +455,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Jupyter Notebook Tools for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>942.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>925.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>473</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -469,7 +469,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">A sphinx extension that automatically documents argparse commands and options</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>905.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>871.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>38</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -483,7 +483,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">The extension for Sphinx documentation projects that handle redirects for moved pages. It generates HTML pages with meta refresh redirects to the new page location to prevent 404 errors if you rename or move your documents.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>666.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>654.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>16</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -497,7 +497,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;plantuml&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>634.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>613.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>133</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -511,7 +511,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">Sphinx extension that provides domains for documenting HTTP and WebSocket APIs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>581k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>571.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>62</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -525,7 +525,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sitemap generator for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>486.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>479.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>64</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -539,7 +539,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Extended sphinx autodoc including automatic autosummaries</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>480.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>470.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>53</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -553,7 +553,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Check for stylistic and formal issues in .rst and .py files included in the documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>476.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>465.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>105</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -567,7 +567,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>454.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>451.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>80</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -581,7 +581,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">Box of handy tools for Sphinx 🧰 📔</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>360.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>351.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>81</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -595,7 +595,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include program output</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>220.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>217.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>41</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -609,7 +609,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Allows embedding of HTML5 videos in sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>208.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>206.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>51</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -623,7 +623,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A sphinx extension that allows the site-map to be defined in a single YAML file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>188.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>184k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>36</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -637,7 +637,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx SVG to PDF or PNG converter extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>186.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>182.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>30</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -651,7 +651,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for linking to your project&#x27;s issue tracker</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>179.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>179.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>62</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -665,7 +665,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span><span class="sphinx-chip sphinx-chip-official" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</span>      </p>
       <p class="sphinx-summary">Sphinx utility that make it easy to translate and to apply translation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>170.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>168.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>81</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -679,7 +679,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">An extension to use emoji codes in your Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>162.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>158.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>55</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -693,7 +693,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx extension to display JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>152.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>150.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>84</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -707,7 +707,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;youtube&quot; extension.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>151.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>147.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>55</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -721,7 +721,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx Extension adding support for custom favicons</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>138.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>134.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>25</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -735,23 +735,9 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Sphinx objects.inv Inspection/Manipulation Tool</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>123k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>120.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>91</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/python-docs-theme">python-docs-theme</a></h3>
-<span class="sphinx-score" title="score out of 10">8</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-theme">theme</span>
-      </p>
-      <p class="sphinx-summary">The Sphinx theme for the CPython docs and related projects</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>100.5k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>90</dd></div>
-        <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -777,9 +763,23 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Mount external sources into a Sphinx build without copying or symlinking</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>64.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>62.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-js">sphinx-js</a></h3>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-domain">domain</span>
+<span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
+      <p class="sphinx-summary">Support for using Sphinx on JSDoc-documented JS code</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>288</dd></div>
+        <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
     </li>
   </ol>

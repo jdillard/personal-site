@@ -43,7 +43,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Check for stylistic and formal issues in .rst and .py files included in the documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>476.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>465.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>105</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Sphinx objects.inv Inspection/Manipulation Tool</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>123k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>120.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>91</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Sphinx spelling extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>348.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>343.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>89</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -85,7 +85,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A tool for authoring Sphinx themes with a simple (opinionated) workflow.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>33</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to omit needless links</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>29.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>28.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Move some of your Sphinx configuration into pyproject.toml</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>70.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>68.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>27</dd></div>
         <div><dt>Released</dt><dd>Aug 2023</dd></div>
       </dl>
@@ -127,7 +127,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to expose code blocks to external tools for linting</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>9</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -155,7 +155,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Quickstart CLI to scaffold Sphinx + sphinx-revealjs presentation projects</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>174<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>184<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -169,7 +169,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Sphinx extension to lint shell code blocks</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Mar 2020</dd></div>
       </dl>
@@ -183,7 +183,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Helper CLI for Sphinx to realtime build</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>628<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>632<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2022</dd></div>
       </dl>
@@ -197,7 +197,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">sphinx-quickstart Utility</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>604<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>605<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>8</dd></div>
         <div><dt>Released</dt><dd>Feb 2017</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/authoring
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">doc8 linter for frc-docs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>62<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>60<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Dec 2020</dd></div>
       </dl>

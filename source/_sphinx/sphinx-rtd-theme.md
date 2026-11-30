@@ -16,7 +16,7 @@ description: "Read the Docs theme for Sphinx"
 <section class="sphinx-prose">
 <p class="sphinx-lede">Read the Docs theme for Sphinx</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>6.2M<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>6.1M<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>5.1k</dd></div>
     <div><dt>Latest</dt><dd>3.1.0<small>Jan 2026</small></dd></div>
     <div><dt>Score</dt><dd>10<small>/10</small></dd></div>
@@ -25,7 +25,7 @@ description: "Read the Docs theme for Sphinx"
   <h2>Details</h2>
   <table class="sphinx-details">
     <tr><th>Type</th><td>Sphinx theme</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx-doc" rel="noopener">sphinx-doc</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a></td></tr><tr><th>First released</th><td>November 2013 (63 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/sphinxcontrib-jquery">sphinxcontrib-jquery</a></td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-ansible-theme">sphinx-ansible-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-lesson">sphinx-lesson</a>, <a class="fancy-link" href="/sphinx/sphinx-ncs-theme">sphinx-ncs-theme</a>, <a class="fancy-link" href="/sphinx/nextstrain-sphinx-theme">nextstrain-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/domdf-sphinx-theme">domdf-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/kedro-sphinx-theme">kedro-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/asterion-sphinx-style">asterion-sphinx-style</a>, <a class="fancy-link" href="/sphinx/sponge-docs-theme">sponge-docs-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-ts">sphinx-ts</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-archware">sphinxcontrib-archware</a>, <a class="fancy-link" href="/sphinx/openwisp-sphinx-theme">openwisp-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-tsn-theme">sphinx-tsn-theme</a> and 6 more</td></tr><tr><th>GitHub</th><td>193 open issues · 89 open pull requests · 1.9k forks</td></tr><tr><th>Last commit</th><td>January 2026</td></tr>  </table>
+<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/themes">Themes</a></td></tr><tr><th>GitHub topics</th><td><a class="fancy-link" href="https://github.com/topics/sphinx-doc" rel="noopener">sphinx-doc</a>, <a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a></td></tr><tr><th>First released</th><td>November 2013 (63 releases)</td></tr><tr><th>Depends on</th><td><a class="fancy-link" href="/sphinx/sphinxcontrib-jquery">sphinxcontrib-jquery</a></td></tr><tr><th>Used by</th><td><a class="fancy-link" href="/sphinx/sphinx-ansible-theme">sphinx-ansible-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-lesson">sphinx-lesson</a>, <a class="fancy-link" href="/sphinx/sphinx-ncs-theme">sphinx-ncs-theme</a>, <a class="fancy-link" href="/sphinx/nextstrain-sphinx-theme">nextstrain-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/domdf-sphinx-theme">domdf-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/asterion-sphinx-style">asterion-sphinx-style</a>, <a class="fancy-link" href="/sphinx/kedro-sphinx-theme">kedro-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/sponge-docs-theme">sponge-docs-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-ts">sphinx-ts</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-archware">sphinxcontrib-archware</a>, <a class="fancy-link" href="/sphinx/openwisp-sphinx-theme">openwisp-sphinx-theme</a>, <a class="fancy-link" href="/sphinx/sphinx-tsn-theme">sphinx-tsn-theme</a> and 6 more</td></tr><tr><th>GitHub</th><td>193 open issues · 89 open pull requests · 1.9k forks</td></tr><tr><th>Last commit</th><td>January 2026</td></tr>  </table>
 
   <p class="sphinx-links">
 <a class="brutal-button" href="https://sphinx-rtd-theme.readthedocs.io/" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/readthedocs/sphinx_rtd_theme" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-rtd-theme/" rel="noopener">PyPI</a>
@@ -43,7 +43,7 @@ description: "Read the Docs theme for Sphinx"
       </p>
       <p class="sphinx-summary">A clean customisable Sphinx documentation theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.4M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.3M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3.6k</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "Read the Docs theme for Sphinx"
       </p>
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>858.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>836.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>495</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "Read the Docs theme for Sphinx"
       </p>
       <p class="sphinx-summary">A clean, responsive, and customizable Sphinx documentation theme with light/dark mode.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>180.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>177.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>322</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "Read the Docs theme for Sphinx"
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">🌈 Drop-in replacement for Click to make user-friendly and colorful CLI</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>127.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>127k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>124</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "Read the Docs theme for Sphinx"
       </p>
       <p class="sphinx-summary">Adaptation of mkdocs-material theme for the Sphinx documentation system</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>119.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>119.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>264</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>

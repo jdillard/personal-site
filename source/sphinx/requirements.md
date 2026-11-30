@@ -29,7 +29,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx needs extension for managing needs/requirements and specifications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>292.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>284.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -43,7 +43,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Mount external sources into a Sphinx build without copying or symlinking</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>64.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>62.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx extension for showing test results and test environment information inside sphinx documentations</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx plugin which renders a OpenAPI specification with Swagger</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>56.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>55.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>12</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx traceability extension (Melexis fork)</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>4.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>26</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Define your own Sphinx directives: presets of existing directives, and Jinja template directives</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>865<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>871<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -127,7 +127,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx extension to write Sphinx-Needs config to ubproject.toml</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>48.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>47.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Oct 2025</dd></div>
       </dl>
@@ -141,7 +141,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx needs extension for managing needs/requirements and specifications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>May 2022</dd></div>
       </dl>
@@ -169,7 +169,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">&#x27;Sphinx-Graph&#x27; is a plain-text, VCS-friendly, requirements management tool.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>282<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>303<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -197,7 +197,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A Sphinx extension allowing to include Doorstop documents and items in your Sphinx build.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>683<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>706<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -211,9 +211,23 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx plugin to create Jira tickets based on traceable items</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>333<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>357<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-needs-trace">sphinx-needs-trace</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
+      <p class="sphinx-summary">Traceability findings, totals, an interactive trace graph and a merge of needs.json files for sphinx-needs.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>320<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -225,9 +239,23 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx extension for managing requirements</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>212<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>227<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-theme-aubergine">doxtr-theme-aubergine</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
+      <p class="sphinx-summary">Aubergine brand theme specification for Doxtr (black/blue/orange/violet light &amp; dark palettes, Ubuntu typography, and multi-renderer orchestration).</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>225<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -239,7 +267,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">The TheoWorks Sphinx extension that emits theoworks-schema.json and the optional diagram-image and computed-directive-result manifests</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>155<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>156<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -267,7 +295,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx traceability extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>503<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>510<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>31</dd></div>
         <div><dt>Released</dt><dd>Nov 2023</dd></div>
       </dl>
@@ -281,7 +309,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">StrictDoc-style tree map visualizations for sphinx-needs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>62<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>66<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -302,34 +330,6 @@ permalink: /sphinx/requirements
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-theme-aubergine">doxtr-theme-aubergine</a></h3>
-<span class="sphinx-score" title="score out of 10">3</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
-      <p class="sphinx-summary">Aubergine brand theme specification for Doxtr (black/blue/orange/violet light &amp; dark palettes, Ubuntu typography, and multi-renderer orchestration).</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>0<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Nov 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-needs-trace">sphinx-needs-trace</a></h3>
-<span class="sphinx-score" title="score out of 10">3</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Traceability findings, totals, an interactive trace graph and a merge of needs.json files for sphinx-needs.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>0<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Nov 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-swaggerui">sphinxcontrib-swaggerui</a></h3>
 <span class="sphinx-score" title="score out of 10">2</span>      </div>
       <p class="sphinx-chips">
@@ -337,7 +337,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Provides the swaggerui directive for reST files to build an interactive HTML page with your OpenAPI specification document.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>191<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>194<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2023</dd></div>
       </dl>
@@ -351,7 +351,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx extension that adds traceability within documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>111<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>112<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>Jun 2016</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx extension that adds traceability within documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>54<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>58<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jul 2020</dd></div>
       </dl>
@@ -379,7 +379,7 @@ permalink: /sphinx/requirements
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Synchronize codebeamer with Sphinx-Needs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>53<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>56<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2021</dd></div>
       </dl>

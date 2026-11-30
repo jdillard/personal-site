@@ -29,7 +29,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6M<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -43,7 +43,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Jupyter Notebook Sphinx reader built on top of the MyST markdown parser.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>700.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>690.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>242</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Markdown to RST converter.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>183.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>178.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>115</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Jupyter Notebook Tools for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>942.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>925.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>473</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -85,7 +85,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>454.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>451.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>80</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -99,7 +99,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>9.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>907</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A defined interface for working with a cache of jupyter notebooks.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>733.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>721.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>60</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
@@ -127,7 +127,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Markdown extension for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>346.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>338.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>22</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -141,7 +141,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Integrate interactive code blocks into your documentation with Thebe and Binder.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>125.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>122.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>30</dd></div>
         <div><dt>Released</dt><dd>Feb 2024</dd></div>
       </dl>
@@ -155,7 +155,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">Markdown and reStructuredText in a single file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>47.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>47.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>308</dd></div>
         <div><dt>Released</dt><dd>Nov 2022</dd></div>
       </dl>
@@ -169,7 +169,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">LLM-friendly documentation outputs for Sphinx — llms.txt, llms-full.txt, docs.json, per-page Markdown</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -183,7 +183,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A collection of composite web elements based on components from sphinx-design.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>4</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -197,7 +197,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx/Jupyter Book directives and assets for Munchboka and VGS books</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>5.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Common functionality for t-doc</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -260,6 +260,20 @@ permalink: /sphinx/markdown
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/feynjs">feynjs</a></h3>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
+      <p class="sphinx-summary">Feynman diagrams from text, for Sphinx and Jupyter: the feynjs engine, bundled</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>1k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>5</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/myst-sphinx-gallery">myst-sphinx-gallery</a></h3>
 <span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
@@ -267,9 +281,23 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension that builds galleries of examples from any set of myst-style markdown/notebook or rst files.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>11</dd></div>
         <div><dt>Released</dt><dd>Sep 2024</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/ipypublish">ipypublish</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
+      <p class="sphinx-summary">A workflow for creating and editing publication ready scientific reports, from one or more Jupyter Notebooks</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>225</dd></div>
+        <div><dt>Released</dt><dd>Aug 2020</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -288,34 +316,6 @@ permalink: /sphinx/markdown
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/ipypublish">ipypublish</a></h3>
-<span class="sphinx-score" title="score out of 10">4</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">A workflow for creating and editing publication ready scientific reports, from one or more Jupyter Notebooks</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.1k<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>225</dd></div>
-        <div><dt>Released</dt><dd>Aug 2020</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/feynjs">feynjs</a></h3>
-<span class="sphinx-score" title="score out of 10">4</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">Feynman diagrams from text, for Sphinx and Jupyter: the feynjs engine, bundled</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>996<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>5</dd></div>
-        <div><dt>Released</dt><dd>Nov 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/mdoctest">mdoctest</a></h3>
 <span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
@@ -323,7 +323,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">doctest for Markdown, in any language: run the console sessions and code in your docs and verify (or auto-fix) their output. Zero dependencies.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>650<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>698<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -337,7 +337,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx extension for inline review comments anchored to the RST/Markdown source</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>596<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>602<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -351,7 +351,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Annotated code fragments (boxes, notes, arrows) for Sphinx and MyST, with a matching LaTeX package</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>513<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>515<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx data-table extension for TOML, YAML, and JSON with Markdown cell parsing</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>512<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>513<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -379,7 +379,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx directives for CSV-powered tabular authoring.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>418<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>417<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -393,7 +393,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Pygments lexer for Beancount ledgers, for highlighted ledgers in Sphinx and MyST documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>371<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>373<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -407,7 +407,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension that adds AI assistant features to documentation pages</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>312<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>321<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -421,7 +421,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx builder that renders your documentation with VitePress.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>232<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>233<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -435,23 +435,9 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension that builds galleries of examples from any set of myst-style markdown/notebook or rst files.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>139<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>149<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-hugo">doxtr-hugo</a></h3>
-<span class="sphinx-score" title="score out of 10">4</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">Sphinx builder that generates Hugo-ready Markdown and assets from a Sphinx project.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>132<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>0</dd></div>
-        <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -463,9 +449,23 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A program for processing Hyperlinks, Sphinx references, and inventories.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>125<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>136<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/doxtr-hugo">doxtr-hugo</a></h3>
+<span class="sphinx-score" title="score out of 10">4</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
+      <p class="sphinx-summary">Sphinx builder that generates Hugo-ready Markdown and assets from a Sphinx project.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>135<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>0</dd></div>
+        <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -477,7 +477,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Allow repeated document files in Jupyter Book TOC files.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>115<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>112<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -491,7 +491,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>83<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>97<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>80</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -533,7 +533,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">xyzstyle 主题 - 基于 sphinx-book-theme 的现代 Sphinx 文档主题</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>356<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>389<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -547,7 +547,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx extension to render JSON and Excel data as tables with advanced processing features</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>160<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>168<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jul 2025</dd></div>
       </dl>
@@ -561,7 +561,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx builder that emits one long-form Markdown artifact from the assembled resolved doctree.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>76<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>79<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -575,7 +575,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">JupyterHub&#x27;s Documentation Theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>520<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>530<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -589,7 +589,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the syft community</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>413<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>450<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -603,23 +603,9 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">MyST-NB-Bokeh includes functions for gluing and pasting Bokeh figures in MyST documents.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>356<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>379<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card sphinx-archived">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupinx">jupinx</a></h3>
-<span class="sphinx-score" title="score out of 10">2</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
-      <p class="sphinx-summary">Jupinx extension: Convert your RST files into into different formats like notebook, pdf, html.</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>322<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>21</dd></div>
-        <div><dt>Released</dt><dd>May 2020</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -631,9 +617,23 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Yet another markdown processor for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>314<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>316<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>14</dd></div>
         <div><dt>Released</dt><dd>May 2017</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card sphinx-archived">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/jupinx">jupinx</a></h3>
+<span class="sphinx-score" title="score out of 10">2</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
+      <p class="sphinx-summary">Jupinx extension: Convert your RST files into into different formats like notebook, pdf, html.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>301<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>21</dd></div>
+        <div><dt>Released</dt><dd>May 2020</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -645,7 +645,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Integrate interactive code blocks into your documentation with Thebe and Binder.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>73<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>74<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>30</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
@@ -659,7 +659,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx extension to generate Markdown for k1LoW/deck from Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>69<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>71<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -673,7 +673,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">CommonMark parser for docutils</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>270<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>268<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jan 2022</dd></div>
       </dl>
@@ -701,7 +701,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-archived">archived</span>      </p>
       <p class="sphinx-summary">A Sphinx theme using Bulma</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>159<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>172<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>May 2022</dd></div>
       </dl>
@@ -715,7 +715,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Yet another markdown processor for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>83<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>85<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>10</dd></div>
         <div><dt>Released</dt><dd>Dec 2015</dd></div>
       </dl>
@@ -729,7 +729,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Jupyter Notebook → reStructuredText Cells</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>80<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>84<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2024</dd></div>
       </dl>
@@ -743,7 +743,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Markdown and reStructuredText in a single file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>57<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>62<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jan 2024</dd></div>
       </dl>
@@ -757,7 +757,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Yet another commonmark processor for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>80<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>81<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2019</dd></div>
       </dl>
@@ -771,7 +771,7 @@ permalink: /sphinx/markdown
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;MyST&quot; extension: Convert your RST files into MyST documents.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>50<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>53<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Dec 2020</dd></div>
       </dl>

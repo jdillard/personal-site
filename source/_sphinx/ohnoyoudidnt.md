@@ -18,7 +18,7 @@ robots: noindex
 <section class="sphinx-prose">
 <p class="sphinx-lede">doc8 linter for frc-docs</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>62<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>60<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>4</dd></div>
     <div><dt>Latest</dt><dd>0.1<small>Dec 2020</small></dd></div>
     <div><dt>Score</dt><dd>0<small>/10</small></dd></div>
@@ -59,7 +59,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Check for stylistic and formal issues in .rst and .py files included in the documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>476.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>465.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>105</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -73,7 +73,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Sphinx objects.inv Inspection/Manipulation Tool</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>123k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>120.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>91</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -87,7 +87,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Sphinx spelling extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>348.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>343.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>89</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -101,7 +101,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A tool for authoring Sphinx themes with a simple (opinionated) workflow.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>33</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -115,7 +115,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to omit needless links</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>29.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>28.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>

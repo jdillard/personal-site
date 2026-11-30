@@ -16,7 +16,7 @@ description: "CHANgelog GOvernor for Your Project"
 <section class="sphinx-prose">
 <p class="sphinx-lede">CHANgelog GOvernor for Your Project</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>878<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>985<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>5</dd></div>
     <div><dt>Latest</dt><dd>0.6.1<small>Jan 2026</small></dd></div>
     <div><dt>Score</dt><dd>4<small>/10</small></dd></div>
@@ -43,7 +43,7 @@ description: "CHANgelog GOvernor for Your Project"
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for linking to your project&#x27;s issue tracker</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>179.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>179.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>62</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "CHANgelog GOvernor for Your Project"
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Build a sphinx changelog from GitHub Releases</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>32.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>31.9k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>29</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "CHANgelog GOvernor for Your Project"
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Contributors extension for Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>11.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>11.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>10</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "CHANgelog GOvernor for Your Project"
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Get the &quot;last updated&quot; time for each Sphinx page from Git</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>467k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>458.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>58</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -99,7 +99,7 @@ description: "CHANgelog GOvernor for Your Project"
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">Add support for multiple versions to sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>96.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>95.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>187</dd></div>
         <div><dt>Released</dt><dd>Oct 2024</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "CHANgelog GOvernor for Your Project"
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span>      </p>
       <p class="sphinx-summary">An RST directive for injecting a Towncrier-generated changelog draft containing fragments for the unreleased (next) project version</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>94.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>91.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>20</dd></div>
         <div><dt>Released</dt><dd>Feb 2025</dd></div>
       </dl>

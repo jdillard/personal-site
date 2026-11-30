@@ -43,7 +43,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;plantuml&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>634.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>613.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>133</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -57,7 +57,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to convert ASCII diagrams to SVGs with Svgbob.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>15.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>15k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>13</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to include draw.io files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>51.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>49.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>42</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -99,9 +99,23 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Build-time Mermaid diagrams for Sphinx — dual light/dark inline SVG rendered via mermaid-cli</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.2k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/feynjs">feynjs</a></h3>
+<span class="sphinx-score" title="score out of 10">5</span>      </div>
+      <p class="sphinx-chips">
+        <span class="sphinx-chip sphinx-chip-extension">extension</span>
+<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
+      <p class="sphinx-summary">Feynman diagrams from text, for Sphinx and Jupyter: the feynjs engine, bundled</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>1k<small>/mo</small></dd></div>
+        <div><dt>Stars</dt><dd>5</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -113,7 +127,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx-Gallery support for Fortran examples that plot with fplotlib</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>902<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>912<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>40</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -127,7 +141,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Kroki integration into sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>625<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>598<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>45</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -141,7 +155,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;blockdiag&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>37.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>37.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>16</dd></div>
         <div><dt>Released</dt><dd>Dec 2021</dd></div>
       </dl>
@@ -162,20 +176,6 @@ permalink: /sphinx/diagrams
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/feynjs">feynjs</a></h3>
-<span class="sphinx-score" title="score out of 10">4</span>      </div>
-      <p class="sphinx-chips">
-        <span class="sphinx-chip sphinx-chip-extension">extension</span>
-<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
-      <p class="sphinx-summary">Feynman diagrams from text, for Sphinx and Jupyter: the feynjs engine, bundled</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>996<small>/mo</small></dd></div>
-        <div><dt>Stars</dt><dd>5</dd></div>
-        <div><dt>Released</dt><dd>Nov 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-oceanid">sphinx-oceanid</a></h3>
 <span class="sphinx-score" title="score out of 10">4</span>      </div>
       <p class="sphinx-chips">
@@ -183,7 +183,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Mermaid diagrams in Sphinx, powered by beautiful-mermaid</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>911<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>917<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>9</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -211,7 +211,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Compile structured data into deterministic, accessible static charts</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>383<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>399<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -225,7 +225,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx extension that renders d2 diagrams, with first-class doxtr-pdf-theme-core PDF integration.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>201<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>202<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -239,7 +239,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx chart extension using NVD3.js.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>199<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>200<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>6</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -253,7 +253,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">The TheoWorks Sphinx extension that emits theoworks-schema.json and the optional diagram-image and computed-directive-result manifests</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>155<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>156<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -267,7 +267,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx-Needs extension for SVG diagrams with clickable need links</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>132<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>133<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -281,7 +281,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;nwdiag&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>47.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>47.4k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>Dec 2019</dd></div>
       </dl>
@@ -295,7 +295,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;seqdiag&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>24.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>24.3k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>5</dd></div>
         <div><dt>Released</dt><dd>Dec 2021</dd></div>
       </dl>
@@ -323,7 +323,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to embed UMLet diagrams</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>9.7k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Jan 2024</dd></div>
       </dl>
@@ -351,7 +351,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Generate diagrams from HDL in Sphinx.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>550<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>558<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>66</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -365,7 +365,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Compatibility stub for renamed to sphinxcontrib-hdl-diagrams.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>295<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>300<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>66</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -379,7 +379,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">sphinx-ref-in-plantuml-hyperlinks is a Sphinx extension to resolve std:ref-s defined in plantuml files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>185<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>196<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>May 2025</dd></div>
       </dl>
@@ -393,7 +393,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx extension to render bytefield and register hardware diagrams as SVG.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>98<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>99<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -421,7 +421,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Interactive charts, graphs and figures for Sphinx HTML docs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>673<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>664<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>32</dd></div>
         <div><dt>Released</dt><dd>May 2022</dd></div>
       </dl>
@@ -435,7 +435,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Block Diagrams in Python</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>193<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>195<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>14</dd></div>
         <div><dt>Released</dt><dd>Oct 2018</dd></div>
       </dl>
@@ -449,7 +449,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;ER diagram&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>511<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>509<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>3</dd></div>
         <div><dt>Released</dt><dd>May 2016</dd></div>
       </dl>
@@ -463,7 +463,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Embedding diagrams rendered with Graphviz.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>315<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>324<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jan 2020</dd></div>
       </dl>
@@ -477,7 +477,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">GraphML charts embedding extension for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>262<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>247<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Apr 2019</dd></div>
       </dl>
@@ -491,7 +491,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Embedding diagrams rendered with inheritance_diagram.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>168<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>177<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>0</dd></div>
         <div><dt>Released</dt><dd>Jan 2020</dd></div>
       </dl>
@@ -505,7 +505,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;cacoo&quot; extension; embed diagram from cacoo</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>151<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>154<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>1</dd></div>
         <div><dt>Released</dt><dd>Apr 2018</dd></div>
       </dl>
@@ -519,7 +519,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Embed PlantUML, DOT, etc. diagrams in your documentation using Gravizo.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>144<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>143<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2020</dd></div>
       </dl>
@@ -533,7 +533,7 @@ permalink: /sphinx/diagrams
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;astah&quot; extension; embed diagram by using astah</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>113<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>116<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>2</dd></div>
         <div><dt>Released</dt><dd>Jun 2015</dd></div>
       </dl>

@@ -16,7 +16,7 @@ description: "Sphinx traceability extension (Melexis fork)"
 <section class="sphinx-prose">
 <p class="sphinx-lede">Sphinx traceability extension (Melexis fork)</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>4.5k<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>4.7k<small>/month</small></dd></div>
     <div><dt>Stars</dt><dd>26</dd></div>
     <div><dt>Latest</dt><dd>11.8.3<small>Feb 2026</small></dd></div>
     <div><dt>Score</dt><dd>6<small>/10</small></dd></div>
@@ -43,7 +43,7 @@ description: "Sphinx traceability extension (Melexis fork)"
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx needs extension for managing needs/requirements and specifications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>292.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>284.6k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -57,7 +57,7 @@ description: "Sphinx traceability extension (Melexis fork)"
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Mount external sources into a Sphinx build without copying or symlinking</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>64.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>62.8k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -71,7 +71,7 @@ description: "Sphinx traceability extension (Melexis fork)"
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx extension for showing test results and test environment information inside sphinx documentations</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19.5k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -85,7 +85,7 @@ description: "Sphinx traceability extension (Melexis fork)"
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx plugin which renders a OpenAPI specification with Swagger</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>56.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>55.1k<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>12</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -113,7 +113,7 @@ description: "Sphinx traceability extension (Melexis fork)"
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Define your own Sphinx directives: presets of existing directives, and Jinja template directives</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>865<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>871<small>/mo</small></dd></div>
         <div><dt>Stars</dt><dd>330</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
