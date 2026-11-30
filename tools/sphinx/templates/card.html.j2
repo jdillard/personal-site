@@ -5,7 +5,7 @@
         {% if not p.bundled %}<span class="sphinx-score" title="score out of 10">{{ p.score }}</span>{% endif %}
       </div>
       <p class="sphinx-chips">
-        {% if p.card_category %}<span class="sphinx-chip sphinx-chip-cat">{{ cat_names[p.card_category] | text }}</span>{% endif %}
+        {% for c in p.card_categories %}<span class="sphinx-chip sphinx-chip-cat">{{ cat_names[c] | text }}</span>{% endfor %}
         {% if p.bundled %}<span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>{% endif %}
       </p>
       <p class="sphinx-summary">{{ p.summary | text if p.summary else "No description on PyPI." }}</p>

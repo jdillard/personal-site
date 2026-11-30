@@ -242,7 +242,7 @@ axios.get('/assets/json/sphinx.json').then(response => {
     ...p,
     // capitalized, as card.html.j2 shows it
     typeLabel: TYPE_LABELS[p.t].charAt(0).toUpperCase() + TYPE_LABELS[p.t].slice(1),
-    catName: catNames[p.c.find(c => c !== TYPE_CATEGORIES[p.t])],
+    catNameList: p.c.filter(c => c !== TYPE_CATEGORIES[p.t] && catNames[c]).map(c => catNames[c]),
     downloads: human(p.dl),
     released: monthYear(p.r),
     // search name, summary, type, and category names ("diagram", "theme")

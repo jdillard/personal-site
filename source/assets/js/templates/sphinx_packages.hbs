@@ -6,7 +6,7 @@
     {{#unless b}}<span class="sphinx-score" title="score out of 10">{{sc}}</span>{{/unless}}
   </div>
   <p class="sphinx-chips">
-    {{#if catName}}<span class="sphinx-chip sphinx-chip-cat">{{catName}}</span>{{/if}}
+    {{#each catNameList}}<span class="sphinx-chip sphinx-chip-cat">{{this}}</span>{{/each}}
     {{#if a}}<span class="sphinx-chip sphinx-chip-archived">archived</span>{{/if}}
     {{#if b}}<span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>{{/if}}
   </p>

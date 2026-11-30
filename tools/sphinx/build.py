@@ -456,7 +456,9 @@ def build_packages(config, metadata, downloads, github, today):
         pkg["score_parts"] = score_parts(pkg["downloads"], active, today, kind, missing_metadata(pkg, row))
         pkg["score"] = sum(p["points"] for p in pkg["score_parts"])
         pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
-        pkg["card_category"] = next((c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)), None)
+        # cards skip a category that just restates the type ("Themes" on a theme)
+        pkg["card_categories"] = [c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)]
+        pkg["card_category"] = next(iter(pkg["card_categories"]), None)
         pkg["indexable"] = indexable(pkg)
         pkg["tips"] = maintainer_tips(pkg, row, ov.get("type"))
         requires[slug] = requirements(row)
