@@ -1207,6 +1207,26 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     padding: 0 .5rem;
 }
 
+// a plain input, not the brutalist avy picker; the button shares its border
+.sphinx-home-input {
+    -webkit-appearance: none;
+    appearance: none;
+    padding: .6rem .8rem;
+    font: inherit;
+    font-size: .875rem;
+    color: #4d4d4d;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 0;
+}
+
+.sphinx-home-input:focus,
+.sphinx-home-input:focus + .sphinx-filter-toggle {
+    outline: none;
+    box-shadow: none; // Tailwind forms' blue ring
+    border-color: #FF725C;
+}
+
 // phones: one full-width picker per row instead of a ragged centered stack
 @media screen and (max-width: 30em) {
     .sphinx-controls .avy-picker {
