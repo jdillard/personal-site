@@ -45,7 +45,9 @@ permalink: /sphinx/
   </ul>
 </section>
 
-<section class="sphinx-results sphinx-results-full sphinx-top">
+<section class="sphinx-results sphinx-results-full">
+  <h2 class="sphinx-section-title" id="leaderboards">Leaderboards</h2>
+  <div class="sphinx-top">
   {% for id, heading, href, count, noun, top in [
     ("top-extensions", "Top extensions", "/sphinx/packages/#type=extension", type_counts.extension, "extensions", top_extensions),
     ("top-themes", "Top themes", "/sphinx/themes", cat_counts.themes, "themes", top_themes),
@@ -68,6 +70,7 @@ permalink: /sphinx/
   </div>
   {% endif %}
   {% endfor %}
+  </div>
 </section>
 
 <section class="sphinx-prose">
