@@ -29,6 +29,8 @@ ignore:
   - gxsphinx  # a fork of Sphinx itself
   # republished copies of other packages
   - ashk-sphinx-theme  # sphinx-rtd-theme
+  # abandoned, and the repo now redirects to an unrelated project whose stars and pushes it'd borrow
+  - sphinx-fossasia-theme  # last release 2017; repo became fossasia/eventyay-plugin-cookiecutter
   # general-purpose libraries that happen to ship a small Sphinx helper
   - humanfriendly
   - pyotrs

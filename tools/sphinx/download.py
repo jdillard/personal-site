@@ -228,6 +228,8 @@ def query_github(repos, headers):
                 "archived": node["isArchived"],
                 "pushed_at": node["pushedAt"],
                 "topics": [n["topic"]["name"] for n in node["repositoryTopics"]["nodes"]],
+                # GitHub follows renames and moves; build.py flags ones that look like a different project
+                **({"renamed_to": node["nameWithOwner"]} if node["nameWithOwner"].lower() != repo.lower() else {}),
             }
     return results
 

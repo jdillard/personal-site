@@ -389,7 +389,8 @@ def test_dependencies(packages):
 def test_fetch_github_marks_not_found(monkeypatch):
     import download
 
-    node = {"stargazerCount": 5, "forkCount": 1, "issues": {"totalCount": 2}, "pullRequests": {"totalCount": 0},
+    # a/live redirects: GitHub answers with the repo's current name
+    node = {"nameWithOwner": "a/new-name", "stargazerCount": 5, "forkCount": 1, "issues": {"totalCount": 2}, "pullRequests": {"totalCount": 0},
             "isArchived": False, "pushedAt": "2026-01-01T00:00:00Z", "repositoryTopics": {"nodes": []}}
 
     class Resp:
@@ -407,6 +408,7 @@ def test_fetch_github_marks_not_found(monkeypatch):
     monkeypatch.setattr(download.requests, "post", lambda url, json, headers, timeout: Resp())
     out = download.fetch_github({"a/live", "a/deleted", "a/flaky"})
     assert out["a/live"]["stars"] == 5
+    assert out["a/live"]["renamed_to"] == "a/new-name"
     assert out["a/deleted"] == {"gone": True}
     # other errors aren't proof the repo is gone
     assert "a/flaky" not in out
@@ -509,3 +511,13 @@ def test_score_distribution(packages):
     assert [p["label"] for p in dist["parts"]] == ["Downloads", "GitHub stars", "Latest activity"]
     assert all(sum(p["counts"]) == len(scored) for p in dist["parts"])
     assert [len(p["counts"]) for p in dist["parts"]] == [5, 4, 4]
+
+
+@pytest.mark.parametrize("repo, renamed_to, expected", [
+    ("fossasia/sphinx_fossasia_theme", "fossasia/eventyay-plugin-cookiecutter", "fossasia/eventyay-plugin-cookiecutter"),
+    ("someone/sphinx-foo", "org/sphinx-foo", None),  # moved owner
+    ("me/Sphinx_Foo", "me/sphinx-foo", None),  # case and separators
+    ("me/sphinx-foo", None, None),
+])
+def test_renamed_repo(repo, renamed_to, expected):
+    assert build.renamed_repo(repo, renamed_to) == expected

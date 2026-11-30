@@ -300,6 +300,15 @@ def match_categories(pkg, categories):
     return out
 
 
+def renamed_repo(repo, renamed_to):
+    """Where the repo now redirects, if its name changed and not just its owner or case:
+    then it may be a different project, whose stars and activity the package would borrow."""
+    if not (repo and renamed_to):
+        return None
+    name = lambda r: re.sub(r"[-_.]", "", r.split("/")[-1].lower())
+    return renamed_to if name(repo) != name(renamed_to) else None
+
+
 def parse_time(value):
     return datetime.fromisoformat(value.replace("Z", "+00:00")).date() if value else None
 
@@ -360,6 +369,7 @@ def build_packages(config, metadata, downloads, github, today):
             "bundled": slug in bundled,
             "pushed": parse_time(gh.get("pushed_at")),
             "topics": gh.get("topics", []),
+            "repo_renamed": renamed_repo(repo, gh.get("renamed_to")),
             "released": released,
             "first_released": parse_time(row.get("first_upload")),
             "release_count": row.get("release_count") or 1,
@@ -612,6 +622,11 @@ def main():
     packages = build_packages(config, metadata, downloads, github, today)
     render(packages, config, args.out, generated, history_series(load_history(args.raw), today))
     print(f"{len(packages)} packages, {sum(p['indexable'] for p in packages)} indexable")
+    # GitHub Actions shows these as warnings on the run; review, then ignore or override in projects.yaml
+    for pkg in packages:
+        if pkg["repo_renamed"]:
+            print(f"::warning title=Renamed repo::{pkg['slug']}: {pkg['links'].get('repo', '')} "
+                  f"now redirects to {pkg['repo_renamed']}")
 
 
 if __name__ == "__main__":
