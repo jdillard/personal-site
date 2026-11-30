@@ -56,6 +56,7 @@ overrides:
   sunpy-sphinx-theme: {repo: sunpy/sunpy-sphinx-theme}
   sphinxcontrib-autoyaml: {repo: jakski/sphinxcontrib-autoyaml}
   sphinx-pyscript: {repo: sphinx-extensions2/sphinx-pyscript}
+  pyos-sphinx-theme: {repo: pyOpenSci/pyos-sphinx-theme}
 
 # Category landing pages (/sphinx/<slug>). A package lands in a category when
 # any rule matches:
