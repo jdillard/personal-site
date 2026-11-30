@@ -255,8 +255,9 @@ function renderScatter(packages, generated) {
   let years = 0;
   // log scales can't show 0; those sit on the axis at 1
   const all = packages
-    // bundled with Sphinx: their downloads are Sphinx's, so they'd only skew the chart
-    .filter(p => p.st !== null && p.st !== undefined && !p.b)
+    // bundled with Sphinx: their downloads are Sphinx's, so they'd only skew the chart.
+    // A repository's stars show once, on its most downloaded package (build.py's "sr")
+    .filter(p => p.st !== null && p.st !== undefined && !p.b && !p.sr)
     .map(p => ({ ...p, x: Math.max(p.dl, 1), y: Math.max(p.st, 1), active: p.a ? utcParse("%Y-%m-%d")(p.a) : null }));
   let points = all;
   const powers = (lo, hi) => {

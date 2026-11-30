@@ -652,3 +652,13 @@ def test_growing_packages():
     rows = build.growing_packages(pkgs, TODAY)
     assert [p["slug"] for p in rows] == ["rising"]  # flat didn't grow; the rest are filtered out
     assert rows[0]["growth"] == 100 and (rows[0]["before"], rows[0]["after"]) == (8667, 17333)
+
+
+def test_repo_follower():
+    def pkg(slug, downloads, bundled=False):
+        return {"slug": slug, "downloads": downloads, "bundled": bundled, "same_repo": []}
+    main, minor, alone, big_bundled = pkg("main", 100), pkg("minor", 10), pkg("alone", 5), pkg("core", 999, True)
+    main["same_repo"], minor["same_repo"] = [minor, big_bundled], [main, big_bundled]
+    assert not build.repo_follower(main)  # a bundled package doesn't take the repo's stars
+    assert build.repo_follower(minor)
+    assert not build.repo_follower(alone)

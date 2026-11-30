@@ -576,6 +576,12 @@ def score_distribution(packages):
     return {"count": len(scored), "total": total, "parts": parts}
 
 
+def repo_follower(pkg):
+    """Whether another unbundled package in the same repository has more downloads."""
+    rank = lambda p: (-p["downloads"], p["slug"])
+    return any(rank(o) < rank(pkg) for o in pkg["same_repo"] if not o["bundled"])
+
+
 def latest_activity(pkg):
     """The package's latest release or push to its repository, whichever is newer."""
     return max(filter(None, (pkg["released"], pkg["pushed"])), default=None)
@@ -599,6 +605,9 @@ def explorer_json(packages, categories, generated, history=None):
                 **({"ns": True} if "repo" not in p["links"] else {}),
                 # installed with Sphinx: sorted last and left off the stars/downloads chart
                 **({"b": True} if p["bundled"] else {}),
+                # shares its repository (and so its stars) with a more downloaded package:
+                # left off the stars/downloads chart, which shows each repository once
+                **({"sr": True} if repo_follower(p) else {}),
                 "f": p["first_released"].year if p["first_released"] else None,
             }
             for p in packages
@@ -756,7 +765,8 @@ def render(packages, config, out_root, generated, history=None):
     ranked = [p for p in packages if not p["bundled"]]
     (page_dir / "stats.md").write_text(env.get_template("stats.md.j2").render(
         history=history, growth=growth_summary(packages), scores=score_distribution(packages),
-        starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"]), **common))
+        starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"] and not repo_follower(p)),
+        **common))
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
         top_extensions=[p for p in ranked if p["type"] == "extension"][:INDEX_TOP],
         top_themes=[p for p in ranked if p["type"] == "theme"][:INDEX_TOP], categories=categories,
