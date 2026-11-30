@@ -115,7 +115,7 @@ def plain(text):
 
 def links(row, slug, repo):
     urls = parse_project_urls(row)
-    out = {"pypi": f"https://pypi.org/project/{slug}/", "pepy": f"https://pepy.tech/projects/{slug}"}
+    out = {"pypi": f"https://pypi.org/project/{slug}/"}
     for label, url in urls.items():
         if re.search(r"doc", label, re.I) and "docs" not in out:
             out["docs"] = url
@@ -175,15 +175,16 @@ ACTIVITY_SCALE = 6 * 365  # the activity number line spans this many days back t
 
 def score_scale(table, position, earned, labels):
     """A number line for a score signal on its package page: ticks at each point threshold,
-    track segments between them (shaded for the tiers the package has reached, at that tier's
-    share of the signal's points), and the package's marker. `position` maps a threshold or the
+    track segments between them (each shaded by its tier's share of the signal's points, the same
+    on every page, with "reached" false for the tiers above the package's, which are faded), and
+    the package's marker. `position` maps a threshold or the
     package's value to 0-100 (left to right); `table` is ((threshold, points), ...)."""
     top = max(p for _, p in table)
     stops = sorted((position(limit), p) for limit, p in table)
     edges = [0] + [pos for pos, _ in stops] + [100]
     tiers = [0] + [p for _, p in stops]
-    segments = [{"from": round(a, 1), "width": round(b - a, 1),
-                 "shade": round(5 * p / top) if p and p <= earned else 0}
+    segments = [{"from": round(a, 1), "width": round(b - a, 1), "shade": round(5 * p / top),
+                 "reached": p <= earned}
                 for a, b, p in zip(edges, edges[1:], tiers)]
     ticks = [{"pos": round(pos, 1), "label": labels[p]} for pos, p in stops]
     return {"segments": segments, "ticks": ticks}

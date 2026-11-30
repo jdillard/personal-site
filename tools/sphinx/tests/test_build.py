@@ -96,7 +96,7 @@ def test_license_falls_back_to_classifier(packages):
 def test_ignore_and_overrides(packages):
     assert "sphinx" not in packages
     assert packages["sphinx-autobuild"]["type"] == "other"
-    assert packages["furo"]["links"]["pepy"] == "https://pepy.tech/projects/furo"
+    assert packages["furo"]["links"]["pypi"] == "https://pypi.org/project/furo/"
 
 
 def test_categories(packages):

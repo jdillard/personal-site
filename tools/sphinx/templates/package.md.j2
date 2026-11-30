@@ -64,7 +64,6 @@ robots: noindex
     {% if pkg.links.docs %}<a class="brutal-button" href="{{ pkg.links.docs }}" target="_blank" rel="noopener">Docs</a>{% endif %}
     {% if pkg.links.repo %}<a class="brutal-button" href="{{ pkg.links.repo }}" target="_blank" rel="noopener">Source</a>{% endif %}
     <a class="brutal-button" href="{{ pkg.links.pypi }}" target="_blank" rel="noopener">PyPI</a>
-    <a class="brutal-button" href="{{ pkg.links.pepy }}" target="_blank" rel="noopener">Download stats</a>
   </p>
 
   {% if not pkg.bundled %}
@@ -82,9 +81,10 @@ robots: noindex
           <dd class="sphinx-score-meter{% if part.scale %} sphinx-score-meter-wide{% endif %}" role="img"
             aria-label="{{ part.points }} of {{ part.max }} point{{ 's' if part.max != 1 }}{% if part.scale %}: {{ part.value | text }}{% endif %}"{% if part.scale %} title="{{ part.value | text }}"{% endif %}>
             {% if part.scale %}
-            {# a number line: ticks at each point threshold, reached tiers shaded, a marker for the package #}
+            {# a number line: ticks at each point threshold, tiers shaded the same on every page (the ones
+               above the package's tier faded), a marker for the package #}
             <span class="sphinx-score-track">
-              {% for s in part.scale.segments %}<span class="sphinx-score-seg sphinx-points-{{ s.shade }}" style="left: {{ s.from }}%; width: {{ s.width }}%"></span>{% endfor %}
+              {% for s in part.scale.segments %}<span class="sphinx-score-seg sphinx-points-{{ s.shade }}{% if not s.reached %} is-unreached{% endif %}" style="left: {{ s.from }}%; width: {{ s.width }}%"></span>{% endfor %}
               {% for t in part.scale.ticks %}<span class="sphinx-score-tick" style="left: {{ t.pos }}%"><span>{{ t.label }}</span></span>{% endfor %}
               {% if part.scale.marker is not none %}<span class="sphinx-score-marker" style="left: {{ part.scale.marker }}%"></span>{% endif %}
             </span>

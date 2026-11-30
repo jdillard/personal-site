@@ -1524,7 +1524,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 }
 
 // downloads and activity: a number line with a tick at each point threshold (labels under it),
-// the tiers reached shaded like the blocks, and a marker where the package stands
+// each tier shaded by its points (faded above the package's tier), and a marker where it stands
 // single-point signals: an empty gray box, or filled with a white check when earned
 .sphinx-score-check {
     display: block;
@@ -1565,6 +1565,17 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     top: 0;
     bottom: 0;
     background: currentColor;
+}
+
+// on the line, the lightest shades are too pale to tell from a faded tier, so the scoring tiers
+// start stronger here than in the stats chart's ramp
+.sphinx-score-seg.sphinx-points-1 { color: #ffab99; }
+.sphinx-score-seg.sphinx-points-2 { color: #ff9a87; }
+.sphinx-score-seg.sphinx-points-3 { color: #ff8670; }
+
+// tiers above the package's: same color, faded
+.sphinx-score-seg.is-unreached {
+    opacity: .25;
 }
 
 .sphinx-score-tick {
