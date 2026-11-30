@@ -172,7 +172,7 @@ def test_render(tmp_path, config, packages):
     assert not (tmp_path / "sphinx" / "requirements.md").exists()
 
     data = json.loads((tmp_path / "assets" / "json" / "sphinx.json").read_text())
-    assert [p["s"] for p in data["packages"]][:2] == ["furo", "myst-parser"]
+    assert [p["s"] for p in data["packages"]][:2] == ["myst-parser", "furo"]
     assert {c["slug"] for c in data["categories"]} >= {"themes", "markdown"}
     assert data["history"]["issues"] == history["issues"]
     index = (tmp_path / "sphinx" / "index.md").read_text()
@@ -492,7 +492,7 @@ def test_score_parts_explain_the_score():
     parts = build.score_parts(5_000, 150, date(2025, 1, 1), False, TODAY, "release")
     assert [(p["points"], p["max"]) for p in parts] == [(2, 4), (2, 3), (3, 3)]
     assert parts[0]["next"] == "10k+ downloads for the next point"
-    assert parts[1]["next"] == "1k+ stars for the next point"
+    assert parts[1]["next"] == "250+ stars for the next point"
     assert parts[2]["value"] == "Release in Jan 2025" and parts[2]["next"] is None
 
 

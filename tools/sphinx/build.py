@@ -123,7 +123,7 @@ def links(row, slug, repo):
 
 
 DOWNLOAD_POINTS = ((100_000, 4), (10_000, 3), (1_000, 2), (100, 1))
-STAR_POINTS = ((1_000, 3), (100, 2), (10, 1))
+STAR_POINTS = ((250, 3), (50, 2), (5, 1))
 ACTIVITY_POINTS = ((365, 3), (730, 2), (1460, 1))  # days since the latest release or push
 
 
