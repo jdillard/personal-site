@@ -1986,16 +1986,23 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     color: #777;
 }
 
-// factual org badge; it doesn't affect score or order
-// card title: blue check for packages in the sphinx-doc GitHub org
-.sphinx-official {
+// card title icons: blue check for sphinx-doc packages, gray box for ones bundled with Sphinx
+.sphinx-badge {
     position: relative; // above the card-wide link, so hovering shows its title
     display: inline-block;
     margin-left: .3rem;
     vertical-align: -.1em;
+}
+
+.sphinx-official {
     fill: #357edd;
 }
 
+.sphinx-bundled {
+    color: #777;
+}
+
+// factual org badge; it doesn't affect score or order
 .sphinx-chip-official {
     border-color: #357edd;
     color: #357edd;
@@ -2004,12 +2011,6 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 
 .sphinx-chips-center {
     justify-content: center;
-}
-
-// installed with Sphinx itself, so not ranked
-.sphinx-chip-bundled {
-    border-color: #999;
-    color: #777;
 }
 
 .sphinx-summary {

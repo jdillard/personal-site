@@ -1,12 +1,11 @@
     {# mirrors source/assets/js/templates/sphinx_packages.hbs #}
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{% if p.official %}<svg class="sphinx-official" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Official sphinx-doc package"><title>Official sphinx-doc package</title><circle cx="8" cy="8" r="8"/><path d="M4.5 8.3 7 10.7l4.5-5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endif %}</h3>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{% if p.official %}<svg class="sphinx-badge sphinx-official" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Official sphinx-doc package"><title>Official sphinx-doc package</title><circle cx="8" cy="8" r="8"/><path d="M4.5 8.3 7 10.7l4.5-5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endif %}{% if p.bundled %}<svg class="sphinx-badge sphinx-bundled" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Bundled with Sphinx"><title>Bundled with Sphinx</title><path d="M8 1.5 14 4.5v7L8 14.5 2 11.5v-7Z M2 4.5 8 7.5 14 4.5 M8 7.5v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>{% endif %}</h3>
         {% if not p.bundled %}<span class="sphinx-score" title="score out of 10">{{ p.score }}</span>{% endif %}
       </div>
       <p class="sphinx-chips">
         {% for c in p.card_categories %}<span class="sphinx-chip sphinx-chip-cat">{{ cat_names[c] | text }}</span>{% endfor %}
-        {% if p.bundled %}<span class="sphinx-chip sphinx-chip-bundled" title="Installed with Sphinx, so not ranked">bundled with sphinx</span>{% endif %}
       </p>
       <p class="sphinx-summary">{{ p.summary | text if p.summary else "No description on PyPI." }}</p>
       <dl class="sphinx-card-stats">
