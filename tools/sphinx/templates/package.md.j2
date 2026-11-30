@@ -41,7 +41,7 @@ robots: noindex
         <path class="sphinx-weekly-line" d="{{ pkg.weekly.line }}" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
-    <figcaption><span>{{ pkg.weekly.start.strftime("%b %Y") }}</span><span class="sphinx-weekly-readout" id="sphinx-weekly-readout" aria-live="polite">Weekly downloads, peak {{ pkg.weekly.peak | human }}</span><span>This week</span></figcaption>
+    <figcaption><span>{{ pkg.weekly.start.strftime("%b %Y") }}</span><span class="sphinx-weekly-readout" id="sphinx-weekly-readout" aria-live="polite">Weekly downloads, peak {{ pkg.weekly.peak | human }}</span><span>{{ pkg.weekly.end.strftime("%b %-d") }}</span></figcaption>
   </figure>
   {% endif %}
 

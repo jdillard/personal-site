@@ -620,7 +620,8 @@ def test_category_trend():
             pkg("bundled", 900, [99, 99, 99], bundled=True)]
     trend = build.category_trend(pkgs)
     assert [s["slug"] for s in trend["series"]] == ["b", "a"]  # most downloaded first, no bundled
-    assert (trend["peak"], trend["shown"]) == (30, 1)
+    assert trend["peak"] == 30
+    assert trend["end"] == date(2025, 11, 16)
     assert json.loads(trend["json"])["series"][0]["counts"] == [10, 30, 5]
     assert build.category_trend(pkgs[:1]) is None  # nothing to compare
 

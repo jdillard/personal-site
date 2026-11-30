@@ -51,11 +51,13 @@ HAVING LOGICAL_OR(ARRAY_TO_STRING(classifiers, '|') LIKE '%Framework :: Sphinx%'
 
 # public, read-only demo endpoint behind clickpy.clickhouse.com
 CLICKHOUSE_URL = "https://sql-clickhouse.clickhouse.com/?user=demo"
-# whole weeks back to a week start, so only the current week is partial; last30 is the same
-# 30 days through yesterday that the score uses. One row per project with its weeks as an
-# array: the demo user returns at most 10k rows.
+# the last 52 full weeks, leaving out the current partial one so the charts show the trend
+# without a dip; last30 is the same 30 days through yesterday that the score uses. One row
+# per project with its weeks as an array: the demo user returns at most 10k rows.
 DOWNLOADS_SQL = """
-SELECT project, groupArray((week, downloads)) AS weeks, sum(last30) AS last30
+SELECT project,
+  groupArrayIf((week, downloads), week < toString(toStartOfWeek(today()))) AS weeks,
+  sum(last30) AS last30
 FROM (
   SELECT project, toString(toStartOfWeek(date)) AS week,
     sum(count) AS downloads,
@@ -182,7 +184,7 @@ def fetch_downloads(projects):
     print(f"  {len(rows)} rows")
     totals = {row["project"]: int(row["last30"]) for row in rows}
     weeks = {row["project"]: {week: int(n) for week, n in row["weeks"]} for row in rows}
-    if not rows:
+    if not any(weeks.values()):
         return totals, {"start": None, "counts": {}}
     # weeks without downloads are missing
     first = min(date.fromisoformat(w) for p in weeks.values() for w in p)

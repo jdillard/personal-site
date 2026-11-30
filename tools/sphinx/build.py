@@ -610,8 +610,8 @@ def line_path(values, top, size=WEEKLY_SIZE):
 
 
 def weekly_chart(counts, start):
-    """SVG paths for a package's weekly downloads over the last year, oldest first. The latest
-    week is still in progress, so it dips. None without enough data to draw."""
+    """SVG paths for a package's weekly downloads over the last year of full weeks, oldest
+    first. None without enough data to draw."""
     if not counts or len(counts) < 2 or not max(counts):
         return None
     width, height = WEEKLY_SIZE
@@ -623,7 +623,8 @@ def weekly_chart(counts, start):
         "area": f"{line} L{width},{height} L0,{height} Z",
         "peak": peak,
         "start": start,
-        "counts": counts,  # for the hover readout (js/sphinx-package.js)
+        "end": start + timedelta(weeks=len(counts) - 1),
+        "counts": counts,  # for the hover readout (js/sphinx-weekly.js)
         "label": f"Weekly downloads since {start.strftime('%b %Y')}, peaking at {human(peak)} "
                  f"the week of {peak_week.strftime('%b %-d, %Y')}.",
     }
@@ -640,10 +641,9 @@ def category_trend(packages):
     series = [{"slug": p["slug"], "name": p["name"], "counts": c, "path": line_path(c, peak)}
               for p, c in zip(top, counts)]
     data = {"start": top[0]["weekly"]["start"].isoformat(), "peak": peak,
-            "series": [{"counts": s["counts"]} for s in series]}
+            "series": [{"name": s["name"], "counts": s["counts"]} for s in series]}
     return {"series": series, "start": top[0]["weekly"]["start"], "peak": peak,
-            # the latest full week; the current one is partial
-            "shown": len(counts[0]) - 2, "json": json.dumps(data, separators=(",", ":")),
+            "end": top[0]["weekly"]["end"], "json": json.dumps(data, separators=(",", ":")),
             "label": f"Weekly downloads of the {len(top)} most downloaded packages: "
                      + ", ".join(p["name"] for p in top) + "."}
 
@@ -697,7 +697,6 @@ def render(packages, config, out_root, generated, history=None):
     env = Environment(loader=FileSystemLoader(TOOL_DIR / "templates"), keep_trailing_newline=True,
                       trim_blocks=True, lstrip_blocks=True)
     env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld)
-    env.globals["timedelta"] = timedelta
     common = {"generated": generated, "cat_names": cat_names, "type_counts": {
         t: sum(1 for p in packages if p["type"] == t) for t in TYPE_LABELS}}
 

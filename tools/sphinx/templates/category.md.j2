@@ -23,23 +23,24 @@ js_includes:
 
 {% if trend %}
 <section class="sphinx-results">
-  <figure class="sphinx-trend" data-trend="{{ trend.json | e }}">
-    <h2 class="sphinx-section-title">Weekly downloads, top {{ trend.series | length }}</h2>
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{{ trend.json | e }}" aria-labelledby="sphinx-trend-heading">
+    <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top {{ trend.series | length }}</h2>
+    <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
       {% for s in trend.series %}
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide {{ s.name | text }}"><span class="sphinx-chart-swatch sphinx-trend-{{ loop.index }}"></span> {{ s.name | text }} <b>{{ s.counts[trend.shown] | human }}</b></button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide {{ s.name | text }}"><span class="sphinx-chart-swatch sphinx-trend-{{ loop.index }}"></span> {{ s.name | text }}</button></li>
       {% endfor %}
     </ul>
-    <p class="sphinx-chart-info sphinx-trend-date" aria-live="polite">Week of {{ (trend.start + timedelta(weeks=trend.shown)).strftime("%b %-d, %Y") }}</p>
+    <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
-      <span class="sphinx-trend-top">{{ trend.peak | human }}</span>
+      <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">{{ trend.peak | human }}</span></div>
       <svg viewBox="0 0 {{ weekly_size[0] }} {{ weekly_size[1] }}" preserveAspectRatio="none" role="img" aria-label="{{ trend.label | e }}">
         {% for s in trend.series %}
         <path class="sphinx-trend-line sphinx-trend-{{ loop.index }}" d="{{ s.path }}" vector-effect="non-scaling-stroke"/>
         {% endfor %}
       </svg>
     </div>
-    <figcaption><span>{{ trend.start.strftime("%b %Y") }}</span><span>Select a name to show or hide its line</span><span>This week</span></figcaption>
+    <figcaption class="sphinx-trend-xaxis"><span>{{ trend.start.strftime("%b %Y") }}</span><span>{{ trend.end.strftime("%b %-d") }}</span></figcaption>
   </figure>
 </section>
 {% endif %}
