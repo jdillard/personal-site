@@ -1284,7 +1284,8 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 }
 
 // hover tooltip beside the rule (js/sphinx-weekly.js); flips left on the chart's right half
-.sphinx-trend-tip {
+.sphinx-trend-tip,
+.sphinx-chart-tip {
     position: absolute;
     top: .25rem;
     z-index: 1;
@@ -1313,6 +1314,17 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 .sphinx-trend-tip-title {
     margin-bottom: .15rem;
     color: #777;
+}
+
+// stars vs downloads: tooltip placed at the dot by sphinx-charts.js
+.sphinx-chart-tip {
+    margin-left: 0;
+}
+
+.sphinx-chart-tip-title {
+    margin-bottom: .15rem;
+    font-weight: 700;
+    color: #333;
 }
 
 .sphinx-trend-tip b {
@@ -2419,6 +2431,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 }
 
 .sphinx-chart-plot {
+    position: relative; // anchors tooltips
     height: 240px;
     touch-action: pan-y;
 }

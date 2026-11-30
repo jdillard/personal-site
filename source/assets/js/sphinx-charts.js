@@ -11,6 +11,7 @@ const DAY = 864e5;
 const MARGIN = { top: 10, right: 10, bottom: 24, left: 40 };
 const TYPES = ["extension", "theme", "domain", "other"];
 const fmtDate = timeFormat("%b %-d, %Y");
+const fmtMonth = timeFormat("%b %Y");
 
 function human(n) {
   if (n >= 1e6) return `${(n / 1e6).toFixed(1).replace(/\.0$/, "")}M`;
@@ -39,6 +40,39 @@ function svgFor(el) {
     .attr("height", height)
     .attr("aria-hidden", "true");
   return { svg, width, height };
+}
+
+// a hover tooltip inside a chart container (redrawn charts make a new one: svgFor clears the container)
+function chartTip(el) {
+  const tip = document.createElement("div");
+  tip.className = "sphinx-chart-tip";
+  tip.setAttribute("aria-hidden", "true");
+  el.append(tip);
+  return tip;
+}
+
+// fill the tooltip with a title (after an optional swatch class) and lines, and place it beside
+// (cx, cy), flipped toward the middle so it stays inside the chart
+function showTip(tip, { swatch, title, lines }, cx, cy, width, height) {
+  const head = document.createElement("div");
+  head.className = "sphinx-chart-tip-title";
+  if (swatch) {
+    const mark = document.createElement("span");
+    mark.className = `sphinx-chart-swatch ${swatch}`;
+    head.append(mark, " ");
+  }
+  head.append(title);
+  tip.replaceChildren(head, ...lines.map(text => {
+    const line = document.createElement("div");
+    line.textContent = text;
+    return line;
+  }));
+  tip.style.display = "block";
+  tip.style.left = `${cx}px`;
+  tip.style.top = `${cy}px`;
+  const dx = cx > width / 2 ? "calc(-100% - 10px)" : "10px";
+  const dy = cy > height / 2 ? "calc(-100% - 10px)" : "10px";
+  tip.style.transform = `translate(${dx}, ${dy})`;
 }
 
 function overlay(svg, width, height) {
@@ -215,10 +249,8 @@ function renderGrowth(packages) {
 function renderScatter(packages, generated) {
   const chart = document.getElementById("sphinx-scatter-chart");
   if (!chart) return;
-  const info = document.getElementById("sphinx-scatter-info");
   const note = document.getElementById("sphinx-scatter-note");
   const buttons = document.querySelectorAll("#sphinx-scatter-ranges button");
-  const hint = info.textContent;
   const asOf = utcParse("%Y-%m-%d")(generated.slice(0, 10));
   let years = 0;
   // log scales can't show 0; those sit on the axis at 1
@@ -232,19 +264,6 @@ function renderScatter(packages, generated) {
     for (let v = 1; v <= hi; v *= 10) if (v >= lo) out.push(v);
     return out;
   };
-
-  function show(p) {
-    if (!p) {
-      info.textContent = hint;
-      return;
-    }
-    info.innerHTML = "";
-    const link = document.createElement("a");
-    link.className = "fancy-link";
-    link.href = `/sphinx/${p.s}`;
-    link.textContent = p.n;
-    info.append(link, ` · ${human(p.dl)} downloads/mo · ${human(p.st)} stars`);
-  }
 
   function draw() {
     const from = years ? new Date(asOf.getTime() - years * 365.25 * DAY) : null;
@@ -290,8 +309,19 @@ function renderScatter(packages, generated) {
       .attr("r", 3);
 
     const ring = svg.append("circle").attr("class", "sphinx-chart-ring").attr("r", 6).style("display", "none");
+    const tip = chartTip(chart);
+    const fillTip = (p, cx, cy) => showTip(tip, {
+      swatch: `sphinx-type-${p.t}`,
+      title: p.n,
+      lines: [
+        `${human(p.dl)} downloads/mo`,
+        `${human(p.st)} star${p.st === 1 ? "" : "s"}`,
+        ...(p.active ? [`Active ${fmtMonth(p.active)}`] : []),
+      ],
+    }, cx, cy, width, height);
     const delaunay = Delaunay.from(points, p => x(p.x), p => y(p.y));
     let current = null;
+    let tapped = null;
 
     svg.append("rect")
       .attr("class", "sphinx-chart-overlay")
@@ -304,25 +334,27 @@ function renderScatter(packages, generated) {
         const [mx, my] = pointer(event, svg.node());
         current = points[delaunay.find(mx, my)];
         ring.style("display", null).attr("cx", x(current.x)).attr("cy", y(current.y));
+        fillTip(current, x(current.x), y(current.y));
         select(this).classed("is-link", event.pointerType === "mouse");
-        show(current);
       })
       .on("pointerleave", event => {
         if (event.pointerType !== "mouse") return;
         ring.style("display", "none");
+        tip.style.display = "none";
         current = null;
-        show(null);
       })
-      // a mouse click opens the package; on touch, a tap selects it and the name links to it
+      // a mouse click opens the package; on touch, the first tap shows its tooltip and a
+      // second tap on the same dot opens it
       .on("click", event => {
-        if (current && event.pointerType === "mouse") window.location.href = `/sphinx/${current.s}`;
+        if (!current) return;
+        if (event.pointerType === "mouse" || current === tapped) window.location.href = `/sphinx/${current.s}`;
+        tapped = current;
       });
   }
 
   buttons.forEach(button => button.addEventListener("click", () => {
     years = +button.dataset.years;
     buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
-    show(null);
     draw();
   }));
 
@@ -388,8 +420,6 @@ function renderScores(scores) {
 function renderPoints(scores) {
   const chart = document.getElementById("sphinx-points-chart");
   if (!chart || !scores) return;
-  const info = document.getElementById("sphinx-points-info");
-  const hint = info.textContent;
   const segments = scores.parts.flatMap(part => {
     let start = 0;
     return part.counts.map((count, points) => {
@@ -399,14 +429,12 @@ function renderPoints(scores) {
     });
   }).filter(seg => seg.count);
 
-  function show(seg) {
-    info.textContent = seg
-      ? `${seg.label}: ${seg.count.toLocaleString()} packages (${Math.round(100 * seg.count / scores.count)}%) earn ${seg.points} of ${seg.max} point${seg.max === 1 ? "" : "s"}`
-      : hint;
-  }
+  // shade by share of the signal's points, so 1 of 1 reads as full
+  const shade = seg => `sphinx-points-${Math.round(5 * seg.points / seg.max)}`;
 
   function draw() {
     const { svg, width, height } = svgFor(chart);
+    const tip = chartTip(chart);
     const margin = { ...MARGIN, left: 96, bottom: 4 };
     const x = scaleLinear().domain([0, scores.count]).range([margin.left, width - margin.right]);
     const y = scaleBand().domain(scores.parts.map(p => p.label)).range([margin.top, height - margin.bottom])
@@ -422,8 +450,7 @@ function renderPoints(scores) {
     const groups = bars.selectAll("g")
       .data(segments)
       .join("g")
-      // shade by share of the signal's points, so 1 of 1 reads as full
-      .attr("class", seg => `sphinx-points-${Math.round(5 * seg.points / seg.max)}`);
+      .attr("class", shade);
     groups.append("rect")
       .attr("x", seg => x(seg.start))
       .attr("y", seg => y(seg.label))
@@ -451,12 +478,22 @@ function renderPoints(scores) {
         const value = x.invert(mx);
         const seg = segments.find(s => s.label === label && value >= s.start && value < s.start + s.count);
         bars.selectAll("rect").classed("is-dim", s => seg && s !== seg);
-        show(seg);
+        if (!seg) {
+          tip.style.display = "none";
+          return;
+        }
+        // under (or over) the bar at the pointer, clear of the segment it describes
+        const below = y(seg.label) + y.bandwidth() + 2;
+        showTip(tip, {
+          swatch: shade(seg),
+          title: `${seg.label}: ${seg.points} of ${seg.max} point${seg.max === 1 ? "" : "s"}`,
+          lines: [`${seg.count.toLocaleString()} packages (${Math.round(100 * seg.count / scores.count)}%)`],
+        }, mx, below < height / 2 ? below - 10 : y(seg.label) + 8, width, height);
       })
       .on("pointerleave", event => {
         if (event.pointerType !== "mouse") return;
         bars.selectAll("rect").classed("is-dim", false);
-        show(null);
+        tip.style.display = "none";
       });
   }
 
