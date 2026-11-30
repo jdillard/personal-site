@@ -1955,6 +1955,11 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     margin: .5rem 0 0;
 }
 
+// a card with no category or flags has no chips left
+.sphinx-chips:not(:has(*)) {
+    display: none;
+}
+
 .sphinx-chip {
     padding: 0 .35rem;
     font-size: .65rem;
@@ -1982,6 +1987,15 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 }
 
 // factual org badge; it doesn't affect score or order
+// card title: blue check for packages in the sphinx-doc GitHub org
+.sphinx-official {
+    position: relative; // above the card-wide link, so hovering shows its title
+    display: inline-block;
+    margin-left: .3rem;
+    vertical-align: -.1em;
+    fill: #357edd;
+}
+
 .sphinx-chip-official {
     border-color: #357edd;
     color: #357edd;
@@ -2010,9 +2024,10 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     overflow: hidden;
 }
 
+// downloads left, type centered, released right
 .sphinx-card-stats {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
     gap: .75rem;
     margin: 0;
     padding-top: .5rem;
@@ -2025,6 +2040,14 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     letter-spacing: .1em;
     text-transform: uppercase;
     color: #999;
+}
+
+.sphinx-card-stats div:nth-child(2) {
+    text-align: center;
+}
+
+.sphinx-card-stats div:last-child {
+    text-align: right;
 }
 
 .sphinx-card-stats dd {

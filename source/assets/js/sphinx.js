@@ -240,7 +240,8 @@ axios.get('/assets/json/sphinx.json').then(response => {
   const catNames = Object.fromEntries(response.data.categories.map(c => [c.slug, c.name]));
   packages = response.data.packages.map(p => ({
     ...p,
-    typeLabel: TYPE_LABELS[p.t],
+    // capitalized, as card.html.j2 shows it
+    typeLabel: TYPE_LABELS[p.t].charAt(0).toUpperCase() + TYPE_LABELS[p.t].slice(1),
     catName: catNames[p.c.find(c => c !== TYPE_CATEGORIES[p.t])],
     downloads: human(p.dl),
     released: monthYear(p.r),
