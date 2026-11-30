@@ -1,8 +1,8 @@
 """Download raw data for the /sphinx explorer.
 
 One BigQuery query against PyPI's public dataset (package metadata), one query
-against ClickHouse's public PyPI mirror (30-day downloads; the same data in
-BigQuery scans ~450 GB per run), plus batched GitHub GraphQL lookups (stars,
+against ClickHouse's public PyPI mirror (weekly downloads for the last year, plus
+the 30-day total; the same data in BigQuery scans ~450 GB per run), plus batched GitHub GraphQL lookups (stars,
 archived, activity) and the open/close dates of every sphinx-doc/sphinx issue and PR. Writes JSON to tools/sphinx/raw/ for build.py, which runs offline.
 
 Hits external services: BigQuery (needs GOOGLE_APPLICATION_CREDENTIALS or
@@ -19,7 +19,7 @@ import os
 import re
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -51,11 +51,20 @@ HAVING LOGICAL_OR(ARRAY_TO_STRING(classifiers, '|') LIKE '%Framework :: Sphinx%'
 
 # public, read-only demo endpoint behind clickpy.clickhouse.com
 CLICKHOUSE_URL = "https://sql-clickhouse.clickhouse.com/?user=demo"
+# whole weeks back to a week start, so only the current week is partial; last30 is the same
+# 30 days through yesterday that the score uses. One row per project with its weeks as an
+# array: the demo user returns at most 10k rows.
 DOWNLOADS_SQL = """
-SELECT project, sum(count) AS downloads
-FROM pypi.pypi_downloads_per_day
-WHERE date BETWEEN today() - 30 AND today() - 1
-  AND project IN ({projects})
+SELECT project, groupArray((week, downloads)) AS weeks, sum(last30) AS last30
+FROM (
+  SELECT project, toString(toStartOfWeek(date)) AS week,
+    sum(count) AS downloads,
+    sumIf(count, date >= today() - 30) AS last30
+  FROM pypi.pypi_downloads_per_day
+  WHERE date >= toStartOfWeek(today()) - 52 * 7 AND date <= today() - 1
+    AND project IN ({projects})
+  GROUP BY project, week
+)
 GROUP BY project
 FORMAT JSONEachRow
 """
@@ -159,7 +168,8 @@ def repair_project_urls(metadata):
 
 
 def fetch_downloads(projects):
-    """Downloads over the last 30 days per project, from ClickHouse's PyPI mirror."""
+    """Per project, from ClickHouse's PyPI mirror: downloads over the last 30 days, and
+    {"start": first week, "counts": {project: [downloads per week]}} for the last year."""
     print(f"downloads query: {len(projects)} projects")
     # names are PEP 503-normalized, so this is safe to inline as string literals
     bad = [p for p in projects if not re.fullmatch(r"[a-z0-9-]+", p)]
@@ -170,7 +180,16 @@ def fetch_downloads(projects):
     resp.raise_for_status()
     rows = [json.loads(line) for line in resp.text.splitlines() if line]
     print(f"  {len(rows)} rows")
-    return {row["project"]: int(row["downloads"]) for row in rows}
+    totals = {row["project"]: int(row["last30"]) for row in rows}
+    weeks = {row["project"]: {week: int(n) for week, n in row["weeks"]} for row in rows}
+    if not rows:
+        return totals, {"start": None, "counts": {}}
+    # weeks without downloads are missing
+    first = min(date.fromisoformat(w) for p in weeks.values() for w in p)
+    last = max(date.fromisoformat(w) for p in weeks.values() for w in p)
+    span = [(first + timedelta(weeks=i)).isoformat() for i in range((last - first).days // 7 + 1)]
+    counts = {p: [w.get(week, 0) for week in span] for p, w in weeks.items()}
+    return totals, {"start": first.isoformat(), "counts": counts}
 
 
 def fetch_github(repos):
@@ -324,8 +343,9 @@ def main():
             return
 
     metadata = drop_deleted(metadata)
-    downloads = fetch_downloads([normalize(r["project"]) for r in metadata])
+    downloads, weekly = fetch_downloads([normalize(r["project"]) for r in metadata])
     write("downloads.json", downloads)
+    write("downloads_weekly.json", weekly)
     metadata = repair_project_urls(drop_empty(metadata, downloads))
     write("metadata.json", metadata)
 

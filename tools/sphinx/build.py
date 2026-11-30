@@ -572,6 +572,64 @@ def release_years(packages):
     return list(range(min(years), max(years) + 1)) if years else []
 
 
+WEEKLY_SIZE = (600, 120)  # weekly download charts' viewBox; CSS sets their height
+TREND_TOP = 5  # packages compared on each category page
+
+
+def line_path(values, top, size=WEEKLY_SIZE):
+    """An SVG path through `values` spread across the width, with `top` 4 units below the top
+    edge (js/sphinx-weekly.js places its hover dots the same way)."""
+    width, height = size
+    points = [(i * width / (len(values) - 1), height - v / top * (height - 4)) for i, v in enumerate(values)]
+    return "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in points)
+
+
+def weekly_chart(counts, start):
+    """SVG paths for a package's weekly downloads over the last year, oldest first. The latest
+    week is still in progress, so it dips. None without enough data to draw."""
+    if not counts or len(counts) < 2 or not max(counts):
+        return None
+    width, height = WEEKLY_SIZE
+    peak = max(counts)
+    line = line_path(counts, peak)
+    peak_week = start + timedelta(weeks=counts.index(peak))
+    return {
+        "line": line,
+        "area": f"{line} L{width},{height} L0,{height} Z",
+        "peak": peak,
+        "start": start,
+        "counts": counts,  # for the hover readout (js/sphinx-package.js)
+        "label": f"Weekly downloads since {start.strftime('%b %Y')}, peaking at {human(peak)} "
+                 f"the week of {peak_week.strftime('%b %-d, %Y')}.",
+    }
+
+
+def category_trend(packages):
+    """Weekly downloads of a category's most downloaded packages. None if fewer than two have data."""
+    top = sorted((p for p in packages if not p["bundled"] and p.get("weekly")),
+                 key=lambda p: (-p["downloads"], p["slug"]))[:TREND_TOP]
+    if len(top) < 2:
+        return None
+    counts = [p["weekly"]["counts"] for p in top]
+    peak = max(max(series) for series in counts)
+    series = [{"slug": p["slug"], "name": p["name"], "counts": c, "path": line_path(c, peak)}
+              for p, c in zip(top, counts)]
+    data = {"start": top[0]["weekly"]["start"].isoformat(), "peak": peak,
+            "series": [{"counts": s["counts"]} for s in series]}
+    return {"series": series, "start": top[0]["weekly"]["start"], "peak": peak,
+            # the latest full week; the current one is partial
+            "shown": len(counts[0]) - 2, "json": json.dumps(data, separators=(",", ":")),
+            "label": f"Weekly downloads of the {len(top)} most downloaded packages: "
+                     + ", ".join(p["name"] for p in top) + "."}
+
+
+def attach_weekly(packages, weekly):
+    """Each package's weekly downloads chart, from download.py's downloads_weekly.json."""
+    start = date.fromisoformat(weekly["start"]) if weekly and weekly.get("start") else None
+    for pkg in packages:
+        pkg["weekly"] = weekly_chart(weekly["counts"].get(pkg["slug"]), start) if start else None
+
+
 def growth_summary(packages):
     """Years and busiest year for the new-packages chart's text alternative."""
     years = Counter(p["first_released"].year for p in packages if p["first_released"])
@@ -614,6 +672,7 @@ def render(packages, config, out_root, generated, history=None):
     env = Environment(loader=FileSystemLoader(TOOL_DIR / "templates"), keep_trailing_newline=True,
                       trim_blocks=True, lstrip_blocks=True)
     env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld)
+    env.globals["timedelta"] = timedelta
     common = {"generated": generated, "cat_names": cat_names, "type_counts": {
         t: sum(1 for p in packages if p["type"] == t) for t in TYPE_LABELS}}
 
@@ -627,12 +686,13 @@ def render(packages, config, out_root, generated, history=None):
 
     template = env.get_template("package.md.j2")
     for pkg in packages:
-        (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(pkg=pkg, used_by_shown=USED_BY_SHOWN, **common))
+        (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(pkg=pkg, used_by_shown=USED_BY_SHOWN, weekly_size=WEEKLY_SIZE, **common))
 
     template = env.get_template("category.md.j2")
     for cat in categories:
         (page_dir / f"{cat['slug']}.md").write_text(
-            template.render(cat=cat, packages=by_cat[cat["slug"]], **common))
+            template.render(cat=cat, packages=by_cat[cat["slug"]], trend=category_trend(by_cat[cat["slug"]]),
+                            weekly_size=WEEKLY_SIZE, **common))
 
     ranked = [p for p in packages if not p["bundled"]]
     (page_dir / "stats.md").write_text(env.get_template("stats.md.j2").render(
@@ -666,6 +726,11 @@ def load_raw(raw_dir):
     return metadata, read("downloads.json", {}), read("github.json", {}), fetched
 
 
+def load_weekly(raw_dir):
+    path = raw_dir / "downloads_weekly.json"
+    return json.loads(path.read_text()) if path.exists() else None
+
+
 def load_history(raw_dir):
     path = raw_dir / "history.json"
     return json.loads(path.read_text()) if path.exists() else None
@@ -682,6 +747,7 @@ def main():
     generated = (fetched or date.today().isoformat())[:10]
     today = date.fromisoformat(generated)
     packages = build_packages(config, metadata, downloads, github, today)
+    attach_weekly(packages, load_weekly(args.raw))
     render(packages, config, args.out, generated, history_series(load_history(args.raw), today))
     print(f"{len(packages)} packages, {sum(p['indexable'] for p in packages)} indexable")
     # GitHub Actions shows these as warnings on the run; review, then ignore or override in projects.yaml

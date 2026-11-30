@@ -1115,6 +1115,182 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     background: #fffceb;
 }
 
+// package page: weekly downloads over the last year, an inline SVG from build.py
+.sphinx-weekly {
+    margin: 1.5rem 0 2rem;
+}
+
+.sphinx-weekly-plot {
+    position: relative;
+    touch-action: pan-y; // horizontal drags scrub the chart, vertical ones still scroll
+    cursor: crosshair;
+}
+
+.sphinx-weekly-plot:focus-visible {
+    outline: 2px solid #FF725C;
+    outline-offset: 2px;
+}
+
+.sphinx-weekly svg {
+    display: block;
+    width: 100%;
+    height: 7rem;
+    border-bottom: 1px solid #ccc;
+}
+
+// hover marker, placed by js/sphinx-package.js
+.sphinx-weekly-rule,
+.sphinx-weekly-dot {
+    position: absolute;
+    display: none;
+    pointer-events: none;
+}
+
+.sphinx-weekly-rule {
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: #999;
+}
+
+.sphinx-weekly-dot {
+    width: 8px;
+    height: 8px;
+    margin: -6px 0 0 -6px; // centered: 8px plus a 2px border each side
+    background: #FF725C;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-sizing: content-box;
+}
+
+.sphinx-weekly.is-active .sphinx-weekly-rule,
+.sphinx-weekly.is-active .sphinx-weekly-dot,
+.sphinx-trend.is-active .sphinx-weekly-rule,
+.sphinx-trend.is-active .sphinx-weekly-dot {
+    display: block;
+}
+
+// category page: the top packages' weekly downloads (category.md.j2)
+.sphinx-trend {
+    margin: 1.5rem 0 1rem;
+}
+
+.sphinx-trend .sphinx-section-title {
+    margin-bottom: .5rem;
+}
+
+// categorical, in fixed order; checked for colorblind separation with the dataviz validator
+.sphinx-trend-1 { color: #FF725C; }
+.sphinx-trend-2 { color: #257de0; }
+.sphinx-trend-3 { color: #00b894; }
+.sphinx-trend-4 { color: #f2a600; }
+.sphinx-trend-5 { color: #008a17; }
+
+// legend entries toggle their line; names wear the text color, the swatch carries identity
+.sphinx-trend-toggle {
+    padding: .1rem .25rem;
+    margin: 0 -.25rem;
+    font: inherit;
+    color: #4d4d4d;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.sphinx-trend-toggle:hover {
+    color: #000;
+}
+
+.sphinx-trend-toggle:focus-visible {
+    outline: 2px solid #FF725C;
+}
+
+// hidden: hollow swatch, struck-through name
+.sphinx-trend-toggle[aria-pressed="false"] {
+    color: #999;
+    text-decoration: line-through;
+}
+
+.sphinx-trend-toggle[aria-pressed="false"] .sphinx-chart-swatch {
+    background: none;
+    box-shadow: inset 0 0 0 2px currentColor;
+}
+
+.sphinx-trend-legend b {
+    margin-left: .15rem;
+}
+
+.sphinx-trend-date {
+    margin: .25rem 0 .5rem;
+}
+
+.sphinx-trend svg {
+    display: block;
+    width: 100%;
+    height: 12rem;
+    border-bottom: 1px solid #ccc;
+}
+
+.sphinx-trend-line {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2px;
+    stroke-linejoin: round;
+}
+
+.sphinx-trend-top {
+    position: absolute;
+    top: -.2rem;
+    left: 0;
+    font-size: .7rem;
+    color: #777;
+    pointer-events: none;
+}
+
+.sphinx-weekly-dot.sphinx-trend-dot {
+    background: currentColor;
+}
+
+.sphinx-trend.is-active .sphinx-trend-dot[hidden] {
+    display: none;
+}
+
+.sphinx-trend figcaption {
+    display: flex;
+    justify-content: space-between;
+    gap: .5rem;
+    margin-top: .35rem;
+    font-size: .75rem;
+    color: #777;
+}
+
+.sphinx-weekly-readout {
+    color: #4d4d4d;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+
+.sphinx-weekly-area {
+    fill: #FF725C;
+    fill-opacity: .15;
+}
+
+.sphinx-weekly-line {
+    fill: none;
+    stroke: #FF725C;
+    stroke-width: 2px;
+    stroke-linejoin: round;
+}
+
+.sphinx-weekly figcaption {
+    display: flex;
+    justify-content: space-between;
+    gap: .5rem;
+    margin-top: .35rem;
+    font-size: .75rem;
+    color: #777;
+}
+
 .sphinx-stats {
     display: grid;
     grid-template-columns: repeat(3, 1fr);

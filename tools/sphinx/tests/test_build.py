@@ -589,3 +589,37 @@ def test_metadata_point_needs_classifier_and_source(config):
     points = [build.build_packages(config, [r], {}, {}, TODAY)[0]["score_parts"][2]["points"]
               for r in (row, linked, unclassified)]
     assert points == [0, 1, 0]
+
+
+def test_weekly_chart():
+    chart = build.weekly_chart([10, 40, 20], date(2025, 11, 2))
+    assert chart["line"] == "M0.0,91.0 L300.0,4.0 L600.0,62.0"
+    assert chart["area"].endswith(" L600,120 L0,120 Z")
+    assert chart["peak"] == 40
+    assert chart["label"] == "Weekly downloads since Nov 2025, peaking at 40 the week of Nov 9, 2025."
+    assert build.weekly_chart([0, 0], date(2025, 11, 2)) is None
+    assert build.weekly_chart([5], date(2025, 11, 2)) is None
+    assert build.weekly_chart(None, date(2025, 11, 2)) is None
+
+
+def test_attach_weekly(packages):
+    pkgs = list(packages.values())
+    build.attach_weekly(pkgs, build.load_weekly(FIXTURES))
+    assert packages["furo"]["weekly"]["peak"] == 350000
+    assert packages["sphinx-old-thing"]["weekly"] is None  # no downloads to draw
+    assert packages["myst-parser"]["weekly"] is None  # not in the file
+    build.attach_weekly(pkgs, None)
+    assert packages["furo"]["weekly"] is None
+
+
+def test_category_trend():
+    def pkg(slug, downloads, counts, bundled=False):
+        return {"slug": slug, "name": slug, "downloads": downloads, "bundled": bundled,
+                "weekly": build.weekly_chart(counts, date(2025, 11, 2)) if counts else None}
+    pkgs = [pkg("a", 100, [30, 10, 5]), pkg("b", 300, [10, 30, 5]), pkg("c", 50, None),
+            pkg("bundled", 900, [99, 99, 99], bundled=True)]
+    trend = build.category_trend(pkgs)
+    assert [s["slug"] for s in trend["series"]] == ["b", "a"]  # most downloaded first, no bundled
+    assert (trend["peak"], trend["shown"]) == (30, 1)
+    assert json.loads(trend["json"])["series"][0]["counts"] == [10, 30, 5]
+    assert build.category_trend(pkgs[:1]) is None  # nothing to compare
