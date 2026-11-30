@@ -564,3 +564,15 @@ def test_stars_are_chart_data_not_score(config):
     many = build.build_packages(config, [row], {}, {"me/sphinx-x": {"stars": 10**5}}, TODAY)[0]
     assert many["stars"] == 10**5 and many["score"] == few["score"]
     assert build.explorer_json([many], [], "2025-11-24")["packages"][0]["st"] == 10**5
+
+
+def test_same_repo(config):
+    def row(name, url):
+        return {"project": name, "name": name, "summary": "A Sphinx extension",
+                "classifiers": ["Framework :: Sphinx :: Extension"], "project_urls": [f"Source, {url}"]}
+    rows = [row("sphinx-a", "https://github.com/me/mono"), row("sphinx-b", "https://github.com/Me/mono/"),
+            row("sphinx-c", "https://github.com/me/other")]
+    pkgs = {p["slug"]: p for p in build.build_packages(config, rows, {"sphinx-b": 50}, {}, TODAY)}
+    assert [p["slug"] for p in pkgs["sphinx-a"]["same_repo"]] == ["sphinx-b"]
+    assert [p["slug"] for p in pkgs["sphinx-b"]["same_repo"]] == ["sphinx-a"]
+    assert pkgs["sphinx-c"]["same_repo"] == []

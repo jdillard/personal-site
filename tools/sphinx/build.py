@@ -261,6 +261,19 @@ def link_dependencies(packages, requires):
         pkg["used_by"].sort(key=rank_key)
 
 
+def link_shared_repos(packages):
+    """Other packages whose source link is the same repository (monorepos, forks), in rank order."""
+    by_repo = {}
+    for pkg in packages:
+        repo = pkg["links"].get("repo")
+        if repo:
+            by_repo.setdefault(repo.lower().rstrip("/"), []).append(pkg)
+    for pkg in packages:
+        repo = pkg["links"].get("repo")
+        group = by_repo.get(repo.lower().rstrip("/"), []) if repo else []
+        pkg["same_repo"] = sorted((p for p in group if p is not pkg), key=rank_key)
+
+
 def compile_categories(config):
     cats = []
     for cat in config.get("categories", []):
@@ -393,6 +406,7 @@ def build_packages(config, metadata, downloads, github, today):
 
     packages.sort(key=rank_key)
     link_dependencies(packages, requires)
+    link_shared_repos(packages)
     for ptype in TYPE_LABELS:
         ranked = [p for p in packages if p["type"] == ptype and not p["bundled"]]
         for i, pkg in enumerate(ranked, 1):
