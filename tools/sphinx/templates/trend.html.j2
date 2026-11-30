@@ -1,0 +1,26 @@
+{# Weekly downloads chart, framed with a tab label: one or more packages' lines on a shared scale,
+   drawn by build.py's trend_chart() and made interactive by js/sphinx-weekly.js (tooltip, axis
+   ticks, and with `toggles`, legend buttons that show or hide each line). Set `trend`, `heading`,
+   and optionally `toggles` before including. #}
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{{ trend.json | e }}" aria-labelledby="sphinx-trend-heading">
+    <h2 class="avy-layer-title" id="sphinx-trend-heading">{{ heading }}</h2>
+    {% if toggles %}
+    <span class="avy-map-tip">Select a name to show or hide its line</span>
+    <ul class="sphinx-chart-legend sphinx-trend-legend">
+      {% for s in trend.series %}
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide {{ s.name | text }}"><span class="sphinx-chart-swatch sphinx-trend-{{ loop.index }}"></span> {{ s.name | text }}</button></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
+    <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
+      <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">{{ trend.peak | human }}</span></div>
+      <svg viewBox="0 0 {{ weekly_size[0] }} {{ weekly_size[1] }}" preserveAspectRatio="none" role="img" aria-label="{{ trend.label | e }}">
+        {% for s in trend.series %}
+        {% if trend.series | length == 1 %}<path class="sphinx-trend-area sphinx-trend-{{ loop.index }}" d="{{ s.path }} L{{ weekly_size[0] }},{{ weekly_size[1] }} L0,{{ weekly_size[1] }} Z"/>{% endif %}
+        <path class="sphinx-trend-line sphinx-trend-{{ loop.index }}" d="{{ s.path }}" vector-effect="non-scaling-stroke"/>
+        {% endfor %}
+      </svg>
+    </div>
+    <figcaption class="sphinx-trend-xaxis"><span>{{ trend.start.strftime("%b %Y") }}</span><span>{{ trend.end.strftime("%b %-d") }}</span></figcaption>
+  </figure>

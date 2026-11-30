@@ -61,32 +61,8 @@ function scrub(plot, last, show) {
   return () => current;
 }
 
-// package page: one series
-document.querySelectorAll(".sphinx-weekly[data-counts]").forEach(figure => {
-  const counts = figure.dataset.counts.split(",").map(Number);
-  const start = Date.parse(`${figure.dataset.start}T00:00:00Z`);
-  const plot = figure.querySelector(".sphinx-weekly-plot");
-  const readout = figure.querySelector(".sphinx-weekly-readout");
-  const hint = readout.textContent;
-  const peak = Math.max(...counts);
-  const last = counts.length - 1;
-  const rule = marker(plot, "sphinx-weekly-rule");
-  const dot = marker(plot, "sphinx-weekly-dot");
-
-  scrub(plot, last, i => {
-    figure.classList.toggle("is-active", i !== null);
-    if (i === null) {
-      readout.textContent = hint;
-      return;
-    }
-    rule.style.left = dot.style.left = `${(100 * i) / last}%`;
-    dot.style.top = topPercent(counts[i], peak);
-    readout.textContent = `${weekLabel(start, i)}: ${human(counts[i])} downloads`;
-  });
-});
-
-// category page: the top packages' weekly downloads; legend buttons hide lines, and the
-// scale follows the lines still shown
+// trend.html.j2 (package and category pages): weekly downloads, one line per package; on
+// category pages, legend buttons hide lines and the scale follows the lines still shown
 document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
   const data = JSON.parse(figure.dataset.trend);
   const start = Date.parse(`${data.start}T00:00:00Z`);

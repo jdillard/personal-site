@@ -5,7 +5,7 @@ tool: sphinx
 title: {{ (pkg.name ~ " - Sphinx " ~ pkg.type_label) | yaml_str }}
 title_override: {{ (pkg.name | text ~ '<br /><small class="tw-text-2xl">Sphinx ' ~ pkg.type_label ~ '</small>') | yaml_str }}
 description: {{ (pkg.summary or ("A Sphinx " ~ pkg.type_label ~ " on PyPI.")) | yaml_str }}
-{% if pkg.weekly %}
+{% if trend %}
 js_includes:
   - sphinxWeekly.js
 {% endif %}
@@ -70,16 +70,9 @@ robots: noindex
   </section>
   {% endif %}
 
-  {% if pkg.weekly %}
-  <figure class="sphinx-weekly" data-start="{{ pkg.weekly.start.isoformat() }}" data-counts="{{ pkg.weekly.counts | join(",") }}">
-    <div class="sphinx-weekly-plot" tabindex="0" aria-describedby="sphinx-weekly-readout">
-      <svg viewBox="0 0 {{ weekly_size[0] }} {{ weekly_size[1] }}" preserveAspectRatio="none" role="img" aria-label="{{ pkg.weekly.label }}">
-        <path class="sphinx-weekly-area" d="{{ pkg.weekly.area }}"/>
-        <path class="sphinx-weekly-line" d="{{ pkg.weekly.line }}" vector-effect="non-scaling-stroke"/>
-      </svg>
-    </div>
-    <figcaption><span>{{ pkg.weekly.start.strftime("%b %Y") }}</span><span class="sphinx-weekly-readout" id="sphinx-weekly-readout" aria-live="polite">Weekly downloads, peak {{ pkg.weekly.peak | human }}</span><span>{{ pkg.weekly.end.strftime("%b %-d") }}</span></figcaption>
-  </figure>
+  {% if trend %}
+  {% set heading = "Weekly downloads" %}
+  {% include "trend.html.j2" %}
   {% endif %}
 
   <h2>Details</h2>

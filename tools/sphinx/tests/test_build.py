@@ -593,9 +593,8 @@ def test_metadata_point_needs_classifier_and_source(config):
 
 def test_weekly_chart():
     chart = build.weekly_chart([10, 40, 20], date(2025, 11, 2))
-    assert chart["line"] == "M0.0,91.0 L300.0,4.0 L600.0,62.0"
-    assert chart["area"].endswith(" L600,120 L0,120 Z")
-    assert chart["peak"] == 40
+    assert build.line_path(chart["counts"], chart["peak"]) == "M0.0,91.0 L300.0,4.0 L600.0,62.0"
+    assert (chart["peak"], chart["end"]) == (40, date(2025, 11, 16))
     assert chart["label"] == "Weekly downloads since Nov 2025, peaking at 40 the week of Nov 9, 2025."
     assert build.weekly_chart([0, 0], date(2025, 11, 2)) is None
     assert build.weekly_chart([5], date(2025, 11, 2)) is None

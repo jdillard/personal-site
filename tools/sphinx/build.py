@@ -631,7 +631,7 @@ def explorer_json(packages, categories, generated, history=None):
                 "c": p["categories"], "dl": p["downloads"], "st": p["stars"],
                 "r": p["released"].isoformat() if p["released"] else None,
                 # latest release or push: the stars/downloads chart's recency filter
-                "a": active.isoformat() if (active := latest_activity(p)) else None,
+                "act": active.isoformat() if (active := latest_activity(p)) else None,
                 "sc": p["score"], "o": p["official"],
                 # no working source link (the explorer's "No source link" filter)
                 **({"ns": True} if "repo" not in p["links"] else {}),
@@ -666,21 +666,17 @@ def line_path(values, top, size=WEEKLY_SIZE):
 
 
 def weekly_chart(counts, start):
-    """SVG paths for a package's weekly downloads over the last year of full weeks, oldest
-    first. None without enough data to draw."""
+    """A package's weekly downloads over the last year of full weeks, oldest first, for its
+    chart. None without enough data to draw."""
     if not counts or len(counts) < 2 or not max(counts):
         return None
-    width, height = WEEKLY_SIZE
     peak = max(counts)
-    line = line_path(counts, peak)
     peak_week = start + timedelta(weeks=counts.index(peak))
     return {
-        "line": line,
-        "area": f"{line} L{width},{height} L0,{height} Z",
         "peak": peak,
         "start": start,
         "end": start + timedelta(weeks=len(counts) - 1),
-        "counts": counts,  # for the hover readout (js/sphinx-weekly.js)
+        "counts": counts,
         "label": f"Weekly downloads since {start.strftime('%b %Y')}, peaking at {human(peak)} "
                  f"the week of {peak_week.strftime('%b %-d, %Y')}.",
     }
@@ -692,6 +688,12 @@ def category_trend(packages):
                  key=lambda p: (-p["downloads"], p["slug"]))[:TREND_TOP]
     if len(top) < 2:
         return None
+    return trend_chart(top, f"Weekly downloads of the {len(top)} most downloaded packages: "
+                       + ", ".join(p["name"] for p in top) + ".")
+
+
+def trend_chart(top, label):
+    """Paths and data for trend.html.j2: the packages' weekly downloads on one scale."""
     counts = [p["weekly"]["counts"] for p in top]
     peak = max(max(series) for series in counts)
     series = [{"slug": p["slug"], "name": p["name"], "counts": c, "path": line_path(c, peak)}
@@ -700,8 +702,7 @@ def category_trend(packages):
             "series": [{"name": s["name"], "counts": s["counts"]} for s in series]}
     return {"series": series, "start": top[0]["weekly"]["start"], "peak": peak,
             "end": top[0]["weekly"]["end"], "json": json.dumps(data, separators=(",", ":")),
-            "label": f"Weekly downloads of the {len(top)} most downloaded packages: "
-                     + ", ".join(p["name"] for p in top) + "."}
+            "label": label}
 
 
 def attach_weekly(packages, weekly):
@@ -786,7 +787,9 @@ def render(packages, config, out_root, generated, history=None):
 
     template = env.get_template("package.md.j2")
     for pkg in packages:
-        (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(pkg=pkg, used_by_shown=USED_BY_SHOWN, weekly_size=WEEKLY_SIZE, **common))
+        (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(
+            pkg=pkg, used_by_shown=USED_BY_SHOWN, weekly_size=WEEKLY_SIZE,
+            trend=trend_chart([pkg], pkg["weekly"]["label"]) if pkg.get("weekly") else None, **common))
 
     template = env.get_template("category.md.j2")
     for cat in categories:

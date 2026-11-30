@@ -23,25 +23,9 @@ js_includes:
 
 {% if trend %}
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{{ trend.json | e }}" aria-labelledby="sphinx-trend-heading">
-    <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top {{ trend.series | length }}</h2>
-    <span class="avy-map-tip">Select a name to show or hide its line</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      {% for s in trend.series %}
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide {{ s.name | text }}"><span class="sphinx-chart-swatch sphinx-trend-{{ loop.index }}"></span> {{ s.name | text }}</button></li>
-      {% endfor %}
-    </ul>
-    <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
-    <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
-      <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">{{ trend.peak | human }}</span></div>
-      <svg viewBox="0 0 {{ weekly_size[0] }} {{ weekly_size[1] }}" preserveAspectRatio="none" role="img" aria-label="{{ trend.label | e }}">
-        {% for s in trend.series %}
-        <path class="sphinx-trend-line sphinx-trend-{{ loop.index }}" d="{{ s.path }}" vector-effect="non-scaling-stroke"/>
-        {% endfor %}
-      </svg>
-    </div>
-    <figcaption class="sphinx-trend-xaxis"><span>{{ trend.start.strftime("%b %Y") }}</span><span>{{ trend.end.strftime("%b %-d") }}</span></figcaption>
-  </figure>
+  {% set heading = "Weekly downloads, top " ~ (trend.series | length) %}
+  {% set toggles = true %}
+  {% include "trend.html.j2" %}
 </section>
 {% endif %}
 
