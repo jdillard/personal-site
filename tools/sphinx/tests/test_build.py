@@ -471,3 +471,9 @@ def test_bundled_with_sphinx(config):
     assert all(r["slug"] != "sphinxcontrib-mermaid" for p in pkgs for r in p["related"])
     flags = {p["s"]: p.get("b") for p in build.explorer_json(pkgs, [], "2025-11-24")["packages"]}
     assert flags["sphinxcontrib-mermaid"] is True and flags["furo"] is None
+
+
+def test_inactive_packages_are_dropped(config):
+    row = {"project": "sphinx-done", "name": "sphinx-done", "summary": "A Sphinx extension",
+           "classifiers": ["Framework :: Sphinx :: Extension", build.INACTIVE]}
+    assert build.build_packages(config, [row], {}, {}, TODAY) == []

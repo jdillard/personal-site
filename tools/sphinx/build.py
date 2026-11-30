@@ -34,6 +34,7 @@ TYPE_CATEGORIES = {"theme": "themes", "domain": "domains"}
 # packages with only the bare "Framework :: Sphinx" classifier are often projects
 # that merely document themselves with Sphinx; keep them only if they say otherwise
 RELEVANT_RE = re.compile(r"sphinx|docutils|restructured|\brst\b|\brest\b|docstrings?|theme", re.I)
+INACTIVE = "Development Status :: 7 - Inactive"
 # rows in the top extensions and top themes tables on /sphinx
 INDEX_TOP = 8
 # packages /sphinx/packages renders before sphinx.js loads and lists them all
@@ -295,6 +296,8 @@ def build_packages(config, metadata, downloads, github, today):
         repo = package_repo(row, repos)
         gh = github.get(repo, {}) if repo else {}
         classifiers = row.get("classifiers") or []
+        if INACTIVE in classifiers:  # the maintainer says it's done
+            continue
         ptype = package_type(classifiers, ov.get("type"), slug)
         released = parse_time(row.get("upload_time"))
         if ptype == "other" and slug not in extra and slug not in overrides \
