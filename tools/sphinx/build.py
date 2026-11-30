@@ -45,6 +45,7 @@ EXPLORER_TOP = 48
 # top packages named on each category card on /sphinx
 CATEGORY_TOP = 3
 RELATED = 6
+CATEGORY_SHOWN = 10  # cards on a category page; the explorer lists the rest
 # days between points in the issue/PR history chart
 HISTORY_STEP = 7
 
@@ -718,7 +719,7 @@ def render(packages, config, out_root, generated, history=None):
     for cat in categories:
         (page_dir / f"{cat['slug']}.md").write_text(
             template.render(cat=cat, packages=by_cat[cat["slug"]], trend=category_trend(by_cat[cat["slug"]]),
-                            weekly_size=WEEKLY_SIZE, **common))
+                            weekly_size=WEEKLY_SIZE, shown=CATEGORY_SHOWN, **common))
 
     ranked = [p for p in packages if not p["bundled"]]
     (page_dir / "stats.md").write_text(env.get_template("stats.md.j2").render(

@@ -46,9 +46,10 @@ js_includes:
 {% endif %}
 
 <section class="sphinx-results">
-  <p class="sphinx-count">{{ packages | length }} package{{ "s" if packages | length != 1 }} &middot; <a class="fancy-link" href="/sphinx/packages/#cat={{ cat.slug }}">filter and sort in the explorer</a></p>
+  {% set more = packages | length > shown %}
+  <p class="sphinx-count">{% if more %}Top {{ shown }} of {% endif %}{{ packages | length }} package{{ "s" if packages | length != 1 }} &middot; <a class="fancy-link" href="/sphinx/packages/#cat={{ cat.slug }}">{{ "see all" if more else "filter and sort" }} in the explorer</a></p>
   <ol class="sphinx-cards">
-    {% for p in packages %}
+    {% for p in packages[:shown] %}
     {% include "card.html.j2" %}
     {% endfor %}
   </ol>
