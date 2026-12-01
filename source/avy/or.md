@@ -165,7 +165,7 @@ css_includes:
 <div class="tw-flex tw-flex-col ns:tw-flex-row tw-mt-8">
     <div id="regional_zones" class="tw-px-4 tw-w-full ns:tw-w-1/2">
         
-        <div id="COAA-2470-report" class="avy-zone" data-id="COAA-2470" data-color="#939598" data-published="Tuesday, November 03, 2026 10:25AM">
+        <div id="COAA-2470-report" class="avy-zone" data-id="COAA-2470" data-color="#939598" data-published="False">
             
             
             
@@ -189,7 +189,7 @@ css_includes:
             
         </div>
         
-        <div id="COAA-2471-report" class="avy-zone tw-hidden" data-id="COAA-2471" data-color="#939598" data-published="Tuesday, November 03, 2026 10:39AM">
+        <div id="COAA-2471-report" class="avy-zone tw-hidden" data-id="COAA-2471" data-color="#939598" data-published="False">
             
             
             
