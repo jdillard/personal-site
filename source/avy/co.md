@@ -57,17 +57,21 @@ css_includes:
             <label for="zoneSel">Zone</label>
             <select class="avy-select" id="zoneSel">
                 
-                <option value="CAIC-2651" title="Sangre de Cristo Mountains, Pikes Peak Massif, Cochetopa Hills, Northern San Juan Mountains, La Garita Mountains" selected="">Sangre de Cristo Mountains +4 more</option>
+                <option value="CAIC-2747" title="Grand Mesa, Battlement Mesa" selected="">Grand Mesa, Battlement Mesa</option>
                 
-                <option value="CAIC-2747" title="Grand Mesa, Battlement Mesa" >Grand Mesa, Battlement Mesa</option>
-                
-                <option value="CAIC-2754" title="Sawatch Mountains, Elk Mountains, West Elk Mountains" >Sawatch Mountains +2 more</option>
+                <option value="CAIC-2651" title="Sangre de Cristo Mountains, Pikes Peak Massif, Cochetopa Hills, Northern San Juan Mountains, La Garita Mountains" >Sangre de Cristo Mountains +4 more</option>
                 
                 <option value="CAIC-2701" title="Medicine Bow Mountains, Front Range, Rabbit Ears Mountains, Never Summer Mountains" >Medicine Bow Mountains +3 more</option>
                 
                 <option value="CAIC-2755" title="Mosquito Range, Front Range, Elkhead Mountains, Red Table and Hardscrabble, Ten Mile Range, Flat Top Mountains, Sawatch Mountains, Park Range, Gore Range" >Mosquito Range +8 more</option>
                 
-                <option value="CAIC-2660" title="La Plata Mountains, Northern San Juan Mountains, Rico Mountains, La Garita Mountains, Southern San Juan Mountains" >La Plata Mountains +4 more</option>
+                <option value="CAIC-2660" title="La Plata Mountains, La Garita Mountains, Southern San Juan Mountains, Northern San Juan Mountains" >La Plata Mountains +3 more</option>
+                
+                <option value="CAIC-2650" title="Southern San Juan Mountains" >Southern San Juan Mountains</option>
+                
+                <option value="CAIC-2658" title="Rico Mountains, Northern San Juan Mountains, Southern San Juan Mountains" >Rico Mountains +2 more</option>
+                
+                <option value="CAIC-2754" title="Sawatch Mountains, Elk Mountains, West Elk Mountains" >Sawatch Mountains +2 more</option>
                 
                 <option value="CAIC-2690" title="Park Range" >Park Range</option>
                 
@@ -143,44 +147,56 @@ css_includes:
 <div class="tw-text-center tw-mt-8">
     
     
-    <div id="CAIC-2651-title" class="avy-zone-link" data-id="CAIC-2651">
-        <a id="CAIC-2651-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=37.6388150803601,-105.40117707097188&z=12&b=mbt&a=sc_a0-0e0-11200fc50b848pa0-0e11201-12200fc50b848pa0-0e12201-20310fc50b848&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-11200fc50b848pa0-0e11201-12200fc50b848pa0-0e12201-20310fc50b848%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+    <div id="CAIC-2747-title" class="avy-zone-link" data-id="CAIC-2747">
+        <a id="CAIC-2747-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=39.181875505109026,-107.76300339810068&z=12&b=mbt&a=sc_a0-0e0-10000fc50b848pa0-0e10001-10800fc50b848pa0-0e10801-20310fc939598&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-10000fc50b848pa0-0e10001-10800fc50b848pa0-0e10801-20310fc939598%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
     
-    <div id="CAIC-2747-title" class="avy-zone-link tw-hidden" data-id="CAIC-2747">
-        <a id="CAIC-2747-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=39.181875505109026,-107.76300339810068&z=12&b=mbt&a=sc_a0-0e0-10000fc50b848pa0-0e10001-10800fc50b848pa0-0e10801-20310fc939598&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-10000fc50b848pa0-0e10001-10800fc50b848pa0-0e10801-20310fc939598%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
-    </div>
-    
-    
-    
-    <div id="CAIC-2754-title" class="avy-zone-link tw-hidden" data-id="CAIC-2754">
-        <a id="CAIC-2754-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=38.890085996151726,-106.8100458933389&z=12&b=mbt&a=sc_a0-0e0-10800fc50b848pa0-0e10801-11800fcfff200pa0-0e11801-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-10800fc50b848pa0-0e10801-11800fcfff200pa0-0e11801-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22dae416f9-f094-403f-81af-16995e9737af%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a339-113e10801-11800fcA200FFpa339-158e11801-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+    <div id="CAIC-2651-title" class="avy-zone-link tw-hidden" data-id="CAIC-2651">
+        <a id="CAIC-2651-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=37.6388150803601,-105.40117707097188&z=12&b=mbt&a=sc_a0-0e0-11200fc50b848pa0-0e11201-12200fc50b848pa0-0e12201-20310fc50b848&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-11200fc50b848pa0-0e11201-12200fc50b848pa0-0e12201-20310fc50b848%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
     
     <div id="CAIC-2701-title" class="avy-zone-link tw-hidden" data-id="CAIC-2701">
-        <a id="CAIC-2701-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=40.48528076559991,-106.02795981245839&z=12&b=mbt&a=sc_a0-0e0-10300fc50b848pa0-0e10301-11300fcfff200pa0-0e11301-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-10300fc50b848pa0-0e10301-11300fcfff200pa0-0e11301-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%2200448365-6e92-4eb9-a830-c8d05ecef958%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a293-113e10301-11300fcA200FFpa293-113e11301-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+        <a id="CAIC-2701-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=40.48528076559991,-106.02795981245839&z=12&b=mbt&a=sc_a0-0e0-10300fc50b848pa0-0e10301-11300fcfff200pa0-0e11301-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-10300fc50b848pa0-0e10301-11300fcfff200pa0-0e11301-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%224726d576-383e-46bb-840c-6f8595528364%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a293-113e10301-11300fcA200FFpa293-113e11301-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
     
     <div id="CAIC-2755-title" class="avy-zone-link tw-hidden" data-id="CAIC-2755">
-        <a id="CAIC-2755-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=39.844579239195426,-106.09046084364113&z=12&b=mbt&a=sc_a0-0e0-10800fc50b848pa0-0e10801-11800fcfff200pa0-0e11801-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-10800fc50b848pa0-0e10801-11800fcfff200pa0-0e11801-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%2272fd2c20-dcb3-44ff-8f8e-25d0fd63f111%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a293-113e10801-11800fcA200FFpa293-113e11801-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+        <a id="CAIC-2755-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=39.844579239195426,-106.09046084364113&z=12&b=mbt&a=sc_a0-0e0-10800fc50b848pa0-0e10801-11800fcfff200pa0-0e11801-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-10800fc50b848pa0-0e10801-11800fcfff200pa0-0e11801-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22564ba6da-e9ce-4298-a1b3-f6a302a7e353%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a293-113e10801-11800fcA200FFpa293-113e11801-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
     
     <div id="CAIC-2660-title" class="avy-zone-link tw-hidden" data-id="CAIC-2660">
-        <a id="CAIC-2660-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=37.636766674935274,-107.33232497014352&z=12&b=mbt&a=sc_a0-0e0-11200fc50b848pa0-0e11201-12200fcfff200pa0-0e12201-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-11200fc50b848pa0-0e11201-12200fcfff200pa0-0e12201-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%229f96c70f-fe58-46b1-b00a-41d9fef63906%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a248-113e11201-12200fcA200FFpa248-113e12201-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+        <a id="CAIC-2660-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=37.52013768157558,-107.17340685432615&z=12&b=mbt&a=sc_a0-0e0-11200fc50b848pa0-0e11201-12200fcfff200pa0-0e12201-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-11200fc50b848pa0-0e11201-12200fcfff200pa0-0e12201-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22f62e0f34-4d01-45a2-ad20-e92604a0bf75%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a248-113e11201-12200fcA200FFpa248-113e12201-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+    </div>
+    
+    
+    
+    <div id="CAIC-2650-title" class="avy-zone-link tw-hidden" data-id="CAIC-2650">
+        <a id="CAIC-2650-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=37.584999818864524,-106.67683299207499&z=12&b=mbt&a=sc_a0-0e0-11200fc50b848pa0-0e11201-12200fcfff200pa0-0e12201-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-11200fc50b848pa0-0e11201-12200fcfff200pa0-0e12201-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%228cecb315-c14d-49cb-ba6c-dc329c59bbff%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a248-113e11201-12200fcA200FFpa248-113e12201-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+    </div>
+    
+    
+    
+    <div id="CAIC-2658-title" class="avy-zone-link tw-hidden" data-id="CAIC-2658">
+        <a id="CAIC-2658-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=37.882656777194015,-107.85650092347984&z=12&b=mbt&a=sc_a0-0e0-11200fc50b848pa0-0e11201-12200fcfff200pa0-0e12201-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-11200fc50b848pa0-0e11201-12200fcfff200pa0-0e12201-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22c6ab0158-d015-4d22-8e7b-3fd5f13236b4%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a248-113e11201-12200fcA200FFpa248-113e12201-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+    </div>
+    
+    
+    
+    <div id="CAIC-2754-title" class="avy-zone-link tw-hidden" data-id="CAIC-2754">
+        <a id="CAIC-2754-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=38.890085996151726,-106.8100458933389&z=12&b=mbt&a=sc_a0-0e0-10800fc50b848pa0-0e10801-11800fcfff200pa0-0e11801-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-10800fc50b848pa0-0e10801-11800fcfff200pa0-0e11801-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%2206c24451-c836-4b6b-bce2-9cbf7c1df31b%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a293-113e10801-11800fcA200FFpa293-158e11801-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
     
     <div id="CAIC-2690-title" class="avy-zone-link tw-hidden" data-id="CAIC-2690">
-        <a id="CAIC-2690-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=40.68619907817636,-106.71020204093355&z=12&b=mbt&a=sc_a0-0e0-10300fc50b848pa0-0e10301-11300fcfff200pa0-0e11301-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-10300fc50b848pa0-0e10301-11300fcfff200pa0-0e11301-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22c43a82a2-7213-4532-b045-48513e15f816%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-01%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a293-113e10301-11300fcA200FFpa293-113e11301-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+        <a id="CAIC-2690-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=40.68619907817636,-106.71020204093355&z=12&b=mbt&a=sc_a0-0e0-10300fc50b848pa0-0e10301-11300fcfff200pa0-0e11301-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-10300fc50b848pa0-0e10301-11300fcfff200pa0-0e11301-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22b64bbeee-e9c4-4c11-9a0a-e9bf59420cf4%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-02%20Persistent%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a293-113e10301-11300fcA200FFpa293-113e11301-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
@@ -189,80 +205,7 @@ css_includes:
 <div class="tw-flex tw-flex-col ns:tw-flex-row tw-mt-8">
     <div id="regional_zones" class="tw-px-4 tw-w-full ns:tw-w-1/2">
         
-        <div id="CAIC-2651-report" class="avy-zone" data-id="CAIC-2651" data-color="#50b848" data-published="Monday, November 30, 2026 4:30PM">
-            
-            <section class="avy-layers" aria-label="CalTopo layers">
-            
-            
-            <div class="avy-layer">
-            <dl class="tw-text-sm tw-m-0">
-                <dt>
-                    <strong>Avalanche Danger</strong>
-                </dt>
-                <dd class="tw-ml-0">
-                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e12201-20310f 50b848&#10;a0-0e11201-12200f 50b848&#10;a0-0e0-11200f 50b848" onclick="clickFunc(this, 'danger-tooltip-CAIC-2651'); return false;" onmouseout="outFunc('danger-tooltip-CAIC-2651')" onblur="outFunc('danger-tooltip-CAIC-2651')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-CAIC-2651" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
-                    <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-CAIC-2651">
-                    
-                        <li class="tw-py-1 atl">
-                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
-                            
-                                data-color1="#50b848"
-                            
-                            ></div> <span class="desc">Low (above 12201')</span>
-                        </li>
-                    
-                        <li class="tw-py-1 ntl">
-                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
-                            
-                                data-color1="#50b848"
-                            
-                            ></div> <span class="desc">Low (11201' to 12200')</span>
-                        </li>
-                    
-                        <li class="tw-py-1 btl">
-                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
-                            
-                                data-color1="#50b848"
-                            
-                            ></div> <span class="desc">Low (below 11200')</span>
-                        </li>
-                    
-                    </ul>
-                </dd>
-            </dl>
-            <details class="avy-howto"><summary>How to use this <span class="tw-sr-only">danger </span>layer</summary><div class="avy-howto-body"><p>Danger ratings are regional. Each rating covers a whole elevation band across the forecast zone, not any single slope, and danger varies within a band. Treeline shifts with aspect, terrain and local weather, so band edges aren't lines.</p><p>A Low or Moderate rating doesn't mean every slope is safe: isolated dangerous slopes can exist at any level. Use the rating to set expectations for the day, not to pick slopes.</p></div></details>
-            </div>
-            
-
-            
-            
-            </section>
-            
-
-            
-            <div class="tw-text-sm tw-text-black/70 tw-border-0 tw-border-l-4 tw-border-solid tw-border-light-red tw-bg-washed-red tw-p-2 tw-rounded tw-my-4 tw-leading-normal" role="note">
-                <b>Low confidence elevation bands.</b>
-                No published elevation bands were found for this zone, so these are a rough estimate.
-                Adjust them in CalTopo by editing the layer.
-            </div>
-            
-            
-            <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
-            
-            <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Monday, November 30, 2026 4:30PM
-            </p>
-            
-            
-            <p class="tw-text-sm tw-my-1 tw-max-w-measure tw-mx-auto">
-                Forecast data from <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/">Colorado Avalanche Information Center</a>. This site is not affiliated with or endorsed by them. Read the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/?lat=37.6388150803601&lng=-105.40117707097188">full forecast</a> before heading out.
-            </p>
-            
-            </div>
-            
-        </div>
-        
-        <div id="CAIC-2747-report" class="avy-zone tw-hidden" data-id="CAIC-2747" data-color="#50b848" data-published="Monday, November 30, 2026 4:30PM">
+        <div id="CAIC-2747-report" class="avy-zone" data-id="CAIC-2747" data-color="#50b848" data-published="Tuesday, December 01, 2026 4:30PM">
             
             <section class="avy-layers" aria-label="CalTopo layers">
             
@@ -323,7 +266,7 @@ css_includes:
             <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             
             <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Monday, November 30, 2026 4:30PM
+                <strong>Issued at:</strong> Tuesday, December 01, 2026 4:30PM
             </p>
             
             
@@ -335,7 +278,7 @@ css_includes:
             
         </div>
         
-        <div id="CAIC-2754-report" class="avy-zone tw-hidden" data-id="CAIC-2754" data-color="#fff200" data-published="Monday, November 30, 2026 4:30PM">
+        <div id="CAIC-2651-report" class="avy-zone tw-hidden" data-id="CAIC-2651" data-color="#50b848" data-published="Tuesday, December 01, 2026 4:30PM">
             
             <section class="avy-layers" aria-label="CalTopo layers">
             
@@ -346,23 +289,23 @@ css_includes:
                     <strong>Avalanche Danger</strong>
                 </dt>
                 <dd class="tw-ml-0">
-                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e11801-20310f fff200&#10;a0-0e10801-11800f fff200&#10;a0-0e0-10800f 50b848" onclick="clickFunc(this, 'danger-tooltip-CAIC-2754'); return false;" onmouseout="outFunc('danger-tooltip-CAIC-2754')" onblur="outFunc('danger-tooltip-CAIC-2754')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-CAIC-2754" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
-                    <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-CAIC-2754">
+                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e12201-20310f 50b848&#10;a0-0e11201-12200f 50b848&#10;a0-0e0-11200f 50b848" onclick="clickFunc(this, 'danger-tooltip-CAIC-2651'); return false;" onmouseout="outFunc('danger-tooltip-CAIC-2651')" onblur="outFunc('danger-tooltip-CAIC-2651')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-CAIC-2651" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                    <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-CAIC-2651">
                     
                         <li class="tw-py-1 atl">
                             <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
                             
-                                data-color1="#fff200"
+                                data-color1="#50b848"
                             
-                            ></div> <span class="desc">Moderate (above 11801')</span>
+                            ></div> <span class="desc">Low (above 12201')</span>
                         </li>
                     
                         <li class="tw-py-1 ntl">
                             <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
                             
-                                data-color1="#fff200"
+                                data-color1="#50b848"
                             
-                            ></div> <span class="desc">Moderate (10801' to 11800')</span>
+                            ></div> <span class="desc">Low (11201' to 12200')</span>
                         </li>
                     
                         <li class="tw-py-1 btl">
@@ -370,7 +313,7 @@ css_includes:
                             
                                 data-color1="#50b848"
                             
-                            ></div> <span class="desc">Low (below 10800')</span>
+                            ></div> <span class="desc">Low (below 11200')</span>
                         </li>
                     
                     </ul>
@@ -380,34 +323,6 @@ css_includes:
             </div>
             
 
-            
-            <div class="avy-layer">
-            <h3 class="avy-layer-title">Avalanche Problems</h3>
-            <dl class="tw-text-sm tw-m-0">
-                
-                <div class="avy-problem">
-                    <dt>
-                        <strong>Persistent Slab</strong>
-                    </dt>
-                    <dd class="tw-ml-0">
-                        <div class="tooltip avy-copy"><a data-clipboard-text="a339-158e11801-20310f A200FF&#10;a339-113e10801-11800f A200FF" onclick="clickFunc(this, 'problem-1-tooltip-CAIC-2754'); return false;" onmouseout="outFunc('problem-1-tooltip-CAIC-2754')" onblur="outFunc('problem-1-tooltip-CAIC-2754')" href="#" role="button" aria-label="Copy Persistent Slab rules"><span class="tooltiptext" id="problem-1-tooltip-CAIC-2754" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
-                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-CAIC-2754">
-                        
-                            <li class="tw-py-1 atl">
-                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#A200FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#e6e6e6"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#e6e6e6"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#e6e6e6"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#e6e6e6"/></svg> <span class="desc">N to SE aspects (above 11801')</span>
-                            </li>
-                        
-                            <li class="tw-py-1 ntl">
-                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#e6e6e6"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#e6e6e6"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#e6e6e6"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#e6e6e6"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#e6e6e6"/></svg> <span class="desc">N to E aspects (10801' to 11800')</span>
-                            </li>
-                        
-                        </ul>
-                    </dd>
-                </div>
-                
-            </dl>
-            <details class="avy-howto"><summary>How to use this <span class="tw-sr-only">problem </span>layer</summary><div class="avy-howto-body"><p>Problem aspects and elevations show where the forecaster expects each problem to be most widespread or most sensitive, not hard boundaries. A problem can also exist on neighboring aspects and elevations, and unshaded slopes aren't free of it.</p><p>Gullies, ridges and convex rolls face many directions within one slope, so one slope can fall partly inside and partly outside the shading. A slope outside the shading can still be threatened by a shaded slope above it. Read the forecast's problem description for likelihood, size and distribution.</p></div></details>
-            </div>
             
             
             </section>
@@ -424,19 +339,19 @@ css_includes:
             <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             
             <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Monday, November 30, 2026 4:30PM
+                <strong>Issued at:</strong> Tuesday, December 01, 2026 4:30PM
             </p>
             
             
             <p class="tw-text-sm tw-my-1 tw-max-w-measure tw-mx-auto">
-                Forecast data from <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/">Colorado Avalanche Information Center</a>. This site is not affiliated with or endorsed by them. Read the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/?lat=38.890085996151726&lng=-106.8100458933389">full forecast</a> before heading out.
+                Forecast data from <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/">Colorado Avalanche Information Center</a>. This site is not affiliated with or endorsed by them. Read the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/?lat=37.6388150803601&lng=-105.40117707097188">full forecast</a> before heading out.
             </p>
             
             </div>
             
         </div>
         
-        <div id="CAIC-2701-report" class="avy-zone tw-hidden" data-id="CAIC-2701" data-color="#fff200" data-published="Monday, November 30, 2026 4:30PM">
+        <div id="CAIC-2701-report" class="avy-zone tw-hidden" data-id="CAIC-2701" data-color="#fff200" data-published="Tuesday, December 01, 2026 4:30PM">
             
             <section class="avy-layers" aria-label="CalTopo layers">
             
@@ -525,7 +440,7 @@ css_includes:
             <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             
             <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Monday, November 30, 2026 4:30PM
+                <strong>Issued at:</strong> Tuesday, December 01, 2026 4:30PM
             </p>
             
             
@@ -537,7 +452,7 @@ css_includes:
             
         </div>
         
-        <div id="CAIC-2755-report" class="avy-zone tw-hidden" data-id="CAIC-2755" data-color="#fff200" data-published="Monday, November 30, 2026 4:30PM">
+        <div id="CAIC-2755-report" class="avy-zone tw-hidden" data-id="CAIC-2755" data-color="#fff200" data-published="Tuesday, December 01, 2026 4:30PM">
             
             <section class="avy-layers" aria-label="CalTopo layers">
             
@@ -626,7 +541,7 @@ css_includes:
             <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             
             <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Monday, November 30, 2026 4:30PM
+                <strong>Issued at:</strong> Tuesday, December 01, 2026 4:30PM
             </p>
             
             
@@ -638,7 +553,7 @@ css_includes:
             
         </div>
         
-        <div id="CAIC-2660-report" class="avy-zone tw-hidden" data-id="CAIC-2660" data-color="#fff200" data-published="Monday, November 30, 2026 4:30PM">
+        <div id="CAIC-2660-report" class="avy-zone tw-hidden" data-id="CAIC-2660" data-color="#fff200" data-published="Tuesday, December 01, 2026 4:30PM">
             
             <section class="avy-layers" aria-label="CalTopo layers">
             
@@ -727,19 +642,322 @@ css_includes:
             <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             
             <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Monday, November 30, 2026 4:30PM
+                <strong>Issued at:</strong> Tuesday, December 01, 2026 4:30PM
             </p>
             
             
             <p class="tw-text-sm tw-my-1 tw-max-w-measure tw-mx-auto">
-                Forecast data from <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/">Colorado Avalanche Information Center</a>. This site is not affiliated with or endorsed by them. Read the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/?lat=37.636766674935274&lng=-107.33232497014352">full forecast</a> before heading out.
+                Forecast data from <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/">Colorado Avalanche Information Center</a>. This site is not affiliated with or endorsed by them. Read the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/?lat=37.52013768157558&lng=-107.17340685432615">full forecast</a> before heading out.
             </p>
             
             </div>
             
         </div>
         
-        <div id="CAIC-2690-report" class="avy-zone tw-hidden" data-id="CAIC-2690" data-color="#fff200" data-published="Monday, November 30, 2026 4:30PM">
+        <div id="CAIC-2650-report" class="avy-zone tw-hidden" data-id="CAIC-2650" data-color="#fff200" data-published="Tuesday, December 01, 2026 4:30PM">
+            
+            <section class="avy-layers" aria-label="CalTopo layers">
+            
+            
+            <div class="avy-layer">
+            <dl class="tw-text-sm tw-m-0">
+                <dt>
+                    <strong>Avalanche Danger</strong>
+                </dt>
+                <dd class="tw-ml-0">
+                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e12201-20310f fff200&#10;a0-0e11201-12200f fff200&#10;a0-0e0-11200f 50b848" onclick="clickFunc(this, 'danger-tooltip-CAIC-2650'); return false;" onmouseout="outFunc('danger-tooltip-CAIC-2650')" onblur="outFunc('danger-tooltip-CAIC-2650')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-CAIC-2650" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                    <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-CAIC-2650">
+                    
+                        <li class="tw-py-1 atl">
+                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
+                            
+                                data-color1="#fff200"
+                            
+                            ></div> <span class="desc">Moderate (above 12201')</span>
+                        </li>
+                    
+                        <li class="tw-py-1 ntl">
+                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
+                            
+                                data-color1="#fff200"
+                            
+                            ></div> <span class="desc">Moderate (11201' to 12200')</span>
+                        </li>
+                    
+                        <li class="tw-py-1 btl">
+                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
+                            
+                                data-color1="#50b848"
+                            
+                            ></div> <span class="desc">Low (below 11200')</span>
+                        </li>
+                    
+                    </ul>
+                </dd>
+            </dl>
+            <details class="avy-howto"><summary>How to use this <span class="tw-sr-only">danger </span>layer</summary><div class="avy-howto-body"><p>Danger ratings are regional. Each rating covers a whole elevation band across the forecast zone, not any single slope, and danger varies within a band. Treeline shifts with aspect, terrain and local weather, so band edges aren't lines.</p><p>A Low or Moderate rating doesn't mean every slope is safe: isolated dangerous slopes can exist at any level. Use the rating to set expectations for the day, not to pick slopes.</p></div></details>
+            </div>
+            
+
+            
+            <div class="avy-layer">
+            <h3 class="avy-layer-title">Avalanche Problems</h3>
+            <dl class="tw-text-sm tw-m-0">
+                
+                <div class="avy-problem">
+                    <dt>
+                        <strong>Persistent Slab</strong>
+                    </dt>
+                    <dd class="tw-ml-0">
+                        <div class="tooltip avy-copy"><a data-clipboard-text="a248-113e12201-20310f A200FF&#10;a248-113e11201-12200f A200FF" onclick="clickFunc(this, 'problem-1-tooltip-CAIC-2650'); return false;" onmouseout="outFunc('problem-1-tooltip-CAIC-2650')" onblur="outFunc('problem-1-tooltip-CAIC-2650')" href="#" role="button" aria-label="Copy Persistent Slab rules"><span class="tooltiptext" id="problem-1-tooltip-CAIC-2650" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-CAIC-2650">
+                        
+                            <li class="tw-py-1 atl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#e6e6e6"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#e6e6e6"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#e6e6e6"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#A200FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">W to E aspects (above 12201')</span>
+                            </li>
+                        
+                            <li class="tw-py-1 ntl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#e6e6e6"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#e6e6e6"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#e6e6e6"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#A200FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">W to E aspects (11201' to 12200')</span>
+                            </li>
+                        
+                        </ul>
+                    </dd>
+                </div>
+                
+            </dl>
+            <details class="avy-howto"><summary>How to use this <span class="tw-sr-only">problem </span>layer</summary><div class="avy-howto-body"><p>Problem aspects and elevations show where the forecaster expects each problem to be most widespread or most sensitive, not hard boundaries. A problem can also exist on neighboring aspects and elevations, and unshaded slopes aren't free of it.</p><p>Gullies, ridges and convex rolls face many directions within one slope, so one slope can fall partly inside and partly outside the shading. A slope outside the shading can still be threatened by a shaded slope above it. Read the forecast's problem description for likelihood, size and distribution.</p></div></details>
+            </div>
+            
+            
+            </section>
+            
+
+            
+            <div class="tw-text-sm tw-text-black/70 tw-border-0 tw-border-l-4 tw-border-solid tw-border-light-red tw-bg-washed-red tw-p-2 tw-rounded tw-my-4 tw-leading-normal" role="note">
+                <b>Low confidence elevation bands.</b>
+                No published elevation bands were found for this zone, so these are a rough estimate.
+                Adjust them in CalTopo by editing the layer.
+            </div>
+            
+            
+            <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
+            
+            <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
+                <strong>Issued at:</strong> Tuesday, December 01, 2026 4:30PM
+            </p>
+            
+            
+            <p class="tw-text-sm tw-my-1 tw-max-w-measure tw-mx-auto">
+                Forecast data from <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/">Colorado Avalanche Information Center</a>. This site is not affiliated with or endorsed by them. Read the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/?lat=37.584999818864524&lng=-106.67683299207499">full forecast</a> before heading out.
+            </p>
+            
+            </div>
+            
+        </div>
+        
+        <div id="CAIC-2658-report" class="avy-zone tw-hidden" data-id="CAIC-2658" data-color="#fff200" data-published="Tuesday, December 01, 2026 4:30PM">
+            
+            <section class="avy-layers" aria-label="CalTopo layers">
+            
+            
+            <div class="avy-layer">
+            <dl class="tw-text-sm tw-m-0">
+                <dt>
+                    <strong>Avalanche Danger</strong>
+                </dt>
+                <dd class="tw-ml-0">
+                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e12201-20310f fff200&#10;a0-0e11201-12200f fff200&#10;a0-0e0-11200f 50b848" onclick="clickFunc(this, 'danger-tooltip-CAIC-2658'); return false;" onmouseout="outFunc('danger-tooltip-CAIC-2658')" onblur="outFunc('danger-tooltip-CAIC-2658')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-CAIC-2658" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                    <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-CAIC-2658">
+                    
+                        <li class="tw-py-1 atl">
+                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
+                            
+                                data-color1="#fff200"
+                            
+                            ></div> <span class="desc">Moderate (above 12201')</span>
+                        </li>
+                    
+                        <li class="tw-py-1 ntl">
+                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
+                            
+                                data-color1="#fff200"
+                            
+                            ></div> <span class="desc">Moderate (11201' to 12200')</span>
+                        </li>
+                    
+                        <li class="tw-py-1 btl">
+                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
+                            
+                                data-color1="#50b848"
+                            
+                            ></div> <span class="desc">Low (below 11200')</span>
+                        </li>
+                    
+                    </ul>
+                </dd>
+            </dl>
+            <details class="avy-howto"><summary>How to use this <span class="tw-sr-only">danger </span>layer</summary><div class="avy-howto-body"><p>Danger ratings are regional. Each rating covers a whole elevation band across the forecast zone, not any single slope, and danger varies within a band. Treeline shifts with aspect, terrain and local weather, so band edges aren't lines.</p><p>A Low or Moderate rating doesn't mean every slope is safe: isolated dangerous slopes can exist at any level. Use the rating to set expectations for the day, not to pick slopes.</p></div></details>
+            </div>
+            
+
+            
+            <div class="avy-layer">
+            <h3 class="avy-layer-title">Avalanche Problems</h3>
+            <dl class="tw-text-sm tw-m-0">
+                
+                <div class="avy-problem">
+                    <dt>
+                        <strong>Persistent Slab</strong>
+                    </dt>
+                    <dd class="tw-ml-0">
+                        <div class="tooltip avy-copy"><a data-clipboard-text="a248-113e12201-20310f A200FF&#10;a248-113e11201-12200f A200FF" onclick="clickFunc(this, 'problem-1-tooltip-CAIC-2658'); return false;" onmouseout="outFunc('problem-1-tooltip-CAIC-2658')" onblur="outFunc('problem-1-tooltip-CAIC-2658')" href="#" role="button" aria-label="Copy Persistent Slab rules"><span class="tooltiptext" id="problem-1-tooltip-CAIC-2658" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-CAIC-2658">
+                        
+                            <li class="tw-py-1 atl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#e6e6e6"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#e6e6e6"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#e6e6e6"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#A200FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">W to E aspects (above 12201')</span>
+                            </li>
+                        
+                            <li class="tw-py-1 ntl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#e6e6e6"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#e6e6e6"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#e6e6e6"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#A200FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">W to E aspects (11201' to 12200')</span>
+                            </li>
+                        
+                        </ul>
+                    </dd>
+                </div>
+                
+            </dl>
+            <details class="avy-howto"><summary>How to use this <span class="tw-sr-only">problem </span>layer</summary><div class="avy-howto-body"><p>Problem aspects and elevations show where the forecaster expects each problem to be most widespread or most sensitive, not hard boundaries. A problem can also exist on neighboring aspects and elevations, and unshaded slopes aren't free of it.</p><p>Gullies, ridges and convex rolls face many directions within one slope, so one slope can fall partly inside and partly outside the shading. A slope outside the shading can still be threatened by a shaded slope above it. Read the forecast's problem description for likelihood, size and distribution.</p></div></details>
+            </div>
+            
+            
+            </section>
+            
+
+            
+            <div class="tw-text-sm tw-text-black/70 tw-border-0 tw-border-l-4 tw-border-solid tw-border-light-red tw-bg-washed-red tw-p-2 tw-rounded tw-my-4 tw-leading-normal" role="note">
+                <b>Low confidence elevation bands.</b>
+                No published elevation bands were found for this zone, so these are a rough estimate.
+                Adjust them in CalTopo by editing the layer.
+            </div>
+            
+            
+            <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
+            
+            <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
+                <strong>Issued at:</strong> Tuesday, December 01, 2026 4:30PM
+            </p>
+            
+            
+            <p class="tw-text-sm tw-my-1 tw-max-w-measure tw-mx-auto">
+                Forecast data from <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/">Colorado Avalanche Information Center</a>. This site is not affiliated with or endorsed by them. Read the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/?lat=37.882656777194015&lng=-107.85650092347984">full forecast</a> before heading out.
+            </p>
+            
+            </div>
+            
+        </div>
+        
+        <div id="CAIC-2754-report" class="avy-zone tw-hidden" data-id="CAIC-2754" data-color="#fff200" data-published="Tuesday, December 01, 2026 4:30PM">
+            
+            <section class="avy-layers" aria-label="CalTopo layers">
+            
+            
+            <div class="avy-layer">
+            <dl class="tw-text-sm tw-m-0">
+                <dt>
+                    <strong>Avalanche Danger</strong>
+                </dt>
+                <dd class="tw-ml-0">
+                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e11801-20310f fff200&#10;a0-0e10801-11800f fff200&#10;a0-0e0-10800f 50b848" onclick="clickFunc(this, 'danger-tooltip-CAIC-2754'); return false;" onmouseout="outFunc('danger-tooltip-CAIC-2754')" onblur="outFunc('danger-tooltip-CAIC-2754')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-CAIC-2754" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                    <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-CAIC-2754">
+                    
+                        <li class="tw-py-1 atl">
+                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
+                            
+                                data-color1="#fff200"
+                            
+                            ></div> <span class="desc">Moderate (above 11801')</span>
+                        </li>
+                    
+                        <li class="tw-py-1 ntl">
+                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
+                            
+                                data-color1="#fff200"
+                            
+                            ></div> <span class="desc">Moderate (10801' to 11800')</span>
+                        </li>
+                    
+                        <li class="tw-py-1 btl">
+                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
+                            
+                                data-color1="#50b848"
+                            
+                            ></div> <span class="desc">Low (below 10800')</span>
+                        </li>
+                    
+                    </ul>
+                </dd>
+            </dl>
+            <details class="avy-howto"><summary>How to use this <span class="tw-sr-only">danger </span>layer</summary><div class="avy-howto-body"><p>Danger ratings are regional. Each rating covers a whole elevation band across the forecast zone, not any single slope, and danger varies within a band. Treeline shifts with aspect, terrain and local weather, so band edges aren't lines.</p><p>A Low or Moderate rating doesn't mean every slope is safe: isolated dangerous slopes can exist at any level. Use the rating to set expectations for the day, not to pick slopes.</p></div></details>
+            </div>
+            
+
+            
+            <div class="avy-layer">
+            <h3 class="avy-layer-title">Avalanche Problems</h3>
+            <dl class="tw-text-sm tw-m-0">
+                
+                <div class="avy-problem">
+                    <dt>
+                        <strong>Persistent Slab</strong>
+                    </dt>
+                    <dd class="tw-ml-0">
+                        <div class="tooltip avy-copy"><a data-clipboard-text="a293-158e11801-20310f A200FF&#10;a293-113e10801-11800f A200FF" onclick="clickFunc(this, 'problem-1-tooltip-CAIC-2754'); return false;" onmouseout="outFunc('problem-1-tooltip-CAIC-2754')" onblur="outFunc('problem-1-tooltip-CAIC-2754')" href="#" role="button" aria-label="Copy Persistent Slab rules"><span class="tooltiptext" id="problem-1-tooltip-CAIC-2754" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-CAIC-2754">
+                        
+                            <li class="tw-py-1 atl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#A200FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#e6e6e6"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#e6e6e6"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#e6e6e6"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">NW to SE aspects (above 11801')</span>
+                            </li>
+                        
+                            <li class="tw-py-1 ntl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#e6e6e6"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#e6e6e6"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#e6e6e6"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#e6e6e6"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">NW to E aspects (10801' to 11800')</span>
+                            </li>
+                        
+                        </ul>
+                    </dd>
+                </div>
+                
+            </dl>
+            <details class="avy-howto"><summary>How to use this <span class="tw-sr-only">problem </span>layer</summary><div class="avy-howto-body"><p>Problem aspects and elevations show where the forecaster expects each problem to be most widespread or most sensitive, not hard boundaries. A problem can also exist on neighboring aspects and elevations, and unshaded slopes aren't free of it.</p><p>Gullies, ridges and convex rolls face many directions within one slope, so one slope can fall partly inside and partly outside the shading. A slope outside the shading can still be threatened by a shaded slope above it. Read the forecast's problem description for likelihood, size and distribution.</p></div></details>
+            </div>
+            
+            
+            </section>
+            
+
+            
+            <div class="tw-text-sm tw-text-black/70 tw-border-0 tw-border-l-4 tw-border-solid tw-border-light-red tw-bg-washed-red tw-p-2 tw-rounded tw-my-4 tw-leading-normal" role="note">
+                <b>Low confidence elevation bands.</b>
+                No published elevation bands were found for this zone, so these are a rough estimate.
+                Adjust them in CalTopo by editing the layer.
+            </div>
+            
+            
+            <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
+            
+            <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
+                <strong>Issued at:</strong> Tuesday, December 01, 2026 4:30PM
+            </p>
+            
+            
+            <p class="tw-text-sm tw-my-1 tw-max-w-measure tw-mx-auto">
+                Forecast data from <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/">Colorado Avalanche Information Center</a>. This site is not affiliated with or endorsed by them. Read the <a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray tw-font-bold" href="https://avalanche.state.co.us/?lat=38.890085996151726&lng=-106.8100458933389">full forecast</a> before heading out.
+            </p>
+            
+            </div>
+            
+        </div>
+        
+        <div id="CAIC-2690-report" class="avy-zone tw-hidden" data-id="CAIC-2690" data-color="#fff200" data-published="Tuesday, December 01, 2026 4:30PM">
             
             <section class="avy-layers" aria-label="CalTopo layers">
             
@@ -828,7 +1046,7 @@ css_includes:
             <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             
             <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Monday, November 30, 2026 4:30PM
+                <strong>Issued at:</strong> Tuesday, December 01, 2026 4:30PM
             </p>
             
             
