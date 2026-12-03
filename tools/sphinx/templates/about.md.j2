@@ -2,6 +2,8 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: About the Sphinx ecosystem data
 title_override: About this data
 description: "How the Sphinx ecosystem pages find packages, score them, and where their data comes from."

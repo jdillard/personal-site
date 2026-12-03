@@ -2578,6 +2578,34 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
+// page.html's masthead: the section name, big and linked, above the page's own (smaller) title
+.page-masthead {
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.page-masthead a {
+    text-decoration: none;
+    color: rgba(0, 0, 0, .7);
+}
+
+.page-masthead a:hover {
+    color: #e8553f;
+}
+
+.page-subtitle {
+    margin-top: .9rem;
+    margin-bottom: .25rem;
+    font-size: 1.9rem;
+    line-height: 1.2;
+    color: #333;
+    overflow-wrap: anywhere;
+
+    @media (max-width: 30em) {
+        font-size: 1.4rem;
+    }
+}
+
 // /sphinx: a one-sentence intro and the package counts around the search
 .sphinx-home-intro {
     max-width: 40rem;
@@ -3596,4 +3624,12 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     background: none;
     color: #333;
     font-size: inherit;
+}
+
+// page.html `width: full`: edge to edge, but with a gutter on wider screens
+article.page-full {
+    @media (min-width: 30em) {
+        padding-left: 2.5rem;
+        padding-right: 2.5rem;
+    }
 }

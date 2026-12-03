@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: {{ (pkg.name ~ (" - the Python documentation generator" if pkg.core else " - Sphinx " ~ pkg.type_label)) | yaml_str }}
-title_override: {{ pkg.name | text | yaml_str }}  # the type is in the breadcrumb
+title_override: {{ pkg.name | text | yaml_str }}
 description: {{ (pkg.summary or ("A Sphinx " ~ pkg.type_label ~ " on PyPI.")) | yaml_str }}
 {% if trend or pkg.timeline %}
 js_includes:
@@ -23,7 +25,6 @@ robots: noindex
      phones the links and facts come first #}
   <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About {{ pkg.name | text }}">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
       {% if pkg.links.docs %}<a class="sphinx-head-link" href="{{ pkg.links.docs }}" target="_blank" rel="noopener">Docs</a>{% endif %}
       {% if pkg.links.repo %}<a class="sphinx-head-link" href="{{ pkg.links.repo }}" target="_blank" rel="noopener">Source</a>{% endif %}

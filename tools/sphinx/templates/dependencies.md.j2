@@ -2,6 +2,8 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: Sphinx's dependencies
 description: {{ ("Everything pip installs with Sphinx " ~ graph.root.version ~ ": " ~ (graph.nodes | length - 1) ~ " packages from the Sphinx ecosystem and beyond, as a dependency graph.") | yaml_str }}
 permalink: /sphinx/dependencies/
@@ -16,9 +18,6 @@ js_includes:
   {%- if t.children %}<ul>{% for c in t.children %}{{ dep_list(c) }}{% endfor %}</ul>{% endif %}</li>
 {%- endmacro %}
 
-<nav class="sphinx-crumbs" aria-label="Breadcrumb">
-  <a class="fancy-link" href="/sphinx/">Sphinx ecosystem</a> / Dependencies
-</nav>
 
 <section class="sphinx-prose">
   <p class="sphinx-lede"><code>pip install sphinx</code> installs Sphinx {{ graph.root.version | text }} and {{ graph.nodes | length - 1 }}
