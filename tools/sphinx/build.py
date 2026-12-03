@@ -520,21 +520,24 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
     requires = {}
     for row in metadata:
         slug = normalize(row["project"])
-        if slug in ignore:
+        # Sphinx itself: ignored as a package, but with `dependencies` it gets a page of its own,
+        # unranked like its dependencies (the dependency graph's root links to it)
+        core = slug == "sphinx" and dependencies is not None
+        if slug in ignore and not core:
             continue
         ov = overrides.get(slug, {})
         repo = package_repo(row, repos)
         gh = github.get(repo, {}) if repo else {}
         classifiers = row.get("classifiers") or []
         # a Sphinx dependency from outside the ecosystem (docutils, Jinja2): a page, but no score
-        is_dep = (slug in dep_info and slug not in extra and slug not in overrides
-                  and not any(c.startswith("Framework :: Sphinx") for c in classifiers))
+        is_dep = core or (slug in dep_info and slug not in extra and slug not in overrides
+                          and not any(c.startswith("Framework :: Sphinx") for c in classifiers))
         # no longer maintained: kept out of the pages and rankings, but listed (as inactive) in
         # the explorer when `inactive` is given
         reason = ("pypi" if INACTIVE in classifiers  # the maintainer says it's done
                   else "archived" if gh.get("archived")  # the repository is read-only
                   else None) if not is_dep else None
-        ptype = "dependency" if is_dep else package_type(classifiers, ov.get("type"), slug)
+        ptype = "core" if core else "dependency" if is_dep else package_type(classifiers, ov.get("type"), slug)
         released = parse_time(row.get("upload_time"))
         if ptype == "other" and slug not in extra and slug not in overrides \
                 and not RELEVANT_RE.search(f"{slug} {row.get('summary') or ''}"):
@@ -593,8 +596,12 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
         if is_dep:
             # outside the ecosystem: no categories or listing tips, and kept out of the rankings
             pkg.update(dependency=True, categories=[], card_categories=[], card_category=None, tips=[],
-                       same_repo=[], same_owner=[], related=[])
-            requires[slug] = requirements(row)
+                       same_repo=[], same_owner=[], related=[], depends_on=[], used_by=[])
+            if core:
+                # kept out of "Depends on" and "Used by": nearly every package needs Sphinx
+                pkg["core"] = True
+            else:
+                requires[slug] = requirements(row)
             dependencies.append(pkg)
             continue
         # Sphinx still installs bundled packages, however quiet they are
@@ -609,7 +616,7 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
         packages.append(pkg)
 
     packages.sort(key=rank_key)
-    link_dependencies(packages + (dependencies or []), requires)
+    link_dependencies(packages + [p for p in dependencies or [] if not p.get("core")], requires)
     link_shared_repos(packages)
     link_shared_owners(packages)
     for ptype in TYPE_LABELS:
@@ -912,8 +919,9 @@ def package_trend(pkg):
     install of one also installs it) on the same scale. None without data."""
     if not pkg.get("weekly"):
         return None
-    # a Sphinx dependency's ecosystem users are a small part of its downloads: just its own line
-    if pkg.get("dependency"):
+    # installed with Sphinx (bundled, or a dependency like docutils): its downloads are mostly
+    # Sphinx's, and the packages that also depend on it are a small part of them; just its own line
+    if pkg.get("dependency") or pkg.get("bundled"):
         return trend_chart([pkg], pkg["weekly"]["label"])
     users = sorted((p for p in pkg["used_by"] if p.get("weekly")),
                    key=lambda p: (-p["downloads"], p["slug"]))[:TREND_TOP - 1]
@@ -1144,7 +1152,9 @@ def main():
     render(packages, config, args.out, generated, history_series(load_history(args.raw), today), inactive,
            deps, dependencies)
     print(f"{len(packages)} packages, {sum(p['indexable'] for p in packages)} indexable, "
-          f"{len(inactive)} inactive (explorer only), {len(dependencies)} Sphinx dependencies")
+          f"{len(inactive)} inactive (explorer only), "
+          f"{sum(not p.get('core') for p in dependencies)} Sphinx dependencies, Sphinx itself: "
+          f"{'yes' if any(p.get('core') for p in dependencies) else 'no'}")
     # GitHub Actions shows these as warnings on the run; review, then ignore or override in projects.yaml
     for pkg in packages:
         if pkg["repo_renamed"]:

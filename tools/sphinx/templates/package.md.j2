@@ -2,7 +2,7 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
-title: {{ (pkg.name ~ " - Sphinx " ~ pkg.type_label) | yaml_str }}
+title: {{ (pkg.name ~ (" - the Python documentation generator" if pkg.core else " - Sphinx " ~ pkg.type_label)) | yaml_str }}
 title_override: {{ pkg.name | text | yaml_str }}  # the type is in the breadcrumb
 description: {{ (pkg.summary or ("A Sphinx " ~ pkg.type_label ~ " on PyPI.")) | yaml_str }}
 {% if trend or pkg.timeline %}
@@ -34,18 +34,12 @@ robots: noindex
     <a class="sphinx-head-link" href="{{ pkg.links.pypi }}" target="_blank" rel="noopener">PyPI</a>
   </div>
   {% if pkg.open_issues is not none %}{% set gh = pkg.github_url %}<p class="sphinx-head-github">GitHub: {{ pkg.open_issues | human }} <a class="fancy-link" href="{{ gh }}/issues" rel="noopener">issue{{ "s" if pkg.open_issues != 1 }}</a> &middot; {{ pkg.open_prs | human }} <a class="fancy-link" href="{{ gh }}/pulls" rel="noopener">PR{{ "s" if pkg.open_prs != 1 }}</a> &middot; {{ pkg.forks | human }} <a class="fancy-link" href="{{ gh }}/forks" rel="noopener">fork{{ "s" if pkg.forks != 1 }}</a></p>{% endif %}
-  {% if pkg.dependency %}<p class="sphinx-note">Sphinx installs {{ pkg.name | text }} as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
-  {% elif pkg.bundled %}<p class="sphinx-note">Sphinx installs this {{ pkg.type_label }} as one of its own dependencies, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>{% endif %}
+  {% if pkg.core %}<p class="sphinx-note">Sphinx itself: everything here extends or builds on it. See what it installs in its <a class="fancy-link" href="/sphinx/dependencies">dependency graph</a>, and its open issues and pull requests over time on the <a class="fancy-link" href="/sphinx/stats">stats page</a>.</p>
+  {% elif pkg.dependency %}<p class="sphinx-note">Sphinx installs {{ pkg.name | text }} as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
+  {% elif pkg.bundled %}<p class="sphinx-note">Sphinx installs this {{ pkg.type_label }} as one of its own <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>{% endif %}
 
-  {% if pkg.dependency %}
-  {# not a Sphinx package: no score; the chart and release timeline below say the rest #}
-  {% elif pkg.bundled %}
-  {# not scored, so the plain numbers instead of the scorecard #}
-  <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>{{ pkg.downloads | human }}<small>/month</small></dd></div>
-    <div><dt>Latest</dt><dd>{{ pkg.version | text }}<small>{{ pkg.released.strftime("%b %Y") if pkg.released else "" }}</small></dd></div>
-    <div><dt>Score</dt><dd>-<small>bundled</small></dd></div>
-  </dl>
+  {% if pkg.dependency or pkg.bundled %}
+  {# installed with Sphinx, so not scored: the chart and release timeline below say the rest #}
   {% else %}
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
@@ -169,8 +163,8 @@ robots: noindex
   {%- if loop.last and extra > 0 %}</span>{% endif %}
   {%- endfor %}
   {%- endmacro %}
-  {# a Sphinx dependency's page sticks to its own numbers #}
-  {% if not pkg.dependency and (pkg.depends_on or pkg.used_by or pkg.same_repo or pkg.same_owner) %}
+  {# installed with Sphinx (bundled, or a dependency): the page sticks to its own numbers #}
+  {% if not pkg.dependency and not pkg.bundled and (pkg.depends_on or pkg.used_by or pkg.same_repo or pkg.same_owner) %}
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
     <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">

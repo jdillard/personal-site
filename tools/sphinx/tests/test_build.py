@@ -591,7 +591,10 @@ def test_inactive_packages_are_explorer_cards(config):
 def test_sphinx_dependencies_get_unranked_pages(config):
     rows = [{"project": "sphinx-ext", "name": "sphinx-ext", "summary": "A Sphinx extension",
              "classifiers": ["Framework :: Sphinx :: Extension"], "upload_time": "2025-01-01T00:00:00Z",
-             "requires_dist": ["docutils>=0.20"], "project_urls": ["Source, https://github.com/me/sphinx-ext"]},
+             "requires_dist": ["docutils>=0.20", "sphinx>=7"], "project_urls": ["Source, https://github.com/me/sphinx-ext"]},
+            # Sphinx itself is on the ignore list, but gets a page alongside its dependencies
+            {"project": "sphinx", "name": "Sphinx", "summary": "Python documentation generator", "classifiers": [],
+             "upload_time": "2025-06-01T00:00:00Z", "requires_dist": ["docutils", "jinja2"]},
             # in metadata.json once download.py has fetched it, with its release history
             {"project": "jinja2", "name": "Jinja2", "summary": "A templating engine", "classifiers": [],
              "upload_time": "2025-03-01T00:00:00Z", "project_urls": ["Source, https://github.com/pallets/jinja"]}]
@@ -608,7 +611,10 @@ def test_sphinx_dependencies_get_unranked_pages(config):
     packages = build.build_packages(config, rows, {"docutils": 5000}, {}, TODAY, [], deps, dependencies)
     assert [p["slug"] for p in packages] == ["sphinx-ext"]
     by_slug = {p["slug"]: p for p in dependencies}
-    assert sorted(by_slug) == ["docutils", "jinja2"]
+    assert sorted(by_slug) == ["docutils", "jinja2", "sphinx"]
+    assert by_slug["sphinx"]["core"] and by_slug["sphinx"]["type"] == "core"
+    # kept out of the dependency links, or nearly every package would list it
+    assert by_slug["sphinx"]["depends_on"] == [] and by_slug["sphinx"]["used_by"] == []
     docutils = by_slug["docutils"]
     assert docutils["type"] == "dependency" and docutils["type_label"] == "dependency"
     assert docutils["downloads"] == 5000 and docutils["categories"] == [] and not docutils.get("rank")
@@ -782,6 +788,8 @@ def test_package_trend():
     # a Sphinx dependency (docutils) charts only itself
     dep = {**pkg("docutils", 10**6, [5, 6, 7], users), "dependency": True}
     assert [s["slug"] for s in build.package_trend(dep)["series"]] == ["docutils"]
+    bundled = {**pkg("sphinxcontrib-jsmath", 10**6, [5, 6, 7], users), "bundled": True}
+    assert [s["slug"] for s in build.package_trend(bundled)["series"]] == ["sphinxcontrib-jsmath"]
 
 
 def test_same_owner(config):

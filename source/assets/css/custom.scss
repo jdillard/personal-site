@@ -1333,42 +1333,6 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     color: #777;
 }
 
-.sphinx-stats {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: .75rem;
-    margin: 1.5rem 0;
-}
-
-.sphinx-stats div {
-    padding: .5rem;
-    text-align: center;
-    border: 3px solid $avy-gray;
-    box-shadow: 5px 5px 0 #FF725C;
-}
-
-.sphinx-stats dt {
-    font-size: .7rem;
-    font-weight: 700;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    color: #777;
-}
-
-.sphinx-stats dd {
-    margin: .25rem 0 0;
-    font-size: 1.25rem;
-    font-weight: 700;
-    overflow-wrap: anywhere;
-}
-
-.sphinx-stats small {
-    display: block;
-    font-size: .7rem;
-    font-weight: 400;
-    color: #777;
-}
-
 .sphinx-details {
     width: 100%;
     border-collapse: collapse;
