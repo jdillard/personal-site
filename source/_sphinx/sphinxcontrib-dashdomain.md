@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "sphinxcontrib-dashdomain - Sphinx domain"
-title_override: "sphinxcontrib-dashdomain<br /><small class=\"tw-text-2xl\">Sphinx domain</small>"
+title_override: "sphinxcontrib-dashdomain"  # the type is in the breadcrumb
 description: "Sphinx \"dash domain\" and \"builder\" extension"
 js_includes:
   - sphinxWeekly.js
@@ -15,10 +15,14 @@ robots: noindex
 
 <nav class="sphinx-crumbs" aria-label="Breadcrumb">
   <a class="fancy-link" href="/sphinx/">Sphinx ecosystem</a>
-/ <a class="fancy-link" href="/sphinx/domains">Domains</a></nav>
+  / <span>Domain</span>
+</nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">Sphinx &quot;dash domain&quot; and &quot;builder&quot; extension</p>
+<p class="sphinx-lede">Sphinx &quot;dash domain&quot; and &quot;builder&quot; extension</p><p class="sphinx-chips sphinx-chips-center sphinx-head-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/domains">Domains</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/output">PDF &amp; Other Outputs</a></p>  <div class="sphinx-head-links">
+<a class="sphinx-head-link" href="http://bitbucket.org/togakushi/sphinxcontrib-dashdomain" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/sphinxcontrib-dashdomain/" target="_blank" rel="noopener">PyPI</a>
+  </div>
+
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
 <span class="avy-map-tip" title="Ranked by score, then downloads">#31 of 32 domains</span>    <div class="sphinx-scorecard">
@@ -51,14 +55,20 @@ robots: noindex
             <svg class="sphinx-score-check sphinx-points-5" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x=".5" y=".5" width="15" height="15" rx="2"/><path d="M4 8.3 6.8 11 12 5.3"/></svg>
             <span class="sphinx-score-note">Sphinx classifier and source link</span>
           </dd>
-          <dd class="sphinx-score-short"></dd>
+          <dd class="sphinx-score-short">2/2</dd>
           <dd class="sphinx-score-points" aria-hidden="true">1</dd>
         </div>
       </dl>
     </div>
+    <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
+        quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
+        classifier and source link on PyPI 1.</p>
+      <p><a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a> lists the thresholds for each point.</p>
+    </div></details>
   </section>
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:56,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-dashdomain&#34;,&#34;counts&#34;:[19,15,30,9,6,19,7,13,10,21,41,13,12,5,14,56,14,10,21,17,36,12,37,33,19,20,52,31,15,31,32,22,11,27,11,15,16,16,12,8,12,8,6,12,19,12,33,16,9,18,26,39]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:56,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-dashdomain&#34;,&#34;counts&#34;:[19,15,30,9,6,19,7,13,10,21,41,13,12,5,14,56,14,10,21,17,36,12,37,33,19,20,52,31,15,31,32,22,11,27,11,15,16,16,12,8,12,8,6,12,19,12,33,16,9,18,26,39],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -70,14 +80,24 @@ robots: noindex
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
-  <h2>Details</h2>
-  <table class="sphinx-details">
-    <tr><th>Type</th><td>Sphinx domain</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/domains">Domains</a>, <a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Latest release</th><td>0.1.2 (July 2016)</td></tr><tr><th>First released</th><td>May 2016 (2 releases)</td></tr>  </table>
+  <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
+    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <span class="avy-map-tip">Hover the timeline for versions and dates</span>
+    <p class="sphinx-timeline-summary"><b>2 releases</b> over 10 years &middot; latest <b>0.1.2</b>, Jul 23, 2016</p>
+    <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2016-05-02&#34;,&#34;date&#34;:&#34;May 2, 2016&#34;,&#34;label&#34;:&#34;0.1.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:2.12,&#34;day&#34;:&#34;2016-07-23&#34;,&#34;date&#34;:&#34;Jul 23, 2016&#34;,&#34;label&#34;:&#34;0.1.2&#34;,&#34;major&#34;:false}]"
+      aria-label="2 releases since May 2016; use the arrow keys to step through them">
+      <span class="sphinx-timeline-line"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 2.12%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+    </div>
+    <div class="sphinx-timeline-axis" aria-hidden="true">
+      <span class="sphinx-timeline-end">May 2016</span>
+<span class="is-near-end" style="left: 15.75%">2018</span><span style="left: 25.19%">2019</span><span style="left: 34.63%">2020</span><span style="left: 44.09%">2021</span><span style="left: 53.53%">2022</span><span style="left: 62.97%">2023</span><span style="left: 72.41%">2024</span><span style="left: 81.87%">2025</span><span class="is-near-end" style="left: 91.31%">2026</span>      <span class="sphinx-timeline-end is-right">today</span>
+    </div>
+    <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release</p>
+  </section>
 
-  <p class="sphinx-links">
-<a class="brutal-button" href="http://bitbucket.org/togakushi/sphinxcontrib-dashdomain" target="_blank" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-dashdomain/" target="_blank" rel="noopener">PyPI</a>
-  </p>
+
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -89,7 +109,7 @@ robots: noindex
       </p>
       <p class="sphinx-summary">Sphinx extension that provides domains for documenting HTTP and WebSocket APIs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>584.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>598.3k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -102,7 +122,7 @@ robots: noindex
       </p>
       <p class="sphinx-summary">Chapel domain for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>31.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>31.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -115,7 +135,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Support for using Sphinx on JSDoc-documented JS code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>23.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>24.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -128,7 +148,7 @@ robots: noindex
       </p>
       <p class="sphinx-summary">Sphinx extension to enable documenting PHP code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>21.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>22.7k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -141,7 +161,7 @@ robots: noindex
       </p>
       <p class="sphinx-summary">Sphinx Domain for Modern CMake</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>16k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>16.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -154,14 +174,14 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Automatic documentation generation via EmmyLua/LuaLs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>14k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>14.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "doxtr-d2 - Sphinx extension"
-title_override: "doxtr-d2<br /><small class=\"tw-text-2xl\">Sphinx extension</small>"
+title_override: "doxtr-d2"  # the type is in the breadcrumb
 description: "Sphinx extension that renders d2 diagrams, with first-class doxtr-pdf-theme-core PDF integration."
 js_includes:
   - sphinxWeekly.js
@@ -13,33 +13,37 @@ js_includes:
 
 <nav class="sphinx-crumbs" aria-label="Breadcrumb">
   <a class="fancy-link" href="/sphinx/">Sphinx ecosystem</a>
-/ <a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a></nav>
+  / <span>Extension</span>
+</nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">Sphinx extension that renders d2 diagrams, with first-class doxtr-pdf-theme-core PDF integration.</p>
+<p class="sphinx-lede">Sphinx extension that renders d2 diagrams, with first-class doxtr-pdf-theme-core PDF integration.</p><p class="sphinx-chips sphinx-chips-center sphinx-head-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/diagrams">Diagrams &amp; Charts</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/output">PDF &amp; Other Outputs</a></p>  <div class="sphinx-head-links">
+<a class="sphinx-head-link" href="https://github.com/doxtr/doxtr-d2" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/doxtr-d2/" target="_blank" rel="noopener">PyPI</a>
+  </div>
+<p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-d2/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-d2/pulls" rel="noopener">PRs</a> &middot; 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-d2/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#240 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#214 of 614 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>6</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
           <dt>Downloads</dt>
           <dd class="sphinx-score-meter" role="img"
-            aria-label="1 of 5 points: 542 in the last 30 days" title="542 in the last 30 days">
+            aria-label="1 of 5 points: 923 in the last 30 days" title="923 in the last 30 days">
             <span class="sphinx-score-track">
-<span class="sphinx-score-seg sphinx-points-0" style="left: 0%; width: 11.1%"></span><span class="sphinx-score-seg sphinx-points-1" style="left: 11.1%; width: 12.2%"></span><span class="sphinx-score-seg sphinx-points-2" style="left: 23.3%; width: 23.3%"></span><span class="sphinx-score-seg sphinx-points-3" style="left: 46.5%; width: 23.3%"></span><span class="sphinx-score-seg sphinx-points-4" style="left: 69.8%; width: 16.3%"></span><span class="sphinx-score-seg sphinx-points-5" style="left: 86.0%; width: 14.0%"></span><span class="sphinx-score-tick" style="left: 11.1%"><span>300</span></span><span class="sphinx-score-tick" style="left: 23.3%"><span>1k</span></span><span class="sphinx-score-tick" style="left: 46.5%"><span>10k</span></span><span class="sphinx-score-tick" style="left: 69.8%"><span>100k</span></span><span class="sphinx-score-tick" style="left: 86.0%"><span>500k</span></span><span class="sphinx-score-marker" style="left: 17.1%"></span>            </span>
+<span class="sphinx-score-seg sphinx-points-0" style="left: 0%; width: 11.1%"></span><span class="sphinx-score-seg sphinx-points-1" style="left: 11.1%; width: 12.2%"></span><span class="sphinx-score-seg sphinx-points-2" style="left: 23.3%; width: 23.3%"></span><span class="sphinx-score-seg sphinx-points-3" style="left: 46.5%; width: 23.3%"></span><span class="sphinx-score-seg sphinx-points-4" style="left: 69.8%; width: 16.3%"></span><span class="sphinx-score-seg sphinx-points-5" style="left: 86.0%; width: 14.0%"></span><span class="sphinx-score-tick" style="left: 11.1%"><span>300</span></span><span class="sphinx-score-tick" style="left: 23.3%"><span>1k</span></span><span class="sphinx-score-tick" style="left: 46.5%"><span>10k</span></span><span class="sphinx-score-tick" style="left: 69.8%"><span>100k</span></span><span class="sphinx-score-tick" style="left: 86.0%"><span>500k</span></span><span class="sphinx-score-marker" style="left: 22.4%"></span>            </span>
           </dd>
-          <dd class="sphinx-score-short">542</dd>
+          <dd class="sphinx-score-short">923</dd>
           <dd class="sphinx-score-points" aria-hidden="true">1</dd>
         </div>
         <div class="sphinx-score-row">
           <dt>Latest activity</dt>
           <dd class="sphinx-score-meter" role="img"
-            aria-label="4 of 4 points: Release in Nov 2026" title="Release in Nov 2026">
+            aria-label="4 of 4 points: Release in Dec 2026" title="Release in Dec 2026">
             <span class="sphinx-score-track">
 <span class="sphinx-score-seg sphinx-points-0" style="left: 0%; width: 33.3%"></span><span class="sphinx-score-seg sphinx-points-1" style="left: 33.3%; width: 33.3%"></span><span class="sphinx-score-seg sphinx-points-4" style="left: 66.7%; width: 16.7%"></span><span class="sphinx-score-seg sphinx-points-5" style="left: 83.3%; width: 16.7%"></span><span class="sphinx-score-tick" style="left: 33.3%"><span>4y</span></span><span class="sphinx-score-tick" style="left: 66.7%"><span>2y</span></span><span class="sphinx-score-tick" style="left: 83.3%"><span>1y</span></span><span class="sphinx-score-tick" style="left: 100%"><span>now</span></span><span class="sphinx-score-marker" style="left: 100.0%"></span>            </span>
           </dd>
-          <dd class="sphinx-score-short">Nov 2026</dd>
+          <dd class="sphinx-score-short">Dec 2026</dd>
           <dd class="sphinx-score-points" aria-hidden="true">4</dd>
         </div>
         <div class="sphinx-score-row">
@@ -49,14 +53,20 @@ js_includes:
             <svg class="sphinx-score-check sphinx-points-5" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x=".5" y=".5" width="15" height="15" rx="2"/><path d="M4 8.3 6.8 11 12 5.3"/></svg>
             <span class="sphinx-score-note">Sphinx classifier and source link</span>
           </dd>
-          <dd class="sphinx-score-short"></dd>
+          <dd class="sphinx-score-short">2/2</dd>
           <dd class="sphinx-score-points" aria-hidden="true">1</dd>
         </div>
       </dl>
     </div>
+    <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
+        quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
+        classifier and source link on PyPI 1.</p>
+      <p><a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a> lists the thresholds for each point.</p>
+    </div></details>
   </section>
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:430,&#34;series&#34;:[{&#34;name&#34;:&#34;doxtr-d2&#34;,&#34;counts&#34;:[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,324,48,37,46,30,430,28,59,40,44,55]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:430,&#34;series&#34;:[{&#34;name&#34;:&#34;doxtr-d2&#34;,&#34;counts&#34;:[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,324,48,37,46,30,430,28,59,40,44,55],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -68,14 +78,29 @@ js_includes:
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
-  <h2>Details</h2>
-  <table class="sphinx-details">
-    <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/diagrams">Diagrams &amp; Charts</a>, <a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Latest release</th><td>0.4.0 (November 2026)</td></tr><tr><th>First released</th><td>September 2026 (3 releases)</td></tr><tr><th>Same GitHub owner</th><td><a class="fancy-link" href="/sphinx/doxtr-doto">doxtr-doto</a>, <a class="fancy-link" href="/sphinx/doxtr-pdf-theme-core">doxtr-pdf-theme-core</a>, <a class="fancy-link" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a>, <a class="fancy-link" href="/sphinx/doxtr-html-theme-core">doxtr-html-theme-core</a>, <a class="fancy-link" href="/sphinx/doxtr-html-theme-aubergine">doxtr-html-theme-aubergine</a>, <a class="fancy-link" href="/sphinx/doxtr-epub-theme-core">doxtr-epub-theme-core</a>, <a class="fancy-link" href="/sphinx/doxtr-roadmap">doxtr-roadmap</a>, <a class="fancy-link" href="/sphinx/doxtr-theme-aubergine">doxtr-theme-aubergine</a>, <a class="fancy-link" href="/sphinx/doxtr-pdf-theme-aubergine">doxtr-pdf-theme-aubergine</a>, <a class="fancy-link" href="/sphinx/doxtr-epub-theme-aubergine">doxtr-epub-theme-aubergine</a>, <a class="fancy-link" href="/sphinx/doxtr-music">doxtr-music</a>, <a class="fancy-link" href="/sphinx/doxtr-xlink">doxtr-xlink</a> and 4 more</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 0 forks</td></tr><tr><th>Last commit</th><td>November 2026</td></tr>  </table>
+  <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
+    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <span class="avy-map-tip">Hover the timeline for versions and dates</span>
+    <p class="sphinx-timeline-summary"><b>4 releases</b> in 2 months &middot; latest <b>0.4.1</b>, Dec 2, 2026 &middot; last commit Dec 2, 2026</p>
+    <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-09-15&#34;,&#34;date&#34;:&#34;Sep 15, 2026&#34;,&#34;label&#34;:&#34;0.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:41.77,&#34;day&#34;:&#34;2026-10-18&#34;,&#34;date&#34;:&#34;Oct 18, 2026&#34;,&#34;label&#34;:&#34;0.2.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:96.2,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.4.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:98.73,&#34;day&#34;:&#34;2026-12-02&#34;,&#34;date&#34;:&#34;Dec 2, 2026&#34;,&#34;label&#34;:&#34;0.4.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:98.73,&#34;date&#34;:&#34;Dec 2, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
+      aria-label="4 releases since September 2026; use the arrow keys to step through them">
+      <span class="sphinx-timeline-line"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 41.77%"></span><span class="sphinx-timeline-tick" style="left: 96.2%"></span><span class="sphinx-timeline-tick" style="left: 98.73%"></span><span class="sphinx-timeline-commit" style="left: 98.73%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+    </div>
+    <div class="sphinx-timeline-axis" aria-hidden="true">
+      <span class="sphinx-timeline-end">Sep 2026</span>
+      <span class="sphinx-timeline-end is-right">today</span>
+    </div>
+    <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
+  </section>
 
-  <p class="sphinx-links">
-<a class="brutal-button" href="https://github.com/doxtr/doxtr-d2" target="_blank" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/doxtr-d2/" target="_blank" rel="noopener">PyPI</a>
-  </p>
+  <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
+    <h2 class="avy-layer-title" id="related">Related</h2>
+    <dl class="sphinx-related-rows">
+<div class="sphinx-related-row"><dt>Same GitHub owner<small>doxtr</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-core">doxtr-pdf-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-core">doxtr-html-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-aubergine">doxtr-html-theme-aubergine</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+13 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/doxtr-doto">doxtr-doto</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-core">doxtr-epub-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-aubergine">doxtr-epub-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-aubergine">doxtr-pdf-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-aubergine">doxtr-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-music">doxtr-music</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-roadmap">doxtr-roadmap</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-solarized">doxtr-theme-solarized</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-xlink">doxtr-xlink</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-asciidoc">doxtr-asciidoc</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-drawio">doxtr-drawio</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-rag">doxtr-rag</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-hugo">doxtr-hugo</a></span></dd></div>    </dl>
+  </section>
+
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -87,7 +112,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Mermaid diagrams in your Sphinx-powered docs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.2M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -100,7 +125,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;plantuml&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>633.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>651.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -113,7 +138,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to include draw.io files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>50.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>52.2k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -126,7 +151,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span><span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to convert ASCII diagrams to SVGs with Svgbob.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>15.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>17.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -159,7 +184,7 @@ js_includes:
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">
@@ -172,8 +197,8 @@ js_includes:
   "codeRepository": "https://github.com/doxtr/doxtr-d2",
   "url": "https://pypi.org/project/doxtr-d2/",
   "license": "MIT",
-  "version": "0.4.0",
-  "dateModified": "2026-11-30",
+  "version": "0.4.1",
+  "dateModified": "2026-12-02",
   "keywords": [
     "Sphinx",
     "Sphinx extension",

@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Markdown and Notebook Support for Sphinx"
-description: "The 49 Markdown and Notebook Support for Sphinx on PyPI, ranked by downloads and recent releases."
+description: "The 50 Markdown and Notebook Support for Sphinx on PyPI, ranked by downloads and recent releases."
 permalink: /sphinx/markdown
 js_includes:
   - sphinxWeekly.js
@@ -20,15 +20,15 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:2007328,&#34;series&#34;:[{&#34;name&#34;:&#34;myst-parser&#34;,&#34;counts&#34;:[1151057,1145093,1115295,666231,730203,1192254,1310796,1195362,1275380,1327341,1395731,1375617,1471889,1471687,1586123,1642864,1495568,1478222,1361699,1667209,1661835,1560206,1616950,1736547,1779590,1601407,1766251,1880242,1816802,1798637,1701855,1792163,1833501,1889359,1948943,1870845,2007328,1837045,1252647,1130203,1146021,1239073,1254338,1314715,1241376,1338233,1379718,1415050,1394074,1451231,1497728,1458799]},{&#34;name&#34;:&#34;nbsphinx&#34;,&#34;counts&#34;:[257481,235325,238826,160569,198792,256067,263788,231868,249443,284608,286616,300593,326389,316714,349711,415601,391490,340730,386739,408648,411474,348375,324774,334887,377204,332080,369109,427136,419366,367073,343346,392098,437623,445139,486570,392596,375475,370438,199693,193349,202839,196944,188442,222017,245630,234123,244427,231649,236841,231677,213444,204591]},{&#34;name&#34;:&#34;jupyter-cache&#34;,&#34;counts&#34;:[165851,178482,181843,118049,99916,171808,193436,170379,181896,186054,175482,166608,187527,199607,215086,206877,210261,225445,187779,244089,244012,206750,197435,199838,204317,171595,191015,221218,216191,218854,195794,230657,248491,228185,206650,203725,205998,206402,150615,137981,142360,138758,140643,150995,154765,146561,157369,160516,181489,170908,180128,164963]},{&#34;name&#34;:&#34;myst-nb&#34;,&#34;counts&#34;:[174969,173496,163094,102603,97190,160777,177990,150438,158774,164236,157702,156189,177061,200185,200029,203706,194512,195802,182906,249875,231238,199739,196957,202507,212175,182517,199234,234001,220564,218788,218667,256915,244463,230552,215757,212118,208346,212070,148701,134181,138314,136549,139456,148790,152477,143716,150275,154006,173242,162987,172450,158027]},{&#34;name&#34;:&#34;sphinx-markdown-builder&#34;,&#34;counts&#34;:[111277,121942,115438,58282,57349,132118,127755,124663,143246,138240,132443,135432,140227,150803,162714,112573,66476,65316,65910,69075,75357,64689,76417,88926,82764,75242,75221,92647,101593,109675,114995,135084,130606,123771,135158,126489,138845,145286,105573,109314,113184,122968,115247,109749,94713,96687,97967,105133,103273,102471,119505,105498]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:2007328,&#34;series&#34;:[{&#34;name&#34;:&#34;myst-parser&#34;,&#34;counts&#34;:[1151057,1145093,1115295,666231,730203,1192254,1310796,1195362,1275380,1327341,1395731,1375617,1471889,1471687,1586123,1642864,1495568,1478222,1361699,1667209,1661835,1560206,1616950,1736547,1779590,1601407,1766251,1880242,1816802,1798637,1701855,1792163,1833501,1889359,1948943,1870845,2007328,1837045,1252647,1130203,1146021,1239073,1254338,1314715,1241376,1338233,1379718,1415050,1394074,1451231,1497728,1458799],&#34;color&#34;:1},{&#34;name&#34;:&#34;nbsphinx&#34;,&#34;counts&#34;:[257481,235325,238826,160569,198792,256067,263788,231868,249443,284608,286616,300593,326389,316714,349711,415601,391490,340730,386739,408648,411474,348375,324774,334887,377204,332080,369109,427136,419366,367073,343346,392098,437623,445139,486570,392596,375475,370438,199693,193349,202839,196944,188442,222017,245630,234123,244427,231649,236841,231677,213444,204591],&#34;color&#34;:2},{&#34;name&#34;:&#34;jupyter-cache&#34;,&#34;counts&#34;:[165851,178482,181843,118049,99916,171808,193436,170379,181896,186054,175482,166608,187527,199607,215086,206877,210261,225445,187779,244089,244012,206750,197435,199838,204317,171595,191015,221218,216191,218854,195794,230657,248491,228185,206650,203725,205998,206402,150615,137981,142360,138758,140643,150995,154765,146561,157369,160516,181489,170908,180128,164963],&#34;color&#34;:3},{&#34;name&#34;:&#34;myst-nb&#34;,&#34;counts&#34;:[174969,173496,163094,102603,97190,160777,177990,150438,158774,164236,157702,156189,177061,200185,200029,203706,194512,195802,182906,249875,231238,199739,196957,202507,212175,182517,199234,234001,220564,218788,218667,256915,244463,230552,215757,212118,208346,212070,148701,134181,138314,136549,139456,148790,152477,143716,150275,154006,173242,162987,172450,158027],&#34;color&#34;:4},{&#34;name&#34;:&#34;sphinx-markdown-builder&#34;,&#34;counts&#34;:[111277,121942,115438,58282,57349,132118,127755,124663,143246,138240,132443,135432,140227,150803,162714,112573,66476,65316,65910,69075,75357,64689,76417,88926,82764,75242,75221,92647,101593,109675,114995,135084,130606,123771,135158,126489,138845,145286,105573,109314,113184,122968,115247,109749,94713,96687,97967,105133,103273,102471,119505,105498],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide myst-parser"><span class="sphinx-chart-swatch sphinx-trend-1"></span> myst-parser</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide nbsphinx"><span class="sphinx-chart-swatch sphinx-trend-2"></span> nbsphinx</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide jupyter-cache"><span class="sphinx-chart-swatch sphinx-trend-3"></span> jupyter-cache</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide myst-nb"><span class="sphinx-chart-swatch sphinx-trend-4"></span> myst-nb</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-markdown-builder"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinx-markdown-builder</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide myst-parser"><span class="sphinx-chart-swatch sphinx-trend-1"></span> myst-parser</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide nbsphinx"><span class="sphinx-chart-swatch sphinx-trend-2"></span> nbsphinx</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="2" title="Show or hide jupyter-cache"><span class="sphinx-chart-swatch sphinx-trend-3"></span> jupyter-cache</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="3" title="Show or hide myst-nb"><span class="sphinx-chart-swatch sphinx-trend-4"></span> myst-nb</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="4" title="Show or hide sphinx-markdown-builder"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinx-markdown-builder</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -46,7 +46,7 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">Top 10 of 49 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=markdown">see all in the explorer</a></p>
+  <p class="sphinx-count">Top 10 of 50 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=markdown">see all in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
@@ -56,7 +56,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.4M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -69,7 +69,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Jupyter Notebook Tools for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>944.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>948.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -82,7 +82,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A defined interface for working with a cache of jupyter notebooks.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>739.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>757.1k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2024</dd></div>
       </dl>
@@ -95,7 +95,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">A Jupyter Notebook Sphinx reader built on top of the MyST markdown parser.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>708.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>725.3k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>470.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>496k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -121,7 +121,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Markdown extension for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>349.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>357.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -134,8 +134,21 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">Markdown to RST converter.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>183.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>190.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Tool</dd></div>
+        <div><dt>Released</dt><dd>Sep 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gp-llms">sphinx-gp-llms</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
+      <p class="sphinx-chips">
+<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
+      <p class="sphinx-summary">LLM-friendly documentation outputs for Sphinx — llms.txt, llms-full.txt, docs.json, per-page Markdown</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>9.5k<small>/mo</small></dd></div>
+        <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
     </li>
@@ -147,22 +160,9 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>9.4k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
-        <div><dt>Released</dt><dd>Nov 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-gp-llms">sphinx-gp-llms</a></h3>
-<span class="sphinx-score" title="score out of 10">7</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
-      <p class="sphinx-summary">LLM-friendly documentation outputs for Sphinx — llms.txt, llms-full.txt, docs.json, per-page Markdown</p>
-      <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>9.2k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
-        <div><dt>Released</dt><dd>Sep 2026</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -173,7 +173,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A collection of composite web elements based on components from sphinx-design.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -181,4 +181,4 @@ js_includes:
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

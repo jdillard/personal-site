@@ -45,7 +45,7 @@ permalink: /sphinx/
     </li>
     <li class="sphinx-card sphinx-cat-card">
       <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/markdown">Markdown &amp; Notebooks</a></h3>
-      <p class="sphinx-cat-count">49 packages</p>
+      <p class="sphinx-cat-count">50 packages</p>
       <p class="sphinx-cat-top"><span>Top</span> myst-parser, nbsphinx, jupyter-cache</p>
     </li>
     <li class="sphinx-card sphinx-cat-card">
@@ -76,7 +76,7 @@ permalink: /sphinx/
     <li class="sphinx-card sphinx-cat-card">
       <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/project-info">Changelogs &amp; Project Info</a></h3>
       <p class="sphinx-cat-count">29 packages</p>
-      <p class="sphinx-cat-top"><span>Top</span> sphinx-last-updated-by-git, sphinx-issues, sphinxcontrib-towncrier</p>
+      <p class="sphinx-cat-top"><span>Top</span> sphinx-last-updated-by-git, sphinx-issues, sphinx-multiversion</p>
     </li>
     <li class="sphinx-card sphinx-cat-card">
       <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/references">References &amp; Linking</a></h3>
@@ -91,7 +91,7 @@ permalink: /sphinx/
     <li class="sphinx-card sphinx-cat-card">
       <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/seo">SEO &amp; Publishing</a></h3>
       <p class="sphinx-cat-count">52 packages</p>
-      <p class="sphinx-cat-top"><span>Top</span> sphinx-reredirects, sphinx-notfound-page, sphinxext-opengraph</p>
+      <p class="sphinx-cat-top"><span>Top</span> sphinx-reredirects, sphinx-notfound-page, sphinx-sitemap</p>
     </li>
     <li class="sphinx-card sphinx-cat-card">
       <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/output">PDF &amp; Other Outputs</a></h3>
@@ -121,19 +121,19 @@ permalink: /sphinx/
       <tbody>
         <tr>
           <th scope="row"><a href="/sphinx/myst-parser">myst-parser</a><small>Markdown &amp; Notebooks</small></th>
-          <td>6.2M<small>/mo</small></td>
+          <td>6.4M<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-copybutton">sphinx-copybutton</a><small>Layout &amp; Components</small></th>
-          <td>3.5M<small>/mo</small></td>
+          <td>3.6M<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinxcontrib-mermaid">sphinxcontrib-mermaid</a><small>Diagrams &amp; Charts</small></th>
-          <td>3.1M<small>/mo</small></td>
+          <td>3.2M<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-design">sphinx-design</a><small>Layout &amp; Components</small></th>
-          <td>3M<small>/mo</small></td>
+          <td>3.1M<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-autodoc-typehints">sphinx-autodoc-typehints</a><small>API Reference</small></th>
@@ -149,7 +149,7 @@ permalink: /sphinx/
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-tabs">sphinx-tabs</a><small>Layout &amp; Components</small></th>
-          <td>1.2M<small>/mo</small></td>
+          <td>1.3M<small>/mo</small></td>
         </tr>
       </tbody>
     </table>
@@ -162,11 +162,11 @@ permalink: /sphinx/
       <tbody>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a><small class="sphinx-top-desc" title="Read the Docs theme for Sphinx">Read the Docs theme for Sphinx</small></th>
-          <td>6.2M<small>/mo</small></td>
+          <td>6.4M<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/furo">furo</a><small class="sphinx-top-desc" title="A clean customisable Sphinx documentation theme.">A clean customisable Sphinx documentation theme.</small></th>
-          <td>2.4M<small>/mo</small></td>
+          <td>2.5M<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a><small class="sphinx-top-desc" title="Bootstrap-based Sphinx theme from the PyData community">Bootstrap-based Sphinx theme from the PyData community</small></th>
@@ -174,23 +174,23 @@ permalink: /sphinx/
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-basic-ng">sphinx-basic-ng</a><small class="sphinx-top-desc" title="A modern skeleton for Sphinx themes.">A modern skeleton for Sphinx themes.</small></th>
-          <td>2.3M<small>/mo</small></td>
+          <td>2.4M<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-book-theme">sphinx-book-theme</a><small class="sphinx-top-desc" title="A clean book theme for scientific explanations and documentation with Sphinx">A clean book theme for scientific explanations and documentation with Sphinx</small></th>
-          <td>858.5k<small>/mo</small></td>
+          <td>876k<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/shibuya">shibuya</a><small class="sphinx-top-desc" title="A clean, responsive, and customizable Sphinx documentation theme with light/dark mode.">A clean, responsive, and customizable Sphinx documentation theme with light/dark mode.</small></th>
-          <td>182.8k<small>/mo</small></td>
+          <td>189.1k<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/click-extra">click-extra</a><small class="sphinx-top-desc" title="🌈 Drop-in replacement for Click to make user-friendly and colorful CLI">🌈 Drop-in replacement for Click to make user-friendly and colorful CLI</small></th>
-          <td>127.8k<small>/mo</small></td>
+          <td>128k<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-immaterial">sphinx-immaterial</a><small class="sphinx-top-desc" title="Adaptation of mkdocs-material theme for the Sphinx documentation system">Adaptation of mkdocs-material theme for the Sphinx documentation system</small></th>
-          <td>124.5k<small>/mo</small></td>
+          <td>125.9k<small>/mo</small></td>
         </tr>
       </tbody>
     </table>
@@ -203,35 +203,35 @@ permalink: /sphinx/
       <tbody>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-mounts">sphinx-mounts</a><small class="sphinx-top-desc" title="Mount external sources into a Sphinx build without copying or symlinking">Mount external sources into a Sphinx build without copying or symlinking</small></th>
-          <td>66.5k<small>/mo</small></td>
+          <td>69k<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-rerediraffe">sphinx-rerediraffe</a><small class="sphinx-top-desc" title="Sphinx Extension that redirects non-existent pages to working pages">Sphinx Extension that redirects non-existent pages to working pages</small></th>
-          <td>34k<small>/mo</small></td>
+          <td>36.9k<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-linklint">sphinx-linklint</a><small class="sphinx-top-desc" title="A Sphinx extension to omit needless links">A Sphinx extension to omit needless links</small></th>
-          <td>28.6k<small>/mo</small></td>
+          <td>27.9k<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-section-include">sphinx-section-include</a><small class="sphinx-top-desc" title="Include selected sections of reStructuredText documents in Sphinx projects.">Include selected sections of reStructuredText documents in Sphinx projects.</small></th>
-          <td>22.3k<small>/mo</small></td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="/sphinx/sphinx-hackerrank">sphinx-hackerrank</a><small class="sphinx-top-desc" title="Build portable HackerRank Interviewer Guidelines from Sphinx documentation.">Build portable HackerRank Interviewer Guidelines from Sphinx documentation.</small></th>
-          <td>21.5k<small>/mo</small></td>
+          <td>22.1k<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-literalizer">sphinx-literalizer</a><small class="sphinx-top-desc" title="Sphinx extension for literalizer — convert JSON, YAML, TOML, and JSON5 to native language literals">Sphinx extension for literalizer — convert JSON, YAML, TOML, and JSON5 to native language literals</small></th>
-          <td>19.2k<small>/mo</small></td>
+          <td>21.4k<small>/mo</small></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="/sphinx/sphinx-hackerrank">sphinx-hackerrank</a><small class="sphinx-top-desc" title="Build portable HackerRank Interviewer Guidelines from Sphinx documentation.">Build portable HackerRank Interviewer Guidelines from Sphinx documentation.</small></th>
+          <td>20.3k<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-jinja-variants">sphinx-jinja-variants</a><small class="sphinx-top-desc" title="Render Sphinx sources under scoped Jinja contexts.">Render Sphinx sources under scoped Jinja contexts.</small></th>
-          <td>13.5k<small>/mo</small></td>
+          <td>15.2k<small>/mo</small></td>
         </tr>
         <tr>
           <th scope="row"><a href="/sphinx/sphinx-lumina-theme">sphinx-lumina-theme</a><small class="sphinx-top-desc" title="A responsive Sphinx theme with dark mode, instant search, and readable typography">A responsive Sphinx theme with dark mode, instant search, and readable typography</small></th>
-          <td>12.1k<small>/mo</small></td>
+          <td>12.2k<small>/mo</small></td>
         </tr>
       </tbody>
     </table>
@@ -305,5 +305,5 @@ permalink: /sphinx/
   <p>Missing a package, or found one in the wrong category?
     <a class="fancy-link" href="https://github.com/jdillard/personal-site/blob/master/tools/sphinx/projects.yaml" rel="noopener">Suggest a change</a>.</p>
 
-  <p class="sphinx-footnote">Updated 2026-12-01.</p>
+  <p class="sphinx-footnote">Updated 2026-12-03.</p>
 </section>

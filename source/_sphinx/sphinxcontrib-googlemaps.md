@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "sphinxcontrib-googlemaps - Sphinx extension"
-title_override: "sphinxcontrib-googlemaps<br /><small class=\"tw-text-2xl\">Sphinx extension</small>"
+title_override: "sphinxcontrib-googlemaps"  # the type is in the breadcrumb
 description: "Sphinx \"googlemaps\" extension"
 js_includes:
   - sphinxWeekly.js
@@ -15,13 +15,17 @@ robots: noindex
 
 <nav class="sphinx-crumbs" aria-label="Breadcrumb">
   <a class="fancy-link" href="/sphinx/">Sphinx ecosystem</a>
+  / <span>Extension</span>
 </nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">Sphinx &quot;googlemaps&quot; extension</p>
+<p class="sphinx-lede">Sphinx &quot;googlemaps&quot; extension</p>  <div class="sphinx-head-links">
+<a class="sphinx-head-link" href="http://bitbucket.org/birkenfeld/sphinx-contrib" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/sphinxcontrib-googlemaps/" target="_blank" rel="noopener">PyPI</a>
+  </div>
+
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#571 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#569 of 614 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>1</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -51,14 +55,20 @@ robots: noindex
             <svg class="sphinx-score-check sphinx-points-5" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x=".5" y=".5" width="15" height="15" rx="2"/><path d="M4 8.3 6.8 11 12 5.3"/></svg>
             <span class="sphinx-score-note">Sphinx classifier and source link</span>
           </dd>
-          <dd class="sphinx-score-short"></dd>
+          <dd class="sphinx-score-short">2/2</dd>
           <dd class="sphinx-score-points" aria-hidden="true">1</dd>
         </div>
       </dl>
     </div>
+    <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
+        quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
+        classifier and source link on PyPI 1.</p>
+      <p><a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a> lists the thresholds for each point.</p>
+    </div></details>
   </section>
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:113,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-googlemaps&#34;,&#34;counts&#34;:[11,30,14,6,6,8,5,7,23,14,34,5,10,8,19,32,10,17,21,14,21,8,113,11,5,13,29,23,9,22,16,8,10,18,7,13,8,11,6,8,8,6,13,7,11,8,24,7,12,13,16,23]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:113,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-googlemaps&#34;,&#34;counts&#34;:[11,30,14,6,6,8,5,7,23,14,34,5,10,8,19,32,10,17,21,14,21,8,113,11,5,13,29,23,9,22,16,8,10,18,7,13,8,11,6,8,8,6,13,7,11,8,24,7,12,13,16,23],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -70,14 +80,29 @@ robots: noindex
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
-  <h2>Details</h2>
-  <table class="sphinx-details">
-    <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Latest release</th><td>0.1.0 (August 2012)</td></tr><tr><th>First released</th><td>August 2012 (1 release)</td></tr><tr><th>Same repository</th><td><a class="fancy-link" href="/sphinx/sphinxcontrib-lassodomain">sphinxcontrib-lassodomain</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-googlechart">sphinxcontrib-googlechart</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-nicovideo">sphinxcontrib-nicovideo</a></td></tr>  </table>
+  <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
+    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <span class="avy-map-tip">Hover the timeline for versions and dates</span>
+    <p class="sphinx-timeline-summary"><b>One release</b> &middot; latest <b>0.1.0</b>, Aug 30, 2012</p>
+    <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2012-08-30&#34;,&#34;date&#34;:&#34;Aug 30, 2012&#34;,&#34;label&#34;:&#34;0.1.0&#34;,&#34;major&#34;:false}]"
+      aria-label="1 release since August 2012; use the arrow keys to step through them">
+      <span class="sphinx-timeline-line"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+    </div>
+    <div class="sphinx-timeline-axis" aria-hidden="true">
+      <span class="sphinx-timeline-end">Aug 2012</span>
+<span class="is-near-end" style="left: 9.39%">2014</span><span class="is-near-end" style="left: 16.4%">2015</span><span style="left: 23.41%">2016</span><span style="left: 30.43%">2017</span><span style="left: 37.44%">2018</span><span style="left: 44.45%">2019</span><span style="left: 51.46%">2020</span><span style="left: 58.49%">2021</span><span style="left: 65.5%">2022</span><span style="left: 72.5%">2023</span><span style="left: 79.51%">2024</span><span style="left: 86.54%">2025</span>      <span class="sphinx-timeline-end is-right">today</span>
+    </div>
+    <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release</p>
+  </section>
 
-  <p class="sphinx-links">
-<a class="brutal-button" href="http://bitbucket.org/birkenfeld/sphinx-contrib" target="_blank" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-googlemaps/" target="_blank" rel="noopener">PyPI</a>
-  </p>
+  <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
+    <h2 class="avy-layer-title" id="related">Related</h2>
+    <dl class="sphinx-related-rows">
+<div class="sphinx-related-row"><dt>Same repository</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-lassodomain">sphinxcontrib-lassodomain</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-googlechart">sphinxcontrib-googlechart</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-nicovideo">sphinxcontrib-nicovideo</a></dd></div>    </dl>
+  </section>
+
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -89,7 +114,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.4M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -102,7 +127,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Add a copy button to each of your code cells.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.5M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.6M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Apr 2023</dd></div>
       </dl>
@@ -115,7 +140,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Mermaid diagrams in your Sphinx-powered docs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.2M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -128,7 +153,7 @@ robots: noindex
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A sphinx extension for designing beautiful, view size responsive web components.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.1M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -161,7 +186,7 @@ robots: noindex
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

@@ -20,15 +20,15 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:2710363,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-autodoc-typehints&#34;,&#34;counts&#34;:[1202104,1293044,1161107,758752,906721,1633933,1371267,1298867,1416002,1384299,1450507,1550530,1542454,1919001,2150622,2387863,2138324,2000341,1981451,2710363,2688057,2302992,2365890,2287196,2322992,1882784,2052073,2286315,2277021,2159402,2110996,2054083,2089091,2124532,2186408,2011556,2025366,2281939,880988,614642,563375,593076,505250,570106,469202,555919,642844,639873,517599,454597,486563,465337]},{&#34;name&#34;:&#34;sphinx-click&#34;,&#34;counts&#34;:[115192,127017,98364,60063,58083,108613,121295,122948,127437,153769,172165,157350,169439,176629,194423,200882,185219,172234,188333,209232,215072,196423,191651,200072,207349,172474,185266,219385,201926,175185,157667,160679,161213,179854,209904,198862,185278,189407,179995,164374,172294,163373,196547,280643,231373,313393,421479,343906,339290,405058,411622,332162]},{&#34;name&#34;:&#34;numpydoc&#34;,&#34;counts&#34;:[368580,336095,322688,241712,262887,352533,340662,313496,379327,399156,406997,463746,490342,518986,544391,582437,498095,439697,482454,536911,517390,452183,447905,429274,516670,460538,494761,564820,533056,509005,460945,522647,559959,508524,489630,491804,521303,534118,293837,310678,301296,302100,269784,289323,376214,320566,344148,369201,390885,358561,347154,329835]},{&#34;name&#34;:&#34;enum-tools&#34;,&#34;counts&#34;:[104753,73761,73993,59522,88855,99167,96849,95404,100395,102275,99716,130172,127238,126179,147713,150770,158250,162259,153650,222550,259304,219927,207467,207517,228647,215629,254707,300958,407751,310198,271395,313764,313741,327216,327071,301335,278953,279817,273265,463259,976135,215908,212794,222005,250233,307974,322731,300478,316692,300126,350114,318547]},{&#34;name&#34;:&#34;breathe&#34;,&#34;counts&#34;:[299517,317248,326921,174205,164740,269911,301023,309279,295601,290619,328119,308472,344218,427215,441781,444137,405491,372442,369950,403358,393869,367182,348129,372489,387146,348540,430864,408349,340682,361742,312677,357902,355718,362527,302378,290979,280428,294930,189840,175360,170120,169632,180380,197128,197078,195701,209495,203128,212172,209557,227881,200224]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:2710363,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-autodoc-typehints&#34;,&#34;counts&#34;:[1202104,1293044,1161107,758752,906721,1633933,1371267,1298867,1416002,1384299,1450507,1550530,1542454,1919001,2150622,2387863,2138324,2000341,1981451,2710363,2688057,2302992,2365890,2287196,2322992,1882784,2052073,2286315,2277021,2159402,2110996,2054083,2089091,2124532,2186408,2011556,2025366,2281939,880988,614642,563375,593076,505250,570106,469202,555919,642844,639873,517599,454597,486563,465337],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinx-click&#34;,&#34;counts&#34;:[115192,127017,98364,60063,58083,108613,121295,122948,127437,153769,172165,157350,169439,176629,194423,200882,185219,172234,188333,209232,215072,196423,191651,200072,207349,172474,185266,219385,201926,175185,157667,160679,161213,179854,209904,198862,185278,189407,179995,164374,172294,163373,196547,280643,231373,313393,421479,343906,339290,405058,411622,332162],&#34;color&#34;:2},{&#34;name&#34;:&#34;numpydoc&#34;,&#34;counts&#34;:[368580,336095,322688,241712,262887,352533,340662,313496,379327,399156,406997,463746,490342,518986,544391,582437,498095,439697,482454,536911,517390,452183,447905,429274,516670,460538,494761,564820,533056,509005,460945,522647,559959,508524,489630,491804,521303,534118,293837,310678,301296,302100,269784,289323,376214,320566,344148,369201,390885,358561,347154,329835],&#34;color&#34;:3},{&#34;name&#34;:&#34;enum-tools&#34;,&#34;counts&#34;:[104753,73761,73993,59522,88855,99167,96849,95404,100395,102275,99716,130172,127238,126179,147713,150770,158250,162259,153650,222550,259304,219927,207467,207517,228647,215629,254707,300958,407751,310198,271395,313764,313741,327216,327071,301335,278953,279817,273265,463259,976135,215908,212794,222005,250233,307974,322731,300478,316692,300126,350114,318547],&#34;color&#34;:4},{&#34;name&#34;:&#34;breathe&#34;,&#34;counts&#34;:[299517,317248,326921,174205,164740,269911,301023,309279,295601,290619,328119,308472,344218,427215,441781,444137,405491,372442,369950,403358,393869,367182,348129,372489,387146,348540,430864,408349,340682,361742,312677,357902,355718,362527,302378,290979,280428,294930,189840,175360,170120,169632,180380,197128,197078,195701,209495,203128,212172,209557,227881,200224],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-autodoc-typehints"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinx-autodoc-typehints</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-click"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinx-click</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide numpydoc"><span class="sphinx-chart-swatch sphinx-trend-3"></span> numpydoc</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide enum-tools"><span class="sphinx-chart-swatch sphinx-trend-4"></span> enum-tools</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide breathe"><span class="sphinx-chart-swatch sphinx-trend-5"></span> breathe</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinx-autodoc-typehints"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinx-autodoc-typehints</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide sphinx-click"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinx-click</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="2" title="Show or hide numpydoc"><span class="sphinx-chart-swatch sphinx-trend-3"></span> numpydoc</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="3" title="Show or hide enum-tools"><span class="sphinx-chart-swatch sphinx-trend-4"></span> enum-tools</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="4" title="Show or hide breathe"><span class="sphinx-chart-swatch sphinx-trend-5"></span> breathe</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -95,7 +95,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx Doxygen renderer</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>894.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>928.1k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">A sphinx extension that automatically documents argparse commands and options</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>881.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>884.9k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -121,7 +121,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Sphinx API documentation generator</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>570.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>583.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -147,7 +147,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Extended sphinx autodoc including automatic autosummaries</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>483.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>495.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -160,7 +160,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Seamlessly integrate pydantic models in your Sphinx documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>364.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>376.9k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Apr 2024</dd></div>
       </dl>
@@ -173,7 +173,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Analyse a python project and create documentation for it.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>269k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>272.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2023</dd></div>
       </dl>
@@ -181,4 +181,4 @@ js_includes:
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

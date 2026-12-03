@@ -20,15 +20,15 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:2987721,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-jquery&#34;,&#34;counts&#34;:[2415602,2284705,2263222,1775920,1880842,2371071,2388820,2166241,1982406,2058952,2436471,2454344,2530204,2570982,2859309,2610909,2522730,2527768,2460851,2801070,2742212,2557426,2775832,2785272,2856109,2736023,2987721,2980295,2968625,2888155,2623082,2608079,2645978,2666513,2669187,2564865,2559426,2489074,1536842,1367873,1314390,1401358,1397471,1459321,1333242,1435595,1474945,1558664,1407559,1391877,1408399,1345425]},{&#34;name&#34;:&#34;autodocsumm&#34;,&#34;counts&#34;:[154059,129529,116230,88858,121588,148677,156905,141590,161369,156000,177245,198669,182901,183104,217706,232504,198317,184562,175227,208048,205545,183966,188215,194936,232564,184753,198328,202964,210521,213230,173184,202858,210328,205199,212084,199699,191573,188436,151960,145986,121570,110620,104407,118567,120905,118485,140807,128859,114397,108100,110935,120393]},{&#34;name&#34;:&#34;sphinx_mdinclude&#34;,&#34;counts&#34;:[101087,92321,84336,51676,46375,80555,91387,100507,107158,106567,109870,106839,111788,104614,126156,128943,155304,156149,130919,140416,127040,128903,141241,139457,133008,125047,127529,139947,138268,128004,116830,112439,109103,106583,109717,106235,92231,96456,79500,79385,76736,82197,84179,76856,64481,71403,81028,83125,80963,77730,84980,84004]},{&#34;name&#34;:&#34;sphinx-data-viewer&#34;,&#34;counts&#34;:[52667,38742,41695,44188,63540,59148,48813,42682,42643,44084,46790,38125,38406,40440,42632,54059,50958,44819,44186,49986,54082,49058,48739,43058,54180,46652,46583,49226,56243,72804,71348,73292,77439,79753,80611,77231,81264,77561,53928,47968,49663,47988,48136,59403,65592,68877,60685,67084,68313,64539,72077,63391]},{&#34;name&#34;:&#34;sphinxcontrib-programoutput&#34;,&#34;counts&#34;:[32629,29286,27971,17479,23397,23690,29707,28477,32488,32874,32089,32976,33001,40985,51097,54857,56813,51253,54500,65834,66013,58610,57057,56635,57875,50507,53733,66747,69496,64159,61631,60196,56375,56846,60363,66232,72048,73685,49561,49921,53868,49870,42297,46308,54294,53999,53632,56082,47145,48467,50537,59928]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:2987721,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-jquery&#34;,&#34;counts&#34;:[2415602,2284705,2263222,1775920,1880842,2371071,2388820,2166241,1982406,2058952,2436471,2454344,2530204,2570982,2859309,2610909,2522730,2527768,2460851,2801070,2742212,2557426,2775832,2785272,2856109,2736023,2987721,2980295,2968625,2888155,2623082,2608079,2645978,2666513,2669187,2564865,2559426,2489074,1536842,1367873,1314390,1401358,1397471,1459321,1333242,1435595,1474945,1558664,1407559,1391877,1408399,1345425],&#34;color&#34;:1},{&#34;name&#34;:&#34;autodocsumm&#34;,&#34;counts&#34;:[154059,129529,116230,88858,121588,148677,156905,141590,161369,156000,177245,198669,182901,183104,217706,232504,198317,184562,175227,208048,205545,183966,188215,194936,232564,184753,198328,202964,210521,213230,173184,202858,210328,205199,212084,199699,191573,188436,151960,145986,121570,110620,104407,118567,120905,118485,140807,128859,114397,108100,110935,120393],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinx_mdinclude&#34;,&#34;counts&#34;:[101087,92321,84336,51676,46375,80555,91387,100507,107158,106567,109870,106839,111788,104614,126156,128943,155304,156149,130919,140416,127040,128903,141241,139457,133008,125047,127529,139947,138268,128004,116830,112439,109103,106583,109717,106235,92231,96456,79500,79385,76736,82197,84179,76856,64481,71403,81028,83125,80963,77730,84980,84004],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinx-data-viewer&#34;,&#34;counts&#34;:[52667,38742,41695,44188,63540,59148,48813,42682,42643,44084,46790,38125,38406,40440,42632,54059,50958,44819,44186,49986,54082,49058,48739,43058,54180,46652,46583,49226,56243,72804,71348,73292,77439,79753,80611,77231,81264,77561,53928,47968,49663,47988,48136,59403,65592,68877,60685,67084,68313,64539,72077,63391],&#34;color&#34;:4},{&#34;name&#34;:&#34;sphinxcontrib-programoutput&#34;,&#34;counts&#34;:[32629,29286,27971,17479,23397,23690,29707,28477,32488,32874,32089,32976,33001,40985,51097,54857,56813,51253,54500,65834,66013,58610,57057,56635,57875,50507,53733,66747,69496,64159,61631,60196,56375,56846,60363,66232,72048,73685,49561,49921,53868,49870,42297,46308,54294,53999,53632,56082,47145,48467,50537,59928],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-jquery"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinxcontrib-jquery</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide autodocsumm"><span class="sphinx-chart-swatch sphinx-trend-2"></span> autodocsumm</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx_mdinclude"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinx_mdinclude</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-data-viewer"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinx-data-viewer</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-programoutput"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinxcontrib-programoutput</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinxcontrib-jquery"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinxcontrib-jquery</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide autodocsumm"><span class="sphinx-chart-swatch sphinx-trend-2"></span> autodocsumm</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="2" title="Show or hide sphinx_mdinclude"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinx_mdinclude</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="3" title="Show or hide sphinx-data-viewer"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinx-data-viewer</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="4" title="Show or hide sphinxcontrib-programoutput"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinxcontrib-programoutput</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -56,7 +56,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Extended sphinx autodoc including automatic autosummaries</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>483.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>495.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -69,7 +69,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to include program output</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>221.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>224.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -82,7 +82,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">A sphinx extension that allows the site-map to be defined in a single YAML file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>189.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>192.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -95,7 +95,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx extension to display JSON Schema</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>157k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>162.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Markdown extension for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>349.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>357.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -121,7 +121,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">&quot;Sphinx extension to show data in an interactive list view.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>282.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>292k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -134,7 +134,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to include draw.io files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>50.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>52.2k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -147,7 +147,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">A sphinx extension to render jinja templates, using minijinja.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>25.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>27.9k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -160,25 +160,25 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Include selected sections of reStructuredText documents in Sphinx projects.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>22.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>22.1k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-collections">sphinx-collections</a></h3>
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-literalizer">sphinx-literalizer</a></h3>
 <span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-chips">
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
-      <p class="sphinx-summary">Sphinx collections extension for mapping directories and services as document folders</p>
+      <p class="sphinx-summary">Sphinx extension for literalizer — convert JSON, YAML, TOML, and JSON5 to native language literals</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>20.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>21.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
-        <div><dt>Released</dt><dd>Jun 2026</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

@@ -20,15 +20,15 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:968085,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-needs&#34;,&#34;counts&#34;:[33504,32933,36580,16384,11560,25378,26876,31065,31678,34913,36376,31051,33198,34212,34181,39762,39751,33442,32749,36033,41055,38181,40967,36714,46105,43954,41821,47144,48739,59934,51999,58070,68606,68879,70715,66672,67438,65851,52858,48093,50394,50092,51231,61597,66962,71574,62687,68336,71124,69236,73538,64465]},{&#34;name&#34;:&#34;sphinx-mounts&#34;,&#34;counts&#34;:[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,350,51,71,52,417,54,50,57,36,40,661,1732,3018,4203,4693,5511,4410,6164,7690,10071,11150,11609,8785,13150,14834,15234,16429,15451]},{&#34;name&#34;:&#34;swagger-plugin-for-sphinx&#34;,&#34;counts&#34;:[7836,5890,5081,2509,2250,4314,5529,5207,5852,7494,7681,7113,11000,9427,8855,8464,7380,10855,8520,9670,9172,8974,8016,7317,8996,46611,241664,422426,670675,785571,767686,775576,877510,921768,968085,911753,912430,848975,227330,36160,39817,38684,40580,42093,38379,23250,25450,20986,14039,12156,12848,12943]},{&#34;name&#34;:&#34;needs-config-writer&#34;,&#34;counts&#34;:[520,716,1039,253,173,503,802,1038,1164,1222,1215,1312,1543,1375,1836,1168,1555,1386,1412,1581,1441,1200,1319,1331,1459,1357,1129,1510,1580,1631,2020,2012,1942,2418,2475,2510,3199,4164,4486,5542,3602,5199,6503,9372,10412,10396,7386,9601,10246,11255,12168,13642]},{&#34;name&#34;:&#34;sphinx-test-reports&#34;,&#34;counts&#34;:[3000,1719,1552,566,389,1288,1113,1655,1532,2129,1449,1666,1815,1759,2207,2728,2747,2652,3018,3780,4371,3681,4578,3372,4350,3253,2780,3599,6050,4494,3287,2823,2910,2871,2438,2909,3125,3649,2275,2805,3466,2389,2687,3859,3992,4707,3546,3698,4714,4327,5032,4963]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:968085,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-needs&#34;,&#34;counts&#34;:[33504,32933,36580,16384,11560,25378,26876,31065,31678,34913,36376,31051,33198,34212,34181,39762,39751,33442,32749,36033,41055,38181,40967,36714,46105,43954,41821,47144,48739,59934,51999,58070,68606,68879,70715,66672,67438,65851,52858,48093,50394,50092,51231,61597,66962,71574,62687,68336,71124,69236,73538,64465],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinx-mounts&#34;,&#34;counts&#34;:[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,350,51,71,52,417,54,50,57,36,40,661,1732,3018,4203,4693,5511,4410,6164,7690,10071,11150,11609,8785,13150,14834,15234,16429,15451],&#34;color&#34;:2},{&#34;name&#34;:&#34;swagger-plugin-for-sphinx&#34;,&#34;counts&#34;:[7836,5890,5081,2509,2250,4314,5529,5207,5852,7494,7681,7113,11000,9427,8855,8464,7380,10855,8520,9670,9172,8974,8016,7317,8996,46611,241664,422426,670675,785571,767686,775576,877510,921768,968085,911753,912430,848975,227330,36160,39817,38684,40580,42093,38379,23250,25450,20986,14039,12156,12848,12943],&#34;color&#34;:3},{&#34;name&#34;:&#34;needs-config-writer&#34;,&#34;counts&#34;:[520,716,1039,253,173,503,802,1038,1164,1222,1215,1312,1543,1375,1836,1168,1555,1386,1412,1581,1441,1200,1319,1331,1459,1357,1129,1510,1580,1631,2020,2012,1942,2418,2475,2510,3199,4164,4486,5542,3602,5199,6503,9372,10412,10396,7386,9601,10246,11255,12168,13642],&#34;color&#34;:4},{&#34;name&#34;:&#34;sphinx-test-reports&#34;,&#34;counts&#34;:[3000,1719,1552,566,389,1288,1113,1655,1532,2129,1449,1666,1815,1759,2207,2728,2747,2652,3018,3780,4371,3681,4578,3372,4350,3253,2780,3599,6050,4494,3287,2823,2910,2871,2438,2909,3125,3649,2275,2805,3466,2389,2687,3859,3992,4707,3546,3698,4714,4327,5032,4963],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-needs"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinx-needs</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-mounts"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinx-mounts</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide swagger-plugin-for-sphinx"><span class="sphinx-chart-swatch sphinx-trend-3"></span> swagger-plugin-for-sphinx</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide needs-config-writer"><span class="sphinx-chart-swatch sphinx-trend-4"></span> needs-config-writer</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-test-reports"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinx-test-reports</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinx-needs"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinx-needs</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide sphinx-mounts"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinx-mounts</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="2" title="Show or hide swagger-plugin-for-sphinx"><span class="sphinx-chart-swatch sphinx-trend-3"></span> swagger-plugin-for-sphinx</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="3" title="Show or hide needs-config-writer"><span class="sphinx-chart-swatch sphinx-trend-4"></span> needs-config-writer</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="4" title="Show or hide sphinx-test-reports"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinx-test-reports</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -56,7 +56,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx needs extension for managing needs/requirements and specifications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>292.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>302.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -69,7 +69,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Mount external sources into a Sphinx build without copying or symlinking</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>66.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>69k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -82,7 +82,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx plugin which renders a OpenAPI specification with Swagger</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>54.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>55.1k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -95,7 +95,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx extension to write Sphinx-Needs config to ubproject.toml</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>50.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>51.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Oct 2025</dd></div>
       </dl>
@@ -108,22 +108,9 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx extension for showing test results and test environment information inside sphinx documentations</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>20.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>21.9k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-needs">sphinxcontrib-needs</a></h3>
-<span class="sphinx-score" title="score out of 10">8</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
-      <p class="sphinx-summary">Sphinx needs extension for managing needs/requirements and specifications</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.9k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
-        <div><dt>Released</dt><dd>May 2022</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -134,7 +121,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx support for the JSON Schema specifications</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Jan 2025</dd></div>
       </dl>
@@ -147,7 +134,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
       <p class="sphinx-summary">Sphinx traceability extension (Melexis fork)</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -167,13 +154,26 @@ js_includes:
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/extras-require">extras-require</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
+      <p class="sphinx-chips">
+<span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span>      </p>
+      <p class="sphinx-summary">Display a warning at the top of module documentation that it has additional requirements.</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>1.5k<small>/mo</small></dd></div>
+        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div><dt>Released</dt><dd>Apr 2023</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-ai-index">sphinx-ai-index</a></h3>
 <span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-chips">
 <span class="sphinx-chip sphinx-chip-cat">Requirements &amp; Traceability</span><span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension that generates an AI-readable documentation index</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -181,4 +181,4 @@ js_includes:
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

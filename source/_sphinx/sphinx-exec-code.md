@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "sphinx-exec-code - Sphinx extension"
-title_override: "sphinx-exec-code<br /><small class=\"tw-text-2xl\">Sphinx extension</small>"
+title_override: "sphinx-exec-code"  # the type is in the breadcrumb
 description: "Execute code blocks in Sphinx and display the output"
 js_includes:
   - sphinxWeekly.js
@@ -13,13 +13,17 @@ js_includes:
 
 <nav class="sphinx-crumbs" aria-label="Breadcrumb">
   <a class="fancy-link" href="/sphinx/">Sphinx ecosystem</a>
+  / <span>Extension</span>
 </nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">Execute code blocks in Sphinx and display the output</p>
+<p class="sphinx-lede">Execute code blocks in Sphinx and display the output</p>  <div class="sphinx-head-links">
+<a class="sphinx-head-link" href="https://sphinx-exec-code.readthedocs.io/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/spacemanspiff2007/sphinx-exec-code" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/sphinx-exec-code/" target="_blank" rel="noopener">PyPI</a>
+  </div>
+<p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/spacemanspiff2007/sphinx-exec-code/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/spacemanspiff2007/sphinx-exec-code/pulls" rel="noopener">PRs</a> &middot; 1 <a class="fancy-link" href="https://github.com/spacemanspiff2007/sphinx-exec-code/forks" rel="noopener">fork</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#114 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#112 of 614 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>7</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -37,7 +41,7 @@ js_includes:
           <dd class="sphinx-score-meter" role="img"
             aria-label="4 of 4 points: Release in Mar 2026" title="Release in Mar 2026">
             <span class="sphinx-score-track">
-<span class="sphinx-score-seg sphinx-points-0" style="left: 0%; width: 33.3%"></span><span class="sphinx-score-seg sphinx-points-1" style="left: 33.3%; width: 33.3%"></span><span class="sphinx-score-seg sphinx-points-4" style="left: 66.7%; width: 16.7%"></span><span class="sphinx-score-seg sphinx-points-5" style="left: 83.3%; width: 16.7%"></span><span class="sphinx-score-tick" style="left: 33.3%"><span>4y</span></span><span class="sphinx-score-tick" style="left: 66.7%"><span>2y</span></span><span class="sphinx-score-tick" style="left: 83.3%"><span>1y</span></span><span class="sphinx-score-tick" style="left: 100%"><span>now</span></span><span class="sphinx-score-marker" style="left: 88.2%"></span>            </span>
+<span class="sphinx-score-seg sphinx-points-0" style="left: 0%; width: 33.3%"></span><span class="sphinx-score-seg sphinx-points-1" style="left: 33.3%; width: 33.3%"></span><span class="sphinx-score-seg sphinx-points-4" style="left: 66.7%; width: 16.7%"></span><span class="sphinx-score-seg sphinx-points-5" style="left: 83.3%; width: 16.7%"></span><span class="sphinx-score-tick" style="left: 33.3%"><span>4y</span></span><span class="sphinx-score-tick" style="left: 66.7%"><span>2y</span></span><span class="sphinx-score-tick" style="left: 83.3%"><span>1y</span></span><span class="sphinx-score-tick" style="left: 100%"><span>now</span></span><span class="sphinx-score-marker" style="left: 88.1%"></span>            </span>
           </dd>
           <dd class="sphinx-score-short">Mar 2026</dd>
           <dd class="sphinx-score-points" aria-hidden="true">4</dd>
@@ -49,14 +53,20 @@ js_includes:
             <svg class="sphinx-score-check sphinx-points-5" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x=".5" y=".5" width="15" height="15" rx="2"/><path d="M4 8.3 6.8 11 12 5.3"/></svg>
             <span class="sphinx-score-note">Sphinx classifier and source link</span>
           </dd>
-          <dd class="sphinx-score-short"></dd>
+          <dd class="sphinx-score-short">2/2</dd>
           <dd class="sphinx-score-points" aria-hidden="true">1</dd>
         </div>
       </dl>
     </div>
+    <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
+        quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
+        classifier and source link on PyPI 1.</p>
+      <p><a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a> lists the thresholds for each point.</p>
+    </div></details>
   </section>
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:9014,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-exec-code&#34;,&#34;counts&#34;:[4060,4005,4074,2034,3455,3147,2827,3629,3786,3344,4022,3550,2913,3527,5323,7746,7794,9014,7978,8961,7707,7129,6844,6567,6241,5512,3345,2473,2431,1432,1528,1945,1572,2655,2760,3071,2362,3047,1656,1133,1289,1304,1477,1678,2144,1404,1536,1920,1841,1220,1464,2261]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:9014,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-exec-code&#34;,&#34;counts&#34;:[4060,4005,4074,2034,3455,3147,2827,3629,3786,3344,4022,3550,2913,3527,5323,7746,7794,9014,7978,8961,7707,7129,6844,6567,6241,5512,3345,2473,2431,1432,1528,1945,1572,2655,2760,3071,2362,3047,1656,1133,1289,1304,1477,1678,2144,1404,1536,1920,1841,1220,1464,2261],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -68,14 +78,24 @@ js_includes:
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
-  <h2>Details</h2>
-  <table class="sphinx-details">
-    <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Latest release</th><td>0.18 (March 2026)</td></tr><tr><th>First released</th><td>September 2021 (18 releases)</td></tr><tr><th>GitHub</th><td>0 open issues · 0 open pull requests · 1 fork</td></tr><tr><th>Last commit</th><td>March 2026</td></tr>  </table>
+  <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
+    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <span class="avy-map-tip">Hover the timeline for versions and dates</span>
+    <p class="sphinx-timeline-summary"><b>18 releases</b> over 5 years &middot; latest <b>0.18</b>, Mar 18, 2026 &middot; last commit Mar 18, 2026</p>
+    <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2021-09-21&#34;,&#34;date&#34;:&#34;Sep 21, 2021&#34;,&#34;label&#34;:&#34;0.0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0,&#34;day&#34;:&#34;2021-09-21&#34;,&#34;date&#34;:&#34;Sep 21, 2021&#34;,&#34;label&#34;:&#34;0.2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0.16,&#34;day&#34;:&#34;2021-09-24&#34;,&#34;date&#34;:&#34;Sep 24, 2021&#34;,&#34;label&#34;:&#34;0.3&#34;,&#34;major&#34;:false},{&#34;pos&#34;:8.9,&#34;day&#34;:&#34;2022-03-09&#34;,&#34;date&#34;:&#34;Mar 9, 2022&#34;,&#34;label&#34;:&#34;0.4&#34;,&#34;major&#34;:false},{&#34;pos&#34;:8.95,&#34;day&#34;:&#34;2022-03-10&#34;,&#34;date&#34;:&#34;Mar 10, 2022&#34;,&#34;label&#34;:&#34;0.5&#34;,&#34;major&#34;:false},{&#34;pos&#34;:10.27,&#34;day&#34;:&#34;2022-04-04&#34;,&#34;date&#34;:&#34;Apr 4, 2022&#34;,&#34;label&#34;:&#34;0.6&#34;,&#34;major&#34;:false},{&#34;pos&#34;:15.64,&#34;day&#34;:&#34;2022-07-15&#34;,&#34;date&#34;:&#34;Jul 15, 2022&#34;,&#34;label&#34;:&#34;0.7&#34;,&#34;major&#34;:false},{&#34;pos&#34;:15.8,&#34;day&#34;:&#34;2022-07-18&#34;,&#34;date&#34;:&#34;Jul 18, 2022&#34;,&#34;label&#34;:&#34;0.8&#34;,&#34;major&#34;:false},{&#34;pos&#34;:26.59,&#34;day&#34;:&#34;2023-02-08&#34;,&#34;date&#34;:&#34;Feb 8, 2023&#34;,&#34;label&#34;:&#34;0.9&#34;,&#34;major&#34;:false},{&#34;pos&#34;:26.86,&#34;day&#34;:&#34;2023-02-13&#34;,&#34;date&#34;:&#34;Feb 13, 2023&#34;,&#34;label&#34;:&#34;0.10&#34;,&#34;major&#34;:false},{&#34;pos&#34;:44.23,&#34;day&#34;:&#34;2024-01-09&#34;,&#34;date&#34;:&#34;Jan 9, 2024&#34;,&#34;label&#34;:&#34;0.11&#34;,&#34;major&#34;:false},{&#34;pos&#34;:44.23,&#34;day&#34;:&#34;2024-01-09&#34;,&#34;date&#34;:&#34;Jan 9, 2024&#34;,&#34;label&#34;:&#34;0.12&#34;,&#34;major&#34;:false},{&#34;pos&#34;:58.98,&#34;day&#34;:&#34;2024-10-15&#34;,&#34;date&#34;:&#34;Oct 15, 2024&#34;,&#34;label&#34;:&#34;0.13&#34;,&#34;major&#34;:false},{&#34;pos&#34;:60.61,&#34;day&#34;:&#34;2024-11-15&#34;,&#34;date&#34;:&#34;Nov 15, 2024&#34;,&#34;label&#34;:&#34;0.14&#34;,&#34;major&#34;:false},{&#34;pos&#34;:61.93,&#34;day&#34;:&#34;2024-12-10&#34;,&#34;date&#34;:&#34;Dec 10, 2024&#34;,&#34;label&#34;:&#34;0.15&#34;,&#34;major&#34;:false},{&#34;pos&#34;:67.83,&#34;day&#34;:&#34;2025-04-01&#34;,&#34;date&#34;:&#34;Apr 1, 2025&#34;,&#34;label&#34;:&#34;0.16&#34;,&#34;major&#34;:false},{&#34;pos&#34;:86.31,&#34;day&#34;:&#34;2026-03-18&#34;,&#34;date&#34;:&#34;Mar 18, 2026&#34;,&#34;label&#34;:&#34;0.17&#34;,&#34;major&#34;:false},{&#34;pos&#34;:86.31,&#34;day&#34;:&#34;2026-03-18&#34;,&#34;date&#34;:&#34;Mar 18, 2026&#34;,&#34;label&#34;:&#34;0.18&#34;,&#34;major&#34;:false},{&#34;pos&#34;:86.31,&#34;date&#34;:&#34;Mar 18, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
+      aria-label="18 releases since September 2021; use the arrow keys to step through them">
+      <span class="sphinx-timeline-line"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0.16%"></span><span class="sphinx-timeline-tick" style="left: 8.9%"></span><span class="sphinx-timeline-tick" style="left: 8.95%"></span><span class="sphinx-timeline-tick" style="left: 10.27%"></span><span class="sphinx-timeline-tick" style="left: 15.64%"></span><span class="sphinx-timeline-tick" style="left: 15.8%"></span><span class="sphinx-timeline-tick" style="left: 26.59%"></span><span class="sphinx-timeline-tick" style="left: 26.86%"></span><span class="sphinx-timeline-tick" style="left: 44.23%"></span><span class="sphinx-timeline-tick" style="left: 44.23%"></span><span class="sphinx-timeline-tick" style="left: 58.98%"></span><span class="sphinx-timeline-tick" style="left: 60.61%"></span><span class="sphinx-timeline-tick" style="left: 61.93%"></span><span class="sphinx-timeline-tick" style="left: 67.83%"></span><span class="sphinx-timeline-tick" style="left: 86.31%"></span><span class="sphinx-timeline-tick" style="left: 86.31%"></span><span class="sphinx-timeline-commit" style="left: 86.31%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+    </div>
+    <div class="sphinx-timeline-axis" aria-hidden="true">
+      <span class="sphinx-timeline-end">Sep 2021</span>
+<span style="left: 24.59%">2023</span><span style="left: 43.81%">2024</span><span style="left: 63.09%">2025</span><span style="left: 82.31%">2026</span>      <span class="sphinx-timeline-end is-right">today</span>
+    </div>
+    <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
+  </section>
 
-  <p class="sphinx-links">
-<a class="brutal-button" href="https://sphinx-exec-code.readthedocs.io/" target="_blank" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/spacemanspiff2007/sphinx-exec-code" target="_blank" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinx-exec-code/" target="_blank" rel="noopener">PyPI</a>
-  </p>
+
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -87,7 +107,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span>      </p>
       <p class="sphinx-summary">An extended CommonMark compliant parser,</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.4M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -100,7 +120,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">Add a copy button to each of your code cells.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.5M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.6M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Apr 2023</dd></div>
       </dl>
@@ -113,7 +133,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Mermaid diagrams in your Sphinx-powered docs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.2M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -126,7 +146,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span>      </p>
       <p class="sphinx-summary">A sphinx extension for designing beautiful, view size responsive web components.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.1M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -159,7 +179,7 @@ js_includes:
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

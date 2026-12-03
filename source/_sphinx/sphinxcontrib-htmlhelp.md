@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "sphinxcontrib-htmlhelp - Sphinx extension"
-title_override: "sphinxcontrib-htmlhelp<br /><small class=\"tw-text-2xl\">Sphinx extension</small>"
+title_override: "sphinxcontrib-htmlhelp"  # the type is in the breadcrumb
 description: "sphinxcontrib-htmlhelp is a sphinx extension which renders HTML help files"
 js_includes:
   - sphinxWeekly.js
@@ -13,17 +13,21 @@ js_includes:
 
 <nav class="sphinx-crumbs" aria-label="Breadcrumb">
   <a class="fancy-link" href="/sphinx/">Sphinx ecosystem</a>
-/ <a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></nav>
+  / <span>Extension</span>
+</nav>
 
 <section class="sphinx-prose">
-<p class="sphinx-lede">sphinxcontrib-htmlhelp is a sphinx extension which renders HTML help files</p><p class="sphinx-chips sphinx-chips-center"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a></p><p class="sphinx-note">Sphinx installs this extension as one of its own dependencies, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>
+<p class="sphinx-lede">sphinxcontrib-htmlhelp is a sphinx extension which renders HTML help files</p><p class="sphinx-chips sphinx-chips-center sphinx-head-chips"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/output">PDF &amp; Other Outputs</a></p>  <div class="sphinx-head-links">
+<a class="sphinx-head-link" href="https://www.sphinx-doc.org/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/sphinx-doc/sphinxcontrib-htmlhelp" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/sphinxcontrib-htmlhelp/" target="_blank" rel="noopener">PyPI</a>
+  </div>
+<p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/sphinx-doc/sphinxcontrib-htmlhelp/issues" rel="noopener">issues</a> &middot; 12 <a class="fancy-link" href="https://github.com/sphinx-doc/sphinxcontrib-htmlhelp/pulls" rel="noopener">PRs</a> &middot; 29 <a class="fancy-link" href="https://github.com/sphinx-doc/sphinxcontrib-htmlhelp/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs this extension as one of its own dependencies, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>
   <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>17.8M<small>/month</small></dd></div>
+    <div><dt>Downloads</dt><dd>18.2M<small>/month</small></dd></div>
     <div><dt>Latest</dt><dd>2.1.0<small>Jul 2024</small></dd></div>
     <div><dt>Score</dt><dd>-<small>bundled</small></dd></div>
   </dl>
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:6520224,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-htmlhelp&#34;,&#34;counts&#34;:[5101746,4848647,4735458,3372223,3414387,4799071,4899872,4509602,4559735,4745182,5384628,5217201,5446130,5547948,6004490,6080724,5755061,5624421,5740518,6298764,6306636,5695138,5883528,5938583,6176029,5696555,6189024,6520224,6417626,6257349,5803481,6050258,6205942,6323621,6389362,6202191,6173332,6084359,4168406,3742080,3776884,3788385,3782133,4041157,3897061,4059674,4291957,4398067,4273637,4236715,4280469,3950079]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:6520224,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-htmlhelp&#34;,&#34;counts&#34;:[5101746,4848647,4735458,3372223,3414387,4799071,4899872,4509602,4559735,4745182,5384628,5217201,5446130,5547948,6004490,6080724,5755061,5624421,5740518,6298764,6306636,5695138,5883528,5938583,6176029,5696555,6189024,6520224,6417626,6257349,5803481,6050258,6205942,6323621,6389362,6202191,6173332,6084359,4168406,3742080,3776884,3788385,3782133,4041157,3897061,4059674,4291957,4398067,4273637,4236715,4280469,3950079],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -35,14 +39,29 @@ js_includes:
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
-  <h2>Details</h2>
-  <table class="sphinx-details">
-    <tr><th>Type</th><td>Sphinx extension</td></tr>
-<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr><tr><th>Categories</th><td><a class="fancy-link" href="/sphinx/output">PDF &amp; Other Outputs</a></td></tr><tr><th>Latest release</th><td>2.1.0 (July 2024)</td></tr><tr><th>First released</th><td>February 2019 (12 releases)</td></tr><tr><th>Same GitHub owner</th><td><a class="fancy-link" href="/sphinx/sphinx-autobuild">sphinx-autobuild</a>, <a class="fancy-link" href="/sphinx/sphinx-argparse">sphinx-argparse</a>, <a class="fancy-link" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a>, <a class="fancy-link" href="/sphinx/sphinx-intl">sphinx-intl</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-websupport">sphinxcontrib-websupport</a>, <a class="fancy-link" href="/sphinx/sphinxext-rediraffe">sphinxext-rediraffe</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-jsmath">sphinxcontrib-jsmath</a>, <a class="fancy-link" href="/sphinx/alabaster">alabaster</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-serializinghtml">sphinxcontrib-serializinghtml</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-qthelp">sphinxcontrib-qthelp</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-devhelp">sphinxcontrib-devhelp</a>, <a class="fancy-link" href="/sphinx/sphinxcontrib-applehelp">sphinxcontrib-applehelp</a></td></tr><tr><th>GitHub</th><td>0 open issues · 12 open pull requests · 29 forks</td></tr><tr><th>Last commit</th><td>October 2024</td></tr>  </table>
+  <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
+    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <span class="avy-map-tip">Hover the timeline for versions and dates</span>
+    <p class="sphinx-timeline-summary"><b>12 releases</b> over 7 years &middot; latest <b>2.1.0</b>, Jul 29, 2024 &middot; last commit Oct 25, 2024</p>
+    <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2019-02-14&#34;,&#34;date&#34;:&#34;Feb 14, 2019&#34;,&#34;label&#34;:&#34;1.0.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0,&#34;day&#34;:&#34;2019-02-14&#34;,&#34;date&#34;:&#34;Feb 14, 2019&#34;,&#34;label&#34;:&#34;1.0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:1.97,&#34;day&#34;:&#34;2019-04-11&#34;,&#34;date&#34;:&#34;Apr 11, 2019&#34;,&#34;label&#34;:&#34;1.0.2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:13.06,&#34;day&#34;:&#34;2020-02-21&#34;,&#34;date&#34;:&#34;Feb 21, 2020&#34;,&#34;label&#34;:&#34;1.0.3&#34;,&#34;major&#34;:false},{&#34;pos&#34;:29.06,&#34;day&#34;:&#34;2021-05-22&#34;,&#34;date&#34;:&#34;May 22, 2021&#34;,&#34;label&#34;:&#34;2.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:50.79,&#34;day&#34;:&#34;2023-01-31&#34;,&#34;date&#34;:&#34;Jan 31, 2023&#34;,&#34;label&#34;:&#34;2.0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:57.42,&#34;day&#34;:&#34;2023-08-08&#34;,&#34;date&#34;:&#34;Aug 8, 2023&#34;,&#34;label&#34;:&#34;2.0.2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:57.46,&#34;day&#34;:&#34;2023-08-09&#34;,&#34;date&#34;:&#34;Aug 9, 2023&#34;,&#34;label&#34;:&#34;2.0.3&#34;,&#34;major&#34;:false},{&#34;pos&#34;:57.63,&#34;day&#34;:&#34;2023-08-14&#34;,&#34;date&#34;:&#34;Aug 14, 2023&#34;,&#34;label&#34;:&#34;2.0.4&#34;,&#34;major&#34;:false},{&#34;pos&#34;:62.97,&#34;day&#34;:&#34;2024-01-13&#34;,&#34;date&#34;:&#34;Jan 13, 2024&#34;,&#34;label&#34;:&#34;2.0.5&#34;,&#34;major&#34;:false},{&#34;pos&#34;:69.6,&#34;day&#34;:&#34;2024-07-20&#34;,&#34;date&#34;:&#34;Jul 20, 2024&#34;,&#34;label&#34;:&#34;2.0.6&#34;,&#34;major&#34;:false},{&#34;pos&#34;:69.92,&#34;day&#34;:&#34;2024-07-29&#34;,&#34;date&#34;:&#34;Jul 29, 2024&#34;,&#34;label&#34;:&#34;2.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:73.01,&#34;date&#34;:&#34;Oct 25, 2024&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
+      aria-label="12 releases since February 2019; use the arrow keys to step through them">
+      <span class="sphinx-timeline-line"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 1.97%"></span><span class="sphinx-timeline-tick" style="left: 13.06%"></span><span class="sphinx-timeline-tick is-major" style="left: 29.06%"><span class="sphinx-timeline-label">2.0</span></span><span class="sphinx-timeline-tick" style="left: 50.79%"></span><span class="sphinx-timeline-tick" style="left: 57.42%"></span><span class="sphinx-timeline-tick" style="left: 57.46%"></span><span class="sphinx-timeline-tick" style="left: 57.63%"></span><span class="sphinx-timeline-tick" style="left: 62.97%"></span><span class="sphinx-timeline-tick" style="left: 69.6%"></span><span class="sphinx-timeline-tick" style="left: 69.92%"></span><span class="sphinx-timeline-commit" style="left: 73.01%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+    </div>
+    <div class="sphinx-timeline-axis" aria-hidden="true">
+      <span class="sphinx-timeline-end">Feb 2019</span>
+<span class="is-near-end" style="left: 11.27%">2020</span><span style="left: 24.11%">2021</span><span style="left: 36.93%">2022</span><span style="left: 49.74%">2023</span><span style="left: 62.55%">2024</span><span style="left: 75.39%">2025</span><span class="is-near-end" style="left: 88.21%">2026</span>      <span class="sphinx-timeline-end is-right">today</span>
+    </div>
+    <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-major"></span> major release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
+  </section>
 
-  <p class="sphinx-links">
-<a class="brutal-button" href="https://www.sphinx-doc.org/" target="_blank" rel="noopener">Docs</a><a class="brutal-button" href="https://github.com/sphinx-doc/sphinxcontrib-htmlhelp" target="_blank" rel="noopener">Source</a>    <a class="brutal-button" href="https://pypi.org/project/sphinxcontrib-htmlhelp/" target="_blank" rel="noopener">PyPI</a>
-  </p>
+  <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
+    <h2 class="avy-layer-title" id="related">Related</h2>
+    <dl class="sphinx-related-rows">
+<div class="sphinx-related-row"><dt>Same GitHub owner<small>sphinx-doc</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-autobuild">sphinx-autobuild</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-argparse">sphinx-argparse</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-intl">sphinx-intl</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+8 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-websupport">sphinxcontrib-websupport</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-rediraffe">sphinxext-rediraffe</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-jsmath">sphinxcontrib-jsmath</a>  <a class="sphinx-related-chip" href="/sphinx/alabaster">alabaster</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-serializinghtml">sphinxcontrib-serializinghtml</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-qthelp">sphinxcontrib-qthelp</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-devhelp">sphinxcontrib-devhelp</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-applehelp">sphinxcontrib-applehelp</a></span></dd></div>    </dl>
+  </section>
+
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">
@@ -54,7 +73,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>470.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>496k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -67,7 +86,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to build Atlassian Confluence Storage Markup</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>257.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>271.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -80,7 +99,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx SVG to PDF or PNG converter extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>188.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>200k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -93,7 +112,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>23.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>24.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -106,7 +125,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">A tool for authoring Sphinx themes with a simple (opinionated) workflow.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Tool</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -119,14 +138,14 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A sphinx custom role to embed inline fontawesome incon in the latex and html outputs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Mar 2023</dd></div>
       </dl>
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>
 
 <script type="application/ld+json">

@@ -20,15 +20,15 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:180567,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-markdown-builder&#34;,&#34;counts&#34;:[111277,121942,115438,58282,57349,132118,127755,124663,143246,138240,132443,135432,140227,150803,162714,112573,66476,65316,65910,69075,75357,64689,76417,88926,82764,75242,75221,92647,101593,109675,114995,135084,130606,123771,135158,126489,138845,145286,105573,109314,113184,122968,115247,109749,94713,96687,97967,105133,103273,102471,119505,105498]},{&#34;name&#34;:&#34;sphinxcontrib-confluencebuilder&#34;,&#34;counts&#34;:[61784,63450,60762,38040,30370,52780,58447,69852,67426,74205,84673,82163,87874,86385,82418,85355,85936,84971,80577,94627,97135,88774,94665,106051,105989,87495,101206,102041,106329,110729,109969,116710,115776,111828,112277,99852,114247,117594,69189,50413,55953,55465,54949,54152,54210,57240,61126,56951,58208,59027,63381,63669]},{&#34;name&#34;:&#34;sphinxcontrib-svg2pdfconverter&#34;,&#34;counts&#34;:[118085,127292,129636,65980,67935,92505,109686,112751,96476,87568,110123,109682,119109,168049,180567,166152,154167,135938,136989,164072,143480,128610,113657,114882,108495,108610,147834,126563,101153,93020,80060,96338,91851,88274,61150,48008,57350,63631,41571,41748,40841,39931,36610,45801,44359,46692,43122,39117,39730,41114,46502,50566]},{&#34;name&#34;:&#34;sphinx-simplepdf&#34;,&#34;counts&#34;:[14185,13155,14051,7805,7180,13956,13700,13365,18569,23364,23551,21128,22189,18541,20310,25498,20208,20404,17373,23227,20805,27230,17996,20929,28315,18240,21207,17784,20490,19671,14118,16449,25037,23610,18117,15106,20753,18308,15722,12038,16549,11725,11106,13759,12648,10500,16214,16265,16903,13907,14021,16607]},{&#34;name&#34;:&#34;rinohtype&#34;,&#34;counts&#34;:[6765,6701,6532,2511,2704,5194,5847,6848,7144,7539,7154,6618,6066,6044,6518,7346,6486,5477,7079,6844,6741,5981,6133,6631,8161,7790,7490,7546,6810,7295,6463,6555,7389,5772,5466,6270,5961,5269,3324,3281,3402,2880,3496,4099,5142,6102,4823,4730,4864,4927,5068,6538]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:180567,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-markdown-builder&#34;,&#34;counts&#34;:[111277,121942,115438,58282,57349,132118,127755,124663,143246,138240,132443,135432,140227,150803,162714,112573,66476,65316,65910,69075,75357,64689,76417,88926,82764,75242,75221,92647,101593,109675,114995,135084,130606,123771,135158,126489,138845,145286,105573,109314,113184,122968,115247,109749,94713,96687,97967,105133,103273,102471,119505,105498],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinxcontrib-confluencebuilder&#34;,&#34;counts&#34;:[61784,63450,60762,38040,30370,52780,58447,69852,67426,74205,84673,82163,87874,86385,82418,85355,85936,84971,80577,94627,97135,88774,94665,106051,105989,87495,101206,102041,106329,110729,109969,116710,115776,111828,112277,99852,114247,117594,69189,50413,55953,55465,54949,54152,54210,57240,61126,56951,58208,59027,63381,63669],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinxcontrib-svg2pdfconverter&#34;,&#34;counts&#34;:[118085,127292,129636,65980,67935,92505,109686,112751,96476,87568,110123,109682,119109,168049,180567,166152,154167,135938,136989,164072,143480,128610,113657,114882,108495,108610,147834,126563,101153,93020,80060,96338,91851,88274,61150,48008,57350,63631,41571,41748,40841,39931,36610,45801,44359,46692,43122,39117,39730,41114,46502,50566],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinx-simplepdf&#34;,&#34;counts&#34;:[14185,13155,14051,7805,7180,13956,13700,13365,18569,23364,23551,21128,22189,18541,20310,25498,20208,20404,17373,23227,20805,27230,17996,20929,28315,18240,21207,17784,20490,19671,14118,16449,25037,23610,18117,15106,20753,18308,15722,12038,16549,11725,11106,13759,12648,10500,16214,16265,16903,13907,14021,16607],&#34;color&#34;:4},{&#34;name&#34;:&#34;rinohtype&#34;,&#34;counts&#34;:[6765,6701,6532,2511,2704,5194,5847,6848,7144,7539,7154,6618,6066,6044,6518,7346,6486,5477,7079,6844,6741,5981,6133,6631,8161,7790,7490,7546,6810,7295,6463,6555,7389,5772,5466,6270,5961,5269,3324,3281,3402,2880,3496,4099,5142,6102,4823,4730,4864,4927,5068,6538],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-markdown-builder"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinx-markdown-builder</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-confluencebuilder"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinxcontrib-confluencebuilder</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-svg2pdfconverter"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinxcontrib-svg2pdfconverter</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-simplepdf"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinx-simplepdf</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide rinohtype"><span class="sphinx-chart-swatch sphinx-trend-5"></span> rinohtype</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinx-markdown-builder"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinx-markdown-builder</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide sphinxcontrib-confluencebuilder"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinxcontrib-confluencebuilder</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="2" title="Show or hide sphinxcontrib-svg2pdfconverter"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinxcontrib-svg2pdfconverter</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="3" title="Show or hide sphinx-simplepdf"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinx-simplepdf</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="4" title="Show or hide rinohtype"><span class="sphinx-chart-swatch sphinx-trend-5"></span> rinohtype</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -56,7 +56,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Markdown &amp; Notebooks</span><span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>470.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>496k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -69,7 +69,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to build Atlassian Confluence Storage Markup</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>257.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>271.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -82,7 +82,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx SVG to PDF or PNG converter extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>188.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>200k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -95,7 +95,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">The Python document processor</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>23.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>24.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">A tool for authoring Sphinx themes with a simple (opinionated) workflow.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>19.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Tool</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -121,7 +121,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A sphinx custom role to embed inline fontawesome incon in the latex and html outputs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Mar 2023</dd></div>
       </dl>
@@ -134,7 +134,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">An easy to use PDF Builder for Sphinx with a modern PDF-Theme.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>65.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>70.3k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -147,7 +147,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx extension to output reST files.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>8.2k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Feb 2021</dd></div>
       </dl>
@@ -160,7 +160,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span><span class="sphinx-chip sphinx-chip-cat">Translation &amp; Search</span>      </p>
       <p class="sphinx-summary">Sphinx builder for i18n site on single deployment</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>7.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.9k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -181,4 +181,4 @@ js_includes:
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

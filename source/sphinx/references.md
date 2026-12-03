@@ -20,15 +20,15 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:235248,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-bibtex&#34;,&#34;counts&#34;:[188497,172833,171787,120405,114316,180310,182396,162661,178035,173529,177279,175687,210400,182491,188203,197612,172312,171129,167467,211734,202673,183067,183790,185403,195300,177918,185445,222916,194245,181417,179221,209198,229811,223783,235248,232221,230478,230620,147420,139127,138150,119065,124560,146669,149473,141438,139047,143437,146028,139272,152817,139604]},{&#34;name&#34;:&#34;sphinx_external_toc&#34;,&#34;counts&#34;:[41157,45550,35089,23741,20833,37982,39887,37671,38888,45708,48480,50008,54880,60715,56927,46847,50572,43809,39416,56535,50148,49494,46703,50104,40933,38303,42189,51406,45096,44130,45948,57496,58891,59881,56155,57307,56650,53939,35880,40258,41046,39296,39271,41755,45587,42076,41735,45854,49294,44748,47509,37143]},{&#34;name&#34;:&#34;sphinx-issues&#34;,&#34;counts&#34;:[31986,29051,28976,18133,17325,25532,28094,31629,28712,31617,34625,43367,43698,41812,41720,40231,37322,33738,36891,51695,47695,39073,38398,42308,39906,36356,36111,46565,51536,41857,55072,50137,45117,53877,58408,55092,44513,52572,42520,48202,41963,26499,30781,36252,32691,34546,47219,39712,35629,42136,43676,49566]},{&#34;name&#34;:&#34;sphinx-paramlinks&#34;,&#34;counts&#34;:[14159,13704,15746,7367,4523,9542,21329,16145,14018,10367,12262,10662,9457,9640,9664,15385,12044,11671,9868,14627,12968,12336,10205,9599,11311,10385,11971,13073,11669,10331,11123,11618,12615,10421,12163,20900,32488,33253,43696,37510,39437,34903,41807,36827,33892,24185,20515,21671,19493,18056,21007,20944]},{&#34;name&#34;:&#34;sphinx-codeautolink&#34;,&#34;counts&#34;:[7952,6112,7108,4579,3861,8976,7738,7435,12917,9866,13212,11661,9098,10250,11306,13151,10814,9526,9773,12101,13455,12360,13477,13813,14670,15444,13480,16126,16421,13248,13854,16016,34592,15250,12821,17345,18430,15077,12094,11894,11404,8625,9316,11632,11466,14466,11343,15026,14682,16029,15969,12891]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:235248,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-bibtex&#34;,&#34;counts&#34;:[188497,172833,171787,120405,114316,180310,182396,162661,178035,173529,177279,175687,210400,182491,188203,197612,172312,171129,167467,211734,202673,183067,183790,185403,195300,177918,185445,222916,194245,181417,179221,209198,229811,223783,235248,232221,230478,230620,147420,139127,138150,119065,124560,146669,149473,141438,139047,143437,146028,139272,152817,139604],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinx_external_toc&#34;,&#34;counts&#34;:[41157,45550,35089,23741,20833,37982,39887,37671,38888,45708,48480,50008,54880,60715,56927,46847,50572,43809,39416,56535,50148,49494,46703,50104,40933,38303,42189,51406,45096,44130,45948,57496,58891,59881,56155,57307,56650,53939,35880,40258,41046,39296,39271,41755,45587,42076,41735,45854,49294,44748,47509,37143],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinx-issues&#34;,&#34;counts&#34;:[31986,29051,28976,18133,17325,25532,28094,31629,28712,31617,34625,43367,43698,41812,41720,40231,37322,33738,36891,51695,47695,39073,38398,42308,39906,36356,36111,46565,51536,41857,55072,50137,45117,53877,58408,55092,44513,52572,42520,48202,41963,26499,30781,36252,32691,34546,47219,39712,35629,42136,43676,49566],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinx-paramlinks&#34;,&#34;counts&#34;:[14159,13704,15746,7367,4523,9542,21329,16145,14018,10367,12262,10662,9457,9640,9664,15385,12044,11671,9868,14627,12968,12336,10205,9599,11311,10385,11971,13073,11669,10331,11123,11618,12615,10421,12163,20900,32488,33253,43696,37510,39437,34903,41807,36827,33892,24185,20515,21671,19493,18056,21007,20944],&#34;color&#34;:4},{&#34;name&#34;:&#34;sphinx-codeautolink&#34;,&#34;counts&#34;:[7952,6112,7108,4579,3861,8976,7738,7435,12917,9866,13212,11661,9098,10250,11306,13151,10814,9526,9773,12101,13455,12360,13477,13813,14670,15444,13480,16126,16421,13248,13854,16016,34592,15250,12821,17345,18430,15077,12094,11894,11404,8625,9316,11632,11466,14466,11343,15026,14682,16029,15969,12891],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-bibtex"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinxcontrib-bibtex</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx_external_toc"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinx_external_toc</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-issues"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinx-issues</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-paramlinks"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinx-paramlinks</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-codeautolink"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinx-codeautolink</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinxcontrib-bibtex"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinxcontrib-bibtex</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide sphinx_external_toc"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinx_external_toc</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="2" title="Show or hide sphinx-issues"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinx-issues</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="3" title="Show or hide sphinx-paramlinks"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinx-paramlinks</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="4" title="Show or hide sphinx-codeautolink"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinx-codeautolink</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -56,7 +56,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Sphinx extension for BibTeX style citations.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>614.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>626.9k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
@@ -69,7 +69,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">A sphinx extension that allows the site-map to be defined in a single YAML file.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>189.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>192.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -82,7 +82,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span><span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for linking to your project&#x27;s issue tracker</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>183.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>186.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -95,7 +95,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Automatic links from code examples to reference documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>63.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>66.1k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span><span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to omit needless links</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>28.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>27.9k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -121,7 +121,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span><span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Open external links in new tabs of the browser in Sphinx HTML documents</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>26k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>27.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
@@ -134,7 +134,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for rendering compact, semantic, accessible documentation link lists grouped by domain.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>7.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>8.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -173,7 +173,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Automatically add links to code blocks in Sphinx documentation.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>4.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -181,4 +181,4 @@ js_includes:
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

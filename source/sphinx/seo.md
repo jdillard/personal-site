@@ -20,15 +20,15 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:269293,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-reredirects&#34;,&#34;counts&#34;:[158853,153865,156678,81615,75358,140469,159359,156910,155384,165053,170661,170959,178489,190624,181399,241103,248482,238014,220036,242528,243774,214743,237494,233979,214377,224619,202267,225083,228053,220867,188198,201254,211700,201757,197548,211150,211945,215620,160595,156938,158644,171781,162309,162133,136865,151105,156387,158022,160022,152581,162183,151049]},{&#34;name&#34;:&#34;sphinxext-opengraph&#34;,&#34;counts&#34;:[111019,96514,99007,56320,63578,105963,108444,105133,100807,106687,118665,131323,130193,137685,120554,157284,169066,151908,160327,203594,196237,142270,175948,155455,148979,158891,147237,168468,171680,173608,165394,173025,184266,156850,158967,160960,164126,182271,134023,149501,145991,131564,133983,123463,109737,116196,108670,101134,115528,117565,144299,138249]},{&#34;name&#34;:&#34;sphinx-notfound-page&#34;,&#34;counts&#34;:[185721,222008,202087,162611,132094,176311,218073,183448,157532,153889,179459,179967,207317,253851,262324,259635,244434,209865,221619,269293,254338,219058,262464,268063,215096,197417,263179,238520,214145,195849,188091,210389,205260,196617,163873,147491,160379,160908,101021,94627,99216,100080,103332,117635,110475,104530,113196,111244,114428,117201,130288,122144]},{&#34;name&#34;:&#34;sphinx-sitemap&#34;,&#34;counts&#34;:[79733,82361,84094,44344,36541,69985,72088,78280,87786,93058,90358,75478,86607,97123,102246,111419,118850,113192,107602,129162,140918,133842,127157,136545,142282,132427,143863,164228,155949,162558,140988,150653,142896,155782,160148,138653,152604,166710,96221,86021,81315,90351,84251,92789,95731,115147,106635,111607,107477,110767,128930,113263]},{&#34;name&#34;:&#34;sphinxext-rediraffe&#34;,&#34;counts&#34;:[24459,23099,21492,12059,12567,21300,21068,21632,22653,22101,24527,21719,22440,28986,35412,27178,34582,31870,35010,41738,42707,40136,39065,39860,41933,33487,30354,38170,49183,48174,50076,54343,65642,63279,49600,45262,44262,47907,41136,41488,41017,58607,47966,62026,62678,55469,64104,52987,70649,61750,65047,64709]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:269293,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-reredirects&#34;,&#34;counts&#34;:[158853,153865,156678,81615,75358,140469,159359,156910,155384,165053,170661,170959,178489,190624,181399,241103,248482,238014,220036,242528,243774,214743,237494,233979,214377,224619,202267,225083,228053,220867,188198,201254,211700,201757,197548,211150,211945,215620,160595,156938,158644,171781,162309,162133,136865,151105,156387,158022,160022,152581,162183,151049],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinxext-opengraph&#34;,&#34;counts&#34;:[111019,96514,99007,56320,63578,105963,108444,105133,100807,106687,118665,131323,130193,137685,120554,157284,169066,151908,160327,203594,196237,142270,175948,155455,148979,158891,147237,168468,171680,173608,165394,173025,184266,156850,158967,160960,164126,182271,134023,149501,145991,131564,133983,123463,109737,116196,108670,101134,115528,117565,144299,138249],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinx-notfound-page&#34;,&#34;counts&#34;:[185721,222008,202087,162611,132094,176311,218073,183448,157532,153889,179459,179967,207317,253851,262324,259635,244434,209865,221619,269293,254338,219058,262464,268063,215096,197417,263179,238520,214145,195849,188091,210389,205260,196617,163873,147491,160379,160908,101021,94627,99216,100080,103332,117635,110475,104530,113196,111244,114428,117201,130288,122144],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinx-sitemap&#34;,&#34;counts&#34;:[79733,82361,84094,44344,36541,69985,72088,78280,87786,93058,90358,75478,86607,97123,102246,111419,118850,113192,107602,129162,140918,133842,127157,136545,142282,132427,143863,164228,155949,162558,140988,150653,142896,155782,160148,138653,152604,166710,96221,86021,81315,90351,84251,92789,95731,115147,106635,111607,107477,110767,128930,113263],&#34;color&#34;:4},{&#34;name&#34;:&#34;sphinxext-rediraffe&#34;,&#34;counts&#34;:[24459,23099,21492,12059,12567,21300,21068,21632,22653,22101,24527,21719,22440,28986,35412,27178,34582,31870,35010,41738,42707,40136,39065,39860,41933,33487,30354,38170,49183,48174,50076,54343,65642,63279,49600,45262,44262,47907,41136,41488,41017,58607,47966,62026,62678,55469,64104,52987,70649,61750,65047,64709],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-reredirects"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinx-reredirects</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxext-opengraph"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinxext-opengraph</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-notfound-page"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinx-notfound-page</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-sitemap"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinx-sitemap</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxext-rediraffe"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinxext-rediraffe</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinx-reredirects"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinx-reredirects</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide sphinxext-opengraph"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinxext-opengraph</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="2" title="Show or hide sphinx-notfound-page"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinx-notfound-page</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="3" title="Show or hide sphinx-sitemap"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinx-sitemap</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="4" title="Show or hide sphinxext-rediraffe"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinxext-rediraffe</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -56,7 +56,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">The extension for Sphinx documentation projects that handle redirects for moved pages. It generates HTML pages with meta refresh redirects to the new page location to prevent 404 errors if you rename or move your documents.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>668.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>684.2k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -69,9 +69,22 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension to build a 404 page with absolute URLs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>514.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>533.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Jan 2025</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a></h3>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-chips">
+<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
+      <p class="sphinx-summary">Sitemap generator for Sphinx</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>502.4k<small>/mo</small></dd></div>
+        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -82,22 +95,9 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to enable OGP support</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>555k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>565.3k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Aug 2025</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a></h3>
-<span class="sphinx-score" title="score out of 10">9</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
-      <p class="sphinx-summary">Sitemap generator for Sphinx</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>488.5k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
-        <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -108,9 +108,22 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx Extension that redirects non-existent pages to working pages</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>274.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>281.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-multiversion">sphinx-multiversion</a></h3>
+<span class="sphinx-score" title="score out of 10">8</span>      </div>
+      <p class="sphinx-chips">
+<span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span><span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
+      <p class="sphinx-summary">Add support for multiple versions to sphinx</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>100.4k<small>/mo</small></dd></div>
+        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div><dt>Released</dt><dd>Oct 2024</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -121,7 +134,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span><span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">An RST directive for injecting a Towncrier-generated changelog draft containing fragments for the unreleased (next) project version</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>94.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>94.2k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Feb 2025</dd></div>
       </dl>
@@ -134,7 +147,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">llms-full.txt generator for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>64.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>66k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -147,7 +160,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx Extension that redirects non-existent pages to working pages</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>34k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>36.9k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -160,25 +173,12 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
       <p class="sphinx-summary">Sphinx extension to make documentation LLM-friendly</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>11.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>11.3k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-multiversion">sphinx-multiversion</a></h3>
-<span class="sphinx-score" title="score out of 10">7</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span><span class="sphinx-chip sphinx-chip-cat">SEO &amp; Publishing</span>      </p>
-      <p class="sphinx-summary">Add support for multiple versions to sphinx</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>98.4k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
-        <div><dt>Released</dt><dd>Oct 2024</dd></div>
       </dl>
     </li>
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

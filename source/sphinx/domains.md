@@ -20,15 +20,15 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:993905,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-httpdomain&#34;,&#34;counts&#34;:[823404,803083,787435,782047,780937,834430,820933,568249,402239,499213,746410,913111,857206,857533,993905,702000,671170,787857,744791,770133,750647,699252,770162,851672,942164,939246,876748,826365,914882,905612,865763,805127,823111,760273,760443,722222,706618,665481,274548,168139,177219,191154,166064,176126,151265,125591,141115,139071,134258,122323,136153,154732]},{&#34;name&#34;:&#34;sphinxcontrib-chapeldomain&#34;,&#34;counts&#34;:[1658,1879,1572,384,252,1120,1014,1651,2572,6147,12564,9031,8495,10714,12589,8392,8903,4347,6705,6289,3322,2691,2363,2447,2003,2115,1470,1157,983,1072,1741,1881,2528,10728,9824,8867,9821,15475,9369,7350,3222,4570,3723,6103,6023,5883,10110,7748,6110,5843,8932,7997]},{&#34;name&#34;:&#34;sphinx-js&#34;,&#34;counts&#34;:[5312,4718,5440,2341,2051,4763,4718,4102,4049,3765,5506,5281,5379,4752,4887,4433,6249,5943,5350,8199,6557,7260,5865,5427,6099,5103,5226,5352,5708,6169,6059,5027,6278,6039,6228,5981,4593,5210,3586,3481,3570,3532,4790,4508,4802,4441,4213,4992,5465,4779,5494,6215]},{&#34;name&#34;:&#34;sphinxcontrib-phpdomain&#34;,&#34;counts&#34;:[3606,4801,4005,3118,3276,5724,4892,4958,4969,5099,5455,6128,6160,7463,7243,6594,9592,11635,8625,10687,10784,9982,5183,4457,6395,4330,5345,4491,5793,4996,5516,4294,4918,5665,4794,3996,4041,4427,4356,3631,3573,3596,3249,5235,5471,4108,4532,4772,3210,5592,8081,4107]},{&#34;name&#34;:&#34;sphinxcontrib-moderncmakedomain&#34;,&#34;counts&#34;:[6878,6396,4970,2014,1199,3943,3416,4195,4476,4689,5152,3347,4255,4339,4559,5218,5092,4599,4832,6650,6607,5199,4891,4883,5188,5178,4025,4771,5263,4927,4386,4964,3972,4424,4539,4467,4264,3527,2373,2797,3347,1882,3134,2632,4452,4053,4141,3763,3659,3358,3405,4786]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:993905,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-httpdomain&#34;,&#34;counts&#34;:[823404,803083,787435,782047,780937,834430,820933,568249,402239,499213,746410,913111,857206,857533,993905,702000,671170,787857,744791,770133,750647,699252,770162,851672,942164,939246,876748,826365,914882,905612,865763,805127,823111,760273,760443,722222,706618,665481,274548,168139,177219,191154,166064,176126,151265,125591,141115,139071,134258,122323,136153,154732],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinxcontrib-chapeldomain&#34;,&#34;counts&#34;:[1658,1879,1572,384,252,1120,1014,1651,2572,6147,12564,9031,8495,10714,12589,8392,8903,4347,6705,6289,3322,2691,2363,2447,2003,2115,1470,1157,983,1072,1741,1881,2528,10728,9824,8867,9821,15475,9369,7350,3222,4570,3723,6103,6023,5883,10110,7748,6110,5843,8932,7997],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinx-js&#34;,&#34;counts&#34;:[5312,4718,5440,2341,2051,4763,4718,4102,4049,3765,5506,5281,5379,4752,4887,4433,6249,5943,5350,8199,6557,7260,5865,5427,6099,5103,5226,5352,5708,6169,6059,5027,6278,6039,6228,5981,4593,5210,3586,3481,3570,3532,4790,4508,4802,4441,4213,4992,5465,4779,5494,6215],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinxcontrib-phpdomain&#34;,&#34;counts&#34;:[3606,4801,4005,3118,3276,5724,4892,4958,4969,5099,5455,6128,6160,7463,7243,6594,9592,11635,8625,10687,10784,9982,5183,4457,6395,4330,5345,4491,5793,4996,5516,4294,4918,5665,4794,3996,4041,4427,4356,3631,3573,3596,3249,5235,5471,4108,4532,4772,3210,5592,8081,4107],&#34;color&#34;:4},{&#34;name&#34;:&#34;sphinxcontrib-moderncmakedomain&#34;,&#34;counts&#34;:[6878,6396,4970,2014,1199,3943,3416,4195,4476,4689,5152,3347,4255,4339,4559,5218,5092,4599,4832,6650,6607,5199,4891,4883,5188,5178,4025,4771,5263,4927,4386,4964,3972,4424,4539,4467,4264,3527,2373,2797,3347,1882,3134,2632,4452,4053,4141,3763,3659,3358,3405,4786],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-httpdomain"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinxcontrib-httpdomain</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-chapeldomain"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinxcontrib-chapeldomain</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-js"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinx-js</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-phpdomain"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinxcontrib-phpdomain</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-moderncmakedomain"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinxcontrib-moderncmakedomain</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinxcontrib-httpdomain"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinxcontrib-httpdomain</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide sphinxcontrib-chapeldomain"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinxcontrib-chapeldomain</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="2" title="Show or hide sphinx-js"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinx-js</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="3" title="Show or hide sphinxcontrib-phpdomain"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinxcontrib-phpdomain</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="4" title="Show or hide sphinxcontrib-moderncmakedomain"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinxcontrib-moderncmakedomain</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -56,7 +56,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">Sphinx extension that provides domains for documenting HTTP and WebSocket APIs.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>584.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>598.3k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -69,7 +69,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">Chapel domain for Sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>31.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>31.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -82,7 +82,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Support for using Sphinx on JSDoc-documented JS code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>23.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>24.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -95,7 +95,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">Sphinx extension to enable documenting PHP code</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>21.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>22.7k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">Sphinx Domain for Modern CMake</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>16k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>16.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -121,7 +121,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Automatic documentation generation via EmmyLua/LuaLs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>14k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>14.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -134,7 +134,7 @@ js_includes:
       </p>
       <p class="sphinx-summary">Sphinx &quot;matlabdomain&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>8.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -160,7 +160,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">API Reference</span>      </p>
       <p class="sphinx-summary">Modern Sphinx extension for documenting argparse-based CLI tools</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.9k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Domain</dd></div>
         <div><dt>Released</dt><dd>Sep 2026</dd></div>
       </dl>
@@ -181,4 +181,4 @@ js_includes:
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

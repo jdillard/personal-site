@@ -20,15 +20,15 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:180567,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-video&#34;,&#34;counts&#34;:[53869,47576,51507,36969,32591,49525,56845,59425,66189,69385,74807,71810,74325,68486,84384,96071,109619,105103,87506,88094,78653,89901,92463,83518,81316,75437,75971,78107,81668,87050,67345,76046,79364,68348,63684,57922,61808,54535,47595,39800,42746,48682,38997,46011,39596,43273,47965,47529,50505,42520,49295,55214]},{&#34;name&#34;:&#34;sphinxcontrib-svg2pdfconverter&#34;,&#34;counts&#34;:[118085,127292,129636,65980,67935,92505,109686,112751,96476,87568,110123,109682,119109,168049,180567,166152,154167,135938,136989,164072,143480,128610,113657,114882,108495,108610,147834,126563,101153,93020,80060,96338,91851,88274,61150,48008,57350,63631,41571,41748,40841,39931,36610,45801,44359,46692,43122,39117,39730,41114,46502,50566]},{&#34;name&#34;:&#34;sphinxemoji&#34;,&#34;counts&#34;:[56541,52455,58211,28158,26577,58295,60467,60042,69952,67812,66725,60467,73421,74209,78698,80237,72312,77546,74312,76940,76866,77075,73360,72155,92080,78328,78993,71283,67246,91159,84046,78186,72763,70169,69653,62498,71995,79442,45597,36086,32896,33307,32008,40348,40750,42100,42644,42548,39734,35481,40809,38667]},{&#34;name&#34;:&#34;sphinxcontrib-youtube&#34;,&#34;counts&#34;:[38065,36541,37404,23400,21929,36928,42265,47551,50360,56736,56067,57136,69927,66585,64141,57275,53225,50394,49814,46098,47124,46302,58988,71608,60266,53157,54880,70006,51857,58957,58087,62091,69575,63983,70288,53543,55177,65632,40118,35295,34576,37061,30980,29800,29932,39247,35569,33369,34222,32326,38009,39018]},{&#34;name&#34;:&#34;sphinx-favicon&#34;,&#34;counts&#34;:[52738,47812,57589,30452,39693,37715,68450,51256,46469,38082,41824,47118,40081,41883,44220,44101,44234,45695,42512,48162,45167,41105,50149,51974,42969,39076,48194,48026,51671,52212,46147,45471,45295,45864,41807,48493,48984,43724,27002,21154,20664,20038,21017,25004,25892,26491,25719,31103,35238,34977,31902,28812]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:180567,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-video&#34;,&#34;counts&#34;:[53869,47576,51507,36969,32591,49525,56845,59425,66189,69385,74807,71810,74325,68486,84384,96071,109619,105103,87506,88094,78653,89901,92463,83518,81316,75437,75971,78107,81668,87050,67345,76046,79364,68348,63684,57922,61808,54535,47595,39800,42746,48682,38997,46011,39596,43273,47965,47529,50505,42520,49295,55214],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinxcontrib-svg2pdfconverter&#34;,&#34;counts&#34;:[118085,127292,129636,65980,67935,92505,109686,112751,96476,87568,110123,109682,119109,168049,180567,166152,154167,135938,136989,164072,143480,128610,113657,114882,108495,108610,147834,126563,101153,93020,80060,96338,91851,88274,61150,48008,57350,63631,41571,41748,40841,39931,36610,45801,44359,46692,43122,39117,39730,41114,46502,50566],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinxemoji&#34;,&#34;counts&#34;:[56541,52455,58211,28158,26577,58295,60467,60042,69952,67812,66725,60467,73421,74209,78698,80237,72312,77546,74312,76940,76866,77075,73360,72155,92080,78328,78993,71283,67246,91159,84046,78186,72763,70169,69653,62498,71995,79442,45597,36086,32896,33307,32008,40348,40750,42100,42644,42548,39734,35481,40809,38667],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinxcontrib-youtube&#34;,&#34;counts&#34;:[38065,36541,37404,23400,21929,36928,42265,47551,50360,56736,56067,57136,69927,66585,64141,57275,53225,50394,49814,46098,47124,46302,58988,71608,60266,53157,54880,70006,51857,58957,58087,62091,69575,63983,70288,53543,55177,65632,40118,35295,34576,37061,30980,29800,29932,39247,35569,33369,34222,32326,38009,39018],&#34;color&#34;:4},{&#34;name&#34;:&#34;sphinx-favicon&#34;,&#34;counts&#34;:[52738,47812,57589,30452,39693,37715,68450,51256,46469,38082,41824,47118,40081,41883,44220,44101,44234,45695,42512,48162,45167,41105,50149,51974,42969,39076,48194,48026,51671,52212,46147,45471,45295,45864,41807,48493,48984,43724,27002,21154,20664,20038,21017,25004,25892,26491,25719,31103,35238,34977,31902,28812],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-video"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinxcontrib-video</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-svg2pdfconverter"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinxcontrib-svg2pdfconverter</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxemoji"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinxemoji</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-youtube"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinxcontrib-youtube</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinx-favicon"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinx-favicon</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinxcontrib-video"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinxcontrib-video</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide sphinxcontrib-svg2pdfconverter"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinxcontrib-svg2pdfconverter</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="2" title="Show or hide sphinxemoji"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinxemoji</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="3" title="Show or hide sphinxcontrib-youtube"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinxcontrib-youtube</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="4" title="Show or hide sphinx-favicon"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinx-favicon</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -56,7 +56,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Allows embedding of HTML5 videos in sphinx</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>210.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>214.4k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -69,7 +69,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">Sphinx SVG to PDF or PNG converter extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>188.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>200k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -82,7 +82,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">An extension to use emoji codes in your Sphinx documentation</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>165.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>171.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -95,7 +95,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;youtube&quot; extension.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>152.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>158.1k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
@@ -108,7 +108,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Sphinx Extension adding support for custom favicons</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>137.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>137.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -121,7 +121,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span><span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to convert ASCII diagrams to SVGs with Svgbob.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>15.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>17.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -134,7 +134,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A sphinx role allowing you to embed icons from over 200,000 open-source vector icons.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>12.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>12.8k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
@@ -147,7 +147,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span><span class="sphinx-chip sphinx-chip-cat">PDF &amp; Other Outputs</span>      </p>
       <p class="sphinx-summary">A sphinx custom role to embed inline fontawesome incon in the latex and html outputs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.5k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Mar 2023</dd></div>
       </dl>
@@ -160,7 +160,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">Embed asciinema casts in your Sphinx docs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>22.7k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>22.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
@@ -181,4 +181,4 @@ js_includes:
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

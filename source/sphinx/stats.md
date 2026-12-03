@@ -23,8 +23,8 @@ js_includes:
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
         <li><span class="sphinx-chart-swatch sphinx-history-issues"></span> Issues <b id="sphinx-history-issues">1050</b></li>
-        <li><span class="sphinx-chart-swatch sphinx-history-prs"></span> Pull requests <b id="sphinx-history-prs">304</b></li>
-        <li class="sphinx-chart-note" id="sphinx-history-date">2026-12-01</li>
+        <li><span class="sphinx-chart-swatch sphinx-history-prs"></span> Pull requests <b id="sphinx-history-prs">308</b></li>
+        <li class="sphinx-chart-note" id="sphinx-history-date">2026-12-03</li>
       </ul>
       <span class="sphinx-chart-ranges" role="group" aria-label="Time range">
         <button type="button" data-years="1" aria-pressed="false">1y</button>
@@ -34,7 +34,7 @@ js_includes:
       </span>
     </div>
     <div class="sphinx-chart-plot" id="sphinx-history-chart" role="img"
-      aria-label="Line chart of open issues and pull requests in sphinx-doc/sphinx since 2015; 1050 issues and 304 pull requests open on 2026-12-01."></div>
+      aria-label="Line chart of open issues and pull requests in sphinx-doc/sphinx since 2015; 1050 issues and 308 pull requests open on 2026-12-03."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Open issues and pull requests in <a class="fancy-link" href="https://github.com/sphinx-doc/sphinx" rel="noopener">sphinx-doc/sphinx</a> over time, counted every week.</p></div></details>
   </figure>
   </div>
@@ -52,7 +52,7 @@ js_includes:
       </ul>
     </div>
     <div class="sphinx-chart-plot" id="sphinx-growth-chart" role="img"
-      aria-label="Stacked bar chart of new Sphinx packages per year, 2009 to 2026; the most, 197, were first released in 2026."></div>
+      aria-label="Stacked bar chart of new Sphinx packages per year, 2009 to 2026; the most, 198, were first released in 2026."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Packages by the year of their first PyPI release. Only packages still on PyPI and listed here are counted, so earlier years run low.</p></div></details>
   </figure>
   </div>
@@ -67,7 +67,7 @@ js_includes:
       </ul>
     </div>
     <div class="sphinx-chart-plot" id="sphinx-scores-chart" role="img"
-      aria-label="Bar chart of 896 packages by score out of 10; the most common score is 5, with 134 packages, and 56 score 9 or 10."></div>
+      aria-label="Bar chart of 896 packages by score out of 10; the most common score is 5, with 136 packages, and 56 score 9 or 10."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>How many packages get each score out of 10. <a class="fancy-link" href="/sphinx/#how-its-ranked">How it's ranked</a> explains the points. Packages Sphinx installs as its own dependencies aren't scored.</p></div></details>
   </figure>
   </div>
@@ -81,7 +81,7 @@ js_includes:
       </ul>
     </div>
     <div class="sphinx-chart-plot sphinx-chart-short" id="sphinx-points-chart" role="img"
-      aria-label="Stacked bar chart of the points packages earn from each signal: Downloads, 370 with 0; 184 with 1; 189 with 2; 86 with 3; 38 with 4; 29 with 5. Latest activity, 211 with 0; 117 with 1; 0 with 2; 87 with 3; 481 with 4. PyPI metadata, 156 with 0; 740 with 1."></div>
+      aria-label="Stacked bar chart of the points packages earn from each signal: Downloads, 368 with 0; 182 with 1; 193 with 2; 85 with 3; 38 with 4; 30 with 5. Latest activity, 211 with 0; 117 with 1; 0 with 2; 87 with 3; 481 with 4. PyPI metadata, 156 with 0; 740 with 1."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each bar is one of the three signals in the score, split by how many points packages earn from it. Darker means a larger share of that signal's points. Downloads are worth up to 5 points, latest activity up to 4, and PyPI metadata 1. Point at a segment to see how many packages earn those points.</p></div></details>
   </figure>
   </div>
@@ -113,5 +113,5 @@ js_includes:
 </section>
 
 <section class="sphinx-prose">
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
 </section>

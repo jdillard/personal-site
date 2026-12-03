@@ -20,15 +20,15 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:1601362,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-mermaid&#34;,&#34;counts&#34;:[633843,642481,602832,305708,252290,533717,646391,632429,686491,755399,739314,646683,733317,742980,829328,815405,806594,760454,752825,815133,845914,815215,903021,818307,861724,965238,1124702,1166964,1342518,1352422,1238592,1370600,1398843,1497902,1570474,1479242,1601362,1457060,853461,694421,661252,791012,796954,747655,681306,724347,715637,756060,725785,744375,817110,680890]},{&#34;name&#34;:&#34;sphinxcontrib-plantuml&#34;,&#34;counts&#34;:[99517,101333,96638,39679,36846,77388,87978,86892,91896,90479,94506,101246,98506,92955,99471,103457,107311,98843,92941,110223,118525,113576,112534,109337,121226,104519,106324,117579,115385,117610,110330,124726,131591,144461,141855,130682,132163,125315,128621,149308,156376,149929,153022,146074,156456,158886,149650,156826,161511,146133,158953,135436]},{&#34;name&#34;:&#34;sphinxcontrib-drawio&#34;,&#34;counts&#34;:[16609,14756,15144,8787,7387,15799,15893,14057,12554,12330,15538,16343,13912,12027,13540,14820,14237,12029,12500,15019,14745,12758,16110,14880,19097,18215,14160,14821,14737,14677,14190,17764,20690,21854,20027,17884,22625,18273,17170,11784,14037,14631,10900,13697,14376,14664,14153,15187,12574,12607,11525,11667]},{&#34;name&#34;:&#34;sphinxcontrib-nwdiag&#34;,&#34;counts&#34;:[14027,14084,14574,12794,12450,14285,16128,15681,15148,14279,14591,15294,15010,14900,16221,17421,17059,13644,11794,12696,12255,12577,12360,13209,13402,12429,14639,12854,12176,12766,11537,10982,11839,11275,11651,12027,9584,10604,11306,10790,10900,10451,10817,10975,10828,11507,11856,11645,11223,10832,11332,10978]},{&#34;name&#34;:&#34;sphinxcontrib-blockdiag&#34;,&#34;counts&#34;:[18481,18772,18470,14693,14781,19794,19520,17758,20753,19167,19491,19779,19991,20630,21789,23449,23619,19968,26843,19231,16744,17987,18363,19236,18910,20968,23837,23180,20995,20769,19514,17574,19347,15324,13668,16464,14475,13110,11257,16359,12759,10295,8424,8338,8361,8784,9722,9563,8291,8969,9171,8692]}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:1601362,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-mermaid&#34;,&#34;counts&#34;:[633843,642481,602832,305708,252290,533717,646391,632429,686491,755399,739314,646683,733317,742980,829328,815405,806594,760454,752825,815133,845914,815215,903021,818307,861724,965238,1124702,1166964,1342518,1352422,1238592,1370600,1398843,1497902,1570474,1479242,1601362,1457060,853461,694421,661252,791012,796954,747655,681306,724347,715637,756060,725785,744375,817110,680890],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinxcontrib-plantuml&#34;,&#34;counts&#34;:[99517,101333,96638,39679,36846,77388,87978,86892,91896,90479,94506,101246,98506,92955,99471,103457,107311,98843,92941,110223,118525,113576,112534,109337,121226,104519,106324,117579,115385,117610,110330,124726,131591,144461,141855,130682,132163,125315,128621,149308,156376,149929,153022,146074,156456,158886,149650,156826,161511,146133,158953,135436],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinxcontrib-drawio&#34;,&#34;counts&#34;:[16609,14756,15144,8787,7387,15799,15893,14057,12554,12330,15538,16343,13912,12027,13540,14820,14237,12029,12500,15019,14745,12758,16110,14880,19097,18215,14160,14821,14737,14677,14190,17764,20690,21854,20027,17884,22625,18273,17170,11784,14037,14631,10900,13697,14376,14664,14153,15187,12574,12607,11525,11667],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinxcontrib-nwdiag&#34;,&#34;counts&#34;:[14027,14084,14574,12794,12450,14285,16128,15681,15148,14279,14591,15294,15010,14900,16221,17421,17059,13644,11794,12696,12255,12577,12360,13209,13402,12429,14639,12854,12176,12766,11537,10982,11839,11275,11651,12027,9584,10604,11306,10790,10900,10451,10817,10975,10828,11507,11856,11645,11223,10832,11332,10978],&#34;color&#34;:4},{&#34;name&#34;:&#34;sphinxcontrib-blockdiag&#34;,&#34;counts&#34;:[18481,18772,18470,14693,14781,19794,19520,17758,20753,19167,19491,19779,19991,20630,21789,23449,23619,19968,26843,19231,16744,17987,18363,19236,18910,20968,23837,23180,20995,20769,19514,17574,19347,15324,13668,16464,14475,13110,11257,16359,12759,10295,8424,8338,8361,8784,9722,9563,8291,8969,9171,8692],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-mermaid"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinxcontrib-mermaid</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-plantuml"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinxcontrib-plantuml</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-drawio"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinxcontrib-drawio</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-nwdiag"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinxcontrib-nwdiag</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" title="Show or hide sphinxcontrib-blockdiag"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinxcontrib-blockdiag</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinxcontrib-mermaid"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinxcontrib-mermaid</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide sphinxcontrib-plantuml"><span class="sphinx-chart-swatch sphinx-trend-2"></span> sphinxcontrib-plantuml</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="2" title="Show or hide sphinxcontrib-drawio"><span class="sphinx-chart-swatch sphinx-trend-3"></span> sphinxcontrib-drawio</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="3" title="Show or hide sphinxcontrib-nwdiag"><span class="sphinx-chart-swatch sphinx-trend-4"></span> sphinxcontrib-nwdiag</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="4" title="Show or hide sphinxcontrib-blockdiag"><span class="sphinx-chart-swatch sphinx-trend-5"></span> sphinxcontrib-blockdiag</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
@@ -56,7 +56,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Mermaid diagrams in your Sphinx-powered docs</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>3.1M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>3.2M<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -69,7 +69,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx &quot;plantuml&quot; extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>633.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>651.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Sep 2025</dd></div>
       </dl>
@@ -82,7 +82,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span><span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span>      </p>
       <p class="sphinx-summary">Sphinx Extension to include draw.io files</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>50.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>52.2k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -95,7 +95,7 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span><span class="sphinx-chip sphinx-chip-cat">Media, Math &amp; Icons</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to convert ASCII diagrams to SVGs with Svgbob.</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>15.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>17.6k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Feb 2026</dd></div>
       </dl>
@@ -141,6 +141,19 @@ js_includes:
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-oceanid">sphinx-oceanid</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
+      <p class="sphinx-chips">
+<span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
+      <p class="sphinx-summary">Mermaid diagrams in Sphinx, powered by beautiful-mermaid</p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>1k<small>/mo</small></dd></div>
+        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div><dt>Released</dt><dd>Apr 2026</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-bitfield">sphinxcontrib-bitfield</a></h3>
 <span class="sphinx-score" title="score out of 10">6</span>      </div>
       <p class="sphinx-chips">
@@ -160,25 +173,12 @@ js_includes:
 <span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
       <p class="sphinx-summary">Sphinx d2lang extension</p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>1.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>1.9k<small>/mo</small></dd></div>
         <div><dt>Type</dt><dd>Extension</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-oceanid">sphinx-oceanid</a></h3>
-<span class="sphinx-score" title="score out of 10">6</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Diagrams &amp; Charts</span>      </p>
-      <p class="sphinx-summary">Mermaid diagrams in Sphinx, powered by beautiful-mermaid</p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>959<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
-        <div><dt>Released</dt><dd>Apr 2026</dd></div>
       </dl>
     </li>
   </ol>
 </section>
 
-<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-01. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
