@@ -1115,8 +1115,15 @@ def load_weekly(raw_dir):
 
 
 def load_history(raw_dir):
+    """download.py's issue/PR history; its items are keyed by number (older files: plain lists)."""
     path = raw_dir / "history.json"
-    return json.loads(path.read_text()) if path.exists() else None
+    if not path.exists():
+        return None
+    history = json.loads(path.read_text())
+    for key in ("issues", "prs"):
+        if isinstance(history.get(key), dict):
+            history[key] = list(history[key].values())
+    return history
 
 
 def main():

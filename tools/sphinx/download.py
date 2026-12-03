@@ -33,6 +33,10 @@ from common import RAW_DIR, PROJECTS_FILE, normalize, urls_missing, repo_overrid
 # refuse to run a query whose dry-run estimate is above this (GB); override with SPHINX_MAX_GB
 MAX_GB = float(os.environ.get("SPHINX_MAX_GB", "100"))
 GITHUB_BATCH = 50
+# GitHub's guidance for staying clear of its secondary rate limits: one request at a time, spaced
+# out, and when it says to wait, wait (here up to GITHUB_MAX_WAIT before giving up)
+GITHUB_PAUSE = 1.0
+GITHUB_MAX_WAIT = 15 * 60
 # the repo whose issue/PR history is charted on /sphinx
 HISTORY_REPO = ("sphinx-doc", "sphinx")
 
@@ -244,6 +248,39 @@ def fetch_downloads(projects):
     return totals, {"start": first.isoformat(), "counts": counts}
 
 
+def github_wait(resp, attempt):
+    """Seconds to wait before retrying a failed GitHub request, from what GitHub said."""
+    if resp.headers.get("retry-after"):
+        return int(resp.headers["retry-after"])
+    if resp.headers.get("x-ratelimit-remaining") == "0" and resp.headers.get("x-ratelimit-reset"):
+        return max(0, int(resp.headers["x-ratelimit-reset"]) - int(time.time())) + 5
+    if resp.status_code in (403, 429):  # a secondary limit without a header: at least a minute
+        return 60 * (attempt + 1)
+    return 5 * (attempt + 1)  # a server error
+
+
+def github_graphql(query, variables=None):
+    """One GraphQL request, retried as GitHub asks. Returns the body; raises if GitHub keeps
+    refusing. A primary rate limit can also come back as a 200 with a RATE_LIMITED error."""
+    headers = {"Authorization": f"bearer {os.environ['GITHUB_TOKEN']}"}
+    for attempt in range(5):
+        time.sleep(GITHUB_PAUSE)
+        resp = requests.post("https://api.github.com/graphql", json={"query": query, "variables": variables or {}},
+                             headers=headers, timeout=60)
+        limited = resp.status_code == 200 and any(
+            e.get("type") == "RATE_LIMITED" for e in resp.json().get("errors") or [])
+        if resp.status_code == 200 and not limited:
+            return resp.json()
+        wait = github_wait(resp, attempt)
+        print(f"  GitHub {resp.status_code}: {resp.text[:300]!r}; "
+              f"remaining={resp.headers.get('x-ratelimit-remaining')}, waiting {wait}s")
+        if wait > GITHUB_MAX_WAIT:
+            break
+        time.sleep(wait)
+    resp.raise_for_status()
+    raise SystemExit("GitHub kept rate limiting; giving up")
+
+
 def fetch_github(repos):
     """Stars, forks, open issues/PRs, archived, last push, and topics for each "owner/name".
     Repos GitHub reports as NOT_FOUND (deleted, or private) are recorded as {"gone": true}."""
@@ -253,12 +290,12 @@ def fetch_github(repos):
         return {}
     repos = sorted(repos)
     print(f"github: {len(repos)} repos")
-    results = query_github(repos, {"Authorization": f"bearer {token}"})
+    results = query_github(repos)
     print(f"  not found: {sum(1 for r in results.values() if r.get('gone'))}")
     return results
 
 
-def query_github(repos, headers):
+def query_github(repos):
     """Batched GraphQL lookups. A repo GitHub can't resolve comes back null with a
     NOT_FOUND error naming its alias; any other failure leaves the repo out."""
     results = {}
@@ -273,15 +310,10 @@ def query_github(repos, headers):
                 'issues(states: OPEN) { totalCount } pullRequests(states: OPEN) { totalCount } '
                 'repositoryTopics(first: 20) { nodes { topic { name } } } }'
             )
-        query = "query {\n" + "\n".join(fields) + "\n}"
-        for attempt in range(3):
-            resp = requests.post("https://api.github.com/graphql", json={"query": query},
-                                 headers=headers, timeout=60)
-            if resp.status_code == 200:
-                break
-            time.sleep(5 * (attempt + 1))
-        resp.raise_for_status()
-        body = resp.json()
+        # rateLimit: what the batch cost and what's left, logged at the end
+        query = "query {\n" + "\n".join(fields) + "\nrateLimit { cost remaining resetAt }\n}"
+        body = github_graphql(query)
+        budget = (body.get("data") or {}).get("rateLimit")
         data = body.get("data") or {}
         not_found = {err["path"][0] for err in body.get("errors") or []
                      if err.get("type") == "NOT_FOUND" and err.get("path")}
@@ -302,64 +334,81 @@ def query_github(repos, headers):
                 # GitHub follows renames and moves; build.py flags ones that look like a different project
                 **({"renamed_to": node["nameWithOwner"]} if node["nameWithOwner"].lower() != repo.lower() else {}),
             }
+    if budget:
+        print(f"  GitHub budget: {budget['remaining']} points left (resets {budget['resetAt']})")
     return results
 
 
+# issues updated since $since (all of them when null); PRs newest-updated first, since they have
+# no `since` filter: the caller stops paging once they're older than the last fetch
 HISTORY_QUERY = """
-query($owner: String!, $name: String!, $issues: String, $prs: String, $getIssues: Boolean!, $getPrs: Boolean!) {
+query($owner: String!, $name: String!, $issues: String, $prs: String, $getIssues: Boolean!, $getPrs: Boolean!,
+      $since: DateTime) {
   repository(owner: $owner, name: $name) {
-    issues(first: 100, after: $issues) @include(if: $getIssues) {
+    issues(first: 100, after: $issues, filterBy: {since: $since}) @include(if: $getIssues) {
       pageInfo { hasNextPage endCursor }
-      nodes { createdAt closedAt }
+      nodes { number createdAt closedAt }
     }
-    pullRequests(first: 100, after: $prs) @include(if: $getPrs) {
+    pullRequests(first: 100, after: $prs, orderBy: {field: UPDATED_AT, direction: DESC}) @include(if: $getPrs) {
       pageInfo { hasNextPage endCursor }
-      nodes { createdAt closedAt }
+      nodes { number createdAt closedAt updatedAt }
     }
   }
+  rateLimit { cost remaining resetAt }
 }
 """
+# overlap with the previous fetch, so nothing updated while it ran is missed
+HISTORY_OVERLAP = timedelta(days=1)
 
 
-def fetch_history():
-    """Created/closed dates (YYYY-MM-DD; closed is null while open) of every issue and PR
-    in HISTORY_REPO. ~14k items, so ~140 requests; refetched in full each run."""
+def fetch_history(previous=None):
+    """Created/closed dates (YYYY-MM-DD; closed is null while open) of every issue and PR in
+    HISTORY_REPO, by number. ~14k items: with `previous` (the last run's history.json, kept by
+    the workflow's cache), only what changed since then is fetched, a few requests instead of
+    ~140; without it, everything."""
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
         print("GITHUB_TOKEN not set; skipping issue/PR history")
         return None
 
     owner, name = HISTORY_REPO
-    out = {"repo": f"{owner}/{name}", "issues": [], "prs": []}
+    started = datetime.now(timezone.utc)
+    usable = (previous and previous.get("repo") == f"{owner}/{name}" and previous.get("fetched_at")
+              and isinstance(previous.get("issues"), dict))
+    out = {"repo": f"{owner}/{name}", "fetched_at": started.isoformat(timespec="seconds"),
+           "issues": dict(previous["issues"]) if usable else {}, "prs": dict(previous["prs"]) if usable else {}}
+    since = datetime.fromisoformat(previous["fetched_at"]) - HISTORY_OVERLAP if usable else None
+    print(f"history: {'updates since ' + since.date().isoformat() if since else 'full fetch'}")
+
     cursors = {"issues": None, "prs": None}
     more = {"issues": True, "prs": True}
-    pages = 0
+    pages, changed, budget = 0, 0, None
     while any(more.values()):
         variables = {"owner": owner, "name": name, "issues": cursors["issues"], "prs": cursors["prs"],
-                     "getIssues": more["issues"], "getPrs": more["prs"]}
-        for attempt in range(3):
-            resp = requests.post("https://api.github.com/graphql",
-                                 json={"query": HISTORY_QUERY, "variables": variables},
-                                 headers={"Authorization": f"bearer {token}"}, timeout=60)
-            if resp.status_code == 200 and not resp.json().get("errors"):
-                break
-            time.sleep(5 * (attempt + 1))
-        resp.raise_for_status()
-        body = resp.json()
+                     "getIssues": more["issues"], "getPrs": more["prs"],
+                     "since": since.isoformat() if since else None}
+        body = github_graphql(HISTORY_QUERY, variables)
         if body.get("errors"):
             raise SystemExit(f"GitHub history query failed: {body['errors']}")
         repo = body["data"]["repository"]
+        budget = body["data"].get("rateLimit") or budget
         for key, field in (("issues", "issues"), ("prs", "pullRequests")):
             conn = repo.get(field)
             if not conn:
                 continue
-            out[key] += [[n["createdAt"][:10], n["closedAt"] and n["closedAt"][:10]] for n in conn["nodes"]]
+            for n in conn["nodes"]:
+                out[key][str(n["number"])] = [n["createdAt"][:10], n["closedAt"] and n["closedAt"][:10]]
+                changed += 1
             cursors[key] = conn["pageInfo"]["endCursor"]
             more[key] = conn["pageInfo"]["hasNextPage"]
+            # PRs come newest-updated first: past the last fetch, the rest are unchanged
+            if key == "prs" and since and conn["nodes"] \
+                    and datetime.fromisoformat(conn["nodes"][-1]["updatedAt"].replace("Z", "+00:00")) < since:
+                more[key] = False
         pages += 1
-    print(f"history: {len(out['issues'])} issues, {len(out['prs'])} PRs in {pages} requests")
-    for key in ("issues", "prs"):
-        out[key].sort(key=lambda item: (item[0], item[1] or ""))
+    print(f"  {len(out['issues'])} issues, {len(out['prs'])} PRs ({changed} fetched in {pages} requests)")
+    if budget:
+        print(f"  GitHub budget: {budget['remaining']} points left (resets {budget['resetAt']})")
     return out
 
 
@@ -452,12 +501,14 @@ def main():
     dep_rows = [{"project": p["slug"], "project_urls": p["project_urls"], "home_page": p["home_page"]}
                 for p in deps["packages"] if p["slug"] in dep_slugs]
     repos = {repo for row in metadata + dep_rows if (repo := package_repo(row, overrides))}
-    write("github.json", fetch_github(repos))
+    # BigQuery before the GitHub calls, so a GitHub failure doesn't take this down with it
     if not args.skip_bigquery:
         scorecard = fetch_scorecard(client, {f"github.com/{repo}" for repo in repos}, False)
         if scorecard is not None:
             write("scorecard.json", scorecard)
-    history = fetch_history()
+    write("github.json", fetch_github(repos))
+    previous = RAW_DIR / "history.json"
+    history = fetch_history(json.loads(previous.read_text()) if previous.exists() else None)
     if history is not None:
         write("history.json", history)
     write("fetched.json", {"fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds")})

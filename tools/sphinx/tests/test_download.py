@@ -28,3 +28,43 @@ def test_sphinx_deps():
     # extras are left out; a platform-only requirement pip didn't install is kept as skipped
     assert sphinx["requires"] == ["jinja2"] and sphinx["skipped"] == ["colorama"]
     assert next(p for p in deps["packages"] if p["slug"] == "jinja2")["requires"] == ["markupsafe"]
+
+
+def test_incremental_history(monkeypatch):
+    monkeypatch.setenv("GITHUB_TOKEN", "test")
+    calls = []
+
+    def page(nodes, more=False):
+        return {"pageInfo": {"hasNextPage": more, "endCursor": "c"}, "nodes": nodes}
+
+    def fake(query, variables):
+        calls.append(variables)
+        return {"data": {"rateLimit": {"remaining": 999, "resetAt": "x"}, "repository": {
+            "issues": page([{"number": 2, "createdAt": "2026-11-30T00:00:00Z", "closedAt": "2026-12-01T00:00:00Z"}]),
+            "pullRequests": page([
+                {"number": 9, "createdAt": "2026-11-29T00:00:00Z", "closedAt": None, "updatedAt": "2026-12-01T00:00:00Z"},
+                # updated before the last fetch: paging stops here even though GitHub has more
+                {"number": 8, "createdAt": "2025-01-01T00:00:00Z", "closedAt": None, "updatedAt": "2025-06-01T00:00:00Z"},
+            ], more=variables["since"] is not None)}}}
+
+    monkeypatch.setattr(download, "github_graphql", fake)
+    previous = {"repo": "sphinx-doc/sphinx", "fetched_at": "2026-11-28T00:00:00+00:00",
+                "issues": {"1": ["2020-01-01", None], "2": ["2026-11-30", None]}, "prs": {"8": ["2025-01-01", None]}}
+    out = download.fetch_history(previous)
+    assert len(calls) == 1 and calls[0]["since"] == "2026-11-27T00:00:00+00:00"  # a day of overlap
+    # merged by number: issue 2 closed, issue 1 kept, PR 9 added
+    assert out["issues"] == {"1": ["2020-01-01", None], "2": ["2026-11-30", "2026-12-01"]}
+    assert out["prs"] == {"8": ["2025-01-01", None], "9": ["2026-11-29", None]}
+    # an old-format file (plain lists) means a full fetch
+    calls.clear()
+    download.fetch_history({"repo": "sphinx-doc/sphinx", "fetched_at": "x", "issues": [], "prs": []})
+    assert calls[0]["since"] is None
+
+
+def test_github_wait():
+    class Resp:
+        def __init__(self, status, headers):
+            self.status_code, self.headers = status, headers
+    assert download.github_wait(Resp(403, {"retry-after": "30"}), 0) == 30
+    assert download.github_wait(Resp(403, {}), 1) == 120  # secondary limit, no header: back off by minutes
+    assert download.github_wait(Resp(502, {}), 0) == 5
