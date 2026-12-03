@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: "sphinx-paramlinks - Sphinx extension"
-title_override: "sphinx-paramlinks"  # the type is in the breadcrumb
+title_override: "sphinx-paramlinks"
 description: "Allows param links in Sphinx function/method descriptions to be linkable"
 js_includes:
   - sphinxWeekly.js
@@ -14,7 +16,6 @@ js_includes:
 <section class="sphinx-prose sphinx-pkg">
 <p class="sphinx-lede">Allows param links in Sphinx function/method descriptions to be linkable</p>  <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About sphinx-paramlinks">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
 <a class="sphinx-head-link" href="http://github.com/sqlalchemyorg/sphinx-paramlinks" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/sqlalchemyorg/sphinx-paramlinks" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/sphinx-paramlinks/" target="_blank" rel="noopener">PyPI</a>
     </div>
@@ -28,7 +29,7 @@ js_includes:
 
   <section class="sphinx-score-card sphinx-health avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Health</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#283 of 508 extensions</span>    <div class="sphinx-health-totals">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#283 of 510 extensions</span>    <div class="sphinx-health-totals">
       <div class="sphinx-health-total">
         <p class="sphinx-score-total"><b>5</b><small>/10</small></p>
         <p class="sphinx-health-text"><b>Usage and upkeep</b>Downloads, recent activity and PyPI metadata, scored here and ranked</p>
@@ -170,79 +171,79 @@ js_includes:
   <ul class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-bibtex">sphinxcontrib-bibtex</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinxcontrib-bibtex">sphinxcontrib-bibtex</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Sphinx extension for BibTeX style citations.</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/references" data-cat="references">References &amp; Linking</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>626.9k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>3.8</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-external-toc">sphinx_external_toc</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-external-toc">sphinx_external_toc</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Content Reuse &amp; Data</span><span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">A sphinx extension that allows the site-map to be defined in a single YAML file.</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/content" data-cat="content">Content Reuse &amp; Data</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/references" data-cat="references">References &amp; Linking</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>192.5k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>3.3</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-issues">sphinx-issues</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-issues">sphinx-issues</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Changelogs &amp; Project Info</span><span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">A Sphinx extension for linking to your project&#x27;s issue tracker</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/project-info" data-cat="project-info">Changelogs &amp; Project Info</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/references" data-cat="references">References &amp; Linking</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>186.5k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>6.1</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-codeautolink">sphinx-codeautolink</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-codeautolink">sphinx-codeautolink</a></h3>
 <span class="sphinx-score" title="score out of 10">8</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Automatic links from code examples to reference documentation.</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/references" data-cat="references">References &amp; Linking</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>66.1k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>4.0</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-linklint">sphinx-linklint</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-linklint">sphinx-linklint</a></h3>
 <span class="sphinx-score" title="score out of 10">8</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span><span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to omit needless links</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/references" data-cat="references">References &amp; Linking</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/authoring" data-cat="authoring">Authoring &amp; Tooling</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>27.9k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-new-tab-link">sphinx-new-tab-link</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-new-tab-link">sphinx-new-tab-link</a></h3>
 <span class="sphinx-score" title="score out of 10">8</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Layout &amp; Components</span><span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span>      </p>
       <p class="sphinx-summary">Open external links in new tabs of the browser in Sphinx HTML documents</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/layout" data-cat="layout">Layout &amp; Components</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/references" data-cat="references">References &amp; Linking</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>27.4k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
     </li>

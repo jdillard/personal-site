@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: "sphinx-quickstart-plus - Sphinx tool"
-title_override: "sphinx-quickstart-plus"  # the type is in the breadcrumb
+title_override: "sphinx-quickstart-plus"
 description: "sphinx-quickstart Utility"
 js_includes:
   - sphinxWeekly.js
@@ -14,7 +16,6 @@ js_includes:
 <section class="sphinx-prose sphinx-pkg">
 <p class="sphinx-lede">sphinx-quickstart Utility</p>  <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About sphinx-quickstart-plus">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
 <a class="sphinx-head-link" href="https://github.com/pashango2/sphinx-qsp" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/sphinx-quickstart-plus/" target="_blank" rel="noopener">PyPI</a>
     </div>
@@ -181,79 +182,79 @@ js_includes:
   <ul class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-autobuild">sphinx-autobuild</a><svg class="sphinx-badge sphinx-official" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Official sphinx-doc package"><title>Official sphinx-doc package</title><circle cx="8" cy="8" r="8"/><path d="M4.5 8.3 7 10.7l4.5-5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Tool"><title>Tool</title><path d="M10.5 2a3.5 3.5 0 0 0-3.3 4.6l-4.7 4.7a1.4 1.4 0 0 0 2 2l4.7-4.7A3.5 3.5 0 0 0 13.8 5l-2 2-1.8-.5-.5-1.8 2-2A3.5 3.5 0 0 0 10.5 2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-autobuild">sphinx-autobuild</a><svg class="sphinx-badge sphinx-official" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Official sphinx-doc package"><title>Official sphinx-doc package</title><circle cx="8" cy="8" r="8"/><path d="M4.5 8.3 7 10.7l4.5-5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Rebuild Sphinx documentation on changes, with hot reloading in the browser.</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/authoring" data-cat="authoring">Authoring &amp; Tooling</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2M<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Tool</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinxcontrib-spelling">sphinxcontrib-spelling</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinxcontrib-spelling">sphinxcontrib-spelling</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Sphinx spelling extension</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/authoring" data-cat="authoring">Authoring &amp; Tooling</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>354k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>3.4</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphobjinv">sphobjinv</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Tool"><title>Tool</title><path d="M10.5 2a3.5 3.5 0 0 0-3.3 4.6l-4.7 4.7a1.4 1.4 0 0 0 2 2l4.7-4.7A3.5 3.5 0 0 0 13.8 5l-2 2-1.8-.5-.5-1.8 2-2A3.5 3.5 0 0 0 10.5 2Z"/></svg><a class="sphinx-name" href="/sphinx/sphobjinv">sphobjinv</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Sphinx objects.inv Inspection/Manipulation Tool</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/authoring" data-cat="authoring">Authoring &amp; Tooling</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>127.8k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Tool</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>4.2</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-lint">sphinx-lint</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Tool"><title>Tool</title><path d="M10.5 2a3.5 3.5 0 0 0-3.3 4.6l-4.7 4.7a1.4 1.4 0 0 0 2 2l4.7-4.7A3.5 3.5 0 0 0 13.8 5l-2 2-1.8-.5-.5-1.8 2-2A3.5 3.5 0 0 0 10.5 2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-lint">sphinx-lint</a></h3>
 <span class="sphinx-score" title="score out of 10">8</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Check for stylistic and formal issues in .rst and .py files included in the documentation.</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/authoring" data-cat="authoring">Authoring &amp; Tooling</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>487.8k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Tool</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>6.8</dd></div>
         <div><dt>Released</dt><dd>Nov 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-pyproject">sphinx-pyproject</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Tool"><title>Tool</title><path d="M10.5 2a3.5 3.5 0 0 0-3.3 4.6l-4.7 4.7a1.4 1.4 0 0 0 2 2l4.7-4.7A3.5 3.5 0 0 0 13.8 5l-2 2-1.8-.5-.5-1.8 2-2A3.5 3.5 0 0 0 10.5 2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-pyproject">sphinx-pyproject</a></h3>
 <span class="sphinx-score" title="score out of 10">8</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">Move some of your Sphinx configuration into pyproject.toml</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/authoring" data-cat="authoring">Authoring &amp; Tooling</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>71.1k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Tool</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>4.2</dd></div>
         <div><dt>Released</dt><dd>Aug 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-linklint">sphinx-linklint</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-linklint">sphinx-linklint</a></h3>
 <span class="sphinx-score" title="score out of 10">8</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">References &amp; Linking</span><span class="sphinx-chip sphinx-chip-cat">Authoring &amp; Tooling</span>      </p>
       <p class="sphinx-summary">A Sphinx extension to omit needless links</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/references" data-cat="references">References &amp; Linking</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/authoring" data-cat="authoring">Authoring &amp; Tooling</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>27.9k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
     </li>

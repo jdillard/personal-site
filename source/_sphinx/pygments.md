@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: "Pygments - Sphinx dependency"
-title_override: "Pygments"  # the type is in the breadcrumb
+title_override: "Pygments"
 description: "Pygments is a syntax highlighting package written in Python."
 js_includes:
   - sphinxWeekly.js
@@ -14,7 +16,6 @@ js_includes:
 <section class="sphinx-prose sphinx-pkg">
 <p class="sphinx-lede">Pygments is a syntax highlighting package written in Python.</p>  <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About Pygments">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
 <a class="sphinx-head-link" href="https://pygments.org/docs" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/pygments/pygments" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/pygments/" target="_blank" rel="noopener">PyPI</a>
     </div>

@@ -5,7 +5,7 @@ tool: sphinx
 width: full
 title: Sphinx Extensions and Themes
 title_override: Sphinx Ecosystem
-description: "The top Sphinx extensions, themes, domains, and tools among 744 on PyPI, ranked by downloads and recent activity."
+description: "The top Sphinx extensions, themes, domains, and tools among 746 on PyPI, ranked by downloads and recent activity."
 permalink: /sphinx/
 ---
 
@@ -25,70 +25,14 @@ permalink: /sphinx/
   </span>
 </form>
 
-<p class="sphinx-home-counts">  <a href="/sphinx/packages/#type=extension"><b>514</b> extensions</a> &middot;  <a href="/sphinx/packages/#type=theme"><b>158</b> themes</a> &middot;  <a href="/sphinx/packages/#type=domain"><b>28</b> domains</a> &middot;  <a href="/sphinx/packages/#type=other"><b>44</b> tools</a> <span>&middot; updated Dec 3, 2026</span></p>
+<p class="sphinx-home-counts">  <a href="/sphinx/packages/#type=extension"><b>516</b> extensions</a> &middot;  <a href="/sphinx/packages/#type=theme"><b>158</b> themes</a> &middot;  <a href="/sphinx/packages/#type=domain"><b>28</b> domains</a> &middot;  <a href="/sphinx/packages/#type=other"><b>44</b> tools</a> <span>&middot; updated Dec 3, 2026</span></p>
 
 <section class="sphinx-results sphinx-results-full sphinx-explore" aria-label="Explore">
-  <div class="sphinx-explore-item"><h2>Explorer</h2><a href="/sphinx/packages/"><b>744</b> packages</a>
+  <div class="sphinx-explore-item"><h2>Explorer</h2><a href="/sphinx/packages/"><b>746</b> packages</a>
     <p>Search and filter by type, category, downloads and release date.</p></div>
-<div class="sphinx-explore-item"><h2>Dependency graph</h2><a href="/sphinx/dependencies"><b>21</b> packages come with it</a>
+<div class="sphinx-explore-item"><h2>Dependency graph</h2><a href="/sphinx/dependencies"><b>22</b> packages come with it</a>
     <p>Everything <code>pip install sphinx</code> installs, in the ecosystem and beyond.</p></div>  <div class="sphinx-explore-item"><h2>Ecosystem stats</h2><a href="/sphinx/stats"><b>5</b> charts</a>
     <p>New packages per year, stars against downloads, scores, and Sphinx's open issues.</p></div>
-</section>
-
-<section class="sphinx-results sphinx-results-full">
-  <h2 class="sphinx-section-title" id="categories">Browse by category</h2>
-  <div class="sphinx-directory">
-    <div class="sphinx-directory-group">
-      <h3>Look and feel</h3>
-      <ul>
-        <li><a class="sphinx-directory-name" href="/sphinx/themes">Themes</a><span class="sphinx-directory-count" title="packages">161</span>
-<p><a href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a>, <a href="/sphinx/furo">furo</a>, <a href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/layout">Layout &amp; Components</a><span class="sphinx-directory-count" title="packages">26</span>
-<p><a href="/sphinx/sphinx-copybutton">sphinx-copybutton</a>, <a href="/sphinx/sphinx-design">sphinx-design</a>, <a href="/sphinx/sphinx-tabs">sphinx-tabs</a></p></li>
-      </ul>
-    </div>
-    <div class="sphinx-directory-group">
-      <h3>Writing content</h3>
-      <ul>
-        <li><a class="sphinx-directory-name" href="/sphinx/content">Content Reuse &amp; Data</a><span class="sphinx-directory-count" title="packages">76</span>
-<p><a href="/sphinx/autodocsumm">autodocsumm</a>, <a href="/sphinx/sphinxcontrib-programoutput">sphinxcontrib-programoutput</a>, <a href="/sphinx/sphinx-external-toc">sphinx_external_toc</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/media">Media, Math &amp; Icons</a><span class="sphinx-directory-count" title="packages">51</span>
-<p><a href="/sphinx/sphinxcontrib-video">sphinxcontrib-video</a>, <a href="/sphinx/sphinxcontrib-svg2pdfconverter">sphinxcontrib-svg2pdfconverter</a>, <a href="/sphinx/sphinxemoji">sphinxemoji</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/markdown">Markdown &amp; Notebooks</a><span class="sphinx-directory-count" title="packages">46</span>
-<p><a href="/sphinx/myst-parser">myst-parser</a>, <a href="/sphinx/nbsphinx">nbsphinx</a>, <a href="/sphinx/jupyter-cache">jupyter-cache</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/diagrams">Diagrams &amp; Charts</a><span class="sphinx-directory-count" title="packages">31</span>
-<p><a href="/sphinx/sphinxcontrib-mermaid">sphinxcontrib-mermaid</a>, <a href="/sphinx/sphinxcontrib-plantuml">sphinxcontrib-plantuml</a>, <a href="/sphinx/sphinxcontrib-drawio">sphinxcontrib-drawio</a></p></li>
-      </ul>
-    </div>
-    <div class="sphinx-directory-group">
-      <h3>Documenting code</h3>
-      <ul>
-        <li><a class="sphinx-directory-name" href="/sphinx/api-docs">API Reference</a><span class="sphinx-directory-count" title="packages">99</span>
-<p><a href="/sphinx/sphinx-autodoc-typehints">sphinx-autodoc-typehints</a>, <a href="/sphinx/sphinx-click">sphinx-click</a>, <a href="/sphinx/enum-tools">enum-tools</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/domains">Domains</a><span class="sphinx-directory-count" title="packages">28</span>
-<p><a href="/sphinx/sphinxcontrib-httpdomain">sphinxcontrib-httpdomain</a>, <a href="/sphinx/sphinxcontrib-chapeldomain">sphinxcontrib-chapeldomain</a>, <a href="/sphinx/sphinx-js">sphinx-js</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/references">References &amp; Linking</a><span class="sphinx-directory-count" title="packages">24</span>
-<p><a href="/sphinx/sphinxcontrib-bibtex">sphinxcontrib-bibtex</a>, <a href="/sphinx/sphinx-external-toc">sphinx_external_toc</a>, <a href="/sphinx/sphinx-issues">sphinx-issues</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/requirements">Requirements &amp; Traceability</a><span class="sphinx-directory-count" title="packages">23</span>
-<p><a href="/sphinx/sphinx-needs">sphinx-needs</a>, <a href="/sphinx/sphinx-mounts">sphinx-mounts</a>, <a href="/sphinx/swagger-plugin-for-sphinx">swagger-plugin-for-sphinx</a></p></li>
-      </ul>
-    </div>
-    <div class="sphinx-directory-group">
-      <h3>Building and publishing</h3>
-      <ul>
-        <li><a class="sphinx-directory-name" href="/sphinx/output">PDF &amp; Other Outputs</a><span class="sphinx-directory-count" title="packages">57</span>
-<p><a href="/sphinx/sphinx-markdown-builder">sphinx-markdown-builder</a>, <a href="/sphinx/sphinxcontrib-confluencebuilder">sphinxcontrib-confluencebuilder</a>, <a href="/sphinx/sphinxcontrib-svg2pdfconverter">sphinxcontrib-svg2pdfconverter</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/seo">SEO &amp; Publishing</a><span class="sphinx-directory-count" title="packages">47</span>
-<p><a href="/sphinx/sphinx-reredirects">sphinx-reredirects</a>, <a href="/sphinx/sphinx-notfound-page">sphinx-notfound-page</a>, <a href="/sphinx/sphinx-sitemap">sphinx-sitemap</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/project-info">Changelogs &amp; Project Info</a><span class="sphinx-directory-count" title="packages">24</span>
-<p><a href="/sphinx/sphinx-last-updated-by-git">sphinx-last-updated-by-git</a>, <a href="/sphinx/sphinx-issues">sphinx-issues</a>, <a href="/sphinx/sphinx-multiversion">sphinx-multiversion</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/i18n">Translation &amp; Search</a><span class="sphinx-directory-count" title="packages">14</span>
-<p><a href="/sphinx/sphinx-intl">sphinx-intl</a>, <a href="/sphinx/sphinx-lumina-theme">sphinx-lumina-theme</a>, <a href="/sphinx/sphinx-docsearch">sphinx-docsearch</a></p></li>
-        <li><a class="sphinx-directory-name" href="/sphinx/authoring">Authoring &amp; Tooling</a><span class="sphinx-directory-count" title="packages">13</span>
-<p><a href="/sphinx/sphinx-autobuild">sphinx-autobuild</a>, <a href="/sphinx/sphinxcontrib-spelling">sphinxcontrib-spelling</a>, <a href="/sphinx/sphobjinv">sphobjinv</a></p></li>
-      </ul>
-    </div>
-  </div>
 </section>
 
 <section class="sphinx-results sphinx-results-full">
@@ -96,7 +40,7 @@ permalink: /sphinx/
   <div class="sphinx-top">
   <div class="sphinx-top-panel avy-map-card avy-map-framed">
     <h2 class="avy-layer-title" id="top-extensions">Top extensions</h2>
-<a class="avy-map-tip sphinx-view-all" href="/sphinx/packages/#type=extension">View all 514 extensions</a>    <table class="sphinx-top-table" aria-labelledby="top-extensions">
+<a class="avy-map-tip sphinx-view-all" href="/sphinx/packages/#type=extension">View all 516 extensions</a>    <table class="sphinx-top-table" aria-labelledby="top-extensions">
       <thead><tr><th scope="col">Package</th><th scope="col">Downloads</th></tr></thead>
       <tbody>
         <tr>
@@ -258,6 +202,62 @@ permalink: /sphinx/
     </table>
     <details class="avy-howto"><summary>How to read this table</summary><div class="avy-howto-body"><p>Average monthly downloads over the last 4 weeks against the 12 weeks before, biggest increase first. The small numbers show the change in downloads a month. Only packages with at least 5k downloads a month that were first released over 6 months ago are included, so a one-off spike in a small package or a brand-new release doesn't top the list. Growth isn't part of the score.</p></div></details>
   </div>
+  </div>
+</section>
+
+<section class="sphinx-results sphinx-results-full sphinx-categories">
+  <h2 class="sphinx-section-title" id="categories">Browse by category</h2>
+  <div class="sphinx-directory">
+    <div class="sphinx-directory-group">
+      <h3>Look and feel</h3>
+      <ul>
+        <li><a class="sphinx-directory-name" href="/sphinx/themes">Themes</a><span class="sphinx-directory-count" title="packages">161</span>
+<p><a href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a>, <a href="/sphinx/furo">furo</a>, <a href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/layout">Layout &amp; Components</a><span class="sphinx-directory-count" title="packages">27</span>
+<p><a href="/sphinx/sphinx-copybutton">sphinx-copybutton</a>, <a href="/sphinx/sphinx-design">sphinx-design</a>, <a href="/sphinx/sphinx-tabs">sphinx-tabs</a></p></li>
+      </ul>
+    </div>
+    <div class="sphinx-directory-group">
+      <h3>Writing content</h3>
+      <ul>
+        <li><a class="sphinx-directory-name" href="/sphinx/content">Content Reuse &amp; Data</a><span class="sphinx-directory-count" title="packages">78</span>
+<p><a href="/sphinx/autodocsumm">autodocsumm</a>, <a href="/sphinx/sphinxcontrib-programoutput">sphinxcontrib-programoutput</a>, <a href="/sphinx/sphinx-external-toc">sphinx_external_toc</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/media">Media, Math &amp; Icons</a><span class="sphinx-directory-count" title="packages">51</span>
+<p><a href="/sphinx/sphinxcontrib-video">sphinxcontrib-video</a>, <a href="/sphinx/sphinxcontrib-svg2pdfconverter">sphinxcontrib-svg2pdfconverter</a>, <a href="/sphinx/sphinxemoji">sphinxemoji</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/markdown">Markdown &amp; Notebooks</a><span class="sphinx-directory-count" title="packages">46</span>
+<p><a href="/sphinx/myst-parser">myst-parser</a>, <a href="/sphinx/nbsphinx">nbsphinx</a>, <a href="/sphinx/jupyter-cache">jupyter-cache</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/diagrams">Diagrams &amp; Charts</a><span class="sphinx-directory-count" title="packages">31</span>
+<p><a href="/sphinx/sphinxcontrib-mermaid">sphinxcontrib-mermaid</a>, <a href="/sphinx/sphinxcontrib-plantuml">sphinxcontrib-plantuml</a>, <a href="/sphinx/sphinxcontrib-drawio">sphinxcontrib-drawio</a></p></li>
+      </ul>
+    </div>
+    <div class="sphinx-directory-group">
+      <h3>Documenting code</h3>
+      <ul>
+        <li><a class="sphinx-directory-name" href="/sphinx/api-docs">API Reference</a><span class="sphinx-directory-count" title="packages">99</span>
+<p><a href="/sphinx/sphinx-autodoc-typehints">sphinx-autodoc-typehints</a>, <a href="/sphinx/sphinx-click">sphinx-click</a>, <a href="/sphinx/enum-tools">enum-tools</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/domains">Domains</a><span class="sphinx-directory-count" title="packages">28</span>
+<p><a href="/sphinx/sphinxcontrib-httpdomain">sphinxcontrib-httpdomain</a>, <a href="/sphinx/sphinxcontrib-chapeldomain">sphinxcontrib-chapeldomain</a>, <a href="/sphinx/sphinx-js">sphinx-js</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/references">References &amp; Linking</a><span class="sphinx-directory-count" title="packages">24</span>
+<p><a href="/sphinx/sphinxcontrib-bibtex">sphinxcontrib-bibtex</a>, <a href="/sphinx/sphinx-external-toc">sphinx_external_toc</a>, <a href="/sphinx/sphinx-issues">sphinx-issues</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/requirements">Requirements &amp; Traceability</a><span class="sphinx-directory-count" title="packages">23</span>
+<p><a href="/sphinx/sphinx-needs">sphinx-needs</a>, <a href="/sphinx/sphinx-mounts">sphinx-mounts</a>, <a href="/sphinx/swagger-plugin-for-sphinx">swagger-plugin-for-sphinx</a></p></li>
+      </ul>
+    </div>
+    <div class="sphinx-directory-group">
+      <h3>Building and publishing</h3>
+      <ul>
+        <li><a class="sphinx-directory-name" href="/sphinx/output">PDF &amp; Other Outputs</a><span class="sphinx-directory-count" title="packages">57</span>
+<p><a href="/sphinx/sphinx-markdown-builder">sphinx-markdown-builder</a>, <a href="/sphinx/sphinxcontrib-confluencebuilder">sphinxcontrib-confluencebuilder</a>, <a href="/sphinx/sphinxcontrib-svg2pdfconverter">sphinxcontrib-svg2pdfconverter</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/seo">SEO &amp; Publishing</a><span class="sphinx-directory-count" title="packages">47</span>
+<p><a href="/sphinx/sphinx-reredirects">sphinx-reredirects</a>, <a href="/sphinx/sphinx-notfound-page">sphinx-notfound-page</a>, <a href="/sphinx/sphinx-sitemap">sphinx-sitemap</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/project-info">Changelogs &amp; Project Info</a><span class="sphinx-directory-count" title="packages">24</span>
+<p><a href="/sphinx/sphinx-last-updated-by-git">sphinx-last-updated-by-git</a>, <a href="/sphinx/sphinx-issues">sphinx-issues</a>, <a href="/sphinx/sphinx-multiversion">sphinx-multiversion</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/i18n">Translation &amp; Search</a><span class="sphinx-directory-count" title="packages">14</span>
+<p><a href="/sphinx/sphinx-intl">sphinx-intl</a>, <a href="/sphinx/sphinx-lumina-theme">sphinx-lumina-theme</a>, <a href="/sphinx/sphinx-docsearch">sphinx-docsearch</a></p></li>
+        <li><a class="sphinx-directory-name" href="/sphinx/authoring">Authoring &amp; Tooling</a><span class="sphinx-directory-count" title="packages">13</span>
+<p><a href="/sphinx/sphinx-autobuild">sphinx-autobuild</a>, <a href="/sphinx/sphinxcontrib-spelling">sphinxcontrib-spelling</a>, <a href="/sphinx/sphobjinv">sphobjinv</a></p></li>
+      </ul>
+    </div>
   </div>
 </section>
 

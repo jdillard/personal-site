@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: "doxtr-html-theme-core - Sphinx theme"
-title_override: "doxtr-html-theme-core"  # the type is in the breadcrumb
+title_override: "doxtr-html-theme-core"
 description: "Core accessible Sphinx HTML theme powered by doxtr-theme-core and modern web standards."
 js_includes:
   - sphinxWeekly.js
@@ -14,13 +16,12 @@ js_includes:
 <section class="sphinx-prose sphinx-pkg">
 <p class="sphinx-lede">Core accessible Sphinx HTML theme powered by doxtr-theme-core and modern web standards.</p>  <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About doxtr-html-theme-core">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
 <a class="sphinx-head-link" href="https://github.com/doxtr/doxtr-html-theme-core" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/doxtr-html-theme-core/" target="_blank" rel="noopener">PyPI</a>
     </div>
     <dl class="sphinx-pkg-facts">
       <div><dt>Type</dt><dd>Theme</dd></div>
-<div><dt>Latest</dt><dd>0.4.2<small>Dec 3, 2026</small></dd></div><div><dt>First release</dt><dd>Nov 2026<small>7 releases</small></dd></div>      <div><dt>Downloads</dt><dd>2.2k<small>last 30 days</small></dd></div>
+<div><dt>Latest</dt><dd>0.5.0<small>Dec 3, 2026</small></dd></div><div><dt>First release</dt><dd>Nov 2026<small>8 releases</small></dd></div>      <div><dt>Downloads</dt><dd>2.2k<small>last 30 days</small></dd></div>
 <div><dt>License</dt><dd>MIT</dd></div><div><dt>GitHub</dt><dd>0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-html-theme-core/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-html-theme-core/pulls" rel="noopener">PRs</a>
         <small>0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-html-theme-core/forks" rel="noopener">forks</a> &middot; last commit Dec 3, 2026</small></dd></div>    </dl>
 <div class="sphinx-pkg-block"><h2>Categories</h2><p class="sphinx-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a></p></div>  </aside>
@@ -89,12 +90,12 @@ js_includes:
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
-    <p class="sphinx-timeline-summary"><b>7 releases</b> in 1 month &middot; latest <b>0.4.2</b>, Dec 3, 2026 &middot; last commit Dec 3, 2026</p>
+    <p class="sphinx-timeline-summary"><b>8 releases</b> in 1 month &middot; latest <b>0.5.0</b>, Dec 3, 2026 &middot; last commit Dec 3, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
-    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-11-29&#34;,&#34;date&#34;:&#34;Nov 29, 2026&#34;,&#34;label&#34;:&#34;0.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:25.0,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.1.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:25.0,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.2.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:25.0,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.3.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:50.0,&#34;day&#34;:&#34;2026-12-01&#34;,&#34;date&#34;:&#34;Dec 1, 2026&#34;,&#34;label&#34;:&#34;0.4.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:75.0,&#34;day&#34;:&#34;2026-12-02&#34;,&#34;date&#34;:&#34;Dec 2, 2026&#34;,&#34;label&#34;:&#34;0.4.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:100,&#34;day&#34;:&#34;2026-12-03&#34;,&#34;date&#34;:&#34;Dec 3, 2026&#34;,&#34;label&#34;:&#34;0.4.2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:100,&#34;date&#34;:&#34;Dec 3, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
-      aria-label="7 releases since November 2026; use the arrow keys to step through them">
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-11-29&#34;,&#34;date&#34;:&#34;Nov 29, 2026&#34;,&#34;label&#34;:&#34;0.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:25.0,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.1.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:25.0,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.2.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:25.0,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.3.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:50.0,&#34;day&#34;:&#34;2026-12-01&#34;,&#34;date&#34;:&#34;Dec 1, 2026&#34;,&#34;label&#34;:&#34;0.4.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:75.0,&#34;day&#34;:&#34;2026-12-02&#34;,&#34;date&#34;:&#34;Dec 2, 2026&#34;,&#34;label&#34;:&#34;0.4.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:100,&#34;day&#34;:&#34;2026-12-03&#34;,&#34;date&#34;:&#34;Dec 3, 2026&#34;,&#34;label&#34;:&#34;0.4.2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:100,&#34;day&#34;:&#34;2026-12-03&#34;,&#34;date&#34;:&#34;Dec 3, 2026&#34;,&#34;label&#34;:&#34;0.5.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:100,&#34;date&#34;:&#34;Dec 3, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
+      aria-label="8 releases since November 2026; use the arrow keys to step through them">
       <span class="sphinx-timeline-line"></span>
-<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 25.0%"></span><span class="sphinx-timeline-tick" style="left: 25.0%"></span><span class="sphinx-timeline-tick" style="left: 25.0%"></span><span class="sphinx-timeline-tick" style="left: 50.0%"></span><span class="sphinx-timeline-tick" style="left: 75.0%"></span><span class="sphinx-timeline-tick" style="left: 100%"></span><span class="sphinx-timeline-commit" style="left: 100%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 25.0%"></span><span class="sphinx-timeline-tick" style="left: 25.0%"></span><span class="sphinx-timeline-tick" style="left: 25.0%"></span><span class="sphinx-timeline-tick" style="left: 50.0%"></span><span class="sphinx-timeline-tick" style="left: 75.0%"></span><span class="sphinx-timeline-tick" style="left: 100%"></span><span class="sphinx-timeline-tick" style="left: 100%"></span><span class="sphinx-timeline-commit" style="left: 100%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
     </div>
     <div class="sphinx-timeline-axis" aria-hidden="true">
       <span class="sphinx-timeline-end">Nov 2026</span>
@@ -107,7 +108,7 @@ js_includes:
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
     <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a></dd></div><div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-aubergine">doxtr-html-theme-aubergine</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>doxtr</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-core">doxtr-pdf-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-aubergine">doxtr-html-theme-aubergine</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+14 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/doxtr-doto">doxtr-doto</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-core">doxtr-epub-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-aubergine">doxtr-epub-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-aubergine">doxtr-pdf-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-aubergine">doxtr-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-music">doxtr-music</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-d2">doxtr-d2</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-roadmap">doxtr-roadmap</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-solarized">doxtr-theme-solarized</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-xlink">doxtr-xlink</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-asciidoc">doxtr-asciidoc</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-drawio">doxtr-drawio</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-rag">doxtr-rag</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-hugo">doxtr-hugo</a></span></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a></dd></div><div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-aubergine">doxtr-html-theme-aubergine</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>doxtr</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-core">doxtr-pdf-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-aubergine">doxtr-html-theme-aubergine</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+16 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/doxtr-doto">doxtr-doto</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-core">doxtr-epub-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-aubergine">doxtr-epub-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-aubergine">doxtr-pdf-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-aubergine">doxtr-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-music">doxtr-music</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-d2">doxtr-d2</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-roadmap">doxtr-roadmap</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-solarized">doxtr-theme-solarized</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-xlink">doxtr-xlink</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-asciidoc">doxtr-asciidoc</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-drawio">doxtr-drawio</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-rag">doxtr-rag</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-hugo">doxtr-hugo</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-data-core">doxtr-data-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-smart-table">doxtr-smart-table</a></span></dd></div>    </dl>
   </section>
 
 
@@ -118,79 +119,79 @@ js_includes:
   <ul class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-summary">Read the Docs theme for Sphinx</p>
       <p class="sphinx-chips">
       </p>
-      <p class="sphinx-summary">Read the Docs theme for Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.4M<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Theme</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>2.9</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-summary">A clean customisable Sphinx documentation theme.</p>
       <p class="sphinx-chips">
       </p>
-      <p class="sphinx-summary">A clean customisable Sphinx documentation theme.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.5M<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Theme</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>6.4</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <p class="sphinx-chips">
       </p>
-      <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.4M<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Theme</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>7.5</dd></div>
         <div><dt>Released</dt><dd>Dec 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-basic-ng">sphinx-basic-ng</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-basic-ng">sphinx-basic-ng</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-summary">A modern skeleton for Sphinx themes.</p>
       <p class="sphinx-chips">
       </p>
-      <p class="sphinx-summary">A modern skeleton for Sphinx themes.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.4M<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Theme</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>2.0</dd></div>
         <div><dt>Released</dt><dd>Jul 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <p class="sphinx-chips">
       </p>
-      <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>876k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Theme</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-dark-mode">sphinx-rtd-dark-mode</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-rtd-dark-mode">sphinx-rtd-dark-mode</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Themes</span>      </p>
       <p class="sphinx-summary">Dark mode for the Sphinx Read the Docs theme.</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes" data-cat="themes">Themes</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>199.2k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
     </li>
@@ -214,7 +215,7 @@ js_includes:
   "codeRepository": "https://github.com/doxtr/doxtr-html-theme-core",
   "url": "https://pypi.org/project/doxtr-html-theme-core/",
   "license": "MIT",
-  "version": "0.4.2",
+  "version": "0.5.0",
   "dateModified": "2026-12-03",
   "keywords": [
     "Sphinx",

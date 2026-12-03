@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: "scverse-doc - Sphinx theme"
-title_override: "scverse-doc"  # the type is in the breadcrumb
+title_override: "scverse-doc"
 description: "Scverse documentation theme and utilities."
 js_includes:
   - sphinxWeekly.js
@@ -14,7 +16,6 @@ js_includes:
 <section class="sphinx-prose sphinx-pkg">
 <p class="sphinx-lede">Scverse documentation theme and utilities.</p>  <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About scverse-doc">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
 <a class="sphinx-head-link" href="https://scverse-doc.readthedocs.io/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/scverse/scverse-doc" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/scverse-doc/" target="_blank" rel="noopener">PyPI</a>
     </div>
@@ -22,7 +23,7 @@ js_includes:
       <div><dt>Type</dt><dd>Theme</dd></div>
 <div><dt>Latest</dt><dd>0.6.1<small>Dec 1, 2026</small></dd></div><div><dt>First release</dt><dd>Oct 2026<small>16 releases</small></dd></div>      <div><dt>Downloads</dt><dd>7.9k<small>last 30 days</small></dd></div>
 <div><dt>License</dt><dd>MPL-2.0</dd></div><div><dt>GitHub</dt><dd>4 <a class="fancy-link" href="https://github.com/scverse/scverse-doc/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/scverse/scverse-doc/pulls" rel="noopener">PRs</a>
-        <small>0 <a class="fancy-link" href="https://github.com/scverse/scverse-doc/forks" rel="noopener">forks</a> &middot; last commit Dec 1, 2026</small></dd></div>    </dl>
+        <small>1 <a class="fancy-link" href="https://github.com/scverse/scverse-doc/forks" rel="noopener">fork</a> &middot; last commit Dec 1, 2026</small></dd></div>    </dl>
 <div class="sphinx-pkg-block"><h2>Categories</h2><p class="sphinx-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a></p></div>  </aside>
   <div class="sphinx-pkg-main">
 
@@ -130,79 +131,79 @@ js_includes:
   <ul class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-summary">Read the Docs theme for Sphinx</p>
       <p class="sphinx-chips">
       </p>
-      <p class="sphinx-summary">Read the Docs theme for Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>6.4M<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Theme</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>2.9</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-summary">A clean customisable Sphinx documentation theme.</p>
       <p class="sphinx-chips">
       </p>
-      <p class="sphinx-summary">A clean customisable Sphinx documentation theme.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.5M<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Theme</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>6.4</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <p class="sphinx-chips">
       </p>
-      <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.4M<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Theme</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>7.5</dd></div>
         <div><dt>Released</dt><dd>Dec 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-basic-ng">sphinx-basic-ng</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-basic-ng">sphinx-basic-ng</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-summary">A modern skeleton for Sphinx themes.</p>
       <p class="sphinx-chips">
       </p>
-      <p class="sphinx-summary">A modern skeleton for Sphinx themes.</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>2.4M<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Theme</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>2.0</dd></div>
         <div><dt>Released</dt><dd>Jul 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
+      <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <p class="sphinx-chips">
       </p>
-      <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>876k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Theme</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/sphinx-rtd-dark-mode">sphinx-rtd-dark-mode</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-rtd-dark-mode">sphinx-rtd-dark-mode</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
-      <p class="sphinx-chips">
-<span class="sphinx-chip sphinx-chip-cat">Themes</span>      </p>
       <p class="sphinx-summary">Dark mode for the Sphinx Read the Docs theme.</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes" data-cat="themes">Themes</a>      </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>199.2k<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>Extension</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
     </li>

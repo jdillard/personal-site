@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: "babel - Sphinx dependency"
-title_override: "babel"  # the type is in the breadcrumb
+title_override: "babel"
 description: "Internationalization utilities"
 js_includes:
   - sphinxWeekly.js
@@ -14,15 +16,14 @@ js_includes:
 <section class="sphinx-prose sphinx-pkg">
 <p class="sphinx-lede">Internationalization utilities</p>  <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About babel">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
 <a class="sphinx-head-link" href="https://babel.pocoo.org/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/python-babel/babel" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/babel/" target="_blank" rel="noopener">PyPI</a>
     </div>
     <dl class="sphinx-pkg-facts">
       <div><dt>Type</dt><dd>Dependency</dd></div>
 <div><dt>Latest</dt><dd>2.19.0<small>Nov 24, 2026</small></dd></div><div><dt>First release</dt><dd>Mar 2011<small>39 releases</small></dd></div>      <div><dt>Downloads</dt><dd>126.9M<small>last 30 days</small></dd></div>
-<div><dt>License</dt><dd>BSD-3-Clause</dd></div><div><dt>GitHub</dt><dd>165 <a class="fancy-link" href="https://github.com/python-babel/babel/issues" rel="noopener">issues</a> &middot; 136 <a class="fancy-link" href="https://github.com/python-babel/babel/pulls" rel="noopener">PRs</a>
-        <small>587 <a class="fancy-link" href="https://github.com/python-babel/babel/forks" rel="noopener">forks</a> &middot; last commit Nov 30, 2026</small></dd></div>    </dl>
+<div><dt>License</dt><dd>BSD-3-Clause</dd></div><div><dt>GitHub</dt><dd>165 <a class="fancy-link" href="https://github.com/python-babel/babel/issues" rel="noopener">issues</a> &middot; 137 <a class="fancy-link" href="https://github.com/python-babel/babel/pulls" rel="noopener">PRs</a>
+        <small>588 <a class="fancy-link" href="https://github.com/python-babel/babel/forks" rel="noopener">forks</a> &middot; last commit Nov 30, 2026</small></dd></div>    </dl>
   </aside>
   <div class="sphinx-pkg-main">
 <p class="sphinx-note">Sphinx installs babel as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>

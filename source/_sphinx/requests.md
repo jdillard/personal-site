@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: "requests - Sphinx dependency"
-title_override: "requests"  # the type is in the breadcrumb
+title_override: "requests"
 description: "Python HTTP for Humans."
 js_includes:
   - sphinxWeekly.js
@@ -14,14 +16,13 @@ js_includes:
 <section class="sphinx-prose sphinx-pkg">
 <p class="sphinx-lede">Python HTTP for Humans.</p>  <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About requests">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
 <a class="sphinx-head-link" href="https://requests.readthedocs.io" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/psf/requests" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/requests/" target="_blank" rel="noopener">PyPI</a>
     </div>
     <dl class="sphinx-pkg-facts">
       <div><dt>Type</dt><dd>Dependency</dd></div>
 <div><dt>Latest</dt><dd>2.34.2<small>May 14, 2026</small></dd></div><div><dt>First release</dt><dd>Feb 2011<small>160 releases</small></dd></div>      <div><dt>Downloads</dt><dd>1496.7M<small>last 30 days</small></dd></div>
-<div><dt>License</dt><dd>Apache-2.0</dd></div><div><dt>GitHub</dt><dd>173 <a class="fancy-link" href="https://github.com/psf/requests/issues" rel="noopener">issues</a> &middot; 88 <a class="fancy-link" href="https://github.com/psf/requests/pulls" rel="noopener">PRs</a>
+<div><dt>License</dt><dd>Apache-2.0</dd></div><div><dt>GitHub</dt><dd>174 <a class="fancy-link" href="https://github.com/psf/requests/issues" rel="noopener">issues</a> &middot; 88 <a class="fancy-link" href="https://github.com/psf/requests/pulls" rel="noopener">PRs</a>
         <small>10.9k <a class="fancy-link" href="https://github.com/psf/requests/forks" rel="noopener">forks</a> &middot; last commit Nov 2, 2026</small></dd></div>    </dl>
   </aside>
   <div class="sphinx-pkg-main">

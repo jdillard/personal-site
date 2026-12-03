@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: "charset-normalizer - Sphinx dependency"
-title_override: "charset-normalizer"  # the type is in the breadcrumb
+title_override: "charset-normalizer"
 description: "The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet."
 js_includes:
   - sphinxWeekly.js
@@ -14,7 +16,6 @@ js_includes:
 <section class="sphinx-prose sphinx-pkg">
 <p class="sphinx-lede">The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.</p>  <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About charset-normalizer">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
 <a class="sphinx-head-link" href="https://charset-normalizer.readthedocs.io/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/jawah/charset_normalizer" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/charset-normalizer/" target="_blank" rel="noopener">PyPI</a>
     </div>

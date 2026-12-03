@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: "docutils - Sphinx dependency"
-title_override: "docutils"  # the type is in the breadcrumb
+title_override: "docutils"
 description: "Docutils -- Python Documentation Utilities"
 js_includes:
   - sphinxWeekly.js
@@ -14,7 +16,6 @@ js_includes:
 <section class="sphinx-prose sphinx-pkg">
 <p class="sphinx-lede">Docutils -- Python Documentation Utilities</p>  <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About docutils">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
 <a class="sphinx-head-link" href="https://docutils.sourceforge.io/docs/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://sourceforge.net/p/docutils/code/" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/docutils/" target="_blank" rel="noopener">PyPI</a>
     </div>

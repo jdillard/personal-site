@@ -2,8 +2,10 @@
 ### THIS FILE IS AUTO-GENERATED - DO NOT EDIT ###
 layout: page
 tool: sphinx
+masthead: Sphinx Ecosystem
+masthead_url: /sphinx/
 title: "packaging - Sphinx dependency"
-title_override: "packaging"  # the type is in the breadcrumb
+title_override: "packaging"
 description: "Core utilities for Python packages"
 js_includes:
   - sphinxWeekly.js
@@ -14,7 +16,6 @@ js_includes:
 <section class="sphinx-prose sphinx-pkg">
 <p class="sphinx-lede">Core utilities for Python packages</p>  <div class="sphinx-pkg-cols">
   <aside class="sphinx-pkg-side" aria-label="About packaging">
-    <a class="sphinx-pkg-back" href="/sphinx/">&larr; Sphinx ecosystem</a>
     <div class="sphinx-pkg-links">
 <a class="sphinx-head-link" href="https://packaging.pypa.io/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/pypa/packaging" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/packaging/" target="_blank" rel="noopener">PyPI</a>
     </div>
