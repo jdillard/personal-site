@@ -620,6 +620,18 @@ def test_sphinx_dependencies_get_unranked_pages(config):
     assert [p["slug"] for p in build.build_packages(config, rows, {}, {}, TODAY, None, deps)] == ["sphinx-ext"]
 
 
+def test_attach_scorecard():
+    pkgs = [{"github_url": "https://github.com/PradyunSG/furo"}, {"github_url": None}, {"github_url": "https://github.com/me/x"}]
+    scorecard = {"github.com/pradyunsg/furo": {"date": "2026-11-24", "score": 6.4, "checks": [
+        {"name": "Maintained", "score": 10, "reason": "30 commits"}, {"name": "Code-Review", "score": -1, "reason": "?"}]}}
+    build.attach_scorecard(pkgs, scorecard)
+    furo = pkgs[0]["scorecard"]
+    assert furo["score"] == 6.4 and furo["date"] == date(2026, 11, 24)
+    assert furo["url"] == "https://scorecard.dev/viewer/?uri=github.com/PradyunSG/furo"
+    assert [c["name"] for c in furo["checks"]] == ["Code-Review", "Maintained"]  # alphabetical
+    assert pkgs[1]["scorecard"] is None and pkgs[2]["scorecard"] is None  # off GitHub; not scanned
+
+
 def test_dependency_graph():
     def pkg(slug, requires=()):
         return {"name": slug, "slug": slug, "version": "1.0", "requires": list(requires), "skipped": []}
@@ -767,6 +779,9 @@ def test_package_trend():
     alone = build.package_trend(pkg("solo", 10, [1, 2, 3]))
     assert [s["slug"] for s in alone["series"]] == ["solo"] and "use it" not in alone["label"]
     assert build.package_trend(pkg("none", 10, None, users)) is None
+    # a Sphinx dependency (docutils) charts only itself
+    dep = {**pkg("docutils", 10**6, [5, 6, 7], users), "dependency": True}
+    assert [s["slug"] for s in build.package_trend(dep)["series"]] == ["docutils"]
 
 
 def test_same_owner(config):

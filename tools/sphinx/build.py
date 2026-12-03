@@ -912,6 +912,9 @@ def package_trend(pkg):
     install of one also installs it) on the same scale. None without data."""
     if not pkg.get("weekly"):
         return None
+    # a Sphinx dependency's ecosystem users are a small part of its downloads: just its own line
+    if pkg.get("dependency"):
+        return trend_chart([pkg], pkg["weekly"]["label"])
     users = sorted((p for p in pkg["used_by"] if p.get("weekly")),
                    key=lambda p: (-p["downloads"], p["slug"]))[:TREND_TOP - 1]
     label = pkg["weekly"]["label"]
@@ -1083,6 +1086,24 @@ def load_raw(raw_dir):
     return metadata, read("downloads.json", {}), read("github.json", {}), fetched
 
 
+def load_scorecard(raw_dir):
+    path = raw_dir / "scorecard.json"
+    return json.loads(path.read_text()) if path.exists() else {}
+
+
+def attach_scorecard(packages, scorecard):
+    """Each package's OpenSSF Scorecard result from download.py, by its GitHub repository: the
+    overall score, and each check's score (-1, shown as "?", means it couldn't be scored)."""
+    for pkg in packages:
+        url = pkg.get("github_url") or ""
+        result = scorecard.get(url.removeprefix("https://").lower()) if url else None
+        pkg["scorecard"] = result and {
+            "score": result["score"], "date": date.fromisoformat(result["date"][:10]),
+            "url": f"https://scorecard.dev/viewer/?uri={url.removeprefix('https://')}",
+            "checks": sorted(result["checks"], key=lambda c: c["name"]),
+        }
+
+
 def load_deps(raw_dir):
     path = raw_dir / "sphinx_deps.json"
     return json.loads(path.read_text()) if path.exists() else None
@@ -1112,6 +1133,7 @@ def main():
     deps = load_deps(args.raw)
     packages = build_packages(config, metadata, downloads, github, today, inactive, deps, dependencies)
     attach_weekly(packages + dependencies, load_weekly(args.raw))
+    attach_scorecard(packages + dependencies, load_scorecard(args.raw))
     render(packages, config, args.out, generated, history_series(load_history(args.raw), today), inactive,
            deps, dependencies)
     print(f"{len(packages)} packages, {sum(p['indexable'] for p in packages)} indexable, "

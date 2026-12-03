@@ -2892,6 +2892,82 @@ a.sphinx-chip-cat:hover {
     color: #888;
 }
 
+// package page OpenSSF Scorecard card: overall score beside what it measures, then a bar per check
+.sphinx-prose .sphinx-scorecard-card {
+    margin-top: 2.75rem;
+}
+
+.sphinx-prose .sphinx-scorecard-card .avy-layer-title {
+    margin: 0;
+    font-size: .85rem;
+    border-bottom: 0;
+}
+
+.sphinx-ossf-head {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: .75rem;
+}
+
+.sphinx-ossf-head .sphinx-score-total {
+    margin: 0;
+}
+
+.sphinx-ossf-about {
+    margin: 0;
+    font-size: .85rem;
+    line-height: 1.45;
+    color: #555;
+}
+
+.sphinx-ossf-checks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .1rem 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    @media (max-width: 600px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.sphinx-ossf-checks li {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr 1.5rem;
+    align-items: center;
+    gap: .5rem;
+    padding: .2rem 0;
+    font-size: .8rem;
+    border-bottom: 1px solid #eee;
+    cursor: help;
+}
+
+.sphinx-ossf-name {
+    white-space: nowrap;
+    color: #444;
+}
+
+.sphinx-ossf-bar {
+    height: .45rem;
+    background: #eee;
+}
+
+.sphinx-ossf-bar > span {
+    display: block;
+    height: 100%;
+    background: #666;
+}
+
+.sphinx-ossf-value {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    color: #333;
+}
+
 // package page Related card: a row of package chips per relation
 .sphinx-related-rows {
     margin: 0;

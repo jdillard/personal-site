@@ -54,6 +54,19 @@ HAVING LOGICAL_OR(ARRAY_TO_STRING(classifiers, '|') LIKE '%Framework :: Sphinx%'
     OR project IN UNNEST(@extra)
 """
 
+# OpenSSF Scorecard's weekly scan of ~1M repos (mostly GitHub), latest result per repo. Only the
+# check names, scores and reasons are read: BigQuery bills by the (nested) columns selected,
+# and each check's long `details` would be most of the bytes.
+SCORECARD_SQL = """
+SELECT LOWER(repo.name) AS repo, date, score,
+  ARRAY(SELECT AS STRUCT c.name, c.score, c.reason FROM UNNEST(checks) AS c) AS checks
+FROM `openssf.scorecardcron.scorecard-v2_latest`
+WHERE LOWER(repo.name) IN UNNEST(@repos)
+"""
+# a new table to this pipeline: its own small cap, and over it (or on any error) the step is
+# skipped rather than failing the run
+SCORECARD_MAX_GB = float(os.environ.get("SPHINX_SCORECARD_MAX_GB", "10"))
+
 # public, read-only demo endpoint behind clickpy.clickhouse.com
 CLICKHOUSE_URL = "https://sql-clickhouse.clickhouse.com/?user=demo"
 # the last 52 full weeks, leaving out the current partial one so the charts show the trend
@@ -77,7 +90,7 @@ FORMAT JSONEachRow
 """
 
 
-def run_query(client, sql, params, dry_run):
+def run_query(client, sql, params, dry_run, max_gb=None):
     from google.cloud import bigquery
 
     config = bigquery.QueryJobConfig(query_parameters=params, dry_run=True, use_query_cache=False)
@@ -86,15 +99,36 @@ def run_query(client, sql, params, dry_run):
     print(f"  estimate: {gb:,.1f} GB (upper bound; clustering can cut the billed amount)")
     if dry_run:
         return None
-    if gb > MAX_GB:
-        sys.exit(f"  refusing: estimate is over SPHINX_MAX_GB={MAX_GB:g}")
+    limit = MAX_GB if max_gb is None else max_gb
+    if gb > limit:
+        sys.exit(f"  refusing: estimate is over {limit:g} GB")
 
     config = bigquery.QueryJobConfig(query_parameters=params,
-                                     maximum_bytes_billed=int(MAX_GB * 1e9))
+                                     maximum_bytes_billed=int(limit * 1e9))
     job = client.query(sql, job_config=config)
     rows = [dict(row) for row in job.result()]
     print(f"  billed: {(job.total_bytes_billed or 0) / 1e9:,.1f} GB, {len(rows)} rows")
     return rows
+
+
+def fetch_scorecard(client, repos, dry_run):
+    """OpenSSF Scorecard results for the packages' repositories ("github.com/owner/name"), as
+    {repo: {"date", "score", "checks": [{"name", "score", "reason"}]}}; None if skipped."""
+    from google.cloud import bigquery
+
+    print("scorecard query")
+    params = [bigquery.ArrayQueryParameter("repos", "STRING", sorted(repos))]
+    try:
+        rows = run_query(client, SCORECARD_SQL, params, dry_run, max_gb=SCORECARD_MAX_GB)
+    except (SystemExit, Exception) as error:  # noqa: BLE001 - optional data; never fail the run
+        print(f"  scorecard skipped: {error}")
+        return None
+    if rows is None:
+        return None
+    out = {row["repo"]: {"date": str(row["date"]), "score": row["score"],
+                         "checks": [dict(c) for c in row["checks"]]} for row in rows}
+    print(f"  scorecard: {len(out)} of {len(repos)} repositories scanned")
+    return out
 
 
 def fetch_metadata(client, extra, dry_run):
@@ -403,6 +437,8 @@ def main():
         if metadata is not None:
             write("metadata.json", metadata)
         if args.dry_run:
+            # the estimate doesn't depend on which repos are asked for
+            fetch_scorecard(client, [], True)
             return
 
     metadata = drop_deleted(metadata)
@@ -417,6 +453,10 @@ def main():
                 for p in deps["packages"] if p["slug"] in dep_slugs]
     repos = {repo for row in metadata + dep_rows if (repo := package_repo(row, overrides))}
     write("github.json", fetch_github(repos))
+    if not args.skip_bigquery:
+        scorecard = fetch_scorecard(client, {f"github.com/{repo}" for repo in repos}, False)
+        if scorecard is not None:
+            write("scorecard.json", scorecard)
     history = fetch_history()
     if history is not None:
         write("history.json", history)

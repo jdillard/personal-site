@@ -136,6 +136,29 @@ robots: noindex
   </section>
   {% endif %}
 
+  {% if pkg.scorecard %}
+  {% set sc = pkg.scorecard %}
+  {# OpenSSF Scorecard's weekly scan of the source repository: security practices, not the package's code #}
+  <section class="sphinx-scorecard-card sphinx-chart avy-map-card avy-map-framed" aria-labelledby="openssf">
+    <h2 class="avy-layer-title" id="openssf">OpenSSF Scorecard</h2>
+    <span class="avy-map-tip">Scanned {{ sc.date.strftime("%b %-d, %Y") }}</span>
+    <div class="sphinx-ossf-head">
+      <p class="sphinx-score-total"><b>{{ "%.1f" | format(sc.score) }}</b><small>/10</small></p>
+      <p class="sphinx-ossf-about">How the source repository follows security practices (code review, pinned
+        dependencies, a security policy, ...), checked weekly by the
+        <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project. It doesn't
+        review the package's code. <a class="fancy-link" href="{{ sc.url }}" rel="noopener">Full report</a></p>
+    </div>
+    <ul class="sphinx-ossf-checks">
+      {% for c in sc.checks %}
+      <li title="{{ c.reason | e }}"><span class="sphinx-ossf-name">{{ c.name | replace("-", " ") }}</span>
+        <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: {{ [c.score, 0] | max * 10 }}%"></span></span>
+        <span class="sphinx-ossf-value">{{ c.score if c.score >= 0 else "?" }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   {# related packages as chips: the first `used_by_shown`, then a "+N more" toggle for the rest
      (a checkbox and CSS, so it works without JS) #}
   {% macro chips(id, items) -%}
