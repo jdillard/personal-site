@@ -698,6 +698,9 @@ def test_package_trend():
     assert [s["color"] for s in trend["series"]] == [1, 2, 3, 4, 5]
     assert [(e["name"], e["color"], e["series"]) for e in trend["legend"]] == \
         [("base", 1, [0]), ("Top dependents", "dep", [1, 2, 3, 4])]
+    # dependents start hidden, so the scale fits the package alone
+    assert trend["legend"][1]["hidden"] and [s["hidden"] for s in trend["series"]] == [False, True, True, True, True]
+    assert trend["peak"] == 60
     # all its dependents fit on the chart: just "Dependents"
     few = build.package_trend(pkg("few", 1000, [5, 5, 5], users[:2]))
     assert few["legend"][1]["name"] == "Dependents"

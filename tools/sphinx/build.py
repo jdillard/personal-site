@@ -801,21 +801,26 @@ def package_trend(pkg):
     # names each line
     deps = list(range(1, len(users) + 1))
     legend = [{"name": pkg["name"], "color": 1, "series": [0]},
+              # off at first: the chart opens on the package alone, filled, as without dependents
               {"name": "Top dependents" if len(pkg["used_by"]) > len(users) else "Dependents",
-               "color": "dep", "series": deps}]
+               "color": "dep", "series": deps, "hidden": True}]
     return trend_chart([pkg] + users, label, legend=legend)
 
 
 def trend_chart(top, label, colors=None, legend=None):
     """Paths and data for trend.html.j2: the packages' weekly downloads on one scale. `colors`
     picks each line's sphinx-trend-* class (default 1, 2, ...); `legend` groups lines under one
-    toggle as [{"name", "color", "series": [index, ...]}] (default one per line)."""
+    toggle as [{"name", "color", "series": [index, ...], "hidden"?}] (default one per line, all
+    shown); hidden lines start off, and the scale fits the rest. With one line showing, it's filled."""
     counts = [p["weekly"]["counts"] for p in top]
-    peak = max(max(series) for series in counts)
+    hidden = {n for entry in (legend or []) if entry.get("hidden") for n in entry["series"]}
+    peak = max(max(series) for n, series in enumerate(counts) if n not in hidden)
     colors = colors or list(range(1, len(top) + 1))
     series = [{"slug": p["slug"], "name": p["name"], "counts": c, "path": line_path(c, peak), "color": color}
               for p, c, color in zip(top, counts, colors)]
     legend = legend or [{"name": s["name"], "color": s["color"], "series": [n]} for n, s in enumerate(series)]
+    for n, s in enumerate(series):
+        s["hidden"] = n in hidden
     data = {"start": top[0]["weekly"]["start"].isoformat(), "peak": peak,
             "series": [{"name": s["name"], "counts": s["counts"], "color": s["color"]} for s in series]}
     return {"series": series, "legend": legend, "start": top[0]["weekly"]["start"], "peak": peak,

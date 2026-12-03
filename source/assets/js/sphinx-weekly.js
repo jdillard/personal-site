@@ -74,7 +74,13 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
   const legend = [...figure.querySelectorAll(".sphinx-trend-toggle")];
   const paths = [...figure.querySelectorAll(".sphinx-trend-line")];
   const [, , width, height] = figure.querySelector("svg").getAttribute("viewBox").split(" ").map(Number);
+  const area = figure.querySelector(".sphinx-trend-area");
+  // lines whose legend button starts off (a package page's dependents) start hidden
   const visible = data.series.map(() => true);
+  legend.forEach((button, n) => {
+    if (button.getAttribute("aria-pressed") !== "false") return;
+    (button.dataset.series ? button.dataset.series.split(",").map(Number) : [n]).forEach(i => { visible[i] = false; });
+  });
   let peak = data.peak;
   const last = data.series[0].counts.length - 1;
   const rule = marker(plot, "sphinx-weekly-rule");
@@ -163,9 +169,13 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
       paths[n].style.display = visible[n] ? "" : "none";
       if (visible[n]) paths[n].setAttribute("d", linePath(s.counts, peak, width, height));
     });
+    // fill under the first line only while it's the only one showing
+    const alone = visible[0] && visible.filter(Boolean).length === 1;
+    area.style.display = alone ? "" : "none";
+    if (alone) area.setAttribute("d", `${linePath(data.series[0].counts, peak, width, height)} L${width},${height} L0,${height} Z`);
   }
 
-  yTicks();
+  redraw();
   const current = scrub(plot, last, show);
   // each button shows or hides its lines (on package pages, one button covers all the dependents)
   legend.forEach((button, n) => button.addEventListener("click", () => {

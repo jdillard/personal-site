@@ -2588,8 +2588,10 @@ a.sphinx-chip-cat:hover {
 
 // package page timeline: a tick per release from the first to today (build.py's
 // release_timeline()), hover readout from js/sphinx-weekly.js
+// package page cards share one gap (the weekly downloads chart follows the score card)
 .sphinx-prose .sphinx-timeline,
-.sphinx-prose .sphinx-related {
+.sphinx-prose .sphinx-related,
+.sphinx-prose .sphinx-score-card + .sphinx-trend {
     margin-top: 2.75rem;
 }
 
