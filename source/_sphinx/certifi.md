@@ -16,41 +16,33 @@ js_includes:
   / <span>Dependency</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">Python package for providing Mozilla&#x27;s CA Bundle.</p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://github.com/certifi/python-certifi" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/certifi/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 2 <a class="fancy-link" href="https://github.com/certifi/python-certifi/issues" rel="noopener">issues</a> &middot; 3 <a class="fancy-link" href="https://github.com/certifi/python-certifi/pulls" rel="noopener">PRs</a> &middot; 318 <a class="fancy-link" href="https://github.com/certifi/python-certifi/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs certifi as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">Python package for providing Mozilla&#x27;s CA Bundle.</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About certifi">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://github.com/certifi/python-certifi" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/certifi/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>2026.11.20<small>Nov 20, 2026</small></dd></div><div><dt>First release</dt><dd>Dec 2011<small>79 releases</small></dd></div>      <div><dt>Downloads</dt><dd>1747.3M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>MPL-2.0</dd></div><div><dt>Python</dt><dd>3.7 – 3.15</dd></div><div><dt>GitHub</dt><dd>2 <a class="fancy-link" href="https://github.com/certifi/python-certifi/issues" rel="noopener">issues</a> &middot; 3 <a class="fancy-link" href="https://github.com/certifi/python-certifi/pulls" rel="noopener">PRs</a>
+        <small>318 <a class="fancy-link" href="https://github.com/certifi/python-certifi/forks" rel="noopener">forks</a> &middot; last commit Nov 20, 2026</small></dd></div>    </dl>
+  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs certifi as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:463976356,&#34;series&#34;:[{&#34;name&#34;:&#34;certifi&#34;,&#34;counts&#34;:[230719789,224372606,222382779,176700435,191926281,234901442,255795414,234506942,241182831,255387250,274937883,266004293,306781518,303917311,290378289,302073936,319534035,308207805,315660432,357584925,366701752,354998740,363509297,379097993,393342383,373254426,385995594,393166743,401059060,403025479,399202145,408141778,409206476,422583564,440733147,458135655,463976356,460818043,319478607,285040269,290884077,295126575,301305236,324799326,337859273,346438170,396256448,413459625,417143419,391815833,401744721,400189926],&#34;color&#34;:1},{&#34;name&#34;:&#34;requests&#34;,&#34;counts&#34;:[229706760,223216953,222291610,180039749,196836399,226657668,250743438,228836954,234989271,247757698,270580609,262319746,288384636,284212493,275554721,282476602,312659390,316211334,324161984,359828439,355998472,340432365,347738490,383884827,387198993,364748664,376590243,386756140,380719003,382797713,386167708,389020852,390031230,391132303,409271848,427531072,428875814,427108009,299721543,269191357,272490058,276981125,280602763,303491815,311944033,319456569,327989427,355154593,362405144,343763275,351312391,329990310],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinx-prompt&#34;,&#34;counts&#34;:[172583,153539,138436,100338,163689,234484,166621,154376,167684,165518,163040,189633,168212,172911,191860,216315,203471,192727,187036,225204,227647,200230,201044,200211,240139,188126,203138,208281,222429,224379,183510,201958,216028,206724,204189,201288,195201,189981,130858,122510,103018,100734,91683,102034,103696,97121,112205,111985,98332,93881,95387,104526],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphobjinv&#34;,&#34;counts&#34;:[22850,24554,21646,9353,22848,20892,24250,21248,23573,26880,26464,21482,24031,23102,26085,25816,29409,25448,27149,29060,37637,25656,29571,31404,37923,34595,42299,43468,33305,32119,36283,30575,34468,41954,38145,32282,33831,29391,23370,22035,21362,22943,24432,27678,24282,31366,25554,27825,26436,31858,32011,27243],&#34;color&#34;:4},{&#34;name&#34;:&#34;t-doc-common&#34;,&#34;counts&#34;:[767,732,627,231,205,888,387,882,250,519,674,1518,300,511,309,534,367,371,218,651,1288,446,476,1048,890,1025,918,1317,1413,1206,730,756,489,1311,671,1108,1179,239,1765,683,1016,841,385,1379,1129,228,1540,268,627,671,1200,1341],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:463976356,&#34;series&#34;:[{&#34;name&#34;:&#34;certifi&#34;,&#34;counts&#34;:[230719789,224372606,222382779,176700435,191926281,234901442,255795414,234506942,241182831,255387250,274937883,266004293,306781518,303917311,290378289,302073936,319534035,308207805,315660432,357584925,366701752,354998740,363509297,379097993,393342383,373254426,385995594,393166743,401059060,403025479,399202145,408141778,409206476,422583564,440733147,458135655,463976356,460818043,319478607,285040269,290884077,295126575,301305236,324799326,337859273,346438170,396256448,413459625,417143419,391815833,401744721,400189926],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select dependents to compare</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide certifi"><span class="sphinx-chart-swatch sphinx-trend-1"></span> certifi</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1,2,3,4" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
-    </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">464M</span></div>
-      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 464M the week of Aug 9, 2026. Also shows weekly downloads of packages that use it: requests, sphinx-prompt, sphobjinv, t-doc-common.">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 464M the week of Aug 9, 2026.">
         <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,62.3 L11.8,63.9 L23.5,64.4 L35.3,75.8 L47.1,72.0 L58.8,61.3 L70.6,56.0 L82.4,61.4 L94.1,59.7 L105.9,56.1 L117.6,51.3 L129.4,53.5 L141.2,43.3 L152.9,44.0 L164.7,47.4 L176.5,44.5 L188.2,40.1 L200.0,42.9 L211.8,41.1 L223.5,30.6 L235.3,28.3 L247.1,31.2 L258.8,29.1 L270.6,25.2 L282.4,21.7 L294.1,26.7 L305.9,23.5 L317.6,21.7 L329.4,19.7 L341.2,19.2 L352.9,20.2 L364.7,18.0 L376.5,17.7 L388.2,14.3 L400.0,9.8 L411.8,5.5 L423.5,4.0 L435.3,4.8 L447.1,40.1 L458.8,48.7 L470.6,47.3 L482.4,46.2 L494.1,44.7 L505.9,38.8 L517.6,35.5 L529.4,33.4 L541.2,20.9 L552.9,16.6 L564.7,15.7 L576.5,22.0 L588.2,19.6 L600.0,19.9 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,62.3 L11.8,63.9 L23.5,64.4 L35.3,75.8 L47.1,72.0 L58.8,61.3 L70.6,56.0 L82.4,61.4 L94.1,59.7 L105.9,56.1 L117.6,51.3 L129.4,53.5 L141.2,43.3 L152.9,44.0 L164.7,47.4 L176.5,44.5 L188.2,40.1 L200.0,42.9 L211.8,41.1 L223.5,30.6 L235.3,28.3 L247.1,31.2 L258.8,29.1 L270.6,25.2 L282.4,21.7 L294.1,26.7 L305.9,23.5 L317.6,21.7 L329.4,19.7 L341.2,19.2 L352.9,20.2 L364.7,18.0 L376.5,17.7 L388.2,14.3 L400.0,9.8 L411.8,5.5 L423.5,4.0 L435.3,4.8 L447.1,40.1 L458.8,48.7 L470.6,47.3 L482.4,46.2 L494.1,44.7 L505.9,38.8 L517.6,35.5 L529.4,33.4 L541.2,20.9 L552.9,16.6 L564.7,15.7 L576.5,22.0 L588.2,19.6 L600.0,19.9" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,62.6 L11.8,64.2 L23.5,64.4 L35.3,75.0 L47.1,70.8 L58.8,63.3 L70.6,57.3 L82.4,62.8 L94.1,61.2 L105.9,58.1 L117.6,52.4 L129.4,54.4 L141.2,47.9 L152.9,48.9 L164.7,51.1 L176.5,49.4 L188.2,41.8 L200.0,40.9 L211.8,39.0 L223.5,30.0 L235.3,31.0 L247.1,34.9 L258.8,33.1 L270.6,24.0 L282.4,23.2 L294.1,28.8 L305.9,25.8 L317.6,23.3 L329.4,24.8 L341.2,24.3 L352.9,23.5 L364.7,22.7 L376.5,22.5 L388.2,22.2 L400.0,17.7 L411.8,13.1 L423.5,12.8 L435.3,13.2 L447.1,45.1 L458.8,52.7 L470.6,51.9 L482.4,50.8 L494.1,49.8 L505.9,44.1 L517.6,42.0 L529.4,40.1 L541.2,38.0 L552.9,31.2 L564.7,29.4 L576.5,34.1 L588.2,32.2 L600.0,37.5" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,119.9 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,119.9 L188.2,119.9 L200.0,120.0 L211.8,120.0 L223.5,119.9 L235.3,119.9 L247.1,119.9 L258.8,119.9 L270.6,119.9 L282.4,119.9 L294.1,120.0 L305.9,119.9 L317.6,119.9 L329.4,119.9 L341.2,119.9 L352.9,120.0 L364.7,119.9 L376.5,119.9 L388.2,119.9 L400.0,119.9 L411.8,119.9 L423.5,120.0 L435.3,120.0 L447.1,120.0 L458.8,120.0 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,120.0 L517.6,120.0 L529.4,120.0 L541.2,120.0 L552.9,120.0 L564.7,120.0 L576.5,120.0 L588.2,120.0 L600.0,120.0" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-4" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,120.0 L211.8,120.0 L223.5,120.0 L235.3,120.0 L247.1,120.0 L258.8,120.0 L270.6,120.0 L282.4,120.0 L294.1,120.0 L305.9,120.0 L317.6,120.0 L329.4,120.0 L341.2,120.0 L352.9,120.0 L364.7,120.0 L376.5,120.0 L388.2,120.0 L400.0,120.0 L411.8,120.0 L423.5,120.0 L435.3,120.0 L447.1,120.0 L458.8,120.0 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,120.0 L517.6,120.0 L529.4,120.0 L541.2,120.0 L552.9,120.0 L564.7,120.0 L576.5,120.0 L588.2,120.0 L600.0,120.0" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-5" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,120.0 L211.8,120.0 L223.5,120.0 L235.3,120.0 L247.1,120.0 L258.8,120.0 L270.6,120.0 L282.4,120.0 L294.1,120.0 L305.9,120.0 L317.6,120.0 L329.4,120.0 L341.2,120.0 L352.9,120.0 L364.7,120.0 L376.5,120.0 L388.2,120.0 L400.0,120.0 L411.8,120.0 L423.5,120.0 L435.3,120.0 L447.1,120.0 L458.8,120.0 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,120.0 L517.6,120.0 L529.4,120.0 L541.2,120.0 L552.9,120.0 L564.7,120.0 L576.5,120.0 L588.2,120.0 L600.0,120.0" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
-<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">      <p>Installing a package also installs the packages it depends on, so each download of a dependent usually
-        means a download of this package too. The other lines are up to 4 of its most downloaded
-        dependents here; Used by below lists them all. When they rise, this package tends to rise with them, so part of
-        its downloads come from people who installed something else.</p>
-      <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
-        direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
-</div></details>  </figure>
+  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
@@ -70,6 +62,10 @@ js_includes:
   </section>
 
 
+
+
+  </div>
+  </div>
 
 
   <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

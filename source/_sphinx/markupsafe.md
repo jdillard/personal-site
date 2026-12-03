@@ -16,41 +16,33 @@ js_includes:
   / <span>Dependency</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">Safely add untrusted strings to HTML/XML markup.</p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://markupsafe.palletsprojects.com/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/pallets/markupsafe" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/markupsafe/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 2 <a class="fancy-link" href="https://github.com/pallets/markupsafe/issues" rel="noopener">issues</a> &middot; 4 <a class="fancy-link" href="https://github.com/pallets/markupsafe/pulls" rel="noopener">PRs</a> &middot; 206 <a class="fancy-link" href="https://github.com/pallets/markupsafe/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs MarkupSafe as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">Safely add untrusted strings to HTML/XML markup.</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About MarkupSafe">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://markupsafe.palletsprojects.com/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/pallets/markupsafe" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/markupsafe/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>3.0.4<small>Oct 2, 2026</small></dd></div><div><dt>First release</dt><dd>Jun 2010<small>37 releases</small></dd></div>      <div><dt>Downloads</dt><dd>857.4M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>BSD-3-Clause</dd></div><div><dt>GitHub</dt><dd>2 <a class="fancy-link" href="https://github.com/pallets/markupsafe/issues" rel="noopener">issues</a> &middot; 4 <a class="fancy-link" href="https://github.com/pallets/markupsafe/pulls" rel="noopener">PRs</a>
+        <small>206 <a class="fancy-link" href="https://github.com/pallets/markupsafe/forks" rel="noopener">forks</a> &middot; last commit Oct 3, 2026</small></dd></div>    </dl>
+  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs MarkupSafe as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:211846598,&#34;series&#34;:[{&#34;name&#34;:&#34;MarkupSafe&#34;,&#34;counts&#34;:[103945927,100422632,97148187,73378886,71295838,98383677,101749997,100925874,104671693,111328982,115448478,112307735,119239559,124824273,130851614,135825179,139110139,132819377,134927545,144029190,150609315,150280041,150822486,153094277,163076181,153808865,167494404,178530297,171008468,173596402,165218786,171895397,181323686,179755341,188657716,205026400,201313630,201001942,152851420,140237492,138263616,137453530,140960683,162101930,179913246,179658332,182634221,204113322,211846598,196585246,199295473,187137302],&#34;color&#34;:1},{&#34;name&#34;:&#34;Jinja2&#34;,&#34;counts&#34;:[93844268,92761400,88451005,65722623,64172528,88199610,91510092,90355183,94485483,100037493,103741627,101165744,107243301,111902954,116761277,121318465,124142092,120126071,122622877,130857123,137357496,137033232,136404667,137749363,146237431,139040361,151004473,162337095,155375838,157843096,150113670,155764037,163424164,161506934,169218654,184509145,179706047,179463354,135511184,124136877,121864152,120322742,122212121,138964380,146623176,148097143,150642642,171729657,178196374,163444762,164784238,154303421],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinx-immaterial&#34;,&#34;counts&#34;:[27822,32624,35261,20303,15249,28218,50827,49390,49648,43396,45781,39339,41097,35090,42096,36119,39796,41033,33576,50230,50236,52751,38065,47035,54786,38007,49157,54294,60912,61719,70149,77276,57621,56639,41260,38706,42699,35475,28237,28063,31665,24673,39574,31564,26643,31953,32201,32999,25323,25936,33376,29736],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinx-js&#34;,&#34;counts&#34;:[5312,4718,5440,2341,2051,4763,4718,4102,4049,3765,5506,5281,5379,4752,4887,4433,6249,5943,5350,8199,6557,7260,5865,5427,6099,5103,5226,5352,5708,6169,6059,5027,6278,6039,6228,5981,4593,5210,3586,3481,3570,3532,4790,4508,4802,4441,4213,4992,5465,4779,5494,6215],&#34;color&#34;:4},{&#34;name&#34;:&#34;t-doc-common&#34;,&#34;counts&#34;:[767,732,627,231,205,888,387,882,250,519,674,1518,300,511,309,534,367,371,218,651,1288,446,476,1048,890,1025,918,1317,1413,1206,730,756,489,1311,671,1108,1179,239,1765,683,1016,841,385,1379,1129,228,1540,268,627,671,1200,1341],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:211846598,&#34;series&#34;:[{&#34;name&#34;:&#34;MarkupSafe&#34;,&#34;counts&#34;:[103945927,100422632,97148187,73378886,71295838,98383677,101749997,100925874,104671693,111328982,115448478,112307735,119239559,124824273,130851614,135825179,139110139,132819377,134927545,144029190,150609315,150280041,150822486,153094277,163076181,153808865,167494404,178530297,171008468,173596402,165218786,171895397,181323686,179755341,188657716,205026400,201313630,201001942,152851420,140237492,138263616,137453530,140960683,162101930,179913246,179658332,182634221,204113322,211846598,196585246,199295473,187137302],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select dependents to compare</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide MarkupSafe"><span class="sphinx-chart-swatch sphinx-trend-1"></span> MarkupSafe</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1,2,3,4" title="Show or hide Top dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Top dependents</button></li>
-    </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">211.8M</span></div>
-      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 211.8M the week of Nov 1, 2026. Also shows weekly downloads of packages that use it: Jinja2, sphinx-immaterial, sphinx-js, t-doc-common.">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 211.8M the week of Nov 1, 2026.">
         <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,63.1 L11.8,65.0 L23.5,66.8 L35.3,79.8 L47.1,81.0 L58.8,66.1 L70.6,64.3 L82.4,64.7 L94.1,62.7 L105.9,59.0 L117.6,56.8 L129.4,58.5 L141.2,54.7 L152.9,51.7 L164.7,48.4 L176.5,45.6 L188.2,43.8 L200.0,47.3 L211.8,46.1 L223.5,41.1 L235.3,37.5 L247.1,37.7 L258.8,37.4 L270.6,36.2 L282.4,30.7 L294.1,35.8 L305.9,28.3 L317.6,22.2 L329.4,26.4 L341.2,24.9 L352.9,29.5 L364.7,25.9 L376.5,20.7 L388.2,21.6 L400.0,16.7 L411.8,7.7 L423.5,9.8 L435.3,9.9 L447.1,36.3 L458.8,43.2 L470.6,44.3 L482.4,44.7 L494.1,42.8 L505.9,31.2 L517.6,21.5 L529.4,21.6 L541.2,20.0 L552.9,8.2 L564.7,4.0 L576.5,12.4 L588.2,10.9 L600.0,17.5 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,63.1 L11.8,65.0 L23.5,66.8 L35.3,79.8 L47.1,81.0 L58.8,66.1 L70.6,64.3 L82.4,64.7 L94.1,62.7 L105.9,59.0 L117.6,56.8 L129.4,58.5 L141.2,54.7 L152.9,51.7 L164.7,48.4 L176.5,45.6 L188.2,43.8 L200.0,47.3 L211.8,46.1 L223.5,41.1 L235.3,37.5 L247.1,37.7 L258.8,37.4 L270.6,36.2 L282.4,30.7 L294.1,35.8 L305.9,28.3 L317.6,22.2 L329.4,26.4 L341.2,24.9 L352.9,29.5 L364.7,25.9 L376.5,20.7 L388.2,21.6 L400.0,16.7 L411.8,7.7 L423.5,9.8 L435.3,9.9 L447.1,36.3 L458.8,43.2 L470.6,44.3 L482.4,44.7 L494.1,42.8 L505.9,31.2 L517.6,21.5 L529.4,21.6 L541.2,20.0 L552.9,8.2 L564.7,4.0 L576.5,12.4 L588.2,10.9 L600.0,17.5" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,68.6 L11.8,69.2 L23.5,71.6 L35.3,84.0 L47.1,84.9 L58.8,71.7 L70.6,69.9 L82.4,70.5 L94.1,68.3 L105.9,65.2 L117.6,63.2 L129.4,64.6 L141.2,61.3 L152.9,58.7 L164.7,56.1 L176.5,53.6 L188.2,52.0 L200.0,54.2 L211.8,52.9 L223.5,48.3 L235.3,44.8 L247.1,45.0 L258.8,45.3 L270.6,44.6 L282.4,39.9 L294.1,43.9 L305.9,37.3 L317.6,31.1 L329.4,34.9 L341.2,33.6 L352.9,37.8 L364.7,34.7 L376.5,30.5 L388.2,31.6 L400.0,27.3 L411.8,19.0 L423.5,21.6 L435.3,21.7 L447.1,45.8 L458.8,52.0 L470.6,53.3 L482.4,54.1 L494.1,53.1 L505.9,43.9 L517.6,39.7 L529.4,38.9 L541.2,37.5 L552.9,26.0 L564.7,22.4 L576.5,30.5 L588.2,29.8 L600.0,35.5" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,120.0 L211.8,120.0 L223.5,120.0 L235.3,120.0 L247.1,120.0 L258.8,120.0 L270.6,120.0 L282.4,120.0 L294.1,120.0 L305.9,120.0 L317.6,120.0 L329.4,120.0 L341.2,120.0 L352.9,120.0 L364.7,120.0 L376.5,120.0 L388.2,120.0 L400.0,120.0 L411.8,120.0 L423.5,120.0 L435.3,120.0 L447.1,120.0 L458.8,120.0 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,120.0 L517.6,120.0 L529.4,120.0 L541.2,120.0 L552.9,120.0 L564.7,120.0 L576.5,120.0 L588.2,120.0 L600.0,120.0" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-4" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,120.0 L211.8,120.0 L223.5,120.0 L235.3,120.0 L247.1,120.0 L258.8,120.0 L270.6,120.0 L282.4,120.0 L294.1,120.0 L305.9,120.0 L317.6,120.0 L329.4,120.0 L341.2,120.0 L352.9,120.0 L364.7,120.0 L376.5,120.0 L388.2,120.0 L400.0,120.0 L411.8,120.0 L423.5,120.0 L435.3,120.0 L447.1,120.0 L458.8,120.0 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,120.0 L517.6,120.0 L529.4,120.0 L541.2,120.0 L552.9,120.0 L564.7,120.0 L576.5,120.0 L588.2,120.0 L600.0,120.0" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-5" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,120.0 L211.8,120.0 L223.5,120.0 L235.3,120.0 L247.1,120.0 L258.8,120.0 L270.6,120.0 L282.4,120.0 L294.1,120.0 L305.9,120.0 L317.6,120.0 L329.4,120.0 L341.2,120.0 L352.9,120.0 L364.7,120.0 L376.5,120.0 L388.2,120.0 L400.0,120.0 L411.8,120.0 L423.5,120.0 L435.3,120.0 L447.1,120.0 L458.8,120.0 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,120.0 L517.6,120.0 L529.4,120.0 L541.2,120.0 L552.9,120.0 L564.7,120.0 L576.5,120.0 L588.2,120.0 L600.0,120.0" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
-<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">      <p>Installing a package also installs the packages it depends on, so each download of a dependent usually
-        means a download of this package too. The other lines are up to 4 of its most downloaded
-        dependents here; Used by below lists them all. When they rise, this package tends to rise with them, so part of
-        its downloads come from people who installed something else.</p>
-      <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
-        direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
-</div></details>  </figure>
+  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
@@ -70,6 +62,10 @@ js_includes:
   </section>
 
 
+
+
+  </div>
+  </div>
 
 
   <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

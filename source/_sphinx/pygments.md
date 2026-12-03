@@ -16,41 +16,33 @@ js_includes:
   / <span>Dependency</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">Pygments is a syntax highlighting package written in Python.</p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://pygments.org/docs" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/pygments/pygments" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/pygments/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 442 <a class="fancy-link" href="https://github.com/pygments/pygments/issues" rel="noopener">issues</a> &middot; 418 <a class="fancy-link" href="https://github.com/pygments/pygments/pulls" rel="noopener">PRs</a> &middot; 986 <a class="fancy-link" href="https://github.com/pygments/pygments/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs Pygments as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">Pygments is a syntax highlighting package written in Python.</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About Pygments">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://pygments.org/docs" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/pygments/pygments" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/pygments/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>2.21.0<small>Aug 17, 2026</small></dd></div><div><dt>First release</dt><dd>Oct 2006<small>69 releases</small></dd></div>      <div><dt>Downloads</dt><dd>1231.6M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>BSD-2-Clause</dd></div><div><dt>Python</dt><dd>3.9 – 3.15</dd></div><div><dt>GitHub</dt><dd>442 <a class="fancy-link" href="https://github.com/pygments/pygments/issues" rel="noopener">issues</a> &middot; 419 <a class="fancy-link" href="https://github.com/pygments/pygments/pulls" rel="noopener">PRs</a>
+        <small>987 <a class="fancy-link" href="https://github.com/pygments/pygments/forks" rel="noopener">forks</a> &middot; last commit Sep 27, 2026</small></dd></div>    </dl>
+  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs Pygments as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:304337630,&#34;series&#34;:[{&#34;name&#34;:&#34;Pygments&#34;,&#34;counts&#34;:[102979028,103442989,111899787,99682157,91071234,117119440,117785395,114878137,110717858,162366221,151482320,116934281,136650219,150734811,163754553,169688845,178414600,191197802,196006116,216812355,235574811,234090077,228771769,237375376,263172376,261189618,282461714,284895847,292679155,288218663,282317211,282753669,283229066,273358519,304337630,303649367,291933315,301896718,226597982,216636814,210723373,206432045,218123427,230206744,245365730,258246032,260669621,267456041,280081304,285981778,288362248,274811819],&#34;color&#34;:1},{&#34;name&#34;:&#34;furo&#34;,&#34;counts&#34;:[555350,542992,550490,356772,330635,537305,553749,503735,539680,573428,576137,619425,632587,621449,601787,642450,662071,655785,615350,771648,795422,674146,658394,672777,714250,626298,632778,689898,699375,660395,592792,665185,695804,683379,734799,711797,701531,650372,491782,461252,504420,491555,482008,559058,569495,595506,608165,583603,584074,561019,558557,529116],&#34;color&#34;:2},{&#34;name&#34;:&#34;pydata-sphinx-theme&#34;,&#34;counts&#34;:[555613,535304,534659,313500,318143,546631,567199,529503,590760,625511,651069,668553,776204,764889,817369,861597,795621,714442,731733,860224,853539,759161,730153,771510,1005212,843058,894920,1002478,1012053,1001411,872443,951640,1101192,1136905,1126697,1143762,1101681,1092930,558314,461688,465102,460436,446675,494533,502925,503417,542996,562765,575486,534738,570346,535447],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinx-autodoc-typehints&#34;,&#34;counts&#34;:[1202104,1293044,1161107,758752,906721,1633933,1371267,1298867,1416002,1384299,1450507,1550530,1542454,1919001,2150622,2387863,2138324,2000341,1981451,2710363,2688057,2302992,2365890,2287196,2322992,1882784,2052073,2286315,2277021,2159402,2110996,2054083,2089091,2124532,2186408,2011556,2025366,2281939,880988,614642,563375,593076,505250,570106,469202,555919,642844,639873,517599,454597,486563,465337],&#34;color&#34;:4},{&#34;name&#34;:&#34;enum-tools&#34;,&#34;counts&#34;:[104753,73761,73993,59522,88855,99167,96849,95404,100395,102275,99716,130172,127238,126179,147713,150770,158250,162259,153650,222550,259304,219927,207467,207517,228647,215629,254707,300958,407751,310198,271395,313764,313741,327216,327071,301335,278953,279817,273265,463259,976135,215908,212794,222005,250233,307974,322731,300478,316692,300126,350114,318547],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:304337630,&#34;series&#34;:[{&#34;name&#34;:&#34;Pygments&#34;,&#34;counts&#34;:[102979028,103442989,111899787,99682157,91071234,117119440,117785395,114878137,110717858,162366221,151482320,116934281,136650219,150734811,163754553,169688845,178414600,191197802,196006116,216812355,235574811,234090077,228771769,237375376,263172376,261189618,282461714,284895847,292679155,288218663,282317211,282753669,283229066,273358519,304337630,303649367,291933315,301896718,226597982,216636814,210723373,206432045,218123427,230206744,245365730,258246032,260669621,267456041,280081304,285981778,288362248,274811819],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select dependents to compare</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide Pygments"><span class="sphinx-chart-swatch sphinx-trend-1"></span> Pygments</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1,2,3,4" title="Show or hide Top dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Top dependents</button></li>
-    </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">304.3M</span></div>
-      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 304.3M the week of Jul 26, 2026. Also shows weekly downloads of packages that use it: furo, pydata-sphinx-theme, sphinx-autodoc-typehints, enum-tools.">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 304.3M the week of Jul 26, 2026.">
         <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,80.7 L11.8,80.6 L23.5,77.3 L35.3,82.0 L47.1,85.3 L58.8,75.4 L70.6,75.1 L82.4,76.2 L94.1,77.8 L105.9,58.1 L117.6,62.3 L129.4,75.4 L141.2,67.9 L152.9,62.5 L164.7,57.6 L176.5,55.3 L188.2,52.0 L200.0,47.1 L211.8,45.3 L223.5,37.4 L235.3,30.2 L247.1,30.8 L258.8,32.8 L270.6,29.5 L282.4,19.7 L294.1,20.4 L305.9,12.3 L317.6,11.4 L329.4,8.4 L341.2,10.1 L352.9,12.4 L364.7,12.2 L376.5,12.0 L388.2,15.8 L400.0,4.0 L411.8,4.3 L423.5,8.7 L435.3,4.9 L447.1,33.6 L458.8,37.4 L470.6,39.7 L482.4,41.3 L494.1,36.9 L505.9,32.3 L517.6,26.5 L529.4,21.6 L541.2,20.6 L552.9,18.1 L564.7,13.2 L576.5,11.0 L588.2,10.1 L600.0,15.3 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,80.7 L11.8,80.6 L23.5,77.3 L35.3,82.0 L47.1,85.3 L58.8,75.4 L70.6,75.1 L82.4,76.2 L94.1,77.8 L105.9,58.1 L117.6,62.3 L129.4,75.4 L141.2,67.9 L152.9,62.5 L164.7,57.6 L176.5,55.3 L188.2,52.0 L200.0,47.1 L211.8,45.3 L223.5,37.4 L235.3,30.2 L247.1,30.8 L258.8,32.8 L270.6,29.5 L282.4,19.7 L294.1,20.4 L305.9,12.3 L317.6,11.4 L329.4,8.4 L341.2,10.1 L352.9,12.4 L364.7,12.2 L376.5,12.0 L388.2,15.8 L400.0,4.0 L411.8,4.3 L423.5,8.7 L435.3,4.9 L447.1,33.6 L458.8,37.4 L470.6,39.7 L482.4,41.3 L494.1,36.9 L505.9,32.3 L517.6,26.5 L529.4,21.6 L541.2,20.6 L552.9,18.1 L564.7,13.2 L576.5,11.0 L588.2,10.1 L600.0,15.3" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,119.8 L11.8,119.8 L23.5,119.8 L35.3,119.9 L47.1,119.9 L58.8,119.8 L70.6,119.8 L82.4,119.8 L94.1,119.8 L105.9,119.8 L117.6,119.8 L129.4,119.8 L141.2,119.8 L152.9,119.8 L164.7,119.8 L176.5,119.8 L188.2,119.7 L200.0,119.8 L211.8,119.8 L223.5,119.7 L235.3,119.7 L247.1,119.7 L258.8,119.7 L270.6,119.7 L282.4,119.7 L294.1,119.8 L305.9,119.8 L317.6,119.7 L329.4,119.7 L341.2,119.7 L352.9,119.8 L364.7,119.7 L376.5,119.7 L388.2,119.7 L400.0,119.7 L411.8,119.7 L423.5,119.7 L435.3,119.8 L447.1,119.8 L458.8,119.8 L470.6,119.8 L482.4,119.8 L494.1,119.8 L505.9,119.8 L517.6,119.8 L529.4,119.8 L541.2,119.8 L552.9,119.8 L564.7,119.8 L576.5,119.8 L588.2,119.8 L600.0,119.8" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,119.8 L11.8,119.8 L23.5,119.8 L35.3,119.9 L47.1,119.9 L58.8,119.8 L70.6,119.8 L82.4,119.8 L94.1,119.8 L105.9,119.8 L117.6,119.8 L129.4,119.7 L141.2,119.7 L152.9,119.7 L164.7,119.7 L176.5,119.7 L188.2,119.7 L200.0,119.7 L211.8,119.7 L223.5,119.7 L235.3,119.7 L247.1,119.7 L258.8,119.7 L270.6,119.7 L282.4,119.6 L294.1,119.7 L305.9,119.7 L317.6,119.6 L329.4,119.6 L341.2,119.6 L352.9,119.7 L364.7,119.6 L376.5,119.6 L388.2,119.6 L400.0,119.6 L411.8,119.6 L423.5,119.6 L435.3,119.6 L447.1,119.8 L458.8,119.8 L470.6,119.8 L482.4,119.8 L494.1,119.8 L505.9,119.8 L517.6,119.8 L529.4,119.8 L541.2,119.8 L552.9,119.8 L564.7,119.8 L576.5,119.8 L588.2,119.8 L600.0,119.8" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-4" d="M0.0,119.5 L11.8,119.5 L23.5,119.6 L35.3,119.7 L47.1,119.7 L58.8,119.4 L70.6,119.5 L82.4,119.5 L94.1,119.5 L105.9,119.5 L117.6,119.4 L129.4,119.4 L141.2,119.4 L152.9,119.3 L164.7,119.2 L176.5,119.1 L188.2,119.2 L200.0,119.2 L211.8,119.2 L223.5,119.0 L235.3,119.0 L247.1,119.1 L258.8,119.1 L270.6,119.1 L282.4,119.1 L294.1,119.3 L305.9,119.2 L317.6,119.1 L329.4,119.1 L341.2,119.2 L352.9,119.2 L364.7,119.2 L376.5,119.2 L388.2,119.2 L400.0,119.2 L411.8,119.2 L423.5,119.2 L435.3,119.1 L447.1,119.7 L458.8,119.8 L470.6,119.8 L482.4,119.8 L494.1,119.8 L505.9,119.8 L517.6,119.8 L529.4,119.8 L541.2,119.8 L552.9,119.8 L564.7,119.8 L576.5,119.8 L588.2,119.8 L600.0,119.8" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-5" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,119.9 L176.5,119.9 L188.2,119.9 L200.0,119.9 L211.8,119.9 L223.5,119.9 L235.3,119.9 L247.1,119.9 L258.8,119.9 L270.6,119.9 L282.4,119.9 L294.1,119.9 L305.9,119.9 L317.6,119.9 L329.4,119.8 L341.2,119.9 L352.9,119.9 L364.7,119.9 L376.5,119.9 L388.2,119.9 L400.0,119.9 L411.8,119.9 L423.5,119.9 L435.3,119.9 L447.1,119.9 L458.8,119.8 L470.6,119.6 L482.4,119.9 L494.1,119.9 L505.9,119.9 L517.6,119.9 L529.4,119.9 L541.2,119.9 L552.9,119.9 L564.7,119.9 L576.5,119.9 L588.2,119.9 L600.0,119.9" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
-<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">      <p>Installing a package also installs the packages it depends on, so each download of a dependent usually
-        means a download of this package too. The other lines are up to 4 of its most downloaded
-        dependents here; Used by below lists them all. When they rise, this package tends to rise with them, so part of
-        its downloads come from people who installed something else.</p>
-      <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
-        direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
-</div></details>  </figure>
+  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
@@ -70,6 +62,10 @@ js_includes:
   </section>
 
 
+
+
+  </div>
+  </div>
 
 
   <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

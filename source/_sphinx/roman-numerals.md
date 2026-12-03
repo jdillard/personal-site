@@ -16,11 +16,19 @@ js_includes:
   / <span>Dependency</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">Manipulate well-formed Roman numerals</p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://github.com/aa-turner/roman-numerals" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/roman-numerals/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 2 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/issues" rel="noopener">issues</a> &middot; 6 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/pulls" rel="noopener">PRs</a> &middot; 5 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs roman-numerals as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">Manipulate well-formed Roman numerals</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About roman-numerals">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://github.com/aa-turner/roman-numerals" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/roman-numerals/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>4.1.0<small>Dec 17, 2025</small></dd></div><div><dt>First release</dt><dd>May 2017<small>8 releases</small></dd></div>      <div><dt>Downloads</dt><dd>10.6M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>0BSD OR CC0-1.0</dd></div><div><dt>Python</dt><dd>3.10 – 3.15</dd></div><div><dt>GitHub</dt><dd>2 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/issues" rel="noopener">issues</a> &middot; 6 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/pulls" rel="noopener">PRs</a>
+        <small>5 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/forks" rel="noopener">forks</a> &middot; last commit Apr 2, 2026</small></dd></div>    </dl>
+  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs roman-numerals as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
 
   <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:3021145,&#34;series&#34;:[{&#34;name&#34;:&#34;roman-numerals&#34;,&#34;counts&#34;:[945341,961166,1425802,1194798,1247638,1724405,1754822,1757486,1750623,1803555,2152400,2162747,2210053,2249647,2497785,2470583,2248798,2202985,2284686,2782859,2645067,2362612,2557716,2555953,2772227,2504455,2802220,2847609,2761905,2758787,2547461,2650939,2878114,2991231,3002668,3021145,3014780,2919145,2063347,1862951,1895259,1986942,2053056,2201643,2101225,2236649,2416307,2464671,2397089,2447549,2528889,2331152],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
@@ -54,6 +62,10 @@ js_includes:
   </section>
 
 
+
+
+  </div>
+  </div>
 
 
   <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

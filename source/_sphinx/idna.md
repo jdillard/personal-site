@@ -16,39 +16,33 @@ js_includes:
   / <span>Dependency</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">Internationalized Domain Names in Applications (IDNA)</p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://github.com/kjd/idna" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/idna/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/kjd/idna/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/kjd/idna/pulls" rel="noopener">PRs</a> &middot; 144 <a class="fancy-link" href="https://github.com/kjd/idna/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs idna as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">Internationalized Domain Names in Applications (IDNA)</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About idna">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://github.com/kjd/idna" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/idna/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>3.20<small>Sep 17, 2026</small></dd></div><div><dt>First release</dt><dd>Jul 2013<small>42 releases</small></dd></div>      <div><dt>Downloads</dt><dd>1719.4M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>BSD-3-Clause</dd></div><div><dt>Python</dt><dd>3.9 – 3.15</dd></div><div><dt>GitHub</dt><dd>0 <a class="fancy-link" href="https://github.com/kjd/idna/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/kjd/idna/pulls" rel="noopener">PRs</a>
+        <small>144 <a class="fancy-link" href="https://github.com/kjd/idna/forks" rel="noopener">forks</a> &middot; last commit Nov 29, 2026</small></dd></div>    </dl>
+  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs idna as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:470698419,&#34;series&#34;:[{&#34;name&#34;:&#34;idna&#34;,&#34;counts&#34;:[219045888,213120492,210774921,168437953,184716702,216048722,238652524,218574242,225345146,240411380,263065097,254882155,282330741,279830925,271437180,280602673,289673039,289682390,297676140,341055480,359503908,344418957,354172859,387154175,389066794,375936765,389601512,389889281,382055866,377835112,377733385,387818113,393961529,394516136,413338327,437252471,444423921,470698419,330643433,289563336,294550165,306181360,320975775,342567647,351309332,357668934,371854702,396667204,415172460,393797748,402040192,378732600],&#34;color&#34;:1},{&#34;name&#34;:&#34;requests&#34;,&#34;counts&#34;:[229706760,223216953,222291610,180039749,196836399,226657668,250743438,228836954,234989271,247757698,270580609,262319746,288384636,284212493,275554721,282476602,312659390,316211334,324161984,359828439,355998472,340432365,347738490,383884827,387198993,364748664,376590243,386756140,380719003,382797713,386167708,389020852,390031230,391132303,409271848,427531072,428875814,427108009,299721543,269191357,272490058,276981125,280602763,303491815,311944033,319456569,327989427,355154593,362405144,343763275,351312391,329990310],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinx-prompt&#34;,&#34;counts&#34;:[172583,153539,138436,100338,163689,234484,166621,154376,167684,165518,163040,189633,168212,172911,191860,216315,203471,192727,187036,225204,227647,200230,201044,200211,240139,188126,203138,208281,222429,224379,183510,201958,216028,206724,204189,201288,195201,189981,130858,122510,103018,100734,91683,102034,103696,97121,112205,111985,98332,93881,95387,104526],&#34;color&#34;:3}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:470698419,&#34;series&#34;:[{&#34;name&#34;:&#34;idna&#34;,&#34;counts&#34;:[219045888,213120492,210774921,168437953,184716702,216048722,238652524,218574242,225345146,240411380,263065097,254882155,282330741,279830925,271437180,280602673,289673039,289682390,297676140,341055480,359503908,344418957,354172859,387154175,389066794,375936765,389601512,389889281,382055866,377835112,377733385,387818113,393961529,394516136,413338327,437252471,444423921,470698419,330643433,289563336,294550165,306181360,320975775,342567647,351309332,357668934,371854702,396667204,415172460,393797748,402040192,378732600],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select dependents to compare</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide idna"><span class="sphinx-chart-swatch sphinx-trend-1"></span> idna</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1,2" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
-    </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">470.7M</span></div>
-      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 470.7M the week of Aug 16, 2026. Also shows weekly downloads of packages that use it: requests, sphinx-prompt.">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 470.7M the week of Aug 16, 2026.">
         <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,66.0 L11.8,67.5 L23.5,68.1 L35.3,78.5 L47.1,74.5 L58.8,66.8 L70.6,61.2 L82.4,66.1 L94.1,64.5 L105.9,60.8 L117.6,55.2 L129.4,57.2 L141.2,50.4 L152.9,51.0 L164.7,53.1 L176.5,50.8 L188.2,48.6 L200.0,48.6 L211.8,46.6 L223.5,35.9 L235.3,31.4 L247.1,35.1 L258.8,32.7 L270.6,24.6 L282.4,24.1 L294.1,27.4 L305.9,24.0 L317.6,23.9 L329.4,25.8 L341.2,26.9 L352.9,26.9 L364.7,24.4 L376.5,22.9 L388.2,22.8 L400.0,18.1 L411.8,12.2 L423.5,10.5 L435.3,4.0 L447.1,38.5 L458.8,48.6 L470.6,47.4 L482.4,44.5 L494.1,40.9 L505.9,35.6 L517.6,33.4 L529.4,31.9 L541.2,28.4 L552.9,22.2 L564.7,17.7 L576.5,23.0 L588.2,20.9 L600.0,26.7 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,66.0 L11.8,67.5 L23.5,68.1 L35.3,78.5 L47.1,74.5 L58.8,66.8 L70.6,61.2 L82.4,66.1 L94.1,64.5 L105.9,60.8 L117.6,55.2 L129.4,57.2 L141.2,50.4 L152.9,51.0 L164.7,53.1 L176.5,50.8 L188.2,48.6 L200.0,48.6 L211.8,46.6 L223.5,35.9 L235.3,31.4 L247.1,35.1 L258.8,32.7 L270.6,24.6 L282.4,24.1 L294.1,27.4 L305.9,24.0 L317.6,23.9 L329.4,25.8 L341.2,26.9 L352.9,26.9 L364.7,24.4 L376.5,22.9 L388.2,22.8 L400.0,18.1 L411.8,12.2 L423.5,10.5 L435.3,4.0 L447.1,38.5 L458.8,48.6 L470.6,47.4 L482.4,44.5 L494.1,40.9 L505.9,35.6 L517.6,33.4 L529.4,31.9 L541.2,28.4 L552.9,22.2 L564.7,17.7 L576.5,23.0 L588.2,20.9 L600.0,26.7" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,63.4 L11.8,65.0 L23.5,65.2 L35.3,75.6 L47.1,71.5 L58.8,64.1 L70.6,58.2 L82.4,63.6 L94.1,62.1 L105.9,58.9 L117.6,53.3 L129.4,55.4 L141.2,48.9 L152.9,50.0 L164.7,52.1 L176.5,50.4 L188.2,42.9 L200.0,42.1 L211.8,40.1 L223.5,31.3 L235.3,32.3 L247.1,36.1 L258.8,34.3 L270.6,25.4 L282.4,24.6 L294.1,30.1 L305.9,27.2 L317.6,24.7 L329.4,26.2 L341.2,25.7 L352.9,24.8 L364.7,24.1 L376.5,23.9 L388.2,23.6 L400.0,19.1 L411.8,14.6 L423.5,14.3 L435.3,14.7 L447.1,46.1 L458.8,53.7 L470.6,52.8 L482.4,51.7 L494.1,50.8 L505.9,45.2 L517.6,43.1 L529.4,41.3 L541.2,39.2 L552.9,32.5 L564.7,30.7 L576.5,35.3 L588.2,33.4 L600.0,38.7" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,119.9 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,119.9 L188.2,119.9 L200.0,120.0 L211.8,120.0 L223.5,119.9 L235.3,119.9 L247.1,120.0 L258.8,120.0 L270.6,120.0 L282.4,119.9 L294.1,120.0 L305.9,119.9 L317.6,119.9 L329.4,119.9 L341.2,119.9 L352.9,120.0 L364.7,120.0 L376.5,119.9 L388.2,119.9 L400.0,119.9 L411.8,120.0 L423.5,120.0 L435.3,120.0 L447.1,120.0 L458.8,120.0 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,120.0 L517.6,120.0 L529.4,120.0 L541.2,120.0 L552.9,120.0 L564.7,120.0 L576.5,120.0 L588.2,120.0 L600.0,120.0" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
-<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">      <p>Installing a package also installs the packages it depends on, so each download of a dependent usually
-        means a download of this package too. The other lines are up to 4 of its most downloaded
-        dependents here; Used by below lists them all. When they rise, this package tends to rise with them, so part of
-        its downloads come from people who installed something else.</p>
-      <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
-        direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
-</div></details>  </figure>
+  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
@@ -68,6 +62,10 @@ js_includes:
   </section>
 
 
+
+
+  </div>
+  </div>
 
 
   <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

@@ -16,38 +16,33 @@ js_includes:
   / <span>Dependency</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.</p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://charset-normalizer.readthedocs.io/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/jawah/charset_normalizer" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/charset-normalizer/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 1 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/issues" rel="noopener">issue</a> &middot; 8 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/pulls" rel="noopener">PRs</a> &middot; 86 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs charset-normalizer as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About charset-normalizer">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://charset-normalizer.readthedocs.io/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/jawah/charset_normalizer" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/charset-normalizer/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>3.5.3<small>Nov 23, 2026</small></dd></div><div><dt>First release</dt><dd>Aug 2019<small>67 releases</small></dd></div>      <div><dt>Downloads</dt><dd>1559M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>MIT</dd></div><div><dt>Python</dt><dd>3.7 – 3.15</dd></div><div><dt>GitHub</dt><dd>1 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/issues" rel="noopener">issue</a> &middot; 8 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/pulls" rel="noopener">PRs</a>
+        <small>86 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/forks" rel="noopener">forks</a> &middot; last commit Dec 1, 2026</small></dd></div>    </dl>
+  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs charset-normalizer as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:426599465,&#34;series&#34;:[{&#34;name&#34;:&#34;charset-normalizer&#34;,&#34;counts&#34;:[216553274,207427190,206380419,163971591,181078971,211281661,233314624,213177426,219554937,231606737,254046450,246963886,273398094,274949675,279380621,291551555,304161430,289318059,302469294,336919073,333715815,319094983,326910070,345017831,348382498,328762144,339846655,345152466,340873866,343541867,343506173,377403961,377829426,374669328,389793522,409729585,425278732,426599465,291247887,264447842,267018144,269547240,274767605,308539789,315769351,318303555,329302263,355015354,368454462,349727351,353733043,359536834],&#34;color&#34;:1},{&#34;name&#34;:&#34;requests&#34;,&#34;counts&#34;:[229706760,223216953,222291610,180039749,196836399,226657668,250743438,228836954,234989271,247757698,270580609,262319746,288384636,284212493,275554721,282476602,312659390,316211334,324161984,359828439,355998472,340432365,347738490,383884827,387198993,364748664,376590243,386756140,380719003,382797713,386167708,389020852,390031230,391132303,409271848,427531072,428875814,427108009,299721543,269191357,272490058,276981125,280602763,303491815,311944033,319456569,327989427,355154593,362405144,343763275,351312391,329990310],&#34;color&#34;:2}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:426599465,&#34;series&#34;:[{&#34;name&#34;:&#34;charset-normalizer&#34;,&#34;counts&#34;:[216553274,207427190,206380419,163971591,181078971,211281661,233314624,213177426,219554937,231606737,254046450,246963886,273398094,274949675,279380621,291551555,304161430,289318059,302469294,336919073,333715815,319094983,326910070,345017831,348382498,328762144,339846655,345152466,340873866,343541867,343506173,377403961,377829426,374669328,389793522,409729585,425278732,426599465,291247887,264447842,267018144,269547240,274767605,308539789,315769351,318303555,329302263,355015354,368454462,349727351,353733043,359536834],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select dependents to compare</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide charset-normalizer"><span class="sphinx-chart-swatch sphinx-trend-1"></span> charset-normalizer</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
-    </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">426.6M</span></div>
-      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 426.6M the week of Aug 16, 2026. Also shows weekly downloads of packages that use it: requests.">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 426.6M the week of Aug 16, 2026.">
         <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,61.1 L11.8,63.6 L23.5,63.9 L35.3,75.4 L47.1,70.8 L58.8,62.5 L70.6,56.6 L82.4,62.0 L94.1,60.3 L105.9,57.0 L117.6,50.9 L129.4,52.8 L141.2,45.7 L152.9,45.2 L164.7,44.0 L176.5,40.7 L188.2,37.3 L200.0,41.3 L211.8,37.8 L223.5,28.4 L235.3,29.3 L247.1,33.2 L258.8,31.1 L270.6,26.2 L282.4,25.3 L294.1,30.6 L305.9,27.6 L317.6,26.1 L329.4,27.3 L341.2,26.6 L352.9,26.6 L364.7,17.4 L376.5,17.3 L388.2,18.1 L400.0,14.0 L411.8,8.6 L423.5,4.4 L435.3,4.0 L447.1,40.8 L458.8,48.1 L470.6,47.4 L482.4,46.7 L494.1,45.3 L505.9,36.1 L517.6,34.1 L529.4,33.4 L541.2,30.5 L552.9,23.5 L564.7,19.8 L576.5,24.9 L588.2,23.8 L600.0,22.2 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,61.1 L11.8,63.6 L23.5,63.9 L35.3,75.4 L47.1,70.8 L58.8,62.5 L70.6,56.6 L82.4,62.0 L94.1,60.3 L105.9,57.0 L117.6,50.9 L129.4,52.8 L141.2,45.7 L152.9,45.2 L164.7,44.0 L176.5,40.7 L188.2,37.3 L200.0,41.3 L211.8,37.8 L223.5,28.4 L235.3,29.3 L247.1,33.2 L258.8,31.1 L270.6,26.2 L282.4,25.3 L294.1,30.6 L305.9,27.6 L317.6,26.1 L329.4,27.3 L341.2,26.6 L352.9,26.6 L364.7,17.4 L376.5,17.3 L388.2,18.1 L400.0,14.0 L411.8,8.6 L423.5,4.4 L435.3,4.0 L447.1,40.8 L458.8,48.1 L470.6,47.4 L482.4,46.7 L494.1,45.3 L505.9,36.1 L517.6,34.1 L529.4,33.4 L541.2,30.5 L552.9,23.5 L564.7,19.8 L576.5,24.9 L588.2,23.8 L600.0,22.2" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,57.5 L11.8,59.3 L23.5,59.6 L35.3,71.0 L47.1,66.5 L58.8,58.4 L70.6,51.8 L82.4,57.8 L94.1,56.1 L105.9,52.6 L117.6,46.4 L129.4,48.7 L141.2,41.6 L152.9,42.7 L164.7,45.1 L176.5,43.2 L188.2,35.0 L200.0,34.0 L211.8,31.9 L223.5,22.2 L235.3,23.2 L247.1,27.4 L258.8,25.4 L270.6,15.6 L282.4,14.7 L294.1,20.8 L305.9,17.6 L317.6,14.8 L329.4,16.5 L341.2,15.9 L352.9,15.0 L364.7,14.2 L376.5,13.9 L388.2,13.6 L400.0,8.7 L411.8,3.7 L423.5,3.4 L435.3,3.9 L447.1,38.5 L458.8,46.8 L470.6,45.9 L482.4,44.7 L494.1,43.7 L505.9,37.5 L517.6,35.2 L529.4,33.1 L541.2,30.8 L552.9,23.4 L564.7,21.5 L576.5,26.5 L588.2,24.5 L600.0,30.3" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
-<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">      <p>Installing a package also installs the packages it depends on, so each download of a dependent usually
-        means a download of this package too. The other lines are up to 4 of its most downloaded
-        dependents here; Used by below lists them all. When they rise, this package tends to rise with them, so part of
-        its downloads come from people who installed something else.</p>
-      <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
-        direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
-</div></details>  </figure>
+  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
@@ -67,6 +62,10 @@ js_includes:
   </section>
 
 
+
+
+  </div>
+  </div>
 
 
   <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

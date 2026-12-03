@@ -16,40 +16,33 @@ js_includes:
   / <span>Dependency</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">HTTP library with thread-safe connection pooling, file post, and more.</p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://urllib3.readthedocs.io" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/urllib3/urllib3" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/urllib3/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 145 <a class="fancy-link" href="https://github.com/urllib3/urllib3/issues" rel="noopener">issues</a> &middot; 150 <a class="fancy-link" href="https://github.com/urllib3/urllib3/pulls" rel="noopener">PRs</a> &middot; 1.7k <a class="fancy-link" href="https://github.com/urllib3/urllib3/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs urllib3 as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">HTTP library with thread-safe connection pooling, file post, and more.</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About urllib3">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://urllib3.readthedocs.io" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/urllib3/urllib3" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/urllib3/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>2.8.0<small>Sep 15, 2026</small></dd></div><div><dt>First release</dt><dd>Dec 2009<small>105 releases</small></dd></div>      <div><dt>Downloads</dt><dd>1602M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>MIT</dd></div><div><dt>Python</dt><dd>3.10 – 3.15</dd></div><div><dt>GitHub</dt><dd>145 <a class="fancy-link" href="https://github.com/urllib3/urllib3/issues" rel="noopener">issues</a> &middot; 150 <a class="fancy-link" href="https://github.com/urllib3/urllib3/pulls" rel="noopener">PRs</a>
+        <small>1.7k <a class="fancy-link" href="https://github.com/urllib3/urllib3/forks" rel="noopener">forks</a> &middot; last commit Dec 2, 2026</small></dd></div>    </dl>
+  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs urllib3 as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:451641207,&#34;series&#34;:[{&#34;name&#34;:&#34;urllib3&#34;,&#34;counts&#34;:[257128864,263039189,258742945,209328633,224917106,263691067,287893341,266947670,273863442,289000098,308119861,298198045,321318338,314792544,308001635,321703632,340968882,323592349,334710431,371185571,370084646,353561717,374273264,407908257,408412190,384952904,400109830,404812473,397882947,400150880,399643126,409046939,409805125,411920308,429216177,449212272,450704027,451641207,321616431,290232686,288943993,306608163,315212500,336291293,340678696,344614729,354482165,382399594,388873297,368447484,377180902,351899331],&#34;color&#34;:1},{&#34;name&#34;:&#34;requests&#34;,&#34;counts&#34;:[229706760,223216953,222291610,180039749,196836399,226657668,250743438,228836954,234989271,247757698,270580609,262319746,288384636,284212493,275554721,282476602,312659390,316211334,324161984,359828439,355998472,340432365,347738490,383884827,387198993,364748664,376590243,386756140,380719003,382797713,386167708,389020852,390031230,391132303,409271848,427531072,428875814,427108009,299721543,269191357,272490058,276981125,280602763,303491815,311944033,319456569,327989427,355154593,362405144,343763275,351312391,329990310],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinx-prompt&#34;,&#34;counts&#34;:[172583,153539,138436,100338,163689,234484,166621,154376,167684,165518,163040,189633,168212,172911,191860,216315,203471,192727,187036,225204,227647,200230,201044,200211,240139,188126,203138,208281,222429,224379,183510,201958,216028,206724,204189,201288,195201,189981,130858,122510,103018,100734,91683,102034,103696,97121,112205,111985,98332,93881,95387,104526],&#34;color&#34;:3},{&#34;name&#34;:&#34;documenteer&#34;,&#34;counts&#34;:[2565,2244,1568,682,1292,1371,2806,3336,1712,1945,2576,1324,882,1381,1604,1374,1724,1968,3041,2438,2529,4321,1884,2233,1219,1785,1811,2512,3057,3388,2150,1899,3593,2199,3256,2599,3065,3993,5631,2293,1409,1120,1674,1389,2713,2042,1653,1714,1267,1441,1754,2380],&#34;color&#34;:4}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:451641207,&#34;series&#34;:[{&#34;name&#34;:&#34;urllib3&#34;,&#34;counts&#34;:[257128864,263039189,258742945,209328633,224917106,263691067,287893341,266947670,273863442,289000098,308119861,298198045,321318338,314792544,308001635,321703632,340968882,323592349,334710431,371185571,370084646,353561717,374273264,407908257,408412190,384952904,400109830,404812473,397882947,400150880,399643126,409046939,409805125,411920308,429216177,449212272,450704027,451641207,321616431,290232686,288943993,306608163,315212500,336291293,340678696,344614729,354482165,382399594,388873297,368447484,377180902,351899331],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select dependents to compare</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide urllib3"><span class="sphinx-chart-swatch sphinx-trend-1"></span> urllib3</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1,2,3" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
-    </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">451.6M</span></div>
-      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 451.6M the week of Aug 16, 2026. Also shows weekly downloads of packages that use it: requests, sphinx-prompt, documenteer.">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 451.6M the week of Aug 16, 2026.">
         <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,54.0 L11.8,52.4 L23.5,53.5 L35.3,66.2 L47.1,62.2 L58.8,52.3 L70.6,46.1 L82.4,51.4 L94.1,49.7 L105.9,45.8 L117.6,40.9 L129.4,43.4 L141.2,37.5 L152.9,39.1 L164.7,40.9 L176.5,37.4 L188.2,32.4 L200.0,36.9 L211.8,34.0 L223.5,24.7 L235.3,24.9 L247.1,29.2 L258.8,23.9 L270.6,15.2 L282.4,15.1 L294.1,21.1 L305.9,17.2 L317.6,16.0 L329.4,17.8 L341.2,17.2 L352.9,17.4 L364.7,14.9 L376.5,14.7 L388.2,14.2 L400.0,9.8 L411.8,4.6 L423.5,4.2 L435.3,4.0 L447.1,37.4 L458.8,45.5 L470.6,45.8 L482.4,41.3 L494.1,39.0 L505.9,33.6 L517.6,32.5 L529.4,31.5 L541.2,29.0 L552.9,21.8 L564.7,20.1 L576.5,25.4 L588.2,23.1 L600.0,29.6 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,54.0 L11.8,52.4 L23.5,53.5 L35.3,66.2 L47.1,62.2 L58.8,52.3 L70.6,46.1 L82.4,51.4 L94.1,49.7 L105.9,45.8 L117.6,40.9 L129.4,43.4 L141.2,37.5 L152.9,39.1 L164.7,40.9 L176.5,37.4 L188.2,32.4 L200.0,36.9 L211.8,34.0 L223.5,24.7 L235.3,24.9 L247.1,29.2 L258.8,23.9 L270.6,15.2 L282.4,15.1 L294.1,21.1 L305.9,17.2 L317.6,16.0 L329.4,17.8 L341.2,17.2 L352.9,17.4 L364.7,14.9 L376.5,14.7 L388.2,14.2 L400.0,9.8 L411.8,4.6 L423.5,4.2 L435.3,4.0 L447.1,37.4 L458.8,45.5 L470.6,45.8 L482.4,41.3 L494.1,39.0 L505.9,33.6 L517.6,32.5 L529.4,31.5 L541.2,29.0 L552.9,21.8 L564.7,20.1 L576.5,25.4 L588.2,23.1 L600.0,29.6" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,61.0 L11.8,62.7 L23.5,62.9 L35.3,73.8 L47.1,69.4 L58.8,61.8 L70.6,55.6 L82.4,61.2 L94.1,59.6 L105.9,56.4 L117.6,50.5 L129.4,52.6 L141.2,45.9 L152.9,47.0 L164.7,49.2 L176.5,47.4 L188.2,39.7 L200.0,38.8 L211.8,36.7 L223.5,27.6 L235.3,28.6 L247.1,32.6 L258.8,30.7 L270.6,21.4 L282.4,20.6 L294.1,26.3 L305.9,23.3 L317.6,20.7 L329.4,22.2 L341.2,21.7 L352.9,20.8 L364.7,20.1 L376.5,19.8 L388.2,19.5 L400.0,14.9 L411.8,10.2 L423.5,9.8 L435.3,10.3 L447.1,43.0 L458.8,50.9 L470.6,50.0 L482.4,48.9 L494.1,47.9 L505.9,42.1 L517.6,39.9 L529.4,38.0 L541.2,35.8 L552.9,28.8 L564.7,26.9 L576.5,31.7 L588.2,29.8 L600.0,35.2" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,119.9 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,119.9 L188.2,119.9 L200.0,120.0 L211.8,120.0 L223.5,119.9 L235.3,119.9 L247.1,119.9 L258.8,119.9 L270.6,119.9 L282.4,119.9 L294.1,120.0 L305.9,119.9 L317.6,119.9 L329.4,119.9 L341.2,119.9 L352.9,120.0 L364.7,119.9 L376.5,119.9 L388.2,119.9 L400.0,119.9 L411.8,119.9 L423.5,119.9 L435.3,120.0 L447.1,120.0 L458.8,120.0 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,120.0 L517.6,120.0 L529.4,120.0 L541.2,120.0 L552.9,120.0 L564.7,120.0 L576.5,120.0 L588.2,120.0 L600.0,120.0" vector-effect="non-scaling-stroke" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-4" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,120.0 L211.8,120.0 L223.5,120.0 L235.3,120.0 L247.1,120.0 L258.8,120.0 L270.6,120.0 L282.4,120.0 L294.1,120.0 L305.9,120.0 L317.6,120.0 L329.4,120.0 L341.2,120.0 L352.9,120.0 L364.7,120.0 L376.5,120.0 L388.2,120.0 L400.0,120.0 L411.8,120.0 L423.5,120.0 L435.3,120.0 L447.1,120.0 L458.8,120.0 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,120.0 L517.6,120.0 L529.4,120.0 L541.2,120.0 L552.9,120.0 L564.7,120.0 L576.5,120.0 L588.2,120.0 L600.0,120.0" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
-<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">      <p>Installing a package also installs the packages it depends on, so each download of a dependent usually
-        means a download of this package too. The other lines are up to 4 of its most downloaded
-        dependents here; Used by below lists them all. When they rise, this package tends to rise with them, so part of
-        its downloads come from people who installed something else.</p>
-      <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
-        direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
-</div></details>  </figure>
+  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
@@ -69,6 +62,10 @@ js_includes:
   </section>
 
 
+
+
+  </div>
+  </div>
 
 
   <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

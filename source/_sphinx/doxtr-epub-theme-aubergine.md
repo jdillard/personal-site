@@ -16,15 +16,32 @@ js_includes:
   / <span>Theme</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">Aubergine Sphinx EPUB3 theme featuring light/dark Aubergine palettes and seamless doxtr-theme-core integration.</p><p class="sphinx-chips sphinx-chips-center sphinx-head-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/output">PDF &amp; Other Outputs</a></p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://github.com/doxtr/doxtr-epub-theme-aubergine" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/doxtr-epub-theme-aubergine/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-epub-theme-aubergine/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-epub-theme-aubergine/pulls" rel="noopener">PRs</a> &middot; 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-epub-theme-aubergine/forks" rel="noopener">forks</a></p>
-  <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
-    <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#47 of 157 themes</span>    <div class="sphinx-scorecard">
-      <p class="sphinx-score-total"><b>7</b><small>/10</small></p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">Aubergine Sphinx EPUB3 theme featuring light/dark Aubergine palettes and seamless doxtr-theme-core integration.</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About doxtr-epub-theme-aubergine">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://github.com/doxtr/doxtr-epub-theme-aubergine" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/doxtr-epub-theme-aubergine/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>0.3.2<small>Dec 3, 2026</small></dd></div><div><dt>First release</dt><dd>Nov 2026<small>5 releases</small></dd></div>      <div><dt>Downloads</dt><dd>1.4k<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>MIT</dd></div><div><dt>Python</dt><dd>3.10 – 3.12</dd></div><div><dt>GitHub</dt><dd>0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-epub-theme-aubergine/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-epub-theme-aubergine/pulls" rel="noopener">PRs</a>
+        <small>0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-epub-theme-aubergine/forks" rel="noopener">forks</a> &middot; last commit Dec 3, 2026</small></dd></div>    </dl>
+<div class="sphinx-pkg-block"><h2>Categories</h2><p class="sphinx-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/output">PDF &amp; Other Outputs</a></p></div>  </aside>
+  <div class="sphinx-pkg-main">
+
+  <section class="sphinx-score-card sphinx-health avy-map-card avy-map-framed" aria-labelledby="score">
+    <h2 class="avy-layer-title" id="score">Health</h2>
+<span class="avy-map-tip" title="Ranked by score, then downloads">#47 of 157 themes</span>    <div class="sphinx-health-totals">
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total"><b>7</b><small>/10</small></p>
+        <p class="sphinx-health-text"><b>Usage and upkeep</b>Downloads, recent activity and PyPI metadata, scored here and ranked</p>
+      </div>
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total is-none"><b>&ndash;</b></p>
+        <p class="sphinx-health-text"><b>Security practices</b>Not scanned by the <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a></p>
+      </div>
+    </div>
+    <div class="sphinx-scorecard sphinx-health-rows">
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
           <dt>Downloads</dt>
@@ -59,10 +76,15 @@ js_includes:
       </dl>
     </div>
     <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      <h3 class="sphinx-health-h">Usage and upkeep</h3>
       <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
         quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
-        classifier and source link on PyPI 1.</p>
-      <p><a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a> lists the thresholds for each point.</p>
+        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a>
+        lists the thresholds for each point.</p>
+      <h3 class="sphinx-health-h">Security practices</h3>
+      <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
+        source repositories are run (code review, pinned dependencies, a security policy, ...) every week. It doesn't
+        review the package's code, and it isn't part of the score above. This package's repository isn't in its scans.</p>
     </div></details>
   </section>
 
@@ -70,12 +92,12 @@ js_includes:
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
-    <p class="sphinx-timeline-summary"><b>4 releases</b> in 1 month &middot; latest <b>0.3.1</b>, Dec 2, 2026 &middot; last commit Dec 2, 2026</p>
+    <p class="sphinx-timeline-summary"><b>5 releases</b> in 1 month &middot; latest <b>0.3.2</b>, Dec 3, 2026 &middot; last commit Dec 3, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
-    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.2.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:33.33,&#34;day&#34;:&#34;2026-12-01&#34;,&#34;date&#34;:&#34;Dec 1, 2026&#34;,&#34;label&#34;:&#34;0.3.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:66.67,&#34;day&#34;:&#34;2026-12-02&#34;,&#34;date&#34;:&#34;Dec 2, 2026&#34;,&#34;label&#34;:&#34;0.3.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:66.67,&#34;date&#34;:&#34;Dec 2, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
-      aria-label="4 releases since November 2026; use the arrow keys to step through them">
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-11-30&#34;,&#34;date&#34;:&#34;Nov 30, 2026&#34;,&#34;label&#34;:&#34;0.2.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:33.33,&#34;day&#34;:&#34;2026-12-01&#34;,&#34;date&#34;:&#34;Dec 1, 2026&#34;,&#34;label&#34;:&#34;0.3.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:66.67,&#34;day&#34;:&#34;2026-12-02&#34;,&#34;date&#34;:&#34;Dec 2, 2026&#34;,&#34;label&#34;:&#34;0.3.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:100,&#34;day&#34;:&#34;2026-12-03&#34;,&#34;date&#34;:&#34;Dec 3, 2026&#34;,&#34;label&#34;:&#34;0.3.2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:100,&#34;date&#34;:&#34;Dec 3, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
+      aria-label="5 releases since November 2026; use the arrow keys to step through them">
       <span class="sphinx-timeline-line"></span>
-<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 33.33%"></span><span class="sphinx-timeline-tick" style="left: 66.67%"></span><span class="sphinx-timeline-commit" style="left: 66.67%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 33.33%"></span><span class="sphinx-timeline-tick" style="left: 66.67%"></span><span class="sphinx-timeline-tick" style="left: 100%"></span><span class="sphinx-timeline-commit" style="left: 100%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
     </div>
     <div class="sphinx-timeline-axis" aria-hidden="true">
       <span class="sphinx-timeline-end">Nov 2026</span>
@@ -84,12 +106,16 @@ js_includes:
     <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
   </section>
 
+
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
     <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
 <div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-core">doxtr-epub-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-aubergine">doxtr-theme-aubergine</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>doxtr</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-core">doxtr-pdf-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-core">doxtr-html-theme-core</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+14 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-aubergine">doxtr-html-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-doto">doxtr-doto</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-core">doxtr-epub-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-aubergine">doxtr-pdf-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-aubergine">doxtr-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-music">doxtr-music</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-d2">doxtr-d2</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-roadmap">doxtr-roadmap</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-solarized">doxtr-theme-solarized</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-xlink">doxtr-xlink</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-asciidoc">doxtr-asciidoc</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-drawio">doxtr-drawio</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-rag">doxtr-rag</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-hugo">doxtr-hugo</a></span></dd></div>    </dl>
   </section>
 
+
+  </div>
+  </div>
 
   <h2>Similar themes</h2>
   <ul class="sphinx-cards">
@@ -186,8 +212,8 @@ js_includes:
   "codeRepository": "https://github.com/doxtr/doxtr-epub-theme-aubergine",
   "url": "https://pypi.org/project/doxtr-epub-theme-aubergine/",
   "license": "MIT",
-  "version": "0.3.1",
-  "dateModified": "2026-12-02",
+  "version": "0.3.2",
+  "dateModified": "2026-12-03",
   "keywords": [
     "Sphinx",
     "Sphinx theme",

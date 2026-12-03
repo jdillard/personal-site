@@ -16,15 +16,32 @@ js_includes:
   / <span>Theme</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">Ulwazi theme for Sphinx documentation projects</p><p class="sphinx-chips sphinx-chips-center sphinx-head-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a></p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://documentation.ubuntu.com/ulwazi/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/canonical/ulwazi" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/ulwazi/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 57 <a class="fancy-link" href="https://github.com/canonical/ulwazi/issues" rel="noopener">issues</a> &middot; 11 <a class="fancy-link" href="https://github.com/canonical/ulwazi/pulls" rel="noopener">PRs</a> &middot; 10 <a class="fancy-link" href="https://github.com/canonical/ulwazi/forks" rel="noopener">forks</a></p>
-  <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
-    <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#30 of 157 themes</span>    <div class="sphinx-scorecard">
-      <p class="sphinx-score-total"><b>7</b><small>/10</small></p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">Ulwazi theme for Sphinx documentation projects</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About ulwazi">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://documentation.ubuntu.com/ulwazi/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/canonical/ulwazi" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/ulwazi/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>1.0.3<small>Nov 20, 2026</small></dd></div><div><dt>First release</dt><dd>Feb 2026<small>11 releases</small></dd></div>      <div><dt>Downloads</dt><dd>4.2k<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>GPL-3.0-only</dd></div><div><dt>Python</dt><dd>3.11 – 3.14</dd></div><div><dt>GitHub</dt><dd>57 <a class="fancy-link" href="https://github.com/canonical/ulwazi/issues" rel="noopener">issues</a> &middot; 11 <a class="fancy-link" href="https://github.com/canonical/ulwazi/pulls" rel="noopener">PRs</a>
+        <small>10 <a class="fancy-link" href="https://github.com/canonical/ulwazi/forks" rel="noopener">forks</a> &middot; last commit Dec 3, 2026</small></dd></div>    </dl>
+<div class="sphinx-pkg-block"><h2>Categories</h2><p class="sphinx-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a></p></div>  </aside>
+  <div class="sphinx-pkg-main">
+
+  <section class="sphinx-score-card sphinx-health avy-map-card avy-map-framed" aria-labelledby="score">
+    <h2 class="avy-layer-title" id="score">Health</h2>
+<span class="avy-map-tip" title="Ranked by score, then downloads">#30 of 157 themes</span>    <div class="sphinx-health-totals">
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total"><b>7</b><small>/10</small></p>
+        <p class="sphinx-health-text"><b>Usage and upkeep</b>Downloads, recent activity and PyPI metadata, scored here and ranked</p>
+      </div>
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total is-none"><b>&ndash;</b></p>
+        <p class="sphinx-health-text"><b>Security practices</b>Not scanned by the <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a></p>
+      </div>
+    </div>
+    <div class="sphinx-scorecard sphinx-health-rows">
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
           <dt>Downloads</dt>
@@ -59,10 +76,15 @@ js_includes:
       </dl>
     </div>
     <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      <h3 class="sphinx-health-h">Usage and upkeep</h3>
       <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
         quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
-        classifier and source link on PyPI 1.</p>
-      <p><a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a> lists the thresholds for each point.</p>
+        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a>
+        lists the thresholds for each point.</p>
+      <h3 class="sphinx-health-h">Security practices</h3>
+      <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
+        source repositories are run (code review, pinned dependencies, a security policy, ...) every week. It doesn't
+        review the package's code, and it isn't part of the score above. This package's repository isn't in its scans.</p>
     </div></details>
   </section>
 
@@ -82,12 +104,12 @@ js_includes:
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
-    <p class="sphinx-timeline-summary"><b>11 releases</b> in 9 months &middot; latest <b>1.0.3</b>, Nov 20, 2026 &middot; last commit Dec 2, 2026</p>
+    <p class="sphinx-timeline-summary"><b>11 releases</b> in 9 months &middot; latest <b>1.0.3</b>, Nov 20, 2026 &middot; last commit Dec 3, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
-    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-02-12&#34;,&#34;date&#34;:&#34;Feb 12, 2026&#34;,&#34;label&#34;:&#34;0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-02-12&#34;,&#34;date&#34;:&#34;Feb 12, 2026&#34;,&#34;label&#34;:&#34;0.2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:11.56,&#34;day&#34;:&#34;2026-03-18&#34;,&#34;date&#34;:&#34;Mar 18, 2026&#34;,&#34;label&#34;:&#34;0.3&#34;,&#34;major&#34;:false},{&#34;pos&#34;:20.75,&#34;day&#34;:&#34;2026-04-14&#34;,&#34;date&#34;:&#34;Apr 14, 2026&#34;,&#34;label&#34;:&#34;0.4&#34;,&#34;major&#34;:false},{&#34;pos&#34;:28.91,&#34;day&#34;:&#34;2026-05-08&#34;,&#34;date&#34;:&#34;May 8, 2026&#34;,&#34;label&#34;:&#34;0.5&#34;,&#34;major&#34;:false},{&#34;pos&#34;:28.91,&#34;day&#34;:&#34;2026-05-08&#34;,&#34;date&#34;:&#34;May 8, 2026&#34;,&#34;label&#34;:&#34;0.5.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:69.39,&#34;day&#34;:&#34;2026-09-04&#34;,&#34;date&#34;:&#34;Sep 4, 2026&#34;,&#34;label&#34;:&#34;0.6&#34;,&#34;major&#34;:false},{&#34;pos&#34;:82.31,&#34;day&#34;:&#34;2026-10-12&#34;,&#34;date&#34;:&#34;Oct 12, 2026&#34;,&#34;label&#34;:&#34;1.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:83.67,&#34;day&#34;:&#34;2026-10-16&#34;,&#34;date&#34;:&#34;Oct 16, 2026&#34;,&#34;label&#34;:&#34;1.0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:84.01,&#34;day&#34;:&#34;2026-10-17&#34;,&#34;date&#34;:&#34;Oct 17, 2026&#34;,&#34;label&#34;:&#34;1.0.2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:95.58,&#34;day&#34;:&#34;2026-11-20&#34;,&#34;date&#34;:&#34;Nov 20, 2026&#34;,&#34;label&#34;:&#34;1.0.3&#34;,&#34;major&#34;:false},{&#34;pos&#34;:99.66,&#34;date&#34;:&#34;Dec 2, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-02-12&#34;,&#34;date&#34;:&#34;Feb 12, 2026&#34;,&#34;label&#34;:&#34;0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0,&#34;day&#34;:&#34;2026-02-12&#34;,&#34;date&#34;:&#34;Feb 12, 2026&#34;,&#34;label&#34;:&#34;0.2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:11.56,&#34;day&#34;:&#34;2026-03-18&#34;,&#34;date&#34;:&#34;Mar 18, 2026&#34;,&#34;label&#34;:&#34;0.3&#34;,&#34;major&#34;:false},{&#34;pos&#34;:20.75,&#34;day&#34;:&#34;2026-04-14&#34;,&#34;date&#34;:&#34;Apr 14, 2026&#34;,&#34;label&#34;:&#34;0.4&#34;,&#34;major&#34;:false},{&#34;pos&#34;:28.91,&#34;day&#34;:&#34;2026-05-08&#34;,&#34;date&#34;:&#34;May 8, 2026&#34;,&#34;label&#34;:&#34;0.5&#34;,&#34;major&#34;:false},{&#34;pos&#34;:28.91,&#34;day&#34;:&#34;2026-05-08&#34;,&#34;date&#34;:&#34;May 8, 2026&#34;,&#34;label&#34;:&#34;0.5.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:69.39,&#34;day&#34;:&#34;2026-09-04&#34;,&#34;date&#34;:&#34;Sep 4, 2026&#34;,&#34;label&#34;:&#34;0.6&#34;,&#34;major&#34;:false},{&#34;pos&#34;:82.31,&#34;day&#34;:&#34;2026-10-12&#34;,&#34;date&#34;:&#34;Oct 12, 2026&#34;,&#34;label&#34;:&#34;1.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:83.67,&#34;day&#34;:&#34;2026-10-16&#34;,&#34;date&#34;:&#34;Oct 16, 2026&#34;,&#34;label&#34;:&#34;1.0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:84.01,&#34;day&#34;:&#34;2026-10-17&#34;,&#34;date&#34;:&#34;Oct 17, 2026&#34;,&#34;label&#34;:&#34;1.0.2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:95.58,&#34;day&#34;:&#34;2026-11-20&#34;,&#34;date&#34;:&#34;Nov 20, 2026&#34;,&#34;label&#34;:&#34;1.0.3&#34;,&#34;major&#34;:false},{&#34;pos&#34;:100,&#34;date&#34;:&#34;Dec 3, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
       aria-label="11 releases since February 2026; use the arrow keys to step through them">
       <span class="sphinx-timeline-line"></span>
-<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 11.56%"></span><span class="sphinx-timeline-tick" style="left: 20.75%"></span><span class="sphinx-timeline-tick" style="left: 28.91%"></span><span class="sphinx-timeline-tick" style="left: 28.91%"></span><span class="sphinx-timeline-tick" style="left: 69.39%"></span><span class="sphinx-timeline-tick is-major" style="left: 82.31%"><span class="sphinx-timeline-label">1.0</span></span><span class="sphinx-timeline-tick" style="left: 83.67%"></span><span class="sphinx-timeline-tick" style="left: 84.01%"></span><span class="sphinx-timeline-tick" style="left: 95.58%"></span><span class="sphinx-timeline-commit" style="left: 99.66%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 11.56%"></span><span class="sphinx-timeline-tick" style="left: 20.75%"></span><span class="sphinx-timeline-tick" style="left: 28.91%"></span><span class="sphinx-timeline-tick" style="left: 28.91%"></span><span class="sphinx-timeline-tick" style="left: 69.39%"></span><span class="sphinx-timeline-tick is-major" style="left: 82.31%"><span class="sphinx-timeline-label">1.0</span></span><span class="sphinx-timeline-tick" style="left: 83.67%"></span><span class="sphinx-timeline-tick" style="left: 84.01%"></span><span class="sphinx-timeline-tick" style="left: 95.58%"></span><span class="sphinx-timeline-commit" style="left: 100%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
     </div>
     <div class="sphinx-timeline-axis" aria-hidden="true">
       <span class="sphinx-timeline-end">Feb 2026</span>
@@ -96,12 +118,16 @@ js_includes:
     <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-major"></span> major release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
   </section>
 
+
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
     <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
 <div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-basic-ng">sphinx-basic-ng</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-notfound-page">sphinx-notfound-page</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-jquery">sphinxcontrib-jquery</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>canonical</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-structured-toc">sphinx-structured-toc</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-unified-search">sphinx-unified-search</a></dd></div>    </dl>
   </section>
 
+
+  </div>
+  </div>
 
   <h2>Similar themes</h2>
   <ul class="sphinx-cards">

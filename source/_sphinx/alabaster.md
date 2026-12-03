@@ -13,45 +13,35 @@ js_includes:
 
 <nav class="sphinx-crumbs" aria-label="Breadcrumb">
   <a class="fancy-link" href="/sphinx/">Sphinx ecosystem</a>
-  / <span>Theme</span>
+  / <span>Core</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">A light, configurable Sphinx theme</p><p class="sphinx-chips sphinx-chips-center sphinx-head-chips"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a></p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://alabaster.readthedocs.io/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/sphinx-doc/alabaster" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/alabaster/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 62 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/issues" rel="noopener">issues</a> &middot; 17 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/pulls" rel="noopener">PRs</a> &middot; 188 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs this theme as one of its own dependencies, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>
-  <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>19M<small>/month</small></dd></div>
-    <div><dt>Latest</dt><dd>1.0.0<small>Jul 2024</small></dd></div>
-    <div><dt>Score</dt><dd>-<small>bundled</small></dd></div>
-  </dl>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">A light, configurable Sphinx theme</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About alabaster">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://alabaster.readthedocs.io/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/sphinx-doc/alabaster" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/alabaster/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>1.0.0<small>Jul 26, 2024</small></dd></div><div><dt>First release</dt><dd>Jan 2014<small>29 releases</small></dd></div>      <div><dt>Downloads</dt><dd>19M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>BSD</dd></div><div><dt>Python</dt><dd>3.10 – 3.13</dd></div><div><dt>GitHub</dt><dd>62 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/issues" rel="noopener">issues</a> &middot; 17 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/pulls" rel="noopener">PRs</a>
+        <small>188 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/forks" rel="noopener">forks</a> &middot; last commit Jul 26, 2024</small></dd></div>    </dl>
+<div class="sphinx-pkg-block"><h2>Categories</h2><p class="sphinx-chips"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a></p></div>  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs this theme as one of its own <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:7053073,&#34;series&#34;:[{&#34;name&#34;:&#34;alabaster&#34;,&#34;counts&#34;:[5438292,5191820,5037201,3625880,3748131,5215151,5228633,4818330,4876537,5134020,5739203,5613502,5918806,5999500,6438429,6512144,6216966,5948447,6055422,6743101,6701515,6025885,6197794,6265487,6553023,6052692,6608498,7020686,6959072,6842980,6337204,6614026,6799069,7007088,7053073,6855694,6787360,6644331,4379817,3871817,3901097,3903795,3932943,4205664,4048313,4217088,4453812,4575739,4465227,4432553,4474232,4158042],&#34;color&#34;:1},{&#34;name&#34;:&#34;repo-helper-sphinx-theme&#34;,&#34;counts&#34;:[95,232,47,189,41,77,178,131,23,54,64,64,27,10,24,228,20,36,209,24,97,13,81,78,42,28,85,56,54,68,83,124,26,30,19,29,23,24,25,14,17,91,7,34,50,34,32,10,70,73,35,57],&#34;color&#34;:2}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:7053073,&#34;series&#34;:[{&#34;name&#34;:&#34;alabaster&#34;,&#34;counts&#34;:[5438292,5191820,5037201,3625880,3748131,5215151,5228633,4818330,4876537,5134020,5739203,5613502,5918806,5999500,6438429,6512144,6216966,5948447,6055422,6743101,6701515,6025885,6197794,6265487,6553023,6052692,6608498,7020686,6959072,6842980,6337204,6614026,6799069,7007088,7053073,6855694,6787360,6644331,4379817,3871817,3901097,3903795,3932943,4205664,4048313,4217088,4453812,4575739,4465227,4432553,4474232,4158042],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select dependents to compare</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide alabaster"><span class="sphinx-chart-swatch sphinx-trend-1"></span> alabaster</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
-    </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">7.1M</span></div>
-      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 7.1M the week of Jul 26, 2026. Also shows weekly downloads of packages that use it: repo-helper-sphinx-theme.">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 7.1M the week of Jul 26, 2026.">
         <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,30.6 L11.8,34.6 L23.5,37.2 L35.3,60.4 L47.1,58.4 L58.8,34.2 L70.6,34.0 L82.4,40.8 L94.1,39.8 L105.9,35.6 L117.6,25.6 L129.4,27.7 L141.2,22.7 L152.9,21.3 L164.7,14.1 L176.5,12.9 L188.2,17.8 L200.0,22.2 L211.8,20.4 L223.5,9.1 L235.3,9.8 L247.1,20.9 L258.8,18.1 L270.6,17.0 L282.4,12.2 L294.1,20.5 L305.9,11.3 L317.6,4.5 L329.4,5.5 L341.2,7.5 L352.9,15.8 L364.7,11.2 L376.5,8.2 L388.2,4.8 L400.0,4.0 L411.8,7.2 L423.5,8.4 L435.3,10.7 L447.1,48.0 L458.8,56.3 L470.6,55.8 L482.4,55.8 L494.1,55.3 L505.9,50.8 L517.6,53.4 L529.4,50.6 L541.2,46.7 L552.9,44.7 L564.7,46.6 L576.5,47.1 L588.2,46.4 L600.0,51.6 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,30.6 L11.8,34.6 L23.5,37.2 L35.3,60.4 L47.1,58.4 L58.8,34.2 L70.6,34.0 L82.4,40.8 L94.1,39.8 L105.9,35.6 L117.6,25.6 L129.4,27.7 L141.2,22.7 L152.9,21.3 L164.7,14.1 L176.5,12.9 L188.2,17.8 L200.0,22.2 L211.8,20.4 L223.5,9.1 L235.3,9.8 L247.1,20.9 L258.8,18.1 L270.6,17.0 L282.4,12.2 L294.1,20.5 L305.9,11.3 L317.6,4.5 L329.4,5.5 L341.2,7.5 L352.9,15.8 L364.7,11.2 L376.5,8.2 L388.2,4.8 L400.0,4.0 L411.8,7.2 L423.5,8.4 L435.3,10.7 L447.1,48.0 L458.8,56.3 L470.6,55.8 L482.4,55.8 L494.1,55.3 L505.9,50.8 L517.6,53.4 L529.4,50.6 L541.2,46.7 L552.9,44.7 L564.7,46.6 L576.5,47.1 L588.2,46.4 L600.0,51.6" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,120.0 L211.8,120.0 L223.5,120.0 L235.3,120.0 L247.1,120.0 L258.8,120.0 L270.6,120.0 L282.4,120.0 L294.1,120.0 L305.9,120.0 L317.6,120.0 L329.4,120.0 L341.2,120.0 L352.9,120.0 L364.7,120.0 L376.5,120.0 L388.2,120.0 L400.0,120.0 L411.8,120.0 L423.5,120.0 L435.3,120.0 L447.1,120.0 L458.8,120.0 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,120.0 L517.6,120.0 L529.4,120.0 L541.2,120.0 L552.9,120.0 L564.7,120.0 L576.5,120.0 L588.2,120.0 L600.0,120.0" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
-<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">      <p>Installing a package also installs the packages it depends on, so each download of a dependent usually
-        means a download of this package too. The other lines are up to 4 of its most downloaded
-        dependents here; Used by below lists them all. When they rise, this package tends to rise with them, so part of
-        its downloads come from people who installed something else.</p>
-      <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
-        direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
-</div></details>  </figure>
+  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
@@ -70,12 +60,11 @@ js_includes:
     <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-major"></span> major release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
   </section>
 
-  <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related packages</h2>
-    <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/repo-helper-sphinx-theme">repo-helper-sphinx-theme</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>sphinx-doc</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-autobuild">sphinx-autobuild</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-argparse">sphinx-argparse</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+9 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sphinx-intl">sphinx-intl</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-websupport">sphinxcontrib-websupport</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-rediraffe">sphinxext-rediraffe</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-jsmath">sphinxcontrib-jsmath</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-serializinghtml">sphinxcontrib-serializinghtml</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-qthelp">sphinxcontrib-qthelp</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-devhelp">sphinxcontrib-devhelp</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-htmlhelp">sphinxcontrib-htmlhelp</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-applehelp">sphinxcontrib-applehelp</a></span></dd></div>    </dl>
-  </section>
 
+
+
+  </div>
+  </div>
 
   <h2>Similar themes</h2>
   <ul class="sphinx-cards">

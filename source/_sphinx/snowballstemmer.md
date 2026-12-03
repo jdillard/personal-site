@@ -16,11 +16,19 @@ js_includes:
   / <span>Dependency</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">This package provides 38 stemmers for 36 languages generated from Snowball algorithms.</p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://github.com/snowballstem/snowball" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/snowballstemmer/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 26 <a class="fancy-link" href="https://github.com/snowballstem/snowball/issues" rel="noopener">issues</a> &middot; 9 <a class="fancy-link" href="https://github.com/snowballstem/snowball/pulls" rel="noopener">PRs</a> &middot; 221 <a class="fancy-link" href="https://github.com/snowballstem/snowball/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs snowballstemmer as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">This package provides 38 stemmers for 36 languages generated from Snowball algorithms.</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About snowballstemmer">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://github.com/snowballstem/snowball" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/snowballstemmer/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>3.2.1<small>Dec 2, 2026</small></dd></div><div><dt>First release</dt><dd>Feb 2013<small>16 releases</small></dd></div>      <div><dt>Downloads</dt><dd>34.7M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>BSD-3-Clause</dd></div><div><dt>Python</dt><dd>3.3 – 3.15</dd></div><div><dt>GitHub</dt><dd>26 <a class="fancy-link" href="https://github.com/snowballstem/snowball/issues" rel="noopener">issues</a> &middot; 9 <a class="fancy-link" href="https://github.com/snowballstem/snowball/pulls" rel="noopener">PRs</a>
+        <small>221 <a class="fancy-link" href="https://github.com/snowballstem/snowball/forks" rel="noopener">forks</a> &middot; last commit Dec 2, 2026</small></dd></div>    </dl>
+  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs snowballstemmer as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
 
   <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:9407831,&#34;series&#34;:[{&#34;name&#34;:&#34;snowballstemmer&#34;,&#34;counts&#34;:[6548486,6278696,6102584,4258827,4341285,6064102,6236959,5846836,5948484,6308246,6981902,6724575,7005341,7139635,7736990,7937319,7522806,7198298,7279261,8056335,8015753,7620574,7754916,7626236,7902748,7527630,8278771,8724331,8443627,8273359,7645305,7987134,8120132,8237381,8212012,8052592,8428041,8042732,6027471,5821304,5901704,5931026,6219685,6787454,6566029,7456575,7421081,9407831,8318425,8092003,8248166,7336964],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
@@ -54,6 +62,10 @@ js_includes:
   </section>
 
 
+
+
+  </div>
+  </div>
 
 
   <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

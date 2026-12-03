@@ -16,15 +16,32 @@ js_includes:
   / <span>Extension</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">Add a copy button to each of your code cells.</p><p class="sphinx-chips sphinx-chips-center sphinx-head-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/layout">Layout &amp; Components</a></p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://github.com/executablebooks/sphinx-copybutton" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/sphinx-copybutton/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 39 <a class="fancy-link" href="https://github.com/executablebooks/sphinx-copybutton/issues" rel="noopener">issues</a> &middot; 12 <a class="fancy-link" href="https://github.com/executablebooks/sphinx-copybutton/pulls" rel="noopener">PRs</a> &middot; 60 <a class="fancy-link" href="https://github.com/executablebooks/sphinx-copybutton/forks" rel="noopener">forks</a></p>
-  <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
-    <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#2 of 508 extensions</span>    <div class="sphinx-scorecard">
-      <p class="sphinx-score-total"><b>10</b><small>/10</small></p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">Add a copy button to each of your code cells.</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About sphinx-copybutton">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://github.com/executablebooks/sphinx-copybutton" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/sphinx-copybutton/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>0.5.2<small>Apr 14, 2023</small></dd></div><div><dt>First release</dt><dd>Jul 2018<small>30 releases</small></dd></div>      <div><dt>Downloads</dt><dd>3.6M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>MIT License</dd></div><div><dt>Python</dt><dd>3.7 – 3.10</dd></div><div><dt>GitHub</dt><dd>39 <a class="fancy-link" href="https://github.com/executablebooks/sphinx-copybutton/issues" rel="noopener">issues</a> &middot; 12 <a class="fancy-link" href="https://github.com/executablebooks/sphinx-copybutton/pulls" rel="noopener">PRs</a>
+        <small>60 <a class="fancy-link" href="https://github.com/executablebooks/sphinx-copybutton/forks" rel="noopener">forks</a> &middot; last commit Nov 2, 2026</small></dd></div>    </dl>
+<div class="sphinx-pkg-block"><h2>Categories</h2><p class="sphinx-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/layout">Layout &amp; Components</a></p></div>  </aside>
+  <div class="sphinx-pkg-main">
+
+  <section class="sphinx-score-card sphinx-health avy-map-card avy-map-framed" aria-labelledby="score">
+    <h2 class="avy-layer-title" id="score">Health</h2>
+<span class="avy-map-tip" title="Ranked by score, then downloads">#2 of 508 extensions</span>    <div class="sphinx-health-totals">
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total"><b>10</b><small>/10</small></p>
+        <p class="sphinx-health-text"><b>Usage and upkeep</b>Downloads, recent activity and PyPI metadata, scored here and ranked</p>
+      </div>
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total is-none"><b>&ndash;</b></p>
+        <p class="sphinx-health-text"><b>Security practices</b>Not scanned by the <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a></p>
+      </div>
+    </div>
+    <div class="sphinx-scorecard sphinx-health-rows">
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
           <dt>Downloads</dt>
@@ -59,10 +76,15 @@ js_includes:
       </dl>
     </div>
     <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      <h3 class="sphinx-health-h">Usage and upkeep</h3>
       <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
         quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
-        classifier and source link on PyPI 1.</p>
-      <p><a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a> lists the thresholds for each point.</p>
+        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a>
+        lists the thresholds for each point.</p>
+      <h3 class="sphinx-health-h">Security practices</h3>
+      <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
+        source repositories are run (code review, pinned dependencies, a security policy, ...) every week. It doesn't
+        review the package's code, and it isn't part of the score above. This package's repository isn't in its scans.</p>
     </div></details>
   </section>
 
@@ -112,12 +134,16 @@ js_includes:
     <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
   </section>
 
+
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
     <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
 <div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-wagtail-theme">sphinx-wagtail-theme</a>  <a class="sphinx-related-chip" href="/sphinx/gp-sphinx">gp-sphinx</a>  <a class="sphinx-related-chip" href="/sphinx/ou-book-theme">ou-book-theme</a><input type="checkbox" id="more-used-by" class="sphinx-more-toggle tw-sr-only"><label for="more-used-by" class="sphinx-related-chip sphinx-related-more">+12 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/t-doc-common">t-doc-common</a>  <a class="sphinx-related-chip" href="/sphinx/ccpbiosim-sphinx-theme">ccpbiosim-sphinx-theme</a>  <a class="sphinx-related-chip" href="/sphinx/nextstrain-sphinx-theme">nextstrain-sphinx-theme</a>  <a class="sphinx-related-chip" href="/sphinx/celshast">celshast</a>  <a class="sphinx-related-chip" href="/sphinx/kedro-sphinx-theme">kedro-sphinx-theme</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-lesson">sphinx-lesson</a>  <a class="sphinx-related-chip" href="/sphinx/openwisp-sphinx-theme">openwisp-sphinx-theme</a>  <a class="sphinx-related-chip" href="/sphinx/jupyterhub-sphinx-theme">jupyterhub-sphinx-theme</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-evas-theme">sphinx-evas-theme</a>  <a class="sphinx-related-chip" href="/sphinx/coeus-sphinx-theme">coeus-sphinx-theme</a>  <a class="sphinx-related-chip" href="/sphinx/mr-theme">mr-theme</a>  <a class="sphinx-related-chip" href="/sphinx/pyos-sphinx-theme">pyos-sphinx-theme</a></span></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>executablebooks</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/myst-parser">myst-parser</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-design">sphinx-design</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-tabs">sphinx-tabs</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+9 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a>  <a class="sphinx-related-chip" href="/sphinx/jupyter-cache">jupyter-cache</a>  <a class="sphinx-related-chip" href="/sphinx/myst-nb">myst-nb</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-external-toc">sphinx_external_toc</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-panels">sphinx-panels</a>  <a class="sphinx-related-chip" href="/sphinx/myst-docutils">myst-docutils</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-exercise">sphinx-exercise</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-thebe">sphinx-thebe</a>  <a class="sphinx-related-chip" href="/sphinx/teachbooks-sphinx-thebe">teachbooks-sphinx-thebe</a></span></dd></div>    </dl>
   </section>
 
+
+  </div>
+  </div>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

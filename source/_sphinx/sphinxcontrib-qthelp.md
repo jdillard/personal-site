@@ -13,19 +13,22 @@ js_includes:
 
 <nav class="sphinx-crumbs" aria-label="Breadcrumb">
   <a class="fancy-link" href="/sphinx/">Sphinx ecosystem</a>
-  / <span>Extension</span>
+  / <span>Core</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp documents</p><p class="sphinx-chips sphinx-chips-center sphinx-head-chips"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/output">PDF &amp; Other Outputs</a></p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://www.sphinx-doc.org/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/sphinx-doc/sphinxcontrib-qthelp" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/sphinxcontrib-qthelp/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/sphinx-doc/sphinxcontrib-qthelp/issues" rel="noopener">issues</a> &middot; 4 <a class="fancy-link" href="https://github.com/sphinx-doc/sphinxcontrib-qthelp/pulls" rel="noopener">PRs</a> &middot; 15 <a class="fancy-link" href="https://github.com/sphinx-doc/sphinxcontrib-qthelp/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs this extension as one of its own dependencies, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>
-  <dl class="sphinx-stats">
-    <div><dt>Downloads</dt><dd>18.2M<small>/month</small></dd></div>
-    <div><dt>Latest</dt><dd>2.0.0<small>Jul 2024</small></dd></div>
-    <div><dt>Score</dt><dd>-<small>bundled</small></dd></div>
-  </dl>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp documents</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About sphinxcontrib-qthelp">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://www.sphinx-doc.org/" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/sphinx-doc/sphinxcontrib-qthelp" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/sphinxcontrib-qthelp/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>2.0.0<small>Jul 29, 2024</small></dd></div><div><dt>First release</dt><dd>Jan 2019<small>10 releases</small></dd></div>      <div><dt>Downloads</dt><dd>18.2M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>BSD</dd></div><div><dt>Python</dt><dd>3.9 – 3.13</dd></div><div><dt>GitHub</dt><dd>0 <a class="fancy-link" href="https://github.com/sphinx-doc/sphinxcontrib-qthelp/issues" rel="noopener">issues</a> &middot; 4 <a class="fancy-link" href="https://github.com/sphinx-doc/sphinxcontrib-qthelp/pulls" rel="noopener">PRs</a>
+        <small>15 <a class="fancy-link" href="https://github.com/sphinx-doc/sphinxcontrib-qthelp/forks" rel="noopener">forks</a> &middot; last commit Oct 25, 2024</small></dd></div>    </dl>
+<div class="sphinx-pkg-block"><h2>Categories</h2><p class="sphinx-chips"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/output">PDF &amp; Other Outputs</a></p></div>  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs this extension as one of its own <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>
 
   <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:6522889,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-qthelp&#34;,&#34;counts&#34;:[5098195,4842982,4728565,3372532,3413486,4793435,4894397,4498991,4546697,4731322,5377644,5211543,5443382,5553745,6018651,6088379,5761244,5687093,5815627,6308091,6314194,5700282,5886713,5942692,6186900,5709828,6200703,6522889,6422324,6257395,5801045,6044866,6199568,6320722,6388745,6198444,6174422,6083921,4163459,3740664,3773867,3785752,3779718,4039265,3893462,4056244,4288363,4403929,4287750,4244585,4277357,3944213],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
@@ -57,12 +60,11 @@ js_includes:
     <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-major"></span> major release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
   </section>
 
-  <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related packages</h2>
-    <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Same GitHub owner<small>sphinx-doc</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-autobuild">sphinx-autobuild</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-argparse">sphinx-argparse</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+9 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sphinx-intl">sphinx-intl</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-websupport">sphinxcontrib-websupport</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-rediraffe">sphinxext-rediraffe</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-jsmath">sphinxcontrib-jsmath</a>  <a class="sphinx-related-chip" href="/sphinx/alabaster">alabaster</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-serializinghtml">sphinxcontrib-serializinghtml</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-devhelp">sphinxcontrib-devhelp</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-htmlhelp">sphinxcontrib-htmlhelp</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-applehelp">sphinxcontrib-applehelp</a></span></dd></div>    </dl>
-  </section>
 
+
+
+  </div>
+  </div>
 
   <h2>Similar packages</h2>
   <ul class="sphinx-cards">

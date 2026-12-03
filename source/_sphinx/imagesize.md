@@ -16,38 +16,33 @@ js_includes:
   / <span>Dependency</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">Get image size from headers (BMP/PNG/JPEG/JPEG2000/GIF/TIFF/SVG/Netpbm/WebP/AVIF/HEIC/HEIF)</p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://github.com/shibukawa/imagesize_py" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/imagesize/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 2 <a class="fancy-link" href="https://github.com/shibukawa/imagesize_py/issues" rel="noopener">issues</a> &middot; 2 <a class="fancy-link" href="https://github.com/shibukawa/imagesize_py/pulls" rel="noopener">PRs</a> &middot; 56 <a class="fancy-link" href="https://github.com/shibukawa/imagesize_py/forks" rel="noopener">forks</a></p><p class="sphinx-note">Sphinx installs imagesize as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">Get image size from headers (BMP/PNG/JPEG/JPEG2000/GIF/TIFF/SVG/Netpbm/WebP/AVIF/HEIC/HEIF)</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About imagesize">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://github.com/shibukawa/imagesize_py" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/imagesize/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>2.0.1<small>Aug 24, 2026</small></dd></div><div><dt>First release</dt><dd>Feb 2016<small>13 releases</small></dd></div>      <div><dt>Downloads</dt><dd>21.4M<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>MIT</dd></div><div><dt>Python</dt><dd>3.10 – 3.15</dd></div><div><dt>GitHub</dt><dd>2 <a class="fancy-link" href="https://github.com/shibukawa/imagesize_py/issues" rel="noopener">issues</a> &middot; 2 <a class="fancy-link" href="https://github.com/shibukawa/imagesize_py/pulls" rel="noopener">PRs</a>
+        <small>56 <a class="fancy-link" href="https://github.com/shibukawa/imagesize_py/forks" rel="noopener">forks</a> &middot; last commit Aug 24, 2026</small></dd></div>    </dl>
+  </aside>
+  <div class="sphinx-pkg-main">
+<p class="sphinx-note">Sphinx installs imagesize as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:8191193,&#34;series&#34;:[{&#34;name&#34;:&#34;imagesize&#34;,&#34;counts&#34;:[5509519,5262631,5094815,3655294,3788749,5232569,5305691,4925270,4982186,5236532,5820476,5698281,5979342,6505267,6911196,6937896,6672379,6640066,6394747,7147472,8191193,7382836,6608763,6694429,6999685,6488899,7001144,7376853,7247397,7145216,6612831,6872355,7123056,7368618,7321686,7160847,7157912,6996217,4903872,4415936,4475360,4444485,4463531,4737790,4543531,4755618,5011379,5152095,5051841,4982923,5031180,4704430],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinx-favicon&#34;,&#34;counts&#34;:[52738,47812,57589,30452,39693,37715,68450,51256,46469,38082,41824,47118,40081,41883,44220,44101,44234,45695,42512,48162,45167,41105,50149,51974,42969,39076,48194,48026,51671,52212,46147,45471,45295,45864,41807,48493,48984,43724,27002,21154,20664,20038,21017,25004,25892,26491,25719,31103,35238,34977,31902,28812],&#34;color&#34;:2}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:8191193,&#34;series&#34;:[{&#34;name&#34;:&#34;imagesize&#34;,&#34;counts&#34;:[5509519,5262631,5094815,3655294,3788749,5232569,5305691,4925270,4982186,5236532,5820476,5698281,5979342,6505267,6911196,6937896,6672379,6640066,6394747,7147472,8191193,7382836,6608763,6694429,6999685,6488899,7001144,7376853,7247397,7145216,6612831,6872355,7123056,7368618,7321686,7160847,7157912,6996217,4903872,4415936,4475360,4444485,4463531,4737790,4543531,4755618,5011379,5152095,5051841,4982923,5031180,4704430],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select dependents to compare</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide imagesize"><span class="sphinx-chart-swatch sphinx-trend-1"></span> imagesize</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
-    </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">8.2M</span></div>
-      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 8.2M the week of Apr 19, 2026. Also shows weekly downloads of packages that use it: sphinx-favicon.">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 8.2M the week of Apr 19, 2026.">
         <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,42.0 L11.8,45.5 L23.5,47.8 L35.3,68.2 L47.1,66.3 L58.8,45.9 L70.6,44.9 L82.4,50.3 L94.1,49.4 L105.9,45.8 L117.6,37.6 L129.4,39.3 L141.2,35.3 L152.9,27.9 L164.7,22.1 L176.5,21.7 L188.2,25.5 L200.0,26.0 L211.8,29.4 L223.5,18.8 L235.3,4.0 L247.1,15.4 L258.8,26.4 L270.6,25.2 L282.4,20.9 L294.1,28.1 L305.9,20.9 L317.6,15.5 L329.4,17.4 L341.2,18.8 L352.9,26.4 L364.7,22.7 L376.5,19.1 L388.2,15.6 L400.0,16.3 L411.8,18.6 L423.5,18.6 L435.3,20.9 L447.1,50.6 L458.8,57.5 L470.6,56.6 L482.4,57.1 L494.1,56.8 L505.9,52.9 L517.6,55.7 L529.4,52.7 L541.2,49.0 L552.9,47.0 L564.7,48.5 L576.5,49.4 L588.2,48.8 L600.0,53.4 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,42.0 L11.8,45.5 L23.5,47.8 L35.3,68.2 L47.1,66.3 L58.8,45.9 L70.6,44.9 L82.4,50.3 L94.1,49.4 L105.9,45.8 L117.6,37.6 L129.4,39.3 L141.2,35.3 L152.9,27.9 L164.7,22.1 L176.5,21.7 L188.2,25.5 L200.0,26.0 L211.8,29.4 L223.5,18.8 L235.3,4.0 L247.1,15.4 L258.8,26.4 L270.6,25.2 L282.4,20.9 L294.1,28.1 L305.9,20.9 L317.6,15.5 L329.4,17.4 L341.2,18.8 L352.9,26.4 L364.7,22.7 L376.5,19.1 L388.2,15.6 L400.0,16.3 L411.8,18.6 L423.5,18.6 L435.3,20.9 L447.1,50.6 L458.8,57.5 L470.6,56.6 L482.4,57.1 L494.1,56.8 L505.9,52.9 L517.6,55.7 L529.4,52.7 L541.2,49.0 L552.9,47.0 L564.7,48.5 L576.5,49.4 L588.2,48.8 L600.0,53.4" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,119.3 L11.8,119.3 L23.5,119.2 L35.3,119.6 L47.1,119.4 L58.8,119.5 L70.6,119.0 L82.4,119.3 L94.1,119.3 L105.9,119.5 L117.6,119.4 L129.4,119.3 L141.2,119.4 L152.9,119.4 L164.7,119.4 L176.5,119.4 L188.2,119.4 L200.0,119.4 L211.8,119.4 L223.5,119.3 L235.3,119.4 L247.1,119.4 L258.8,119.3 L270.6,119.3 L282.4,119.4 L294.1,119.4 L305.9,119.3 L317.6,119.3 L329.4,119.3 L341.2,119.3 L352.9,119.3 L364.7,119.4 L376.5,119.4 L388.2,119.4 L400.0,119.4 L411.8,119.3 L423.5,119.3 L435.3,119.4 L447.1,119.6 L458.8,119.7 L470.6,119.7 L482.4,119.7 L494.1,119.7 L505.9,119.6 L517.6,119.6 L529.4,119.6 L541.2,119.6 L552.9,119.6 L564.7,119.5 L576.5,119.5 L588.2,119.5 L600.0,119.6" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
-<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">      <p>Installing a package also installs the packages it depends on, so each download of a dependent usually
-        means a download of this package too. The other lines are up to 4 of its most downloaded
-        dependents here; Used by below lists them all. When they rise, this package tends to rise with them, so part of
-        its downloads come from people who installed something else.</p>
-      <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
-        direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
-</div></details>  </figure>
+  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
     <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
@@ -67,6 +62,10 @@ js_includes:
   </section>
 
 
+
+
+  </div>
+  </div>
 
 
   <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>

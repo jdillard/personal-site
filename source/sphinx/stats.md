@@ -23,7 +23,7 @@ js_includes:
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
         <li><span class="sphinx-chart-swatch sphinx-history-issues"></span> Issues <b id="sphinx-history-issues">1050</b></li>
-        <li><span class="sphinx-chart-swatch sphinx-history-prs"></span> Pull requests <b id="sphinx-history-prs">308</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-history-prs"></span> Pull requests <b id="sphinx-history-prs">309</b></li>
         <li class="sphinx-chart-note" id="sphinx-history-date">2026-12-03</li>
       </ul>
       <span class="sphinx-chart-ranges" role="group" aria-label="Time range">
@@ -34,7 +34,7 @@ js_includes:
       </span>
     </div>
     <div class="sphinx-chart-plot" id="sphinx-history-chart" role="img"
-      aria-label="Line chart of open issues and pull requests in sphinx-doc/sphinx since 2015; 1050 issues and 308 pull requests open on 2026-12-03."></div>
+      aria-label="Line chart of open issues and pull requests in sphinx-doc/sphinx since 2015; 1050 issues and 309 pull requests open on 2026-12-03."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Open issues and pull requests in <a class="fancy-link" href="https://github.com/sphinx-doc/sphinx" rel="noopener">sphinx-doc/sphinx</a> over time, counted every week.</p></div></details>
   </figure>
   </div>

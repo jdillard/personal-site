@@ -16,15 +16,32 @@ js_includes:
   / <span>Theme</span>
 </nav>
 
-<section class="sphinx-prose">
-<p class="sphinx-lede">Sphinx theme for LSST user documentation built on Bootstrap and Astropy&#x27;s theme.</p><p class="sphinx-chips sphinx-chips-center sphinx-head-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a></p>  <div class="sphinx-head-links">
-<a class="sphinx-head-link" href="https://github.com/lsst-sqre/lsst-sphinx-bootstrap-theme" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/lsst-sphinx-bootstrap-theme/" target="_blank" rel="noopener">PyPI</a>
-  </div>
-<p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/lsst-sqre/lsst-sphinx-bootstrap-theme/issues" rel="noopener">issues</a> &middot; 14 <a class="fancy-link" href="https://github.com/lsst-sqre/lsst-sphinx-bootstrap-theme/pulls" rel="noopener">PRs</a> &middot; 1 <a class="fancy-link" href="https://github.com/lsst-sqre/lsst-sphinx-bootstrap-theme/forks" rel="noopener">fork</a></p>
-  <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
-    <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#106 of 157 themes</span>    <div class="sphinx-scorecard">
-      <p class="sphinx-score-total"><b>3</b><small>/10</small></p>
+<section class="sphinx-prose sphinx-pkg">
+<p class="sphinx-lede">Sphinx theme for LSST user documentation built on Bootstrap and Astropy&#x27;s theme.</p>  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About lsst-sphinx-bootstrap-theme">
+    <div class="sphinx-pkg-links">
+<a class="sphinx-head-link" href="https://github.com/lsst-sqre/lsst-sphinx-bootstrap-theme" target="_blank" rel="noopener">Source</a>      <a class="sphinx-head-link" href="https://pypi.org/project/lsst-sphinx-bootstrap-theme/" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+<div><dt>Latest</dt><dd>0.2.2<small>Dec 12, 2019</small></dd></div><div><dt>First release</dt><dd>Dec 2016<small>15 releases</small></dd></div>      <div><dt>Downloads</dt><dd>993<small>last 30 days</small></dd></div>
+<div><dt>License</dt><dd>BSD</dd></div><div><dt>GitHub</dt><dd>0 <a class="fancy-link" href="https://github.com/lsst-sqre/lsst-sphinx-bootstrap-theme/issues" rel="noopener">issues</a> &middot; 14 <a class="fancy-link" href="https://github.com/lsst-sqre/lsst-sphinx-bootstrap-theme/pulls" rel="noopener">PRs</a>
+        <small>1 <a class="fancy-link" href="https://github.com/lsst-sqre/lsst-sphinx-bootstrap-theme/forks" rel="noopener">fork</a> &middot; last commit Dec 7, 2022</small></dd></div>    </dl>
+<div class="sphinx-pkg-block"><h2>Categories</h2><p class="sphinx-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a></p></div>  </aside>
+  <div class="sphinx-pkg-main">
+
+  <section class="sphinx-score-card sphinx-health avy-map-card avy-map-framed" aria-labelledby="score">
+    <h2 class="avy-layer-title" id="score">Health</h2>
+<span class="avy-map-tip" title="Ranked by score, then downloads">#106 of 157 themes</span>    <div class="sphinx-health-totals">
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total"><b>3</b><small>/10</small></p>
+        <p class="sphinx-health-text"><b>Usage and upkeep</b>Downloads, recent activity and PyPI metadata, scored here and ranked</p>
+      </div>
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total is-none"><b>&ndash;</b></p>
+        <p class="sphinx-health-text"><b>Security practices</b>Not scanned by the <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a></p>
+      </div>
+    </div>
+    <div class="sphinx-scorecard sphinx-health-rows">
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
           <dt>Downloads</dt>
@@ -59,10 +76,15 @@ js_includes:
       </dl>
     </div>
     <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      <h3 class="sphinx-health-h">Usage and upkeep</h3>
       <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
         quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
-        classifier and source link on PyPI 1.</p>
-      <p><a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a> lists the thresholds for each point.</p>
+        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a>
+        lists the thresholds for each point.</p>
+      <h3 class="sphinx-health-h">Security practices</h3>
+      <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
+        source repositories are run (code review, pinned dependencies, a security policy, ...) every week. It doesn't
+        review the package's code, and it isn't part of the score above. This package's repository isn't in its scans.</p>
     </div></details>
   </section>
 
@@ -96,12 +118,16 @@ js_includes:
     <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
   </section>
 
+
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
     <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
 <div class="sphinx-related-row"><dt>Same GitHub owner<small>lsst-sqre</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/documenteer">documenteer</a></dd></div>    </dl>
   </section>
 
+
+  </div>
+  </div>
 
   <h2>Similar themes</h2>
   <ul class="sphinx-cards">
