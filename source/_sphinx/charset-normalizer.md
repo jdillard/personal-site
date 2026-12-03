@@ -21,12 +21,84 @@ js_includes:
     <dl class="sphinx-pkg-facts">
       <div><dt>Type</dt><dd>Dependency</dd></div>
 <div><dt>Latest</dt><dd>3.5.3<small>Nov 23, 2026</small></dd></div><div><dt>First release</dt><dd>Aug 2019<small>67 releases</small></dd></div>      <div><dt>Downloads</dt><dd>1559M<small>last 30 days</small></dd></div>
-<div><dt>License</dt><dd>MIT</dd></div><div><dt>Python</dt><dd>3.7 – 3.15</dd></div><div><dt>GitHub</dt><dd>1 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/issues" rel="noopener">issue</a> &middot; 8 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/pulls" rel="noopener">PRs</a>
+<div><dt>License</dt><dd>MIT</dd></div><div><dt>GitHub</dt><dd>1 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/issues" rel="noopener">issue</a> &middot; 8 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/pulls" rel="noopener">PRs</a>
         <small>86 <a class="fancy-link" href="https://github.com/jawah/charset_normalizer/forks" rel="noopener">forks</a> &middot; last commit Dec 1, 2026</small></dd></div>    </dl>
   </aside>
   <div class="sphinx-pkg-main">
 <p class="sphinx-note">Sphinx installs charset-normalizer as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
+  <section class="sphinx-score-card sphinx-health avy-map-card avy-map-framed" aria-labelledby="score">
+    <h2 class="avy-layer-title" id="score">Health</h2>
+    <div class="sphinx-health-totals">
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total"><b>9.0</b><small>/10</small></p>
+        <p class="sphinx-health-text"><b>Security practices</b><a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> of the source repository, scanned Dec 1, 2026</p>
+      </div>
+    </div>
+    <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      <h3 class="sphinx-health-h">Security practices</h3>
+      <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
+        source repositories are run (code review, pinned dependencies, a security policy, ...) every week. It doesn't
+        review the package's code. <b>15</b> pass &middot; <b>3</b> partly &middot;
+        <b>0</b> fail        &middot; <a class="fancy-link" href="https://scorecard.dev/viewer/?uri=github.com/jawah/charset_normalizer" rel="noopener">full report</a>. Hover a check for why it scored that.</p>
+      <ul class="sphinx-ossf-checks">
+        <li title="no binaries found in the repo"><span class="sphinx-ossf-name">Binary Artifacts</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="branch protection is not maximal on development and all release branches"><span class="sphinx-ossf-name">Branch Protection</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 80%"></span></span>
+          <span class="sphinx-ossf-value">8</span></li>
+        <li title="6 out of 6 merged PRs checked by a CI test -- score normalized to 10"><span class="sphinx-ossf-name">CI Tests</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="badge detected: Passing"><span class="sphinx-ossf-name">CII Best Practices</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 50%"></span></span>
+          <span class="sphinx-ossf-value">5</span></li>
+        <li title="Found 2/6 approved changesets -- score normalized to 3"><span class="sphinx-ossf-name">Code Review</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 30%"></span></span>
+          <span class="sphinx-ossf-value">3</span></li>
+        <li title="project has 2 contributing companies or organizations -- score normalized to 6"><span class="sphinx-ossf-name">Contributors</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 60%"></span></span>
+          <span class="sphinx-ossf-value">6</span></li>
+        <li title="no dangerous workflow patterns detected"><span class="sphinx-ossf-name">Dangerous Workflow</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="update tool detected"><span class="sphinx-ossf-name">Dependency Update Tool</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="project is fuzzed"><span class="sphinx-ossf-name">Fuzzing</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="license file detected"><span class="sphinx-ossf-name">License</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="30 commit(s) and 6 issue activity found in the last 90 days -- score normalized to 10"><span class="sphinx-ossf-name">Maintained</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="packaging workflow detected"><span class="sphinx-ossf-name">Packaging</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="dependency not pinned by hash detected -- score normalized to 8"><span class="sphinx-ossf-name">Pinned Dependencies</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 80%"></span></span>
+          <span class="sphinx-ossf-value">8</span></li>
+        <li title="SAST tool is run on all commits"><span class="sphinx-ossf-name">SAST</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="security policy file detected"><span class="sphinx-ossf-name">Security Policy</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="5 out of the last 5 releases have a total of 5 signed artifacts."><span class="sphinx-ossf-name">Signed Releases</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="GitHub workflow tokens follow principle of least privilege"><span class="sphinx-ossf-name">Token Permissions</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="0 existing vulnerabilities detected"><span class="sphinx-ossf-name">Vulnerabilities</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+      </ul>
+    </div></details>
+  </section>
 
   <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:426599465,&#34;series&#34;:[{&#34;name&#34;:&#34;charset-normalizer&#34;,&#34;counts&#34;:[216553274,207427190,206380419,163971591,181078971,211281661,233314624,213177426,219554937,231606737,254046450,246963886,273398094,274949675,279380621,291551555,304161430,289318059,302469294,336919073,333715815,319094983,326910070,345017831,348382498,328762144,339846655,345152466,340873866,343541867,343506173,377403961,377829426,374669328,389793522,409729585,425278732,426599465,291247887,264447842,267018144,269547240,274767605,308539789,315769351,318303555,329302263,355015354,368454462,349727351,353733043,359536834],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
@@ -65,7 +137,12 @@ js_includes:
   </div>
 
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<footer class="sphinx-footer" aria-label="Sphinx ecosystem">
+  <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
+    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+</footer>
 </section>
 
 <script type="application/ld+json">

@@ -21,7 +21,7 @@ js_includes:
     <dl class="sphinx-pkg-facts">
       <div><dt>Type</dt><dd>Extension</dd></div>
 <div><dt>Latest</dt><dd>0.3.2<small>Oct 23, 2026</small></dd></div><div><dt>First release</dt><dd>Sep 2026<small>5 releases</small></dd></div>      <div><dt>Downloads</dt><dd>337<small>last 30 days</small></dd></div>
-<div><dt>License</dt><dd>MIT</dd></div><div><dt>Python</dt><dd>3.11 – 3.15</dd></div><div><dt>GitHub</dt><dd>0 <a class="fancy-link" href="https://github.com/sphinx-contrib/enum/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/sphinx-contrib/enum/pulls" rel="noopener">PRs</a>
+<div><dt>License</dt><dd>MIT</dd></div><div><dt>GitHub</dt><dd>0 <a class="fancy-link" href="https://github.com/sphinx-contrib/enum/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/sphinx-contrib/enum/pulls" rel="noopener">PRs</a>
         <small>0 <a class="fancy-link" href="https://github.com/sphinx-contrib/enum/forks" rel="noopener">forks</a> &middot; last commit Dec 2, 2026</small></dd></div>    </dl>
 <div class="sphinx-pkg-block"><h2>Categories</h2><p class="sphinx-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/content">Content Reuse &amp; Data</a></p></div>  </aside>
   <div class="sphinx-pkg-main">
@@ -32,6 +32,10 @@ js_includes:
       <div class="sphinx-health-total">
         <p class="sphinx-score-total"><b>6</b><small>/10</small></p>
         <p class="sphinx-health-text"><b>Usage and upkeep</b>Downloads, recent activity and PyPI metadata, scored here and ranked</p>
+      </div>
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total"><b>6.6</b><small>/10</small></p>
+        <p class="sphinx-health-text"><b>Security practices</b><a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> of the source repository, scanned Dec 2, 2026</p>
       </div>
     </div>
     <div class="sphinx-scorecard sphinx-health-rows">
@@ -72,8 +76,69 @@ js_includes:
       <h3 class="sphinx-health-h">Usage and upkeep</h3>
       <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
         quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
-        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a>
+        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/about/#scoring">How scoring works</a>
         lists the thresholds for each point.</p>
+      <h3 class="sphinx-health-h">Security practices</h3>
+      <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
+        source repositories are run (code review, pinned dependencies, a security policy, ...) every week. It doesn't
+        review the package's code, and it isn't part of the score above. <b>11</b> pass &middot; <b>2</b> partly &middot;
+        <b>5</b> fail        &middot; <a class="fancy-link" href="https://scorecard.dev/viewer/?uri=github.com/sphinx-contrib/enum" rel="noopener">full report</a>. Hover a check for why it scored that.</p>
+      <ul class="sphinx-ossf-checks">
+        <li title="no binaries found in the repo"><span class="sphinx-ossf-name">Binary Artifacts</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="branch protection not enabled on development/release branches"><span class="sphinx-ossf-name">Branch Protection</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="8 out of 8 merged PRs checked by a CI test -- score normalized to 10"><span class="sphinx-ossf-name">CI Tests</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="no effort to earn an OpenSSF best practices badge detected"><span class="sphinx-ossf-name">CII Best Practices</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="Found 0/14 approved changesets -- score normalized to 0"><span class="sphinx-ossf-name">Code Review</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="project has 2 contributing companies or organizations -- score normalized to 6"><span class="sphinx-ossf-name">Contributors</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 60%"></span></span>
+          <span class="sphinx-ossf-value">6</span></li>
+        <li title="no dangerous workflow patterns detected"><span class="sphinx-ossf-name">Dangerous Workflow</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="update tool detected"><span class="sphinx-ossf-name">Dependency Update Tool</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="project is not fuzzed"><span class="sphinx-ossf-name">Fuzzing</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="license file detected"><span class="sphinx-ossf-name">License</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="project was created within the last 90 days. Please review its contents carefully"><span class="sphinx-ossf-name">Maintained</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="packaging workflow detected"><span class="sphinx-ossf-name">Packaging</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="all dependencies are pinned"><span class="sphinx-ossf-name">Pinned Dependencies</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="SAST tool is not run on all commits -- score normalized to 8"><span class="sphinx-ossf-name">SAST</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 80%"></span></span>
+          <span class="sphinx-ossf-value">8</span></li>
+        <li title="security policy file detected"><span class="sphinx-ossf-name">Security Policy</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="5 out of the last 5 releases have a total of 5 signed artifacts."><span class="sphinx-ossf-name">Signed Releases</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 80%"></span></span>
+          <span class="sphinx-ossf-value">8</span></li>
+        <li title="GitHub workflow tokens follow principle of least privilege"><span class="sphinx-ossf-name">Token Permissions</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="3 existing vulnerabilities detected"><span class="sphinx-ossf-name">Vulnerabilities</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 70%"></span></span>
+          <span class="sphinx-ossf-value">7</span></li>
+      </ul>
     </div></details>
   </section>
 
@@ -195,7 +260,12 @@ js_includes:
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<footer class="sphinx-footer" aria-label="Sphinx ecosystem">
+  <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
+    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+</footer>
 </section>
 
 <script type="application/ld+json">

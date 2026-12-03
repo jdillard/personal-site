@@ -21,12 +21,72 @@ js_includes:
     <dl class="sphinx-pkg-facts">
       <div><dt>Type</dt><dd>Dependency</dd></div>
 <div><dt>Latest</dt><dd>2.21.0<small>Aug 17, 2026</small></dd></div><div><dt>First release</dt><dd>Oct 2006<small>69 releases</small></dd></div>      <div><dt>Downloads</dt><dd>1231.6M<small>last 30 days</small></dd></div>
-<div><dt>License</dt><dd>BSD-2-Clause</dd></div><div><dt>Python</dt><dd>3.9 – 3.15</dd></div><div><dt>GitHub</dt><dd>442 <a class="fancy-link" href="https://github.com/pygments/pygments/issues" rel="noopener">issues</a> &middot; 419 <a class="fancy-link" href="https://github.com/pygments/pygments/pulls" rel="noopener">PRs</a>
+<div><dt>License</dt><dd>BSD-2-Clause</dd></div><div><dt>GitHub</dt><dd>442 <a class="fancy-link" href="https://github.com/pygments/pygments/issues" rel="noopener">issues</a> &middot; 419 <a class="fancy-link" href="https://github.com/pygments/pygments/pulls" rel="noopener">PRs</a>
         <small>987 <a class="fancy-link" href="https://github.com/pygments/pygments/forks" rel="noopener">forks</a> &middot; last commit Sep 27, 2026</small></dd></div>    </dl>
   </aside>
   <div class="sphinx-pkg-main">
 <p class="sphinx-note">Sphinx installs Pygments as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
 
+  <section class="sphinx-score-card sphinx-health avy-map-card avy-map-framed" aria-labelledby="score">
+    <h2 class="avy-layer-title" id="score">Health</h2>
+    <div class="sphinx-health-totals">
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total"><b>5.2</b><small>/10</small></p>
+        <p class="sphinx-health-text"><b>Security practices</b><a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> of the source repository, scanned Nov 30, 2026</p>
+      </div>
+    </div>
+    <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      <h3 class="sphinx-health-h">Security practices</h3>
+      <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
+        source repositories are run (code review, pinned dependencies, a security policy, ...) every week. It doesn't
+        review the package's code. <b>5</b> pass &middot; <b>1</b> partly &middot;
+        <b>6</b> fail &middot; <b>2</b> not scored        &middot; <a class="fancy-link" href="https://scorecard.dev/viewer/?uri=github.com/pygments/pygments" rel="noopener">full report</a>. Hover a check for why it scored that.</p>
+      <ul class="sphinx-ossf-checks">
+        <li title="no binaries found in the repo"><span class="sphinx-ossf-name">Binary Artifacts</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="branch protection not enabled on development/release branches"><span class="sphinx-ossf-name">Branch Protection</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="no effort to earn an OpenSSF best practices badge detected"><span class="sphinx-ossf-name">CII Best Practices</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="Found 21/28 approved changesets -- score normalized to 7"><span class="sphinx-ossf-name">Code Review</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 70%"></span></span>
+          <span class="sphinx-ossf-value">7</span></li>
+        <li title="no dangerous workflow patterns detected"><span class="sphinx-ossf-name">Dangerous Workflow</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="project is fuzzed"><span class="sphinx-ossf-name">Fuzzing</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="license file detected"><span class="sphinx-ossf-name">License</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="1 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0"><span class="sphinx-ossf-name">Maintained</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="packaging workflow not detected"><span class="sphinx-ossf-name">Packaging</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">?</span></li>
+        <li title="dependency not pinned by hash detected -- score normalized to 0"><span class="sphinx-ossf-name">Pinned Dependencies</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="SAST tool is not run on all commits -- score normalized to 0"><span class="sphinx-ossf-name">SAST</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="security policy file not detected"><span class="sphinx-ossf-name">Security Policy</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="no releases found"><span class="sphinx-ossf-name">Signed Releases</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">?</span></li>
+        <li title="GitHub workflow tokens follow principle of least privilege"><span class="sphinx-ossf-name">Token Permissions</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+      </ul>
+    </div></details>
+  </section>
 
   <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:304337630,&#34;series&#34;:[{&#34;name&#34;:&#34;Pygments&#34;,&#34;counts&#34;:[102979028,103442989,111899787,99682157,91071234,117119440,117785395,114878137,110717858,162366221,151482320,116934281,136650219,150734811,163754553,169688845,178414600,191197802,196006116,216812355,235574811,234090077,228771769,237375376,263172376,261189618,282461714,284895847,292679155,288218663,282317211,282753669,283229066,273358519,304337630,303649367,291933315,301896718,226597982,216636814,210723373,206432045,218123427,230206744,245365730,258246032,260669621,267456041,280081304,285981778,288362248,274811819],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
@@ -65,7 +125,12 @@ js_includes:
   </div>
 
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<footer class="sphinx-footer" aria-label="Sphinx ecosystem">
+  <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
+    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+</footer>
 </section>
 
 <script type="application/ld+json">

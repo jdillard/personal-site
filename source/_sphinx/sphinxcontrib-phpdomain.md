@@ -33,6 +33,10 @@ js_includes:
         <p class="sphinx-score-total"><b>8</b><small>/10</small></p>
         <p class="sphinx-health-text"><b>Usage and upkeep</b>Downloads, recent activity and PyPI metadata, scored here and ranked</p>
       </div>
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total"><b>4.1</b><small>/10</small></p>
+        <p class="sphinx-health-text"><b>Security practices</b><a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> of the source repository, scanned Nov 30, 2026</p>
+      </div>
     </div>
     <div class="sphinx-scorecard sphinx-health-rows">
       <dl class="sphinx-score-rows">
@@ -72,8 +76,57 @@ js_includes:
       <h3 class="sphinx-health-h">Usage and upkeep</h3>
       <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
         quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
-        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a>
+        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/about/#scoring">How scoring works</a>
         lists the thresholds for each point.</p>
+      <h3 class="sphinx-health-h">Security practices</h3>
+      <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
+        source repositories are run (code review, pinned dependencies, a security policy, ...) every week. It doesn't
+        review the package's code, and it isn't part of the score above. <b>4</b> pass &middot; <b>1</b> partly &middot;
+        <b>7</b> fail &middot; <b>2</b> not scored        &middot; <a class="fancy-link" href="https://scorecard.dev/viewer/?uri=github.com/markstory/sphinxcontrib-phpdomain" rel="noopener">full report</a>. Hover a check for why it scored that.</p>
+      <ul class="sphinx-ossf-checks">
+        <li title="no binaries found in the repo"><span class="sphinx-ossf-name">Binary Artifacts</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="branch protection not enabled on development/release branches"><span class="sphinx-ossf-name">Branch Protection</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="no effort to earn an OpenSSF best practices badge detected"><span class="sphinx-ossf-name">CII Best Practices</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="Found 0/12 approved changesets -- score normalized to 0"><span class="sphinx-ossf-name">Code Review</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="no dangerous workflow patterns detected"><span class="sphinx-ossf-name">Dangerous Workflow</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+          <span class="sphinx-ossf-value">10</span></li>
+        <li title="project is not fuzzed"><span class="sphinx-ossf-name">Fuzzing</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="license file detected"><span class="sphinx-ossf-name">License</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 90%"></span></span>
+          <span class="sphinx-ossf-value">9</span></li>
+        <li title="5 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 4"><span class="sphinx-ossf-name">Maintained</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 40%"></span></span>
+          <span class="sphinx-ossf-value">4</span></li>
+        <li title="packaging workflow not detected"><span class="sphinx-ossf-name">Packaging</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">?</span></li>
+        <li title="dependency not pinned by hash detected -- score normalized to 0"><span class="sphinx-ossf-name">Pinned Dependencies</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="SAST tool is not run on all commits -- score normalized to 0"><span class="sphinx-ossf-name">SAST</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="security policy file not detected"><span class="sphinx-ossf-name">Security Policy</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">0</span></li>
+        <li title="no releases found"><span class="sphinx-ossf-name">Signed Releases</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 0%"></span></span>
+          <span class="sphinx-ossf-value">?</span></li>
+        <li title="detected GitHub workflow tokens with excessive permissions"><span class="sphinx-ossf-name">Token Permissions</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: 90%"></span></span>
+          <span class="sphinx-ossf-value">9</span></li>
+      </ul>
     </div></details>
   </section>
 
@@ -195,7 +248,12 @@ js_includes:
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<footer class="sphinx-footer" aria-label="Sphinx ecosystem">
+  <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
+    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+</footer>
 </section>
 
 <script type="application/ld+json">

@@ -68,7 +68,7 @@ js_includes:
     </div>
     <div class="sphinx-chart-plot" id="sphinx-scores-chart" role="img"
       aria-label="Bar chart of 737 packages by score out of 10; the most common score is 5, with 136 packages, and 56 score 9 or 10."></div>
-    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>How many packages get each score out of 10. <a class="fancy-link" href="/sphinx/#how-its-ranked">How it's ranked</a> explains the points. Packages Sphinx installs as its own dependencies aren't scored.</p></div></details>
+    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>How many packages get each score out of 10. <a class="fancy-link" href="/sphinx/about/#scoring">How packages are scored</a> explains the points. Packages Sphinx installs as its own dependencies aren't scored.</p></div></details>
   </figure>
   </div>
 
@@ -113,5 +113,10 @@ js_includes:
 </section>
 
 <section class="sphinx-prose">
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<footer class="sphinx-footer" aria-label="Sphinx ecosystem">
+  <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
+    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+</footer>
 </section>

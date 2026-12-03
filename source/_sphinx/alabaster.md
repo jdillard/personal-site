@@ -21,7 +21,7 @@ js_includes:
     <dl class="sphinx-pkg-facts">
       <div><dt>Type</dt><dd>Core</dd></div>
 <div><dt>Latest</dt><dd>1.0.0<small>Jul 26, 2024</small></dd></div><div><dt>First release</dt><dd>Jan 2014<small>29 releases</small></dd></div>      <div><dt>Downloads</dt><dd>19M<small>last 30 days</small></dd></div>
-<div><dt>License</dt><dd>BSD</dd></div><div><dt>Python</dt><dd>3.10 – 3.13</dd></div><div><dt>GitHub</dt><dd>62 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/issues" rel="noopener">issues</a> &middot; 17 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/pulls" rel="noopener">PRs</a>
+<div><dt>License</dt><dd>BSD</dd></div><div><dt>GitHub</dt><dd>62 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/issues" rel="noopener">issues</a> &middot; 17 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/pulls" rel="noopener">PRs</a>
         <small>188 <a class="fancy-link" href="https://github.com/sphinx-doc/alabaster/forks" rel="noopener">forks</a> &middot; last commit Jul 26, 2024</small></dd></div>    </dl>
 <div class="sphinx-pkg-block"><h2>Categories</h2><p class="sphinx-chips"><a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a></p></div>  </aside>
   <div class="sphinx-pkg-main">
@@ -145,7 +145,12 @@ js_includes:
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<footer class="sphinx-footer" aria-label="Sphinx ecosystem">
+  <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
+    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+</footer>
 </section>
 
 <script type="application/ld+json">

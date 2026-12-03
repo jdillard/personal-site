@@ -148,5 +148,12 @@ js_includes:
   </figure>
 
   <p class="sphinx-footnote">Resolved by pip for Linux, Python 3.12, with no
-    optional extras; other platforms also install colorama. Updated 2026-12-03.</p>
+    optional extras; other platforms also install colorama.</p>
+
+<footer class="sphinx-footer" aria-label="Sphinx ecosystem">
+  <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
+    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+</footer>
 </section>

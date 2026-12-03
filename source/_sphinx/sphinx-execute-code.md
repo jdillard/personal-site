@@ -23,7 +23,7 @@ robots: noindex
     <dl class="sphinx-pkg-facts">
       <div><dt>Type</dt><dd>Extension</dd></div>
 <div><dt>Latest</dt><dd>0.2a2<small>Aug 1, 2017</small></dd></div><div><dt>First release</dt><dd>Aug 2017<small>2 releases</small></dd></div>      <div><dt>Downloads</dt><dd>95<small>last 30 days</small></dd></div>
-<div><dt>License</dt><dd>MIT</dd></div><div><dt>Python</dt><dd>2.7</dd></div><div><dt>GitHub</dt><dd>7 <a class="fancy-link" href="https://github.com/jpsenior/sphinx-execute-code/issues" rel="noopener">issues</a> &middot; 2 <a class="fancy-link" href="https://github.com/jpsenior/sphinx-execute-code/pulls" rel="noopener">PRs</a>
+<div><dt>License</dt><dd>MIT</dd></div><div><dt>GitHub</dt><dd>7 <a class="fancy-link" href="https://github.com/jpsenior/sphinx-execute-code/issues" rel="noopener">issues</a> &middot; 2 <a class="fancy-link" href="https://github.com/jpsenior/sphinx-execute-code/pulls" rel="noopener">PRs</a>
         <small>18 <a class="fancy-link" href="https://github.com/jpsenior/sphinx-execute-code/forks" rel="noopener">forks</a> &middot; last commit Oct 20, 2022</small></dd></div>    </dl>
   </aside>
   <div class="sphinx-pkg-main">
@@ -34,6 +34,10 @@ robots: noindex
       <div class="sphinx-health-total">
         <p class="sphinx-score-total"><b>1</b><small>/10</small></p>
         <p class="sphinx-health-text"><b>Usage and upkeep</b>Downloads, recent activity and PyPI metadata, scored here and ranked</p>
+      </div>
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total is-none"><b>&ndash;</b></p>
+        <p class="sphinx-health-text"><b>Security practices</b>Not scanned by the <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a></p>
       </div>
     </div>
     <div class="sphinx-scorecard sphinx-health-rows">
@@ -74,8 +78,12 @@ robots: noindex
       <h3 class="sphinx-health-h">Usage and upkeep</h3>
       <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
         quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
-        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a>
+        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/about/#scoring">How scoring works</a>
         lists the thresholds for each point.</p>
+      <h3 class="sphinx-health-h">Security practices</h3>
+      <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
+        source repositories are run (code review, pinned dependencies, a security policy, ...) every week. It doesn't
+        review the package's code, and it isn't part of the score above. This package's repository isn't in its scans.</p>
     </div></details>
   </section>
 
@@ -197,7 +205,12 @@ robots: noindex
     </li>
   </ul>
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<footer class="sphinx-footer" aria-label="Sphinx ecosystem">
+  <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
+    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+</footer>
 </section>
 
 <script type="application/ld+json">

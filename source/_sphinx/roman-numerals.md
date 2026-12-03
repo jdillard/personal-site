@@ -21,7 +21,7 @@ js_includes:
     <dl class="sphinx-pkg-facts">
       <div><dt>Type</dt><dd>Dependency</dd></div>
 <div><dt>Latest</dt><dd>4.1.0<small>Dec 17, 2025</small></dd></div><div><dt>First release</dt><dd>May 2017<small>8 releases</small></dd></div>      <div><dt>Downloads</dt><dd>10.6M<small>last 30 days</small></dd></div>
-<div><dt>License</dt><dd>0BSD OR CC0-1.0</dd></div><div><dt>Python</dt><dd>3.10 – 3.15</dd></div><div><dt>GitHub</dt><dd>2 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/issues" rel="noopener">issues</a> &middot; 6 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/pulls" rel="noopener">PRs</a>
+<div><dt>License</dt><dd>0BSD OR CC0-1.0</dd></div><div><dt>GitHub</dt><dd>2 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/issues" rel="noopener">issues</a> &middot; 6 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/pulls" rel="noopener">PRs</a>
         <small>5 <a class="fancy-link" href="https://github.com/aa-turner/roman-numerals/forks" rel="noopener">forks</a> &middot; last commit Apr 2, 2026</small></dd></div>    </dl>
   </aside>
   <div class="sphinx-pkg-main">
@@ -65,7 +65,12 @@ js_includes:
   </div>
 
 
-  <p class="sphinx-footnote">Data from PyPI and GitHub, updated 2026-12-03. <a class="fancy-link" href="/sphinx/#how-its-ranked">How packages are scored</a>.</p>
+<footer class="sphinx-footer" aria-label="Sphinx ecosystem">
+  <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
+    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+</footer>
 </section>
 
 <script type="application/ld+json">
