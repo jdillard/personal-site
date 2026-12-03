@@ -2274,6 +2274,19 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     border-bottom: var(--avy-card-bw) solid #e2e2e2;
 }
 
+// the package's type, before its name
+.sphinx-type-icon {
+    position: relative; // above the card-wide link, so hovering shows its title
+    display: inline-block;
+    margin-right: .4rem;
+    vertical-align: -.15em;
+    fill: none;
+    stroke: #999;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
 // under the summary, which grows to fill the card, so they sit just above the stats on every card
 .sphinx-chips {
     display: flex;

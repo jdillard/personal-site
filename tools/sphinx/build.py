@@ -772,6 +772,8 @@ def explorer_json(packages, categories, generated, history=None, inactive=()):
                 # latest release or push: the stars/downloads chart's recency filter
                 "act": active.isoformat() if (active := latest_activity(p)) else None,
                 "sc": p["score"], "o": p["official"],
+                # OpenSSF Scorecard score, for repositories it has scanned
+                **({"os": p["scorecard"]["score"]} if p.get("scorecard") else {}),
                 # no working source link (the explorer's "No source link" filter)
                 **({"ns": True} if "repo" not in p["links"] else {}),
                 # installed with Sphinx: sorted last and left off the stars/downloads chart

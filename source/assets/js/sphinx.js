@@ -5,6 +5,8 @@ import axios from 'axios';
 
 const template = require("./templates/sphinx_packages.hbs");
 
+// card icons for each type (as in card.html.j2)
+const TYPE_ICONS = {"extension": "M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z", "theme": "M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01", "domain": "M6 2.5c-1.4 0-2 .6-2 2v1.6c0 1-.5 1.6-1.5 1.9 1 .3 1.5.9 1.5 1.9v1.6c0 1.4.6 2 2 2 M10 2.5c1.4 0 2 .6 2 2v1.6c0 1 .5 1.6 1.5 1.9-1 .3-1.5.9-1.5 1.9v1.6c0 1.4-.6 2-2 2", "other": "M10.5 2a3.5 3.5 0 0 0-3.3 4.6l-4.7 4.7a1.4 1.4 0 0 0 2 2l4.7-4.7A3.5 3.5 0 0 0 13.8 5l-2 2-1.8-.5-.5-1.8 2-2A3.5 3.5 0 0 0 10.5 2Z"};
 const TYPE_LABELS = { extension: "extension", theme: "theme", domain: "domain", other: "tool" };
 // categories that just restate a type; cards show the next category instead (as in build.py)
 const TYPE_CATEGORIES = { theme: "themes", domain: "domains" };
@@ -48,6 +50,8 @@ const unranked = (a, b) => (a.x ? 2 : a.b ? 1 : 0) - (b.x ? 2 : b.b ? 1 : 0);
 const SORTS = {
   score: (a, b) => unranked(a, b) || b.sc - a.sc || b.dl - a.dl,
   downloads: (a, b) => unranked(a, b) || b.dl - a.dl,
+  // OpenSSF Scorecard score; packages it hasn't scanned go last
+  ossf: (a, b) => (b.os ?? -1) - (a.os ?? -1) || b.dl - a.dl,
   released: (a, b) => (b.r || "").localeCompare(a.r || ""),
   name: (a, b) => a.s.localeCompare(b.s),
 };
@@ -253,6 +257,8 @@ axios.get('/assets/json/sphinx.json').then(response => {
     catList: p.c.filter(c => c !== TYPE_CATEGORIES[p.t] && catNames[c]).map(c => ({ slug: c, name: catNames[c] })),
     downloads: human(p.dl),
     released: monthYear(p.r),
+    ossf: p.os == null ? "-" : p.os.toFixed(1),
+    typeIcon: TYPE_ICONS[p.t],
     // inactive packages have no page here: their card links to PyPI
     href: p.x ? `https://pypi.org/project/${p.s}/` : `/sphinx/${p.s}`,
     // search name, summary, type, and category names ("diagram", "theme")

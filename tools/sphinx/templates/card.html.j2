@@ -1,7 +1,8 @@
     {# mirrors source/assets/js/templates/sphinx_packages.hbs #}
+    {% set type_icons = {"extension": "M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z", "theme": "M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01", "domain": "M6 2.5c-1.4 0-2 .6-2 2v1.6c0 1-.5 1.6-1.5 1.9 1 .3 1.5.9 1.5 1.9v1.6c0 1.4.6 2 2 2 M10 2.5c1.4 0 2 .6 2 2v1.6c0 1 .5 1.6 1.5 1.9-1 .3-1.5.9-1.5 1.9v1.6c0 1.4-.6 2-2 2", "other": "M10.5 2a3.5 3.5 0 0 0-3.3 4.6l-4.7 4.7a1.4 1.4 0 0 0 2 2l4.7-4.7A3.5 3.5 0 0 0 13.8 5l-2 2-1.8-.5-.5-1.8 2-2A3.5 3.5 0 0 0 10.5 2Z"} %}
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><a class="sphinx-name" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{% if p.official %}<svg class="sphinx-badge sphinx-official" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Official sphinx-doc package"><title>Official sphinx-doc package</title><circle cx="8" cy="8" r="8"/><path d="M4.5 8.3 7 10.7l4.5-5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endif %}{% if p.bundled %}<svg class="sphinx-badge sphinx-bundled" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Bundled with Sphinx"><title>Bundled with Sphinx</title><path d="M8 1.5 14 4.5v7L8 14.5 2 11.5v-7Z M2 4.5 8 7.5 14 4.5 M8 7.5v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>{% endif %}</h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="{{ p.type_label | capitalize }}"><title>{{ p.type_label | capitalize }}</title><path d="{{ type_icons[p.type] }}"/></svg><a class="sphinx-name" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{% if p.official %}<svg class="sphinx-badge sphinx-official" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Official sphinx-doc package"><title>Official sphinx-doc package</title><circle cx="8" cy="8" r="8"/><path d="M4.5 8.3 7 10.7l4.5-5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endif %}{% if p.bundled %}<svg class="sphinx-badge sphinx-bundled" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Bundled with Sphinx"><title>Bundled with Sphinx</title><path d="M8 1.5 14 4.5v7L8 14.5 2 11.5v-7Z M2 4.5 8 7.5 14 4.5 M8 7.5v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>{% endif %}</h3>
         {% if not p.bundled %}<span class="sphinx-score" title="score out of 10">{{ p.score }}</span>{% endif %}
       </div>
       <p class="sphinx-summary">{{ p.summary | text if p.summary else "No description on PyPI." }}</p>
@@ -12,7 +13,7 @@
       </p>
       <dl class="sphinx-card-stats">
         <div><dt>Downloads</dt><dd>{{ p.downloads | human }}<small>/mo</small></dd></div>
-        <div><dt>Type</dt><dd>{{ p.type_label | capitalize }}</dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>{{ "%.1f" | format(p.scorecard.score) if p.scorecard else "-" }}</dd></div>
         <div><dt>Released</dt><dd>{{ p.released.strftime("%b %Y") if p.released else "-" }}</dd></div>
       </dl>
     </li>

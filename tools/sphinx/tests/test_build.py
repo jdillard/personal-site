@@ -714,6 +714,9 @@ def test_stars_are_chart_data_not_score(config):
     many = build.build_packages(config, [row], {}, {"me/sphinx-x": {"stars": 10**5}}, TODAY)[0]
     assert many["stars"] == 10**5 and many["score"] == few["score"]
     assert build.explorer_json([many], [], "2025-11-24")["packages"][0]["st"] == 10**5
+    # the OpenSSF Scorecard score rides along only for scanned repositories
+    assert "os" not in build.explorer_json([many], [], "2025-11-24")["packages"][0]
+    assert build.explorer_json([{**many, "scorecard": {"score": 6.4}}], [], "2025-11-24")["packages"][0]["os"] == 6.4
 
 
 def test_same_repo(config):
