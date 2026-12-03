@@ -1109,10 +1109,19 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     text-align: center;
 }
 
+// package page notes (bundled, Sphinx dependency, Sphinx itself): context, not a warning, so a
+// quiet gray instead of a warning yellow
 .sphinx-note {
     padding: .5rem .75rem;
-    border-left: 4px solid #ffb700;
-    background: #fffceb;
+    font-size: .85rem;
+    color: #555;
+    border-left: 3px solid #ccc;
+    background: #f7f7f7;
+}
+
+.sphinx-prose .sphinx-note a.fancy-link {
+    font-weight: 700;
+    color: #333;
 }
 
 // weekly downloads charts (trend.html.j2): the plot and its hover marker, placed by js/sphinx-weekly.js
