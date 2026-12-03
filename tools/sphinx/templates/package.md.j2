@@ -36,7 +36,6 @@ robots: noindex
       {% if pkg.first_released %}<div><dt>First release</dt><dd>{{ pkg.first_released.strftime("%b %Y") }}<small>{{ pkg.release_count }} release{{ "s" if pkg.release_count != 1 }}</small></dd></div>{% endif %}
       <div><dt>Downloads</dt><dd>{{ pkg.downloads | human }}<small>last 30 days</small></dd></div>
       {% if pkg.license %}<div><dt>License</dt><dd>{{ pkg.license | text }}</dd></div>{% endif %}
-      {% if pkg.python %}<div><dt>Python</dt><dd>{{ pkg.python }}</dd></div>{% endif %}
       {% if pkg.open_issues is not none %}{% set gh = pkg.github_url %}<div><dt>GitHub</dt><dd>{{ pkg.open_issues | human }} <a class="fancy-link" href="{{ gh }}/issues" rel="noopener">issue{{ "s" if pkg.open_issues != 1 }}</a> &middot; {{ pkg.open_prs | human }} <a class="fancy-link" href="{{ gh }}/pulls" rel="noopener">PR{{ "s" if pkg.open_prs != 1 }}</a>
         <small>{{ pkg.forks | human }} <a class="fancy-link" href="{{ gh }}/forks" rel="noopener">fork{{ "s" if pkg.forks != 1 }}</a>{% if pkg.pushed %} &middot; last commit {{ pkg.pushed.strftime("%b %-d, %Y") }}{% endif %}</small></dd></div>{% endif %}
     </dl>

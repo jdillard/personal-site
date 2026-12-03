@@ -632,8 +632,10 @@ def test_sphinx_dependencies_get_unranked_pages(config):
 
 
 def test_attach_scorecard():
-    pkgs = [{"github_url": "https://github.com/PradyunSG/furo"}, {"github_url": None}, {"github_url": "https://github.com/me/x"}]
-    scorecard = {"github.com/pradyunsg/furo": {"date": "2026-11-24", "score": 6.4, "checks": [
+    pkgs = [{"github_url": "https://github.com/PradyunSG/furo"}, {"github_url": None}, {"github_url": "https://github.com/me/x"},
+            {"github_url": "https://github.com/me/unscanned"}]
+    scorecard = {"me/unscanned": {"missing": True, "fetched": "2026-12-01"},
+                 "pradyunsg/furo": {"date": "2026-11-24", "score": 6.4, "checks": [
         {"name": "Maintained", "score": 10, "reason": "30 commits"}, {"name": "Code-Review", "score": -1, "reason": "?"}]}}
     build.attach_scorecard(pkgs, scorecard)
     furo = pkgs[0]["scorecard"]
@@ -641,7 +643,8 @@ def test_attach_scorecard():
     assert furo["url"] == "https://scorecard.dev/viewer/?uri=github.com/PradyunSG/furo"
     assert [c["name"] for c in furo["checks"]] == ["Code-Review", "Maintained"]  # alphabetical
     assert furo["counts"] == {"pass": 1, "partly": 0, "fail": 0, "unscored": 1}
-    assert pkgs[1]["scorecard"] is None and pkgs[2]["scorecard"] is None  # off GitHub; not scanned
+    assert pkgs[1]["scorecard"] is None and pkgs[2]["scorecard"] is None  # off GitHub; not fetched
+    assert pkgs[3]["scorecard"] is None  # fetched, but Scorecard hasn't scanned it
 
 
 def test_dependency_graph():
@@ -736,15 +739,6 @@ def test_category_trend():
     assert trend["end"] == date(2025, 11, 16)
     assert json.loads(trend["json"])["series"][0]["counts"] == [10, 30, 5]
     assert build.category_trend(pkgs[:1]) is None  # nothing to compare
-
-
-def test_python_versions():
-    py = lambda *v: [f"Programming Language :: Python :: {x}" for x in v]
-    assert build.python_versions(py("3", "3.9", "3.13", "3.10")) == "3.9 – 3.13"  # numeric, not text, order
-    assert build.python_versions(py("3.12")) == "3.12"
-    assert build.python_versions(py("3"), ">=3.9") == "3.9+"
-    assert build.python_versions([], ">=3.10, <4") == "3.10+"
-    assert build.python_versions([], "~=3.8") is None and build.python_versions([]) is None
 
 
 def test_release_span():

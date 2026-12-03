@@ -68,3 +68,45 @@ def test_github_wait():
     assert download.github_wait(Resp(403, {"retry-after": "30"}), 0) == 30
     assert download.github_wait(Resp(403, {}), 1) == 120  # secondary limit, no header: back off by minutes
     assert download.github_wait(Resp(502, {}), 0) == 5
+
+
+def test_scorecard_due():
+    from datetime import date
+    today = date(2026, 12, 3)
+    previous = {"a/quiet": {}, "a/busy": {}}
+    activity = {"a/quiet": "2026-06-01", "a/busy": "2026-12-01", "a/new": "2020-01-01"}
+    # never fetched, or released/pushed in the last week; a quiet repo keeps its old result
+    assert download.scorecard_due({"a/quiet", "a/busy", "a/new"}, activity, previous, today) == ["a/busy", "a/new"]
+
+
+def test_fetch_scorecard(monkeypatch):
+    from datetime import date
+    monkeypatch.setattr(download, "SCORECARD_PAUSE", 0)
+
+    class Resp:
+        def __init__(self, status, body=None):
+            self.status_code, self.headers, self._body = status, {}, body
+
+        def json(self):
+            return self._body
+
+    body = {"date": "2026-11-30T12:00:00Z", "score": 6.1, "checks": [
+        {"name": "Maintained", "score": 10, "reason": "30 commits", "details": ["long"]}]}
+    calls = []
+
+    def get(url, timeout):
+        calls.append(url)
+        # "me/stale": the CDN's cached 404, past which the API has a result
+        if url.endswith("me/scanned") or "me/stale?fresh=" in url:
+            return Resp(200, body)
+        return Resp(404)
+
+    monkeypatch.setattr(download.requests, "get", get)
+    previous = {"me/quiet": {"date": "2026-08-01", "score": 5.0, "checks": []}, "me/gone": {"score": 1}}
+    out = download.fetch_scorecard({"me/scanned", "me/unscanned", "me/stale", "me/quiet"}, {}, previous, date(2026, 12, 3))
+    assert out["me/stale"]["score"] == 6.1 and any(u.endswith("me/stale?fresh=2026-12-03") for u in calls)
+    assert out["me/scanned"] == {"date": "2026-11-30", "score": 6.1, "fetched": "2026-12-03",
+                                 "checks": [{"name": "Maintained", "score": 10, "reason": "30 commits"}]}
+    assert out["me/unscanned"] == {"missing": True, "fetched": "2026-12-03"}
+    assert out["me/quiet"]["score"] == 5.0  # not due: kept
+    assert "me/gone" not in out  # no longer one of our repos

@@ -428,19 +428,6 @@ def stale_override(override, pypi_repo, pypi_repo_gone):
     return "redundant" if override.lower() == pypi_repo.lower() else "conflicts"
 
 
-def python_versions(classifiers, requires_python=None):
-    """The Python versions a package supports, for its page: "3.11 – 3.14" from its
-    "Programming Language :: Python :: 3.x" classifiers, else its requires_python (">=3.9" as
-    "3.9+"); None if it says neither."""
-    found = sorted({tuple(map(int, m.groups())) for c in classifiers
-                    if (m := re.fullmatch(r"Programming Language :: Python :: (\d+)\.(\d+)", c))})
-    if found:
-        low, high = (".".join(map(str, v)) for v in (found[0], found[-1]))
-        return low if low == high else f"{low} – {high}"
-    m = re.fullmatch(r"\s*>=\s*(\d+\.\d+)(\.\d+)?\s*(,.*)?", requires_python or "")
-    return f"{m.group(1)}+" if m else None
-
-
 def release_span(first, today):
     """How long since the first release, to follow "36 releases": "over 4 years", "in 3 months"."""
     if not first:
@@ -592,7 +579,6 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
             "release_count": row.get("release_count") or 1,
         }
         pkg["release_span"] = release_span(pkg["first_released"], today)
-        pkg["python"] = python_versions(classifiers, row.get("requires_python"))
         pkg["timeline"] = release_timeline(row.get("releases"), pkg["first_released"], released,
                                            pkg["version"], pkg["pushed"], today)
         if pkg["repo_gone"]:
@@ -1118,11 +1104,14 @@ def load_scorecard(raw_dir):
 
 
 def attach_scorecard(packages, scorecard):
-    """Each package's OpenSSF Scorecard result from download.py, by its GitHub repository: the
-    overall score, and each check's score (-1, shown as "?", means it couldn't be scored)."""
+    """Each package's OpenSSF Scorecard result from download.py, by its GitHub repository
+    ("owner/name"): the overall score, and each check's score (-1, shown as "?", means it
+    couldn't be scored). Repos Scorecard hasn't scanned are kept as {"missing": true}."""
     for pkg in packages:
         url = pkg.get("github_url") or ""
-        result = scorecard.get(url.removeprefix("https://").lower()) if url else None
+        result = scorecard.get(url.removeprefix("https://github.com/").lower()) if url else None
+        if result and result.get("missing"):
+            result = None
         pkg["scorecard"] = result and {
             "score": result["score"], "date": date.fromisoformat(result["date"][:10]),
             "url": f"https://scorecard.dev/viewer/?uri={url.removeprefix('https://')}",

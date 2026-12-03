@@ -58,18 +58,14 @@ HAVING LOGICAL_OR(ARRAY_TO_STRING(classifiers, '|') LIKE '%Framework :: Sphinx%'
     OR project IN UNNEST(@extra)
 """
 
-# OpenSSF Scorecard's weekly scan of ~1M repos (mostly GitHub), latest result per repo. Only the
-# check names, scores and reasons are read: BigQuery bills by the (nested) columns selected,
-# and each check's long `details` would be most of the bytes.
-SCORECARD_SQL = """
-SELECT LOWER(repo.name) AS repo, date, score,
-  ARRAY(SELECT AS STRUCT c.name, c.score, c.reason FROM UNNEST(checks) AS c) AS checks
-FROM `openssf.scorecardcron.scorecard-v2_latest`
-WHERE LOWER(repo.name) IN UNNEST(@repos)
-"""
-# a new table to this pipeline: its own small cap, and over it (or on any error) the step is
-# skipped rather than failing the run
-SCORECARD_MAX_GB = float(os.environ.get("SPHINX_SCORECARD_MAX_GB", "10"))
+# OpenSSF Scorecard results, from its REST API (the scorecard.dev viewer's source). Its BigQuery
+# export would be one cheap query, but it stopped updating in Aug 2026: dry runs show no
+# partitions since 2026-08-24. Results are kept between runs (the workflow caches raw/), and only
+# repos with a release or push in the last SCORECARD_ACTIVE_DAYS, or never fetched, are asked
+# for again: a quiet repo's score rarely changes.
+SCORECARD_API = "https://api.securityscorecards.dev/projects/github.com/{}"
+SCORECARD_ACTIVE_DAYS = 7
+SCORECARD_PAUSE = 1.0
 
 # public, read-only demo endpoint behind clickpy.clickhouse.com
 CLICKHOUSE_URL = "https://sql-clickhouse.clickhouse.com/?user=demo"
@@ -115,72 +111,61 @@ def run_query(client, sql, params, dry_run, max_gb=None):
     return rows
 
 
-# TEMPORARY: free checks of cheaper ways to get Scorecard results, printed each run, since the
-# _latest query above estimates ~230 GB. Table metadata reads and dry runs cost nothing.
-SCORECARD_TABLES = ["openssf.scorecardcron.scorecard-v2_latest", "openssf.scorecardcron.scorecard-v2"]
-SCORECARD_PROBES = {
-    "latest, overall score only": """
-        SELECT LOWER(repo.name) AS repo, date, score FROM `openssf.scorecardcron.scorecard-v2_latest`
-        WHERE LOWER(repo.name) IN UNNEST(@repos)""",
-    "history table, last 8 days, with checks": """
-        SELECT LOWER(repo.name) AS repo, date, score,
-          ARRAY(SELECT AS STRUCT c.name, c.score, c.reason FROM UNNEST(checks) AS c) AS checks
-        FROM `openssf.scorecardcron.scorecard-v2`
-        WHERE date >= DATE_SUB(CURRENT_DATE(), INTERVAL 8 DAY) AND LOWER(repo.name) IN UNNEST(@repos)""",
-    "history table, last 8 days, overall score only": """
-        SELECT LOWER(repo.name) AS repo, date, score FROM `openssf.scorecardcron.scorecard-v2`
-        WHERE date >= DATE_SUB(CURRENT_DATE(), INTERVAL 8 DAY) AND LOWER(repo.name) IN UNNEST(@repos)""",
-    "history table, last 8 days, check names and scores (no reasons)": """
-        SELECT LOWER(repo.name) AS repo, date, score,
-          ARRAY(SELECT AS STRUCT c.name, c.score FROM UNNEST(checks) AS c) AS checks
-        FROM `openssf.scorecardcron.scorecard-v2`
-        WHERE date >= DATE_SUB(CURRENT_DATE(), INTERVAL 8 DAY) AND LOWER(repo.name) IN UNNEST(@repos)""",
-}
+def scorecard_due(repos, activity, previous, today):
+    """The repos to (re)fetch: never fetched, or released or pushed to in the last
+    SCORECARD_ACTIVE_DAYS. `activity` maps repo to its latest release or push (YYYY-MM-DD)."""
+    cutoff = (today - timedelta(days=SCORECARD_ACTIVE_DAYS)).isoformat()
+    return sorted(r for r in repos if r not in previous or activity.get(r, "") >= cutoff)
 
 
-def probe_scorecard(client):
-    """Print what each Scorecard table is (view or table, size, partitioning) and each probe
-    query's estimated bytes, without running anything."""
-    from google.cloud import bigquery
-
-    print("scorecard probe (free: metadata and dry runs only)")
-    for name in SCORECARD_TABLES:
-        try:
-            t = client.get_table(name)
-            print(f"  {name}: {t.table_type}, {(t.num_bytes or 0) / 1e9:,.1f} GB, "
-                  f"partitioned by {t.time_partitioning.field if t.time_partitioning else None} "
-                  f"({t.time_partitioning.type_ if t.time_partitioning else '-'}), clustered by {t.clustering_fields}")
-            if t.table_type == "VIEW":
-                print(f"    view: {' '.join((t.view_query or '').split())[:300]}")
-        except Exception as error:  # noqa: BLE001 - diagnostics only
-            print(f"  {name}: {error}")
-    params = [bigquery.ArrayQueryParameter("repos", "STRING", ["github.com/pradyunsg/furo"])]
-    for label, sql in SCORECARD_PROBES.items():
-        try:
-            config = bigquery.QueryJobConfig(query_parameters=params, dry_run=True, use_query_cache=False)
-            gb = client.query(sql, job_config=config).total_bytes_processed / 1e9
-            print(f"  {label}: {gb:,.1f} GB")
-        except Exception as error:  # noqa: BLE001 - diagnostics only
-            print(f"  {label}: failed: {str(error)[:200]}")
+def scorecard_result(body, today):
+    """The parts of a Scorecard API result the package pages show."""
+    return {"date": body["date"][:10], "score": body["score"], "fetched": today.isoformat(),
+            "checks": [{"name": c["name"], "score": c["score"], "reason": c.get("reason") or ""}
+                       for c in body.get("checks") or []]}
 
 
-def fetch_scorecard(client, repos, dry_run):
-    """OpenSSF Scorecard results for the packages' repositories ("github.com/owner/name"), as
-    {repo: {"date", "score", "checks": [{"name", "score", "reason"}]}}; None if skipped."""
-    from google.cloud import bigquery
-
-    print("scorecard query")
-    params = [bigquery.ArrayQueryParameter("repos", "STRING", sorted(repos))]
-    try:
-        rows = run_query(client, SCORECARD_SQL, params, dry_run, max_gb=SCORECARD_MAX_GB)
-    except (SystemExit, Exception) as error:  # noqa: BLE001 - optional data; never fail the run
-        print(f"  scorecard skipped: {error}")
-        return None
-    if rows is None:
-        return None
-    out = {row["repo"]: {"date": str(row["date"]), "score": row["score"],
-                         "checks": [dict(c) for c in row["checks"]]} for row in rows}
-    print(f"  scorecard: {len(out)} of {len(repos)} repositories scanned")
+def fetch_scorecard(repos, activity, previous, today):
+    """OpenSSF Scorecard results by "owner/name", updating `previous` (last run's
+    scorecard.json) for the repos that are due. A repo Scorecard hasn't scanned is remembered
+    as {"missing": true} so it isn't asked about every run. Requests are spaced out; if the
+    API keeps refusing, the rest keep their previous results."""
+    out = {r: v for r, v in (previous or {}).items() if r in repos}
+    due = scorecard_due(repos, activity, out, today)
+    print(f"scorecard: {len(due)} of {len(repos)} repos due (new, or active in the last {SCORECARD_ACTIVE_DAYS} days)")
+    fetched = missing = 0
+    for repo in due:
+        url = SCORECARD_API.format(repo)
+        for attempt in range(3):
+            time.sleep(SCORECARD_PAUSE)
+            try:
+                resp = requests.get(url, timeout=30)
+                # the API's CDN can serve a stale 404 for a repo it has since scanned (seen for
+                # pradyunsg/furo): ask once more past the cache before believing it
+                if resp.status_code == 404 and "?" not in url:
+                    time.sleep(SCORECARD_PAUSE)
+                    resp = requests.get(f"{url}?fresh={today.isoformat()}", timeout=30)
+            except requests.RequestException as error:
+                print(f"  {repo}: {error}")
+                resp = None
+                break
+            if resp.status_code in (200, 404) or attempt == 2:
+                break
+            wait = github_wait(resp, attempt)  # retry-after, else back off
+            print(f"  Scorecard {resp.status_code} for {repo}; waiting {wait}s")
+            time.sleep(min(wait, GITHUB_MAX_WAIT))
+        if resp is None:
+            continue
+        if resp.status_code == 200:
+            out[repo] = scorecard_result(resp.json(), today)
+            fetched += 1
+        elif resp.status_code == 404:
+            out[repo] = {"missing": True, "fetched": today.isoformat()}
+            missing += 1
+        else:
+            print(f"  Scorecard kept refusing ({resp.status_code}); keeping previous results for the rest")
+            break
+    print(f"  {fetched} fetched, {missing} not scanned; {sum(not v.get('missing') for v in out.values())} with results")
     return out
 
 
@@ -535,9 +520,6 @@ def main():
         if metadata is not None:
             write("metadata.json", metadata)
         if args.dry_run:
-            # the estimate doesn't depend on which repos are asked for
-            fetch_scorecard(client, [], True)
-            probe_scorecard(client)
             return
 
     metadata = drop_deleted(metadata)
@@ -551,18 +533,20 @@ def main():
     dep_rows = [{"project": p["slug"], "project_urls": p["project_urls"], "home_page": p["home_page"]}
                 for p in deps["packages"] if p["slug"] in dep_slugs]
     repos = {repo for row in metadata + dep_rows if (repo := package_repo(row, overrides))}
-    # BigQuery before the GitHub calls, so a GitHub failure doesn't take this down with it
-    if not args.skip_bigquery:
-        scorecard = fetch_scorecard(client, {f"github.com/{repo}" for repo in repos}, False)
-        if scorecard is not None:
-            write("scorecard.json", scorecard)
-        probe_scorecard(client)
-    else:
-        # dry runs and table metadata cost nothing, so the probe runs on reruns too
-        from google.cloud import bigquery
-
-        probe_scorecard(bigquery.Client(project=os.environ.get("GCP_PROJECT")))
-    write("github.json", fetch_github(repos))
+    github = fetch_github(repos)
+    write("github.json", github)
+    # each repo's latest release (from PyPI) or push (from GitHub): what makes a Scorecard result due
+    activity = {}
+    for row in metadata:
+        if (repo := package_repo(row, overrides)) and row.get("upload_time"):
+            activity[repo.lower()] = max(activity.get(repo.lower(), ""), row["upload_time"][:10])
+    for repo, data in github.items():
+        if data.get("pushed_at"):
+            activity[repo] = max(activity.get(repo, ""), data["pushed_at"][:10])
+    previous = RAW_DIR / "scorecard.json"
+    write("scorecard.json", fetch_scorecard({r.lower() for r in repos}, activity,
+                                            json.loads(previous.read_text()) if previous.exists() else {},
+                                            datetime.now(timezone.utc).date()))
     previous = RAW_DIR / "history.json"
     history = fetch_history(json.loads(previous.read_text()) if previous.exists() else None)
     if history is not None:
