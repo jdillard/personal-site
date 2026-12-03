@@ -155,7 +155,8 @@ def test_render(tmp_path, config, packages):
     # Liquid tags in package text are neutralized
     assert "{{ x }}" not in page.split("---", 2)[2]
     furo = (tmp_path / "_sphinx" / "furo.md").read_text()
-    assert "<th>Used by</th>" in furo and 'href="/sphinx/sphinx-autobuild"' in furo
+    assert "<dt>Used by" in furo and '<a class="sphinx-related-chip" href="/sphinx/sphinx-autobuild">' in furo
+    assert 'id="timeline"' in furo
     assert '1 <a class="fancy-link" href="https://github.com/pradyunsg/furo/issues" rel="noopener">open issue</a>' in furo
     assert '15 <a class="fancy-link" href="https://github.com/pradyunsg/furo/pulls" rel="noopener">open pull requests</a>' in furo
     assert '1.2k <a class="fancy-link" href="https://github.com/pradyunsg/furo/forks" rel="noopener">forks</a>' in furo
@@ -626,14 +627,36 @@ def test_category_trend():
     assert build.category_trend(pkgs[:1]) is None  # nothing to compare
 
 
-def test_release_history():
+def test_release_span():
     today = date(2026, 12, 1)
-    assert build.release_history(36, date(2022, 7, 1), today) == "36 releases over 4 years"
-    assert build.release_history(3, date(2025, 10, 1), today) == "3 releases over 1 year"
-    assert build.release_history(2, date(2026, 9, 1), today) == "2 releases in 3 months"
-    assert build.release_history(2, date(2026, 11, 25), today) == "2 releases in 1 month"
-    assert build.release_history(1, date(2023, 1, 1), today) == "only release"
-    assert build.release_history(4, None, today) == "4 releases"
+    assert build.release_span(date(2022, 7, 1), today) == "over 4 years"
+    assert build.release_span(date(2025, 10, 1), today) == "over 1 year"
+    assert build.release_span(date(2026, 9, 1), today) == "in 3 months"
+    assert build.release_span(date(2026, 11, 25), today) == "in 1 month"
+    assert build.release_span(None, today) is None
+
+
+def test_release_timeline():
+    today = date(2026, 12, 1)
+    releases = [["2022-07-01", "1.0.0"], ["2023-01-01", "1.1.0"], ["2024-01-01", "2.0.0"],
+                ["2024-01-10", "3.0.0"], ["2026-06-01", "3.1.0"]]
+    tl = build.release_timeline(releases, date(2022, 7, 1), date(2026, 6, 1), "3.1.0", date(2026, 11, 1), today)
+    assert [t["major"] for t in tl["ticks"]] == [False, False, True, True, False]
+    # 3.0 lands too close to 2.0 for its own label
+    assert [t["label"] for t in tl["ticks"]] == [None, None, "2.0", None, None]
+    assert tl["ticks"][0]["pos"] == 0 and tl["start"] == date(2022, 7, 1)
+    assert [y["label"] for y in tl["years"]] == ["2023", "2024", "2025", "2026"]
+    events = json.loads(tl["json"])
+    assert events[-1] == {"pos": tl["commit"], "date": "Nov 1, 2026", "label": "Last commit", "commit": True}
+    assert events[2]["label"] == "2.0.0" and events[2]["date"] == "Jan 1, 2024" and events[2]["day"] == "2024-01-01"
+    # calendar versions have no majors
+    cal = build.release_timeline([["2024-01-01", "2024.1"], ["2025-01-01", "2025.1"]], date(2024, 1, 1),
+                                 None, None, None, today)
+    assert not any(t["major"] for t in cal["ticks"]) and cal["commit"] is None
+    # no release list yet: the first and latest releases
+    bare = build.release_timeline(None, date(2020, 1, 1), date(2025, 1, 1), "1.2", None, today)
+    assert [e["label"] for e in json.loads(bare["json"])] == ["First release", "1.2"]
+    assert build.release_timeline(None, None, None, None, None, today) is None
 
 
 def test_package_trend():

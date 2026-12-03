@@ -2517,29 +2517,297 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     border-bottom: 0;
 }
 
-// package page lists: "show N more" (a visually hidden checkbox) reveals the rest
-.sphinx-more-items {
+// package page timeline: a tick per release from the first to today (build.py's
+// release_timeline()), hover readout from js/sphinx-weekly.js
+.sphinx-prose .sphinx-timeline,
+.sphinx-prose .sphinx-related {
+    margin-top: 2.75rem;
+}
+
+// the tab is the card's h2: undo the prose heading styles, as on the score card
+.sphinx-prose .sphinx-timeline .avy-layer-title,
+.sphinx-prose .sphinx-related .avy-layer-title {
+    margin: 0;
+    font-size: .85rem;
+    border-bottom: 0;
+}
+
+.sphinx-timeline-summary {
+    margin: .25rem 0 1.6rem;
+    font-size: .9rem;
+    color: #444;
+}
+
+.sphinx-timeline-track {
+    position: relative;
+    height: 1.6rem;
+    margin: 0 .25rem;
+    cursor: crosshair;
+    outline-offset: 4px;
+}
+
+.sphinx-timeline-track:focus-visible {
+    outline: 2px solid #FF725C;
+}
+
+.sphinx-timeline-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-bottom: 2px solid #ccc;
+}
+
+.sphinx-timeline-tick {
+    position: absolute;
+    bottom: 0;
+    width: 2px;
+    height: .7rem;
+    margin-left: -1px;
+    background: #FF725C;
+    opacity: .75;
+}
+
+.sphinx-timeline-tick.is-major {
+    height: 1.5rem;
+    opacity: 1;
+    background: #c43c27;
+}
+
+.sphinx-timeline-tick.is-on {
+    z-index: 1;
+    height: 1.5rem;
+    opacity: 1;
+    background: #333;
+}
+
+.sphinx-timeline-label {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: .65rem;
+    font-weight: 700;
+    white-space: nowrap;
+    color: #c43c27;
+}
+
+.sphinx-timeline-commit {
+    position: absolute;
+    bottom: -4px;
+    width: 10px;
+    height: 10px;
+    margin-left: -5px;
+    border-radius: 50%;
+    background: #333;
+    box-shadow: 0 0 0 2px #fff;
+}
+
+.sphinx-timeline-commit.is-on {
+    background: #FF725C;
+}
+
+.sphinx-timeline-rule {
+    position: absolute;
+    top: -1.1rem;
+    bottom: 0;
     display: none;
+    border-left: 1px dashed #999;
 }
 
-.sphinx-more-toggle:checked ~ .sphinx-more-items {
-    display: inline;
-}
-
-.sphinx-more-toggle:checked + .sphinx-more-label {
+.sphinx-timeline-tip {
+    position: absolute;
+    bottom: 2.4rem;
+    z-index: 2;
     display: none;
+    padding: .35rem .5rem;
+    font-size: .75rem;
+    line-height: 1.5;
+    white-space: nowrap;
+    color: #4d4d4d;
+    background: #fff;
+    border: 1px solid #ccc;
+    box-shadow: 3px 3px 0 #ececec;
+    transform: translateX(-50%);
 }
 
-.sphinx-more-label {
-    color: #FF725C;
+.sphinx-timeline-tip b {
+    color: #222;
+}
+
+.sphinx-timeline-tip small {
+    display: block;
+    color: #777;
+}
+
+.sphinx-timeline-track.is-active .sphinx-timeline-rule,
+.sphinx-timeline-track.is-active .sphinx-timeline-tip {
+    display: block;
+}
+
+.sphinx-timeline-axis {
+    position: relative;
+    height: 1.2rem;
+    margin: .3rem .25rem 0;
+    font-size: .7rem;
+    color: #777;
+}
+
+.sphinx-timeline-axis > span {
+    position: absolute;
+    white-space: nowrap;
+    transform: translateX(-50%);
+}
+
+// on phones the end labels take more of the width: drop years that would run into them
+.sphinx-timeline-axis > .is-near-end {
+    @media (max-width: 600px) {
+        display: none;
+    }
+}
+
+.sphinx-timeline-axis > .sphinx-timeline-end {
+    left: 0;
+    transform: none;
+}
+
+.sphinx-timeline-axis > .sphinx-timeline-end.is-right {
+    left: auto;
+    right: 0;
+}
+
+.sphinx-timeline-legend {
+    margin: .5rem 0 0;
+    font-size: .75rem;
+    color: #777;
+}
+
+.sphinx-timeline-key {
+    display: inline-block;
+    width: 2px;
+    height: .6rem;
+    margin: 0 .2rem 0 .6rem;
+    vertical-align: middle;
+    background: #FF725C;
+}
+
+.sphinx-timeline-key:first-child {
+    margin-left: 0;
+}
+
+.sphinx-timeline-key.is-major {
+    height: .9rem;
+    background: #c43c27;
+}
+
+.sphinx-timeline-key.is-commit {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #333;
+}
+
+// package page Related card: a row of package chips per relation
+.sphinx-related-rows {
+    margin: 0;
+}
+
+.sphinx-related-row {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    gap: .75rem;
+    padding: .55rem 0;
+    border-bottom: 1px solid #eee;
+
+    @media (max-width: 600px) {
+        grid-template-columns: 1fr;
+        gap: .35rem;
+    }
+}
+
+.sphinx-related-row:first-child {
+    padding-top: .1rem;
+}
+
+.sphinx-related-row:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.sphinx-related-row dt {
+    padding-top: .3rem;
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #777;
+}
+
+.sphinx-related-row dt small {
+    display: block;
+    margin-top: .15rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #999;
+
+    @media (max-width: 600px) {
+        display: inline;
+        margin-left: .4rem;
+    }
+}
+
+.sphinx-related-row dd {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+    margin: 0;
+}
+
+.sphinx-related-chip {
+    display: inline-flex;
+    align-items: baseline;
+    gap: .35rem;
+    padding: .15rem .5rem;
+    font-size: .85rem;
+    text-decoration: none;
+    color: #e8553f;
+    background: #fafafa;
+    border: 1px solid #ddd;
     cursor: pointer;
 }
 
-.sphinx-more-label:hover {
-    text-decoration: underline;
+.sphinx-related-chip:hover {
+    background: #fff;
+    border-color: #FF725C;
 }
 
-.sphinx-more-toggle:focus-visible + .sphinx-more-label {
+.sphinx-related-chip small {
+    font-size: .75rem;
+    font-variant-numeric: tabular-nums;
+    color: #777;
+}
+
+// "+N more" (a visually hidden checkbox) reveals the rest of the row
+.sphinx-related-more {
+    color: #555;
+    background: #fff;
+    border-style: dashed;
+}
+
+.sphinx-related-rest {
+    display: none;
+}
+
+.sphinx-more-toggle:checked + .sphinx-related-more {
+    display: none;
+}
+
+.sphinx-more-toggle:checked ~ .sphinx-related-rest {
+    display: contents;
+}
+
+.sphinx-more-toggle:focus-visible + .sphinx-related-more {
     outline: 2px solid #FF725C;
 }
 

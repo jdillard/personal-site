@@ -5,7 +5,7 @@ tool: sphinx
 title: {{ (pkg.name ~ " - Sphinx " ~ pkg.type_label) | yaml_str }}
 title_override: {{ (pkg.name | text ~ '<br /><small class="tw-text-2xl">Sphinx ' ~ pkg.type_label ~ '</small>') | yaml_str }}
 description: {{ (pkg.summary or ("A Sphinx " ~ pkg.type_label ~ " on PyPI.")) | yaml_str }}
-{% if trend %}
+{% if trend or pkg.timeline %}
 js_includes:
   - sphinxWeekly.js
 {% endif %}
@@ -93,26 +93,66 @@ robots: noindex
   {% include "trend.html.j2" %}
   {% endif %}
 
-{# a list of package links: the first `used_by_shown`, then a "show N more" toggle for the rest
-   (a checkbox and CSS, so it works without the chart script) #}
-{% macro package_list(id, items) -%}
-{%- for p in items[:used_by_shown] %}<a class="fancy-link" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}
-{%- if items | length > used_by_shown %}<input type="checkbox" id="more-{{ id }}" class="sphinx-more-toggle tw-sr-only"><label for="more-{{ id }}" class="sphinx-more-label"> &middot; show {{ items | length - used_by_shown }} more</label><span class="sphinx-more-items">, {% for p in items[used_by_shown:] %}<a class="fancy-link" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}</span>{% endif %}
-{%- endmacro %}
+{% if pkg.timeline %}
+  {% set tl = pkg.timeline %}
+  {# a tick per release, taller and labelled at major versions, and the last commit; js/sphinx-weekly.js
+     adds the hover readout #}
+  <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
+    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <span class="avy-map-tip">Hover the timeline for versions and dates</span>
+    <p class="sphinx-timeline-summary">
+      {%- if pkg.release_count > 1 %}<b>{{ pkg.release_count }} releases</b>{% if pkg.release_span %} {{ pkg.release_span }}{% endif %}{% else %}<b>One release</b>{% endif %}
+      {%- if pkg.version %} &middot; latest <b>{{ pkg.version | text }}</b>{% if pkg.released %}, {{ pkg.released.strftime("%b %-d, %Y") }}{% endif %}{% endif %}
+      {%- if pkg.pushed %} &middot; last commit {{ pkg.pushed.strftime("%b %-d, %Y") }}{% endif %}</p>
+    <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="{{ tl.json | e }}"
+      aria-label="{{ pkg.release_count }} release{{ 's' if pkg.release_count != 1 }} since {{ tl.start.strftime('%B %Y') }}; use the arrow keys to step through them">
+      <span class="sphinx-timeline-line"></span>
+      {% for t in tl.ticks %}<span class="sphinx-timeline-tick{% if t.major %} is-major{% endif %}" style="left: {{ t.pos }}%">{% if t.label %}<span class="sphinx-timeline-label">{{ t.label }}</span>{% endif %}</span>{% endfor %}
+      {% if tl.commit is not none %}<span class="sphinx-timeline-commit" style="left: {{ tl.commit }}%"></span>{% endif %}
+      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+    </div>
+    <div class="sphinx-timeline-axis" aria-hidden="true">
+      <span class="sphinx-timeline-end">{{ tl.start.strftime("%b %Y") }}</span>
+      {% for y in tl.years %}<span{% if y.pos < 18 or y.pos > 88 %} class="is-near-end"{% endif %} style="left: {{ y.pos }}%">{{ y.label }}</span>{% endfor %}
+      <span class="sphinx-timeline-end is-right">today</span>
+    </div>
+    <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release
+      {%- if tl.ticks | selectattr("major") | list %} <span class="sphinx-timeline-key is-major"></span> major release{% endif %}
+      {%- if tl.commit is not none %} <span class="sphinx-timeline-key is-commit"></span> last commit{% endif %}</p>
+  </section>
+  {% endif %}
 
+  {# related packages as chips: the first `used_by_shown`, then a "+N more" toggle for the rest
+     (a checkbox and CSS, so it works without JS) #}
+  {% macro chips(id, items, downloads=false) -%}
+  {%- set extra = items | length - used_by_shown %}
+  {%- for p in items %}
+  {%- if loop.index0 == used_by_shown %}<input type="checkbox" id="more-{{ id }}" class="sphinx-more-toggle tw-sr-only"><label for="more-{{ id }}" class="sphinx-related-chip sphinx-related-more">+{{ extra }} more</label><span class="sphinx-related-rest">{% endif %}
+  <a class="sphinx-related-chip" href="/sphinx/{{ p.slug }}">{{ p.name | text }}{% if downloads %} <small title="downloads in the last 30 days">{{ p.downloads | human }}</small>{% endif %}</a>
+  {%- if loop.last and extra > 0 %}</span>{% endif %}
+  {%- endfor %}
+  {%- endmacro %}
+  {% if pkg.depends_on or pkg.used_by or pkg.same_repo or pkg.same_owner %}
+  <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
+    <h2 class="avy-layer-title" id="related">Related</h2>
+    <dl class="sphinx-related-rows">
+      {% if pkg.depends_on %}<div class="sphinx-related-row"><dt>Depends on</dt><dd>{{ chips("depends-on", pkg.depends_on) }}</dd></div>{% endif %}
+      {% if pkg.used_by %}<div class="sphinx-related-row"><dt>Used by{% if pkg.used_by | length > 1 %}<small>{{ pkg.used_by | length }} packages, most downloaded first</small>{% endif %}</dt><dd>{{ chips("used-by", pkg.used_by | sort(attribute="downloads", reverse=true), downloads=true) }}</dd></div>{% endif %}
+      {% if pkg.same_repo %}<div class="sphinx-related-row"><dt>Same repository</dt><dd>{{ chips("same-repo", pkg.same_repo) }}</dd></div>{% endif %}
+      {% if pkg.same_owner %}<div class="sphinx-related-row"><dt>Same GitHub owner{% if pkg.owner %}<small>{{ pkg.owner | text }}</small>{% endif %}</dt><dd>{{ chips("same-owner", pkg.same_owner) }}</dd></div>{% endif %}
+    </dl>
+  </section>
+  {% endif %}
+
+  {% if pkg.official or pkg.categories or pkg.open_issues is not none %}
   <h2>Details</h2>
   <table class="sphinx-details">
     {% if pkg.official %}<tr><th>Maintained by</th><td>the <a class="fancy-link" href="https://github.com/sphinx-doc" rel="noopener">sphinx-doc</a> GitHub organization</td></tr>{% endif %}
     {% if pkg.categories %}<tr><th>Categories</th><td>{% for c in pkg.categories %}<a class="fancy-link" href="/sphinx/{{ c }}">{{ cat_names[c] | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
-    {% if pkg.version %}<tr><th>Latest release</th><td>{{ pkg.version | text }}{% if pkg.released %} ({{ pkg.released.strftime("%B %Y") }}){% endif %}</td></tr>{% endif %}
-    {% if pkg.first_released %}<tr><th>First released</th><td>{{ pkg.first_released.strftime("%B %Y") }} &middot; {{ pkg.release_history }}</td></tr>{% endif %}
-    {% if pkg.depends_on %}<tr><th>Depends on</th><td>{% for p in pkg.depends_on %}<a class="fancy-link" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
-    {% if pkg.used_by %}<tr><th>Used by</th><td>{{ package_list("used-by", pkg.used_by) }}</td></tr>{% endif %}
-    {% if pkg.same_repo %}<tr><th>Same repository</th><td>{{ package_list("same-repo", pkg.same_repo) }}</td></tr>{% endif %}
-    {% if pkg.same_owner %}<tr><th>Same GitHub owner</th><td>{{ package_list("same-owner", pkg.same_owner) }}</td></tr>{% endif %}
     {% if pkg.open_issues is not none %}<tr><th>GitHub</th><td>{% set gh = pkg.github_url %}{{ pkg.open_issues | human }} <a class="fancy-link" href="{{ gh }}/issues" rel="noopener">open issue{{ "s" if pkg.open_issues != 1 }}</a> · {{ pkg.open_prs | human }} <a class="fancy-link" href="{{ gh }}/pulls" rel="noopener">open pull request{{ "s" if pkg.open_prs != 1 }}</a> · {{ pkg.forks | human }} <a class="fancy-link" href="{{ gh }}/forks" rel="noopener">fork{{ "s" if pkg.forks != 1 }}</a></td></tr>{% endif %}
-    {% if pkg.pushed %}<tr><th>Last commit</th><td>{{ pkg.pushed.strftime("%B %Y") }}</td></tr>{% endif %}
   </table>
+  {% endif %}
 
   <p class="sphinx-links">
     {% if pkg.links.docs %}<a class="brutal-button" href="{{ pkg.links.docs }}" target="_blank" rel="noopener">Docs</a>{% endif %}

@@ -1,5 +1,6 @@
-// Weekly download charts on /sphinx package and category pages. build.py draws them as static
-// SVG; this adds the hover readout (pointer, touch, or arrow keys).
+// Weekly download charts on /sphinx package and category pages, and the package page release
+// timeline. build.py draws them as static markup; this adds the hover readout (pointer, touch,
+// or arrow keys).
 const DAY = 24 * 60 * 60 * 1000;
 const fmtWeek = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 
@@ -177,4 +178,66 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
     redraw();
     show(current());
   }));
+});
+
+// release timeline (package pages): the release or last commit nearest the pointer, with its date
+// and the gap since the release before
+document.querySelectorAll(".sphinx-timeline-track[data-events]").forEach(track => {
+  const events = JSON.parse(track.dataset.events);
+  const releases = events.filter(e => !e.commit);
+  const marks = [...track.querySelectorAll(".sphinx-timeline-tick, .sphinx-timeline-commit")];
+  const tip = track.querySelector(".sphinx-timeline-tip");
+  const rule = track.querySelector(".sphinx-timeline-rule");
+  const readout = track.closest("section").querySelector(".sphinx-timeline-readout");
+  // date order, for the arrow keys (the last commit can fall between releases)
+  const order = events.map((_, i) => i).sort((a, b) => events[a].pos - events[b].pos);
+  let current = null;
+
+  function detail(e) {
+    if (e.commit) return "Latest push to the repository";
+    const n = releases.indexOf(e);
+    const prev = releases[n - 1];
+    const text = `Release ${n + 1} of ${releases.length}`;
+    if (!prev) return `${text} · first release`;
+    const days = Math.round((Date.parse(e.day) - Date.parse(prev.day)) / DAY);
+    if (days === 0) return `${text} · same day as ${prev.label}`;
+    return `${text} · ${days} day${days === 1 ? "" : "s"} after ${prev.label}`;
+  }
+
+  function show(i) {
+    current = i;
+    marks.forEach((mark, n) => mark.classList.toggle("is-on", n === i));
+    track.classList.toggle("is-active", i !== null);
+    if (i === null) {
+      readout.textContent = "";
+      return;
+    }
+    const e = events[i];
+    const title = document.createElement("b");
+    title.textContent = e.label;
+    const note = document.createElement("small");
+    note.textContent = detail(e);
+    tip.replaceChildren(title, `${e.major ? " (major)" : ""} · ${e.date}`, note);
+    // kept clear of the card's edges
+    tip.style.left = `${Math.min(85, Math.max(15, e.pos))}%`;
+    rule.style.left = `${e.pos}%`;
+    readout.textContent = `${e.label}, ${e.date}. ${note.textContent}`;
+  }
+
+  const nearest = x => events.reduce((best, e, i) => (Math.abs(e.pos - x) < Math.abs(events[best].pos - x) ? i : best), 0);
+  const fromPointer = event => {
+    const rect = track.getBoundingClientRect();
+    show(nearest((100 * (event.clientX - rect.left)) / rect.width));
+  };
+  track.addEventListener("pointermove", fromPointer);
+  track.addEventListener("pointerdown", fromPointer);
+  track.addEventListener("pointerleave", event => { if (event.pointerType === "mouse") show(null); });
+  track.addEventListener("blur", () => show(null));
+  track.addEventListener("keydown", event => {
+    const step = { ArrowLeft: -1, ArrowRight: 1, Home: -Infinity, End: Infinity }[event.key];
+    if (step === undefined) return;
+    event.preventDefault();
+    const at = current === null ? order.length - 1 : order.indexOf(current) + step;
+    show(order[Math.min(order.length - 1, Math.max(0, at))]);
+  });
 });

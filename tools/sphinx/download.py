@@ -41,7 +41,10 @@ SELECT
                    license, license_expression, requires_dist, upload_time)
             ORDER BY upload_time DESC LIMIT 1)[OFFSET(0)] AS latest,
   MIN(upload_time) AS first_upload,
-  COUNT(DISTINCT version) AS release_count
+  COUNT(DISTINCT version) AS release_count,
+  -- every file's version and upload time, reduced to each version's first upload for the
+  -- package page timeline; the same columns as above, so no extra bytes scanned
+  ARRAY_AGG(STRUCT(version, upload_time)) AS uploads
 FROM `bigquery-public-data.pypi.distribution_metadata`
 GROUP BY project
 -- any release with a Sphinx classifier, or listed in projects.yaml extra
@@ -105,7 +108,18 @@ def fetch_metadata(client, extra, dry_run):
         latest["upload_time"] = latest["upload_time"].isoformat()
         row.update(latest)
         row["first_upload"] = row["first_upload"].isoformat()
+        row["releases"] = release_dates(row.pop("uploads"))
     return sorted(rows, key=lambda r: r["project"])
+
+
+def release_dates(uploads):
+    """[[date, version], ...] oldest first: each version's first upload day."""
+    first = {}
+    for u in uploads:
+        day = u["upload_time"].date().isoformat()
+        if u["version"] not in first or day < first[u["version"]]:
+            first[u["version"]] = day
+    return sorted([day, version] for version, day in first.items())
 
 
 def drop_deleted(metadata):

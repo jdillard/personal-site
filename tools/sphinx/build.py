@@ -367,6 +367,7 @@ def link_shared_owners(packages):
             by_owner.setdefault(owner.lower(), []).append(pkg)
     for pkg in packages:
         owner = github_owner(pkg)
+        pkg["owner"] = owner
         same = [p for p in by_owner.get(owner.lower(), []) if p is not pkg and p not in pkg["same_repo"]] \
             if owner else []
         pkg["same_owner"] = sorted(same, key=rank_key)
@@ -420,20 +421,59 @@ def stale_override(override, pypi_repo, pypi_repo_gone):
     return "redundant" if override.lower() == pypi_repo.lower() else "conflicts"
 
 
-def release_history(count, first, today):
-    """"36 releases over 4 years": how many releases, and how long since the first."""
-    if count == 1:
-        return "only release"  # its date is right beside it
-    releases = f"{count} releases"
+def release_span(first, today):
+    """How long since the first release, to follow "36 releases": "over 4 years", "in 3 months"."""
     if not first:
-        return releases
+        return None
     days = (today - first).days
     if days >= 365:
-        span = f"over {days // 365} year{'s' if days >= 730 else ''}"
+        return f"over {days // 365} year{'s' if days >= 730 else ''}"
+    months = max(1, days // 30)
+    return f"in {months} month{'s' if months != 1 else ''}"
+
+
+TIMELINE_LABEL_GAP = 4  # % of the timeline kept between version labels, so they don't overlap
+TIMELINE_YEAR_EDGE = 8  # % at each end of the timeline where year labels would hit the end labels
+
+
+def release_timeline(releases, first, latest, latest_version, pushed, today):
+    """The package page timeline: a tick per release from the first release to today, taller and
+    labelled where the major version goes up, and the last commit. `releases` is
+    [[date, version], ...] from download.py; without it, just the first and latest releases.
+    None without a first release."""
+    if releases:
+        events = [(date.fromisoformat(d), v) for d, v in releases]
+    elif first:
+        events = [(first, None)] + ([(latest, latest_version)] if latest and latest != first else [])
     else:
-        months = max(1, days // 30)
-        span = f"in {months} month{'s' if months != 1 else ''}"
-    return f"{releases} {span}"
+        return None
+    start = events[0][0]
+    span = max(1, (today - start).days)
+    pos = lambda d: round(100 * min(1, max(0, (d - start).days / span)), 2)
+
+    ticks, top, last_label = [], None, -100
+    for n, (day, version) in enumerate(events):
+        m = re.match(r"(\d+)", version or "")
+        major_num = int(m.group(1)) if m else None
+        # a major release raises the first number; calendar versions (2024.10.3) have none
+        major = (n > 0 and major_num is not None and major_num < 1900 and top is not None and major_num > top)
+        if major_num is not None and major_num < 1900:
+            top = major_num if top is None else max(top, major_num)
+        at = pos(day)
+        label = f"{major_num}.0" if major and at - last_label >= TIMELINE_LABEL_GAP else None
+        if label:
+            last_label = at
+        ticks.append({"pos": at, "major": major, "label": label})
+
+    years = [{"pos": pos(date(y, 1, 1)), "label": str(y)} for y in range(start.year + 1, today.year + 1)
+             if TIMELINE_YEAR_EDGE <= pos(date(y, 1, 1)) <= 100 - TIMELINE_YEAR_EDGE]
+    data = [{"pos": t["pos"], "day": day.isoformat(), "date": f"{day:%b %-d, %Y}", "label": version or "First release",
+             "major": t["major"]} for t, (day, version) in zip(ticks, events)]
+    commit = pos(pushed) if pushed and pushed >= start else None
+    if commit is not None:
+        data.append({"pos": commit, "date": f"{pushed:%b %-d, %Y}", "label": "Last commit", "commit": True})
+    return {"ticks": ticks, "years": years, "commit": commit, "start": start,
+            "json": json.dumps(data, separators=(",", ":"))}
 
 
 def parse_time(value):
@@ -506,7 +546,9 @@ def build_packages(config, metadata, downloads, github, today):
             "first_released": parse_time(row.get("first_upload")),
             "release_count": row.get("release_count") or 1,
         }
-        pkg["release_history"] = release_history(pkg["release_count"], pkg["first_released"], today)
+        pkg["release_span"] = release_span(pkg["first_released"], today)
+        pkg["timeline"] = release_timeline(row.get("releases"), pkg["first_released"], released,
+                                           pkg["version"], pkg["pushed"], today)
         if pkg["repo_gone"]:
             del pkg["links"]["repo"]
         active = latest_activity(pkg)
