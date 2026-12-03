@@ -1601,34 +1601,69 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
-// package page header: badge and category chips, then links
-.sphinx-head-chips {
-    margin-top: .75rem;
+// package pages: the cards in a main column, reference facts (links, versions, license, GitHub,
+// categories) in a sidebar; on phones the sidebar's links and facts come first
+.sphinx-prose.sphinx-pkg {
+    max-width: 64rem;
 }
 
-a.sphinx-chip-cat {
-    text-decoration: none;
+.sphinx-pkg > .sphinx-lede {
+    max-width: 46rem;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-a.sphinx-chip-cat:hover {
-    border-color: #FF725C;
-    color: #e8553f;
+.sphinx-pkg-cols {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    grid-template-areas: "main side";
+    gap: 2rem;
+    align-items: start;
+
+    @media (max-width: 760px) {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas: "side" "main";
+        gap: 0;
+    }
 }
 
-.sphinx-head-links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
+.sphinx-pkg-main {
+    grid-area: main;
+}
+
+// the first card keeps the gap the others have above them
+.sphinx-pkg-main > :first-child {
+    margin-top: 2.75rem;
+}
+
+.sphinx-pkg-side {
+    grid-area: side;
+    margin-top: 2.75rem;
+    font-size: .85rem;
+
+    @media (max-width: 760px) {
+        margin-top: 1rem;
+    }
+}
+
+.sphinx-pkg-links {
+    display: grid;
     gap: .5rem;
-    margin: 1rem 0 .35rem;
+    margin-bottom: 1.25rem;
+
+    @media (max-width: 760px) {
+        grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+        margin-bottom: 1rem;
+    }
 }
 
 .sphinx-head-link {
-    padding: .3rem .8rem;
+    display: block;
+    padding: .45rem .8rem;
     font-size: .75rem;
     font-weight: 700;
     letter-spacing: .1em;
+    text-align: center;
     text-transform: uppercase;
     text-decoration: none;
     color: #fff;
@@ -1648,11 +1683,51 @@ a.sphinx-chip-cat:hover {
     font-weight: 400;
 }
 
-.sphinx-head-github {
+.sphinx-pkg-facts {
     margin: 0 0 1rem;
-    font-size: .8rem;
-    text-align: center;
+    border-top: 2px solid #333;
+
+    // two to a row on phones, so the cards aren't pushed far down
+    @media (max-width: 760px) {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 1rem;
+    }
+}
+
+.sphinx-pkg-facts > div {
+    padding: .45rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.sphinx-pkg-facts dt,
+.sphinx-pkg-block h2 {
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
     color: #777;
+}
+
+.sphinx-pkg-facts dd {
+    margin: .1rem 0 0;
+    font-weight: 700;
+    color: #333;
+}
+
+.sphinx-pkg-facts dd small {
+    display: block;
+    font-weight: 400;
+    color: #888;
+}
+
+.sphinx-prose .sphinx-pkg-block h2 {
+    margin: 0 0 .4rem;
+    border-bottom: 0;
+}
+
+.sphinx-pkg-block .sphinx-chips {
+    margin: 0;
 }
 
 .sphinx-controls {
@@ -2856,33 +2931,73 @@ a.sphinx-chip-cat:hover {
     color: #888;
 }
 
-// package page OpenSSF Scorecard card: overall score beside what it measures, then a bar per check
-.sphinx-prose .sphinx-scorecard-card {
-    margin-top: 2.75rem;
+// package page Health card: our score and the OpenSSF Scorecard side by side, our score's rows,
+// and one "How this works" fold that also holds the Scorecard's checks
+.sphinx-health-totals {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-bottom: 1px solid #eee;
+
+    @media (max-width: 600px) {
+        grid-template-columns: 1fr;
+    }
 }
 
-.sphinx-prose .sphinx-scorecard-card .avy-layer-title {
-    margin: 0;
-    font-size: .85rem;
-    border-bottom: 0;
-}
-
-.sphinx-ossf-head {
+.sphinx-health-total {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: .75rem;
+    padding: .5rem 1rem .75rem 0;
+}
+
+.sphinx-health-total + .sphinx-health-total {
+    padding-left: 1rem;
+    border-left: 1px solid #eee;
+
+    @media (max-width: 600px) {
+        padding-left: 0;
+        border-left: 0;
+        border-top: 1px solid #eee;
+    }
+}
+
+.sphinx-health .sphinx-score-total {
+    flex: none;
+    margin: 0;
+}
+
+.sphinx-score-total.is-none b {
+    color: #bbb;
+}
+
+.sphinx-health-text {
+    margin: 0;
+    font-size: .8rem;
+    line-height: 1.4;
+    color: #666;
+}
+
+.sphinx-health-text > b,
+.sphinx-health-h {
+    display: block;
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #333;
+}
+
+.sphinx-health-rows {
+    display: block;
+    padding-right: 1rem;
+}
+
+.sphinx-prose .sphinx-health-h {
+    margin: .9rem 0 .2rem;
+}
+
+.avy-howto-body .sphinx-ossf-checks {
     margin-bottom: .75rem;
-}
-
-.sphinx-ossf-head .sphinx-score-total {
-    margin: 0;
-}
-
-.sphinx-ossf-about {
-    margin: 0;
-    font-size: .85rem;
-    line-height: 1.45;
-    color: #555;
 }
 
 .sphinx-ossf-checks {

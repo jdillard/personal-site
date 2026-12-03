@@ -23,31 +23,63 @@ robots: noindex
   / <span>{{ "Core" if pkg.bundled and not pkg.dependency else pkg.type_label | capitalize }}</span>
 </nav>
 
-<section class="sphinx-prose">
+<section class="sphinx-prose sphinx-pkg">
   {% if pkg.summary %}<p class="sphinx-lede">{{ pkg.summary | text }}</p>{% endif %}
-  {# the sphinx-doc badge and categories, then links #}
-  {% if pkg.official or pkg.categories %}<p class="sphinx-chips sphinx-chips-center sphinx-head-chips">
-    {%- if pkg.official %}<a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a>{% endif %}
-    {%- for c in pkg.categories %}<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/{{ c }}">{{ cat_names[c] | text }}</a>{% endfor %}</p>{% endif %}
-  <div class="sphinx-head-links">
-    {% if pkg.links.docs %}<a class="sphinx-head-link" href="{{ pkg.links.docs }}" target="_blank" rel="noopener">Docs</a>{% endif %}
-    {% if pkg.links.repo %}<a class="sphinx-head-link" href="{{ pkg.links.repo }}" target="_blank" rel="noopener">Source</a>{% endif %}
-    <a class="sphinx-head-link" href="{{ pkg.links.pypi }}" target="_blank" rel="noopener">PyPI</a>
-  </div>
-  {% if pkg.open_issues is not none %}{% set gh = pkg.github_url %}<p class="sphinx-head-github">GitHub: {{ pkg.open_issues | human }} <a class="fancy-link" href="{{ gh }}/issues" rel="noopener">issue{{ "s" if pkg.open_issues != 1 }}</a> &middot; {{ pkg.open_prs | human }} <a class="fancy-link" href="{{ gh }}/pulls" rel="noopener">PR{{ "s" if pkg.open_prs != 1 }}</a> &middot; {{ pkg.forks | human }} <a class="fancy-link" href="{{ gh }}/forks" rel="noopener">fork{{ "s" if pkg.forks != 1 }}</a></p>{% endif %}
+  {# two columns on wide screens: the cards in the main column, reference facts beside them; on
+     phones the links and facts come first #}
+  <div class="sphinx-pkg-cols">
+  <aside class="sphinx-pkg-side" aria-label="About {{ pkg.name | text }}">
+    <div class="sphinx-pkg-links">
+      {% if pkg.links.docs %}<a class="sphinx-head-link" href="{{ pkg.links.docs }}" target="_blank" rel="noopener">Docs</a>{% endif %}
+      {% if pkg.links.repo %}<a class="sphinx-head-link" href="{{ pkg.links.repo }}" target="_blank" rel="noopener">Source</a>{% endif %}
+      <a class="sphinx-head-link" href="{{ pkg.links.pypi }}" target="_blank" rel="noopener">PyPI</a>
+    </div>
+    <dl class="sphinx-pkg-facts">
+      {% if pkg.version %}<div><dt>Latest</dt><dd>{{ pkg.version | text }}{% if pkg.released %}<small>{{ pkg.released.strftime("%b %-d, %Y") }}</small>{% endif %}</dd></div>{% endif %}
+      {% if pkg.first_released %}<div><dt>First release</dt><dd>{{ pkg.first_released.strftime("%b %Y") }}<small>{{ pkg.release_count }} release{{ "s" if pkg.release_count != 1 }}</small></dd></div>{% endif %}
+      <div><dt>Downloads</dt><dd>{{ pkg.downloads | human }}<small>last 30 days</small></dd></div>
+      {% if pkg.license %}<div><dt>License</dt><dd>{{ pkg.license | text }}</dd></div>{% endif %}
+      {% if pkg.python %}<div><dt>Python</dt><dd>{{ pkg.python }}</dd></div>{% endif %}
+      {% if pkg.open_issues is not none %}{% set gh = pkg.github_url %}<div><dt>GitHub</dt><dd>{{ pkg.open_issues | human }} <a class="fancy-link" href="{{ gh }}/issues" rel="noopener">issue{{ "s" if pkg.open_issues != 1 }}</a> &middot; {{ pkg.open_prs | human }} <a class="fancy-link" href="{{ gh }}/pulls" rel="noopener">PR{{ "s" if pkg.open_prs != 1 }}</a>
+        <small>{{ pkg.forks | human }} <a class="fancy-link" href="{{ gh }}/forks" rel="noopener">fork{{ "s" if pkg.forks != 1 }}</a>{% if pkg.pushed %} &middot; last commit {{ pkg.pushed.strftime("%b %-d, %Y") }}{% endif %}</small></dd></div>{% endif %}
+    </dl>
+    {% if pkg.official or pkg.categories %}<div class="sphinx-pkg-block"><h2>{{ "Categories" if pkg.categories else "Maintained by" }}</h2><p class="sphinx-chips">
+      {%- if pkg.official %}<a class="sphinx-chip sphinx-chip-official" href="https://github.com/sphinx-doc" rel="noopener" title="Maintained in the sphinx-doc GitHub organization">sphinx-doc</a>{% endif %}
+      {%- for c in pkg.categories %}<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/{{ c }}">{{ cat_names[c] | text }}</a>{% endfor %}</p></div>{% endif %}
+  </aside>
+  <div class="sphinx-pkg-main">
   {% if pkg.core %}<p class="sphinx-note">Sphinx itself: everything here extends or builds on it. See what it installs in its <a class="fancy-link" href="/sphinx/dependencies">dependency graph</a>, and its open issues and pull requests over time on the <a class="fancy-link" href="/sphinx/stats">stats page</a>.</p>
   {% elif pkg.dependency %}<p class="sphinx-note">Sphinx installs {{ pkg.name | text }} as one of its <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, it isn't a Sphinx package itself.</p>
   {% elif pkg.bundled %}<p class="sphinx-note">Sphinx installs this {{ pkg.type_label }} as one of its own <a class="fancy-link" href="/sphinx/dependencies">dependencies</a>, so most of its downloads come from Sphinx installs. It isn't scored or ranked against other packages.</p>{% endif %}
 
-  {% if pkg.dependency or pkg.bundled %}
-  {# installed with Sphinx, so not scored: the chart and release timeline below say the rest #}
-  {% else %}
-  <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
-    <h2 class="avy-layer-title" id="score">Score</h2>
+  {% set scored = not (pkg.dependency or pkg.bundled) %}
+  {% set sc = pkg.scorecard %}
+  {% if scored or sc %}
+  {# Health: our score (usage and upkeep; packages installed with Sphinx aren't scored) beside the
+     OpenSSF Scorecard of the source repository (security practices, not the package's code) #}
+  <section class="sphinx-score-card sphinx-health avy-map-card avy-map-framed" aria-labelledby="score">
+    <h2 class="avy-layer-title" id="score">Health</h2>
     {% if pkg.rank %}<span class="avy-map-tip" title="Ranked by score, then downloads">#{{ pkg.rank }} of {{ pkg.rank_of }} {{ pkg.type_label }}s</span>{% endif %}
-    <div class="sphinx-scorecard">
-      <p class="sphinx-score-total"><b>{{ pkg.score }}</b><small>/10</small></p>
-      {# a table of the signals: name, where it sits on its scale, value, and points earned #}
+    <div class="sphinx-health-totals">
+      {% if scored %}
+      <div class="sphinx-health-total">
+        <p class="sphinx-score-total"><b>{{ pkg.score }}</b><small>/10</small></p>
+        <p class="sphinx-health-text"><b>Usage and upkeep</b>Downloads, recent activity and PyPI metadata, scored here{% if pkg.rank %} and ranked{% endif %}</p>
+      </div>
+      {% endif %}
+      <div class="sphinx-health-total">
+        {% if sc %}
+        <p class="sphinx-score-total"><b>{{ "%.1f" | format(sc.score) }}</b><small>/10</small></p>
+        <p class="sphinx-health-text"><b>Security practices</b><a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> of the source repository, scanned {{ sc.date.strftime("%b %-d, %Y") }}</p>
+        {% else %}
+        <p class="sphinx-score-total is-none"><b>&ndash;</b></p>
+        <p class="sphinx-health-text"><b>Security practices</b>Not scanned by the <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a>{% if not pkg.github_url %}, which covers GitHub repositories{% endif %}</p>
+        {% endif %}
+      </div>
+    </div>
+    {% if scored %}
+    {# a table of the signals: name, where it sits on its scale, value, and points earned #}
+    <div class="sphinx-scorecard sphinx-health-rows">
       <dl class="sphinx-score-rows">
         {% for part in pkg.score_parts %}
         <div class="sphinx-score-row">
@@ -74,11 +106,32 @@ robots: noindex
         {% endfor %}
       </dl>
     </div>
+    {% endif %}
     <details class="avy-howto"><summary>How this works</summary><div class="avy-howto-body">
+      {% if scored %}
+      <h3 class="sphinx-health-h">Usage and upkeep</h3>
       <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
         quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
-        classifier and source link on PyPI 1.</p>
-      <p><a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a> lists the thresholds for each point.</p>
+        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/#how-its-ranked">How scoring works</a>
+        lists the thresholds for each point.</p>
+      {% endif %}
+      <h3 class="sphinx-health-h">Security practices</h3>
+      <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
+        source repositories are run (code review, pinned dependencies, a security policy, ...) every week. It doesn't
+        review the package's code{% if scored %}, and it isn't part of the score above{% endif %}.
+        {%- if sc %} <b>{{ sc.counts.pass }}</b> pass &middot; <b>{{ sc.counts.partly }}</b> partly &middot;
+        <b>{{ sc.counts.fail }}</b> fail{% if sc.counts.unscored %} &middot; <b>{{ sc.counts.unscored }}</b> not scored{% endif %}
+        &middot; <a class="fancy-link" href="{{ sc.url }}" rel="noopener">full report</a>. Hover a check for why it scored that.
+        {%- else %} This package's repository isn't in its scans.{% endif %}</p>
+      {% if sc %}
+      <ul class="sphinx-ossf-checks">
+        {% for c in sc.checks %}
+        <li title="{{ c.reason | e }}"><span class="sphinx-ossf-name">{{ c.name | replace("-", " ") }}</span>
+          <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: {{ [c.score, 0] | max * 10 }}%"></span></span>
+          <span class="sphinx-ossf-value">{{ c.score if c.score >= 0 else "?" }}</span></li>
+        {% endfor %}
+      </ul>
+      {% endif %}
     </div></details>
   </section>
   {% endif %}
@@ -131,28 +184,6 @@ robots: noindex
   </section>
   {% endif %}
 
-  {% if pkg.scorecard %}
-  {% set sc = pkg.scorecard %}
-  {# OpenSSF Scorecard's weekly scan of the source repository: security practices, not the package's code #}
-  <section class="sphinx-scorecard-card sphinx-chart avy-map-card avy-map-framed" aria-labelledby="openssf">
-    <h2 class="avy-layer-title" id="openssf">OpenSSF Scorecard</h2>
-    <span class="avy-map-tip">Scanned {{ sc.date.strftime("%b %-d, %Y") }}</span>
-    <div class="sphinx-ossf-head">
-      <p class="sphinx-score-total"><b>{{ "%.1f" | format(sc.score) }}</b><small>/10</small></p>
-      <p class="sphinx-ossf-about">How the source repository follows security practices (code review, pinned
-        dependencies, a security policy, ...), checked weekly by the
-        <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project. It doesn't
-        review the package's code. <a class="fancy-link" href="{{ sc.url }}" rel="noopener">Full report</a></p>
-    </div>
-    <ul class="sphinx-ossf-checks">
-      {% for c in sc.checks %}
-      <li title="{{ c.reason | e }}"><span class="sphinx-ossf-name">{{ c.name | replace("-", " ") }}</span>
-        <span class="sphinx-ossf-bar" aria-hidden="true"><span style="width: {{ [c.score, 0] | max * 10 }}%"></span></span>
-        <span class="sphinx-ossf-value">{{ c.score if c.score >= 0 else "?" }}</span></li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
 
   {# related packages as chips: the first `used_by_shown`, then a "+N more" toggle for the rest
      (a checkbox and CSS, so it works without JS) #}
@@ -190,6 +221,9 @@ robots: noindex
   </ul>
 
   {% endif %}
+  </div>
+  </div>
+
   {% if pkg.related %}
   <h2>Similar {{ "themes" if pkg.categories and pkg.categories[0] == "themes" else "packages" }}</h2>
   <ul class="sphinx-cards">

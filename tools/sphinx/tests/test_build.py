@@ -155,6 +155,8 @@ def test_render(tmp_path, config, packages):
     # Liquid tags in package text are neutralized
     assert "{{ x }}" not in page.split("---", 2)[2]
     furo = (tmp_path / "_sphinx" / "furo.md").read_text()
+    # the Health card: our score, and the Scorecard half saying it wasn't scanned
+    assert 'id="score">Health</h2>' in furo and "Not scanned by the" in furo
     assert "<dt>Used by" in furo and '<a class="sphinx-related-chip" href="/sphinx/sphinx-autobuild">' in furo
     assert 'id="timeline"' in furo
     assert '1 <a class="fancy-link" href="https://github.com/pradyunsg/furo/issues" rel="noopener">issue</a>' in furo
@@ -164,7 +166,7 @@ def test_render(tmp_path, config, packages):
     assert '<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">' in furo
     assert 'class="sphinx-head-link" href="https://pypi.org/project/furo/"' in furo and "<h2>Details</h2>" not in furo
     # no GitHub counts, no row
-    assert "sphinx-head-github" not in page
+    assert "<dt>GitHub</dt>" not in page
     # topics feed categories but aren't listed
     assert "<th>GitHub topics</th>" not in furo
     noindex = (tmp_path / "_sphinx" / "sphinx-old-thing.md").read_text()
@@ -635,6 +637,7 @@ def test_attach_scorecard():
     assert furo["score"] == 6.4 and furo["date"] == date(2026, 11, 24)
     assert furo["url"] == "https://scorecard.dev/viewer/?uri=github.com/PradyunSG/furo"
     assert [c["name"] for c in furo["checks"]] == ["Code-Review", "Maintained"]  # alphabetical
+    assert furo["counts"] == {"pass": 1, "partly": 0, "fail": 0, "unscored": 1}
     assert pkgs[1]["scorecard"] is None and pkgs[2]["scorecard"] is None  # off GitHub; not scanned
 
 
@@ -730,6 +733,15 @@ def test_category_trend():
     assert trend["end"] == date(2025, 11, 16)
     assert json.loads(trend["json"])["series"][0]["counts"] == [10, 30, 5]
     assert build.category_trend(pkgs[:1]) is None  # nothing to compare
+
+
+def test_python_versions():
+    py = lambda *v: [f"Programming Language :: Python :: {x}" for x in v]
+    assert build.python_versions(py("3", "3.9", "3.13", "3.10")) == "3.9 – 3.13"  # numeric, not text, order
+    assert build.python_versions(py("3.12")) == "3.12"
+    assert build.python_versions(py("3"), ">=3.9") == "3.9+"
+    assert build.python_versions([], ">=3.10, <4") == "3.10+"
+    assert build.python_versions([], "~=3.8") is None and build.python_versions([]) is None
 
 
 def test_release_span():
