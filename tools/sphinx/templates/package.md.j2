@@ -19,7 +19,8 @@ robots: noindex
 
 <nav class="sphinx-crumbs" aria-label="Breadcrumb">
   <a class="fancy-link" href="/sphinx/">Sphinx ecosystem</a>
-  / <span>{{ pkg.type_label | capitalize }}</span>
+  {# installed with Sphinx (alabaster, the sphinxcontrib builders) counts as core, with Sphinx itself #}
+  / <span>{{ "Core" if pkg.bundled and not pkg.dependency else pkg.type_label | capitalize }}</span>
 </nav>
 
 <section class="sphinx-prose">
