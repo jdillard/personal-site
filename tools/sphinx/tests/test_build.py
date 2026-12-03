@@ -687,10 +687,22 @@ def test_dependency_graph():
     assert {(e["from"], e["to"]) for e in graph["edges"]} == {
         ("sphinx", "alabaster"), ("sphinx", "jinja2"), ("sphinx", "requests"), ("sphinx", "markupsafe"),
         ("jinja2", "markupsafe"), ("requests", "idna")}
-    # the list view lists markupsafe once and marks the second mention
-    tree = graph["tree"]
-    names = [(c["node"]["slug"], c["repeat"]) for c in tree["children"]]
-    assert names == [("alabaster", False), ("jinja2", False), ("markupsafe", True), ("requests", False)]
+    assert at["sphinx"]["ossf"] is None and graph["ossf"] is False
+    scored = build.dependency_graph(deps, pages={"alabaster"}, ecosystem={"alabaster", "sphinx"}, ossf={"jinja2": 6.8}, downloads={"jinja2": 1200})
+    assert {n["slug"]: n["ossf"] for n in scored["nodes"]}["jinja2"] == 6.8 and scored["ossf"] is True
+    assert {n["slug"]: n["downloads"] for n in scored["nodes"]} == {**dict.fromkeys(at), "jinja2": 1200}
+    # a requirement pip skipped on this platform is drawn, labelled, and left out of the counts
+    win = {**deps, "packages": [{**p, "skipped": ["colorama"], "markers": {"colorama": "sys_platform == 'win32'"}}
+                                if p["slug"] == "sphinx" else p for p in deps["packages"]]}
+    graph = build.dependency_graph(win, pages={"alabaster"}, ecosystem={"alabaster", "sphinx"})
+    at = {n["slug"]: n for n in graph["nodes"]}
+    assert at["colorama"]["platform"] == "Windows only" and at["colorama"]["version"] is None
+    assert "colorama" in at["sphinx"]["requires"] and graph["counts"] == {"ecosystem": 1, "outside": 4}
+    assert any(e["to"] == "colorama" and e["platform"] for e in graph["edges"])
+    assert graph["platforms"] == ["Windows only"]
+    assert build.platform_label("") == "Some installs only"
+    assert build.platform_label("sys_platform == 'win32'") == "Windows only"
+    assert build.platform_label("python_version < '3.10'") == "Python <3.10 only"
     assert build.dependency_graph({"packages": [pkg("furo")]}, set(), set()) is None
 
 

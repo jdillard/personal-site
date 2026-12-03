@@ -805,20 +805,44 @@ def release_years(packages):
 
 # --- Sphinx's dependency graph ----------------------------------------------------
 
-DEP_NODE = (196, 36)  # node box width, height
-DEP_GAP = (44, 8)  # between columns, between nodes in a column
+DEP_NODE = (260, 66)  # node box width, height
+DEP_GAP = (18, 8)  # between columns, between nodes in a column
 
 
-def dependency_graph(deps, pages, ecosystem):
+def platform_label(marker):
+    """A short label for the platform an environment marker limits a requirement to."""
+    for pattern, label in ((r"win32|windows|\bnt\b", "Windows only"), (r"darwin", "macOS only"),
+                           (r"linux|posix", "Linux only")):
+        if re.search(pattern, marker, re.I):
+            return label
+    # skipped for the Python version, not the platform
+    if m := re.search(r"python_(?:full_)?version\s*([<>=!]=?)\s*['\"]([\d.]+)", marker):
+        return f"Python {m[1]}{m[2]} only"
+    return "Some installs only"
+
+
+def dependency_graph(deps, pages, ecosystem, ossf=None, downloads=None):
     """Layout for /sphinx/dependencies from download.py's sphinx_deps.json: a column per depth
     (the longest path from Sphinx, so every edge points right), Sphinx's own dependencies
     listed ecosystem first, and deeper ones placed beside the packages that need them.
-    `pages` are slugs with a package page here; `ecosystem` all known Sphinx packages."""
-    by_slug = {p["slug"]: p for p in deps["packages"]}
+    `pages` are slugs with a package page here; `ecosystem` all known Sphinx packages; `ossf` each
+    slug's OpenSSF Scorecard score, for the ones whose repository was scanned; `downloads` each
+    slug's PyPI downloads over the last 30 days."""
+    ossf, downloads = ossf or {}, downloads or {}
+    by_slug = {p["slug"]: {**p, "requires": list(p["requires"])} for p in deps["packages"]}
     if "sphinx" not in by_slug:
         return None
-    parents = {slug: [] for slug in by_slug}
+    # requirements pip skipped on this platform (colorama, on Windows) are drawn too, marked
+    # with the platform they're for; they aren't in the counts
+    platform_only = {}
     for p in deps["packages"]:
+        for dep in p["skipped"]:
+            if dep not in by_slug:
+                by_slug[dep] = {"name": dep, "slug": dep, "version": None, "requires": []}
+                platform_only[dep] = platform_label(p.get("markers", {}).get(dep, ""))
+            by_slug[p["slug"]]["requires"].append(dep)
+    parents = {slug: [] for slug in by_slug}
+    for p in by_slug.values():
         for child in p["requires"]:
             parents[child].append(p["slug"])
 
@@ -841,7 +865,8 @@ def dependency_graph(deps, pages, ecosystem):
         longest(slug)
 
     (w, h), (gx, gy) = DEP_NODE, DEP_GAP
-    kind = lambda slug: "root" if slug == "sphinx" else "ecosystem" if slug in ecosystem else "outside"
+    # Sphinx is drawn as part of its own ecosystem
+    kind = lambda slug: "ecosystem" if slug in ecosystem or slug == "sphinx" else "outside"
     columns = [sorted((s for s in reachable if depth[s] == d), key=lambda s: (kind(s) != "ecosystem", s))
                for d in range(max(depth[s] for s in reachable) + 1)]
     y = {}
@@ -864,9 +889,11 @@ def dependency_graph(deps, pages, ecosystem):
     for slug in reachable:
         p = by_slug[slug]
         nodes.append({"slug": slug, "name": p["name"], "version": p["version"], "kind": kind(slug),
+                      "platform": platform_only.get(slug),
                       "x": depth[slug] * (w + gx), "y": round(y[slug], 1),
                       "href": f"/sphinx/{slug}" if slug in pages else f"https://pypi.org/project/{p['name']}/",
-                      "requires": [c for c in p["requires"] if c in reachable]})
+                      "requires": [c for c in p["requires"] if c in reachable], "ossf": ossf.get(slug),
+                      "downloads": downloads.get(slug)})
     nodes.sort(key=lambda n: (n["x"], n["y"]))
     at = {n["slug"]: n for n in nodes}
     edges = []
@@ -875,25 +902,15 @@ def dependency_graph(deps, pages, ecosystem):
             c = at[child]
             x1, y1, x2, y2 = n["x"] + w, n["y"] + h / 2, c["x"], c["y"] + h / 2
             mid = (x1 + x2) / 2
-            edges.append({"from": n["slug"], "to": child,
+            edges.append({"from": n["slug"], "to": child, "platform": child in platform_only,
                           "d": f"M{x1:.1f},{y1:.1f} C{mid:.1f},{y1:.1f} {mid:.1f},{y2:.1f} {x2:.1f},{y2:.1f}"})
-    skipped = sorted({s for p in deps["packages"] if p["slug"] in reachable for s in p["skipped"]})
     return {"nodes": nodes, "edges": edges, "width": len(columns) * (w + gx) - gx, "height": height,
-            "node": DEP_NODE, "root": at["sphinx"], "python": deps.get("python"),
-            "platform": deps.get("platform"), "skipped": skipped,
-            "counts": {k: sum(n["kind"] == k for n in nodes) for k in ("ecosystem", "outside")},
-            "tree": dep_tree("sphinx", at)}
-
-
-def dep_tree(slug, at, seen=None):
-    """The graph as a nested list for the page's list view: each package's dependencies under it,
-    a package already listed further up marked instead of repeated."""
-    seen = set() if seen is None else seen
-    first = slug not in seen
-    seen.add(slug)
-    node = at[slug]
-    return {"node": node, "repeat": not first,
-            "children": [dep_tree(c, at, seen) for c in sorted(node["requires"])] if first else []}
+            "node": DEP_NODE, "platforms": sorted(set(platform_only.values())), "root": at["sphinx"], "python": deps.get("python"),
+            "platform": deps.get("platform"),
+            # what Sphinx brings in, so Sphinx itself isn't counted
+            "counts": {k: sum(n["kind"] == k and n["slug"] != "sphinx" and not n["platform"] for n in nodes)
+                       for k in ("ecosystem", "outside")},
+            "ossf": any(n["ossf"] is not None for n in nodes)}
 
 
 WEEKLY_SIZE = (600, 120)  # weekly download charts' viewBox; CSS sets their height
@@ -1100,7 +1117,11 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
         **common)
     (page_dir / "stats.md").write_text(stats)
     graph = deps and dependency_graph(deps, {p["slug"] for p in packages} | {p["slug"] for p in dependencies},
-                                      {p["slug"] for p in packages} | {p["slug"] for p in inactive})
+                                      {p["slug"] for p in packages} | {p["slug"] for p in inactive},
+                                      {p["slug"]: p["scorecard"]["score"] for p in packages + dependencies
+                                       if p.get("scorecard")},
+                                      # 0 means no count was fetched: nothing Sphinx installs goes undownloaded
+                                      {p["slug"]: p["downloads"] for p in packages + dependencies if p["downloads"]})
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
         top_extensions=[p for p in ranked if p["type"] == "extension"][:INDEX_TOP],
         top_themes=[p for p in ranked if p["type"] == "theme"][:INDEX_TOP], categories=categories,

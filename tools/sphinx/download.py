@@ -474,15 +474,19 @@ def sphinx_deps(report):
     installed = {normalize(i["metadata"]["name"]): i["metadata"] for i in report["install"]}
     packages = []
     for slug, meta in installed.items():
-        requires, skipped = [], []
+        requires, skipped, markers = [], [], {}
         for req in meta.get("requires_dist") or []:
             name, _, marker = req.partition(";")
             if re.search(r"\bextra\s*==", marker):
                 continue
             dep = normalize(re.match(r"\s*([A-Za-z0-9][A-Za-z0-9._-]*)", name).group(1))
             (requires if dep in installed else skipped).append(dep)
+            if dep not in installed:
+                markers[dep] = marker.strip()
         packages.append({"name": meta["name"], "slug": slug, "version": meta["version"],
                          "requires": sorted(set(requires)), "skipped": sorted(set(skipped)),
+                         # why each skipped one wasn't installed, e.g. sys_platform == 'win32'
+                         "markers": markers,
                          # build.py's fallback for a dependency missing from metadata.json
                          "summary": meta.get("summary"), "project_urls": meta.get("project_url") or [],
                          "home_page": meta.get("home_page"), "classifiers": meta.get("classifier") or [],

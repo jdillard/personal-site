@@ -3110,9 +3110,15 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     border-bottom: 0;
 }
 
-.sphinx-deps-legend {
+// the graph sits on the page, not in a card
+.sphinx-deps {
+    margin: 1.5rem 0;
+}
+
+// scoped to the graph, so it beats .sphinx-chart-legend's margin: 0 further down
+.sphinx-deps .sphinx-deps-legend {
     gap: .25rem 1rem;
-    margin-bottom: .75rem;
+    margin-bottom: 1.5rem;
     font-size: .8rem;
     color: #555;
 }
@@ -3126,13 +3132,12 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     background: #fff;
 }
 
-.sphinx-deps-key.is-root {
-    border-color: #FF725C;
-    background: #FF725C;
+.sphinx-deps-key.is-platform {
+    border-style: dashed;
 }
 
 .sphinx-deps-key.is-ecosystem {
-    border-color: #FF725C;
+    border-color: #FFA090;
 }
 
 .sphinx-deps-scroll {
@@ -3161,33 +3166,73 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 }
 
 .sphinx-deps-node.is-ecosystem rect {
-    stroke: #FF725C;
-}
-
-.sphinx-deps-node.is-root rect {
-    fill: #FF725C;
-    stroke: #FF725C;
+    stroke: #FFA090;
 }
 
 .sphinx-deps-name {
-    font-size: 12.5px;
+    font-size: 15.5px;
     font-weight: 700;
     fill: #333;
 }
 
-.sphinx-deps-version {
-    font-size: 10.5px;
-    fill: #888;
+// a node's downloads and version
+.sphinx-deps-stat {
+    font-size: 14.5px;
+    font-weight: 700;
+    fill: #555;
 }
 
-.sphinx-deps-node.is-root text {
-    fill: #fff;
+// a package only installed on another platform (colorama, on Windows): dashed, and labelled
+.sphinx-deps-node.is-platform rect,
+.sphinx-deps-edge.is-platform {
+    stroke-dasharray: 4 3;
 }
 
+.sphinx-deps-unit {
+    font-size: 11.5px;
+    font-weight: 400;
+    fill: #999;
+}
+
+// a node's OpenSSF Scorecard score: a corner square like the package cards' score
+.sphinx-deps-ossf path {
+    fill: none;
+    stroke: #e2e2e2;
+    stroke-width: 1.5px;
+}
+
+// the score square's inner edges: a lighter shade of the box's own border
+.sphinx-deps-node.is-ecosystem .sphinx-deps-ossf path {
+    stroke: #FFD2CA;
+}
+
+.sphinx-deps-ossf text {
+    font-size: 13px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    fill: #999;
+}
+
+// its legend key: a sample score in the same square
+.sphinx-deps-key.is-ossf {
+    width: auto;
+    height: auto;
+    padding: 0 .2rem;
+    font-size: .7rem;
+    font-weight: 700;
+    color: #999;
+    border-color: #e2e2e2;
+}
+
+// hover: a shade darker than the box's own border, at the same width
 .sphinx-deps-node:hover rect,
 .sphinx-deps-node:focus-visible rect {
-    stroke: #333;
-    stroke-width: 2px;
+    stroke: #888;
+}
+
+.sphinx-deps-node.is-ecosystem:hover rect,
+.sphinx-deps-node.is-ecosystem:focus-visible rect {
+    stroke: #FF725C;
 }
 
 .sphinx-deps-node:focus {
@@ -3203,17 +3248,6 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 .sphinx-deps.is-tracing .sphinx-deps-edge.is-on {
     stroke: #FF725C;
     stroke-width: 2px;
-}
-
-.sphinx-deps-list,
-.sphinx-deps-list ul {
-    margin: 0;
-    padding-left: 1.1rem;
-    list-style: disc;
-}
-
-.sphinx-deps-list small {
-    color: #888;
 }
 
 // package page Health card: our score and the OpenSSF Scorecard side by side, our score's rows,

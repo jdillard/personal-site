@@ -27,6 +27,7 @@ def test_sphinx_deps():
     sphinx = next(p for p in deps["packages"] if p["slug"] == "sphinx")
     # extras are left out; a platform-only requirement pip didn't install is kept as skipped
     assert sphinx["requires"] == ["jinja2"] and sphinx["skipped"] == ["colorama"]
+    assert sphinx["markers"] == {"colorama": "sys_platform == 'win32'"}
     assert next(p for p in deps["packages"] if p["slug"] == "jinja2")["requires"] == ["markupsafe"]
 
 
