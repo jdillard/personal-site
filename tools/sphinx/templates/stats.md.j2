@@ -16,6 +16,12 @@ js_includes:
   <a class="fancy-link" href="/sphinx/">Sphinx ecosystem</a> / Stats
 </nav>
 
+<section class="sphinx-prose">
+  <p class="sphinx-lede">How the Sphinx ecosystem has grown and how its {{ type_counts.values() | sum }} packages are doing:
+    open issues and pull requests in Sphinx itself, new packages each year, how packages score, and how GitHub stars line
+    up with downloads. Updated weekly from PyPI and GitHub.</p>
+</section>
+
 <section class="sphinx-prose sphinx-charts">
   {% if history %}
   <div class="sphinx-chart-panel">
@@ -79,7 +85,7 @@ js_includes:
 
   <div class="sphinx-chart-panel">
   <figure class="sphinx-chart avy-map-card avy-map-framed" id="sphinx-points" aria-labelledby="sphinx-points-heading">
-    <h2 class="avy-layer-title" id="sphinx-points-heading">Points earned per signal</h2>
+    <h2 class="avy-layer-title" id="sphinx-points-heading">How packages earn their score</h2>
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
         <li>No points {% for n in range(6) %}<span class="sphinx-chart-swatch sphinx-points-{{ n }}"></span>{% endfor %} All points</li>

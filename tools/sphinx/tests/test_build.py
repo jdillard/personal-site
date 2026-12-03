@@ -533,6 +533,9 @@ def test_score_distribution(packages):
     assert [p["label"] for p in dist["parts"]] == ["Downloads", "Latest activity", "PyPI metadata"]
     assert all(sum(p["counts"]) == len(scored) for p in dist["parts"])
     assert [len(p["counts"]) for p in dist["parts"]] == [6, 5, 2]
+    assert [len(p["levels"]) for p in dist["parts"]] == [6, 5, 2]
+    assert dist["parts"][0]["levels"][4] == "100k+ downloads in the last 30 days"
+    assert dist["parts"][1]["levels"][4] == "Last release or push under a year ago"
 
 
 @pytest.mark.parametrize("repo, renamed_to, expected", [

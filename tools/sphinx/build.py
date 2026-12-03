@@ -708,12 +708,33 @@ def jsonld(pkg, cat_names):
     return out.replace("<", "\\u003c").replace("{{", "{\\u007b").replace("{%", "{\\u0025")
 
 
+def point_levels():
+    """What earns each point level of each signal, in score_parts' order: the stats chart's tooltips."""
+    def tiers(table, top, between, bottom):
+        # tables run best first; a level no threshold awards (activity's 2) stays empty, as no package lands on it
+        levels = [""] * (table[0][1] + 1)
+        levels[0] = bottom(table[-1][0])
+        for i, (limit, p) in enumerate(table):
+            levels[p] = between(limit, table[i - 1][0]) if i else top(limit)
+        return levels
+
+    return [
+        tiers(DOWNLOAD_POINTS, lambda lo: f"{human(lo)}+ downloads in the last 30 days",
+              lambda lo, hi: f"{human(lo)}+ downloads in the last 30 days",
+              lambda lo: f"Under {human(lo)} downloads in the last 30 days"),
+        tiers(ACTIVITY_POINTS, lambda d: "Last release or push under a year ago",
+              lambda d, newer: f"Last release or push {newer // 365}+ years ago",
+              lambda d: f"Last release or push {d // 365}+ years ago"),
+        ["Missing the Sphinx classifier or a source link", "Sphinx classifier and source link"],
+    ]
+
+
 def score_distribution(packages):
     """How many scored packages land on each total score, and on each point level of each signal."""
     scored = [p for p in packages if not p["bundled"]]
     total = [0] * 11
-    parts = [{"label": part["label"], "counts": [0] * (part["max"] + 1)} for part in scored[0]["score_parts"]] \
-        if scored else []
+    parts = [{"label": part["label"], "counts": [0] * (part["max"] + 1), "levels": levels}
+             for part, levels in zip(scored[0]["score_parts"], point_levels())] if scored else []
     for pkg in scored:
         total[pkg["score"]] += 1
         for out, part in zip(parts, pkg["score_parts"]):

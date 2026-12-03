@@ -416,7 +416,7 @@ function renderScores(scores) {
   responsive(chart, draw);
 }
 
-// --- points earned per signal --------------------------------------------------
+// --- score breakdown by signal --------------------------------------------------
 
 function renderPoints(scores) {
   const chart = document.getElementById("sphinx-points-chart");
@@ -424,7 +424,7 @@ function renderPoints(scores) {
   const segments = scores.parts.flatMap(part => {
     let start = 0;
     return part.counts.map((count, points) => {
-      const seg = { label: part.label, points, max: part.counts.length - 1, count, start };
+      const seg = { label: part.label, points, max: part.counts.length - 1, count, start, level: part.levels?.[points] };
       start += count;
       return seg;
     });
@@ -488,7 +488,8 @@ function renderPoints(scores) {
         showTip(tip, {
           swatch: shade(seg),
           title: `${seg.label}: ${seg.points} of ${seg.max} point${seg.max === 1 ? "" : "s"}`,
-          lines: [`${seg.count.toLocaleString()} packages (${Math.round(100 * seg.count / scores.count)}%)`],
+          lines: [seg.level, `${seg.count.toLocaleString()} packages (${Math.round(100 * seg.count / scores.count)}%)`]
+            .filter(Boolean),
         }, mx, below < height / 2 ? below - 10 : y(seg.label) + 8, width, height);
       })
       .on("pointerleave", event => {
