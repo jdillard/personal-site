@@ -1,15 +1,9 @@
 name: Build Sphinx Explorer
 on:
-  # Run at 09:00 UTC on Mondays
-  schedule: [{cron: "0 9 * * 1"}]
+  # PAUSED to save BigQuery quota during development; restore to run at 09:00 UTC on Mondays
+  # schedule: [{cron: "0 9 * * 1"}]
+  # by hand only for now: gh workflow run build-sphinx.yml --ref <branch>
   workflow_dispatch:
-  # TEMPORARY: build data for the PR's deploy preview; remove before merging
-  push:
-    branches: [sphinx-explorer]
-    paths-ignore:
-      - 'source/_sphinx/**'
-      - 'source/sphinx/**'
-      - 'source/assets/json/sphinx.json'
 jobs:
   sphinx:
     name: Build Sphinx explorer data
