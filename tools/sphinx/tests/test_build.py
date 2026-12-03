@@ -588,6 +588,66 @@ def test_inactive_packages_are_explorer_cards(config):
                                     "x": "No release or commit in 5+ years"}
 
 
+def test_sphinx_dependencies_get_unranked_pages(config):
+    rows = [{"project": "sphinx-ext", "name": "sphinx-ext", "summary": "A Sphinx extension",
+             "classifiers": ["Framework :: Sphinx :: Extension"], "upload_time": "2025-01-01T00:00:00Z",
+             "requires_dist": ["docutils>=0.20"], "project_urls": ["Source, https://github.com/me/sphinx-ext"]},
+            # in metadata.json once download.py has fetched it, with its release history
+            {"project": "jinja2", "name": "Jinja2", "summary": "A templating engine", "classifiers": [],
+             "upload_time": "2025-03-01T00:00:00Z", "project_urls": ["Source, https://github.com/pallets/jinja"]}]
+    deps = {"packages": [
+        {"slug": "sphinx", "name": "Sphinx", "version": "9.1", "requires": ["docutils", "jinja2", "alabaster"]},
+        # not fetched yet: built from pip's report
+        {"slug": "docutils", "name": "docutils", "version": "0.22", "requires": [], "summary": "Docutils",
+         "project_urls": ["Homepage, https://docutils.sourceforge.io"], "classifiers": []},
+        {"slug": "jinja2", "name": "Jinja2", "version": "3.1", "requires": []},
+        # an ecosystem package isn't a "dependency" page
+        {"slug": "alabaster", "name": "alabaster", "version": "1.0", "requires": [],
+         "classifiers": ["Framework :: Sphinx :: Theme"]}]}
+    dependencies = []
+    packages = build.build_packages(config, rows, {"docutils": 5000}, {}, TODAY, [], deps, dependencies)
+    assert [p["slug"] for p in packages] == ["sphinx-ext"]
+    by_slug = {p["slug"]: p for p in dependencies}
+    assert sorted(by_slug) == ["docutils", "jinja2"]
+    docutils = by_slug["docutils"]
+    assert docutils["type"] == "dependency" and docutils["type_label"] == "dependency"
+    assert docutils["downloads"] == 5000 and docutils["categories"] == [] and not docutils.get("rank")
+    assert by_slug["jinja2"]["released"] == date(2025, 3, 1)
+    # linked both ways with the ecosystem
+    assert [p["slug"] for p in docutils["used_by"]] == ["sphinx-ext"]
+    assert [p["slug"] for p in packages[0]["depends_on"]] == ["docutils"]
+    # without `dependencies`, nothing changes
+    assert [p["slug"] for p in build.build_packages(config, rows, {}, {}, TODAY, None, deps)] == ["sphinx-ext"]
+
+
+def test_dependency_graph():
+    def pkg(slug, requires=()):
+        return {"name": slug, "slug": slug, "version": "1.0", "requires": list(requires), "skipped": []}
+    deps = {"python": "3.12", "platform": "linux", "packages": [
+        pkg("sphinx", ["alabaster", "jinja2", "requests", "markupsafe"]), pkg("alabaster"),
+        pkg("jinja2", ["markupsafe"]), pkg("markupsafe"), pkg("requests", ["idna"]), pkg("idna"),
+        pkg("unrelated")]}
+    graph = build.dependency_graph(deps, pages={"alabaster"}, ecosystem={"alabaster", "sphinx"})
+    at = {n["slug"]: n for n in graph["nodes"]}
+    assert "unrelated" not in at  # not reachable from Sphinx
+    w = build.DEP_NODE[0] + build.DEP_GAP[0]  # one column
+    # columns by longest path: markupsafe is needed directly and through jinja2, so it sits after jinja2
+    assert [at[s]["x"] // w for s in ("sphinx", "alabaster", "jinja2", "markupsafe", "idna")] == [0, 1, 1, 2, 2]
+    # ecosystem first in Sphinx's column; pages link here, the rest to PyPI
+    column = sorted((n for n in graph["nodes"] if n["x"] == w), key=lambda n: n["y"])
+    assert [n["slug"] for n in column] == ["alabaster", "jinja2", "requests"]
+    assert at["alabaster"]["href"] == "/sphinx/alabaster" and at["idna"]["href"] == "https://pypi.org/project/idna/"
+    assert graph["counts"] == {"ecosystem": 1, "outside": 4}
+    assert {(e["from"], e["to"]) for e in graph["edges"]} == {
+        ("sphinx", "alabaster"), ("sphinx", "jinja2"), ("sphinx", "requests"), ("sphinx", "markupsafe"),
+        ("jinja2", "markupsafe"), ("requests", "idna")}
+    # the list view lists markupsafe once and marks the second mention
+    tree = graph["tree"]
+    names = [(c["node"]["slug"], c["repeat"]) for c in tree["children"]]
+    assert names == [("alabaster", False), ("jinja2", False), ("markupsafe", True), ("requests", False)]
+    assert build.dependency_graph({"packages": [pkg("furo")]}, set(), set()) is None
+
+
 def test_stars_are_chart_data_not_score(config):
     row = {"project": "sphinx-x", "name": "sphinx-x", "summary": "A Sphinx extension",
            "classifiers": ["Framework :: Sphinx :: Extension"],

@@ -487,7 +487,18 @@ def parse_time(value):
     return datetime.fromisoformat(value.replace("Z", "+00:00")).date() if value else None
 
 
-def build_packages(config, metadata, downloads, github, today, inactive=None):
+def dependency_row(dep):
+    """A metadata row from pip's report, for a Sphinx dependency download.py hasn't fetched from
+    BigQuery yet: no release history, but enough for its page."""
+    return {"project": dep["slug"], "name": dep["name"], "version": dep["version"], "summary": dep.get("summary"),
+            "classifiers": dep.get("classifiers") or [], "project_urls": dep.get("project_urls") or [],
+            "home_page": dep.get("home_page"), "license": dep.get("license"), "requires_dist": dep["requires"]}
+
+
+def build_packages(config, metadata, downloads, github, today, inactive=None, deps=None, dependencies=None):
+    """The ranked Sphinx packages. With `inactive`, also collects the ones that are no longer
+    maintained (explorer cards only); with `deps` (download.py's sphinx_deps.json) and
+    `dependencies`, the packages outside the ecosystem that Sphinx installs (pages, unranked)."""
     ignore = {normalize(p) for p in config.get("ignore", [])}
     extra = {normalize(p) for p in config.get("extra", [])}
     overrides = {normalize(k): v or {} for k, v in (config.get("overrides") or {}).items()}
@@ -497,6 +508,13 @@ def build_packages(config, metadata, downloads, github, today, inactive=None):
     # installed with Sphinx itself: their downloads are mostly Sphinx's, so they aren't ranked
     sphinx_row = next((r for r in metadata if normalize(r["project"]) == "sphinx"), {})
     bundled = requirements(sphinx_row)
+
+    dep_info = {p["slug"]: p for p in deps["packages"] if p["slug"] != "sphinx"} \
+        if deps and dependencies is not None else {}
+    known = {normalize(r["project"]) for r in metadata}
+    # only outside ones: an ecosystem package missing from metadata.json isn't one to list from pip's data
+    metadata = list(metadata) + [dependency_row(d) for slug, d in sorted(dep_info.items()) if slug not in known
+                                 and not any(c.startswith("Framework :: Sphinx") for c in d.get("classifiers") or [])]
 
     packages = []
     requires = {}
@@ -508,12 +526,15 @@ def build_packages(config, metadata, downloads, github, today, inactive=None):
         repo = package_repo(row, repos)
         gh = github.get(repo, {}) if repo else {}
         classifiers = row.get("classifiers") or []
+        # a Sphinx dependency from outside the ecosystem (docutils, Jinja2): a page, but no score
+        is_dep = (slug in dep_info and slug not in extra and slug not in overrides
+                  and not any(c.startswith("Framework :: Sphinx") for c in classifiers))
         # no longer maintained: kept out of the pages and rankings, but listed (as inactive) in
         # the explorer when `inactive` is given
         reason = ("pypi" if INACTIVE in classifiers  # the maintainer says it's done
                   else "archived" if gh.get("archived")  # the repository is read-only
-                  else None)
-        ptype = package_type(classifiers, ov.get("type"), slug)
+                  else None) if not is_dep else None
+        ptype = "dependency" if is_dep else package_type(classifiers, ov.get("type"), slug)
         released = parse_time(row.get("upload_time"))
         if ptype == "other" and slug not in extra and slug not in overrides \
                 and not RELEVANT_RE.search(f"{slug} {row.get('summary') or ''}"):
@@ -526,7 +547,7 @@ def build_packages(config, metadata, downloads, github, today, inactive=None):
             "keywords": row.get("keywords") or "",
             "classifiers": classifiers,
             "type": ptype,
-            "type_label": TYPE_LABELS[ptype],
+            "type_label": TYPE_LABELS.get(ptype, ptype),
             "license": clean_license(row),
             "links": links(row, slug, repo),
             # GitHub said NOT_FOUND: deleted, or private (download.py)
@@ -569,6 +590,13 @@ def build_packages(config, metadata, downloads, github, today, inactive=None):
         pkg["card_category"] = next(iter(pkg["card_categories"]), None)
         pkg["indexable"] = indexable(pkg)
         pkg["tips"] = maintainer_tips(pkg, row, ov.get("type"))
+        if is_dep:
+            # outside the ecosystem: no categories or listing tips, and kept out of the rankings
+            pkg.update(dependency=True, categories=[], card_categories=[], card_category=None, tips=[],
+                       same_repo=[], same_owner=[], related=[])
+            requires[slug] = requirements(row)
+            dependencies.append(pkg)
+            continue
         # Sphinx still installs bundled packages, however quiet they are
         if not reason and not pkg["bundled"] and dormant(active, today):
             reason = "dormant"
@@ -581,7 +609,7 @@ def build_packages(config, metadata, downloads, github, today, inactive=None):
         packages.append(pkg)
 
     packages.sort(key=rank_key)
-    link_dependencies(packages, requires)
+    link_dependencies(packages + (dependencies or []), requires)
     link_shared_repos(packages)
     link_shared_owners(packages)
     for ptype in TYPE_LABELS:
@@ -747,6 +775,99 @@ def release_years(packages):
     return list(range(min(years), max(years) + 1)) if years else []
 
 
+# --- Sphinx's dependency graph ----------------------------------------------------
+
+DEP_NODE = (196, 36)  # node box width, height
+DEP_GAP = (44, 8)  # between columns, between nodes in a column
+
+
+def dependency_graph(deps, pages, ecosystem):
+    """Layout for /sphinx/dependencies from download.py's sphinx_deps.json: a column per depth
+    (the longest path from Sphinx, so every edge points right), Sphinx's own dependencies
+    listed ecosystem first, and deeper ones placed beside the packages that need them.
+    `pages` are slugs with a package page here; `ecosystem` all known Sphinx packages."""
+    by_slug = {p["slug"]: p for p in deps["packages"]}
+    if "sphinx" not in by_slug:
+        return None
+    parents = {slug: [] for slug in by_slug}
+    for p in deps["packages"]:
+        for child in p["requires"]:
+            parents[child].append(p["slug"])
+
+    depth = {}
+
+    def longest(slug, seen=()):
+        if slug not in depth:
+            # a cycle back up the path can't push a package further right
+            depth[slug] = 1 + max((longest(p, seen + (slug,)) for p in parents[slug] if p not in seen),
+                                  default=-1) if slug != "sphinx" else 0
+        return depth[slug]
+
+    reachable, stack = set(), ["sphinx"]
+    while stack:
+        slug = stack.pop()
+        if slug not in reachable:
+            reachable.add(slug)
+            stack.extend(by_slug[slug]["requires"])
+    for slug in reachable:
+        longest(slug)
+
+    (w, h), (gx, gy) = DEP_NODE, DEP_GAP
+    kind = lambda slug: "root" if slug == "sphinx" else "ecosystem" if slug in ecosystem else "outside"
+    columns = [sorted((s for s in reachable if depth[s] == d), key=lambda s: (kind(s) != "ecosystem", s))
+               for d in range(max(depth[s] for s in reachable) + 1)]
+    y = {}
+    for d, column in enumerate(columns[1:], 1):
+        if d == 1:
+            for i, slug in enumerate(column):
+                y[slug] = i * (h + gy)
+            continue
+        # beside the packages that need it, without overlapping
+        want = {s: sum(y[p] for p in parents[s] if p in y) / max(1, sum(p in y for p in parents[s])) for s in column}
+        column.sort(key=lambda s: (want[s], s))
+        top = None
+        for slug in column:
+            y[slug] = max(want[slug], top + h + gy) if top is not None else want[slug]
+            top = y[slug]
+    height = max(y.values(), default=0) + h
+    y["sphinx"] = (height - h) / 2  # the root, centered on its column
+
+    nodes = []
+    for slug in reachable:
+        p = by_slug[slug]
+        nodes.append({"slug": slug, "name": p["name"], "version": p["version"], "kind": kind(slug),
+                      "x": depth[slug] * (w + gx), "y": round(y[slug], 1),
+                      "href": f"/sphinx/{slug}" if slug in pages else f"https://pypi.org/project/{p['name']}/",
+                      "requires": [c for c in p["requires"] if c in reachable]})
+    nodes.sort(key=lambda n: (n["x"], n["y"]))
+    at = {n["slug"]: n for n in nodes}
+    edges = []
+    for n in nodes:
+        for child in n["requires"]:
+            c = at[child]
+            x1, y1, x2, y2 = n["x"] + w, n["y"] + h / 2, c["x"], c["y"] + h / 2
+            mid = (x1 + x2) / 2
+            edges.append({"from": n["slug"], "to": child,
+                          "d": f"M{x1:.1f},{y1:.1f} C{mid:.1f},{y1:.1f} {mid:.1f},{y2:.1f} {x2:.1f},{y2:.1f}"})
+    skipped = sorted({s for p in deps["packages"] if p["slug"] in reachable for s in p["skipped"]})
+    return {"nodes": nodes, "edges": edges, "width": len(columns) * (w + gx) - gx, "height": height,
+            "node": DEP_NODE, "root": at["sphinx"], "python": deps.get("python"),
+            "platform": deps.get("platform"), "skipped": skipped,
+            "counts": {k: sum(n["kind"] == k for n in nodes) for k in ("ecosystem", "outside")},
+            "tree": dep_tree("sphinx", at)}
+
+
+def dep_tree(slug, at, seen=None):
+    """The graph as a nested list for the page's list view: each package's dependencies under it,
+    a package already listed further up marked instead of repeated."""
+    seen = set() if seen is None else seen
+    first = slug not in seen
+    seen.add(slug)
+    node = at[slug]
+    return {"node": node, "repeat": not first,
+            "children": [dep_tree(c, at, seen) for c in sorted(node["requires"])] if first else []}
+
+
 WEEKLY_SIZE = (600, 120)  # weekly download charts' viewBox; CSS sets their height
 TREND_TOP = 5  # packages compared on each category page
 
@@ -887,7 +1008,7 @@ def clear_generated(directory):
             path.unlink()
 
 
-def render(packages, config, out_root, generated, history=None, inactive=()):
+def render(packages, config, out_root, generated, history=None, inactive=(), deps=None, dependencies=()):
     check_collisions(packages, config.get("categories", []))
     by_cat = {c["slug"]: [p for p in packages if c["slug"] in p["categories"]] for c in config.get("categories", [])}
     # an empty category page is thin content; leave it out until something lands in it
@@ -909,7 +1030,7 @@ def render(packages, config, out_root, generated, history=None, inactive=()):
     clear_generated(page_dir)
 
     template = env.get_template("package.md.j2")
-    for pkg in packages:
+    for pkg in packages + list(dependencies):
         (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(
             pkg=pkg, used_by_shown=USED_BY_SHOWN, weekly_size=WEEKLY_SIZE, trend_dependents=TREND_TOP - 1,
             trend=package_trend(pkg), **common))
@@ -939,6 +1060,12 @@ def render(packages, config, out_root, generated, history=None, inactive=()):
         top=packages[:EXPLORER_TOP], categories=categories, total=len(packages),
         release_years=release_years(packages + list(inactive)), inactive_count=len(inactive), **common))
 
+    graph = deps and dependency_graph(deps, {p["slug"] for p in packages} | {p["slug"] for p in dependencies},
+                                      {p["slug"] for p in packages} | {p["slug"] for p in inactive})
+    if graph:
+        (page_dir / "dependencies.md").write_text(env.get_template("dependencies.md.j2").render(
+            graph=graph, **common))
+
     with open(json_path, "w") as f:
         json.dump(explorer_json(packages, categories, generated, history, inactive), f, separators=(",", ":"), ensure_ascii=False)
         f.write("\n")
@@ -954,6 +1081,11 @@ def load_raw(raw_dir):
         raise SystemExit(f"{raw_dir}/metadata.json missing; run download.py first")
     fetched = read("fetched.json", {}).get("fetched_at")
     return metadata, read("downloads.json", {}), read("github.json", {}), fetched
+
+
+def load_deps(raw_dir):
+    path = raw_dir / "sphinx_deps.json"
+    return json.loads(path.read_text()) if path.exists() else None
 
 
 def load_weekly(raw_dir):
@@ -976,12 +1108,14 @@ def main():
     metadata, downloads, github, fetched = load_raw(args.raw)
     generated = (fetched or date.today().isoformat())[:10]
     today = date.fromisoformat(generated)
-    inactive = []
-    packages = build_packages(config, metadata, downloads, github, today, inactive)
-    attach_weekly(packages, load_weekly(args.raw))
-    render(packages, config, args.out, generated, history_series(load_history(args.raw), today), inactive)
+    inactive, dependencies = [], []
+    deps = load_deps(args.raw)
+    packages = build_packages(config, metadata, downloads, github, today, inactive, deps, dependencies)
+    attach_weekly(packages + dependencies, load_weekly(args.raw))
+    render(packages, config, args.out, generated, history_series(load_history(args.raw), today), inactive,
+           deps, dependencies)
     print(f"{len(packages)} packages, {sum(p['indexable'] for p in packages)} indexable, "
-          f"{len(inactive)} inactive (explorer only)")
+          f"{len(inactive)} inactive (explorer only), {len(dependencies)} Sphinx dependencies")
     # GitHub Actions shows these as warnings on the run; review, then ignore or override in projects.yaml
     for pkg in packages:
         if pkg["repo_renamed"]:

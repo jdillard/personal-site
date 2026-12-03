@@ -2778,6 +2778,120 @@ a.sphinx-chip-cat:hover {
     background: #333;
 }
 
+// /sphinx/dependencies: Sphinx's install graph (build.py's dependency_graph()), traced on hover by
+// js/sphinx-deps.js; scrolls sideways on narrow screens rather than shrinking past legibility
+.sphinx-prose .sphinx-deps .avy-layer-title {
+    margin: 0;
+    font-size: .85rem;
+    border-bottom: 0;
+}
+
+.sphinx-deps-legend {
+    gap: .25rem 1rem;
+    margin-bottom: .75rem;
+    font-size: .8rem;
+    color: #555;
+}
+
+.sphinx-deps-key {
+    display: inline-block;
+    width: .9rem;
+    height: .6rem;
+    vertical-align: middle;
+    border: 2px solid #bbb;
+    background: #fff;
+}
+
+.sphinx-deps-key.is-root {
+    border-color: #FF725C;
+    background: #FF725C;
+}
+
+.sphinx-deps-key.is-ecosystem {
+    border-color: #FF725C;
+}
+
+.sphinx-deps-scroll {
+    overflow-x: auto;
+}
+
+.sphinx-deps-svg {
+    display: block;
+    min-width: 560px;
+    max-width: 100%;
+    height: auto;
+}
+
+.sphinx-deps-edge {
+    fill: none;
+    stroke: #ccc;
+    stroke-width: 1.25px;
+    transition: stroke .15s, opacity .15s;
+}
+
+.sphinx-deps-node rect {
+    fill: #fff;
+    stroke: #bbb;
+    stroke-width: 1.5px;
+    transition: opacity .15s;
+}
+
+.sphinx-deps-node.is-ecosystem rect {
+    stroke: #FF725C;
+}
+
+.sphinx-deps-node.is-root rect {
+    fill: #FF725C;
+    stroke: #FF725C;
+}
+
+.sphinx-deps-name {
+    font-size: 12.5px;
+    font-weight: 700;
+    fill: #333;
+}
+
+.sphinx-deps-version {
+    font-size: 10.5px;
+    fill: #888;
+}
+
+.sphinx-deps-node.is-root text {
+    fill: #fff;
+}
+
+.sphinx-deps-node:hover rect,
+.sphinx-deps-node:focus-visible rect {
+    stroke: #333;
+    stroke-width: 2px;
+}
+
+.sphinx-deps-node:focus {
+    outline: none;
+}
+
+// tracing: everything off the traced package's paths fades
+.sphinx-deps.is-tracing .sphinx-deps-node:not(.is-on),
+.sphinx-deps.is-tracing .sphinx-deps-edge:not(.is-on) {
+    opacity: .2;
+}
+
+.sphinx-deps.is-tracing .sphinx-deps-edge.is-on {
+    stroke: #FF725C;
+    stroke-width: 2px;
+}
+
+.sphinx-deps-list,
+.sphinx-deps-list ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    list-style: disc;
+}
+
+.sphinx-deps-list small {
+    color: #888;
+}
+
 // package page Related card: a row of package chips per relation
 .sphinx-related-rows {
     margin: 0;

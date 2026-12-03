@@ -62,6 +62,7 @@ module.exports = {
     sphinx: "./source/assets/js/sphinx.js",
     sphinxHome: "./source/assets/js/sphinx-home.js",
     sphinxWeekly: "./source/assets/js/sphinx-weekly.js",
+    sphinxDeps: "./source/assets/js/sphinx-deps.js",
     tailwind: "./source/assets/css/tailwind.css"
   },
   output: {

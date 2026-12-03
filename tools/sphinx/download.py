@@ -17,7 +17,9 @@ import argparse
 import json
 import os
 import re
+import subprocess
 import sys
+import tempfile
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -334,6 +336,45 @@ def write(name, data):
         f.write("\n")
 
 
+def fetch_sphinx_deps():
+    """Everything `pip install sphinx` installs, resolved by pip itself (a dry run: nothing is
+    installed), with the dependencies each package declares, for the /sphinx/dependencies graph.
+    Resolved for this machine's platform and Python, so platform-only dependencies are listed
+    as skipped instead."""
+    print("sphinx dependency report")
+    with tempfile.TemporaryDirectory() as tmp:
+        report = Path(tmp) / "report.json"
+        subprocess.run([sys.executable, "-m", "pip", "install", "--dry-run", "--ignore-installed",
+                        "--quiet", "--disable-pip-version-check", "--report", str(report), "sphinx"],
+                       check=True)
+        return sphinx_deps(json.loads(report.read_text()))
+
+
+def sphinx_deps(report):
+    """pip's install report, reduced to each package's version and the installed packages it
+    requires. Optional (extra) requirements are left out; other requirements that weren't
+    installed (their marker excludes this platform) are kept as `skipped`."""
+    installed = {normalize(i["metadata"]["name"]): i["metadata"] for i in report["install"]}
+    packages = []
+    for slug, meta in installed.items():
+        requires, skipped = [], []
+        for req in meta.get("requires_dist") or []:
+            name, _, marker = req.partition(";")
+            if re.search(r"\bextra\s*==", marker):
+                continue
+            dep = normalize(re.match(r"\s*([A-Za-z0-9][A-Za-z0-9._-]*)", name).group(1))
+            (requires if dep in installed else skipped).append(dep)
+        packages.append({"name": meta["name"], "slug": slug, "version": meta["version"],
+                         "requires": sorted(set(requires)), "skipped": sorted(set(skipped)),
+                         # build.py's fallback for a dependency missing from metadata.json
+                         "summary": meta.get("summary"), "project_urls": meta.get("project_url") or [],
+                         "home_page": meta.get("home_page"), "classifiers": meta.get("classifier") or [],
+                         "license": meta.get("license_expression") or meta.get("license")})
+    env = report.get("environment", {})
+    return {"python": env.get("python_version"), "platform": env.get("sys_platform"),
+            "packages": sorted(packages, key=lambda p: p["slug"])}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dry-run", action="store_true", help="estimate BigQuery bytes and exit")
@@ -344,6 +385,12 @@ def main():
     with open(PROJECTS_FILE) as f:
         config = yaml.safe_load(f)
     extra = {normalize(p) for p in config.get("extra", [])}
+    # Sphinx's own dependencies (docutils, Jinja2, ...) get pages too: fetch their metadata,
+    # downloads and GitHub data along with the ecosystem's
+    deps = fetch_sphinx_deps()
+    write("sphinx_deps.json", deps)
+    dep_slugs = {p["slug"] for p in deps["packages"]} - {"sphinx"}
+    extra |= dep_slugs
 
     if args.skip_bigquery:
         metadata = json.loads((RAW_DIR / "metadata.json").read_text())
@@ -359,14 +406,16 @@ def main():
             return
 
     metadata = drop_deleted(metadata)
-    downloads, weekly = fetch_downloads([normalize(r["project"]) for r in metadata])
+    downloads, weekly = fetch_downloads(sorted({normalize(r["project"]) for r in metadata} | dep_slugs))
     write("downloads.json", downloads)
     write("downloads_weekly.json", weekly)
     metadata = repair_project_urls(drop_empty(metadata, downloads))
     write("metadata.json", metadata)
 
     overrides = repo_overrides(config)
-    repos = {repo for row in metadata if (repo := package_repo(row, overrides))}
+    dep_rows = [{"project": p["slug"], "project_urls": p["project_urls"], "home_page": p["home_page"]}
+                for p in deps["packages"] if p["slug"] in dep_slugs]
+    repos = {repo for row in metadata + dep_rows if (repo := package_repo(row, overrides))}
     write("github.json", fetch_github(repos))
     history = fetch_history()
     if history is not None:
