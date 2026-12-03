@@ -1637,11 +1637,58 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
-.sphinx-links {
+// package page header: badge and category chips, then links
+.sphinx-head-chips {
+    margin-top: .75rem;
+}
+
+a.sphinx-chip-cat {
+    text-decoration: none;
+}
+
+a.sphinx-chip-cat:hover {
+    border-color: #FF725C;
+    color: #e8553f;
+}
+
+.sphinx-head-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
-    margin: 1.5rem 0;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+    margin: 1rem 0 .35rem;
+}
+
+.sphinx-head-link {
+    padding: .3rem .8rem;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+    background: #4d4d4d;
+    box-shadow: 3px 3px 0 #FF725C;
+}
+
+.sphinx-head-link:hover,
+.sphinx-head-link:focus {
+    color: #fff;
+    background: #333;
+}
+
+// opens in a new tab
+.sphinx-head-link::after {
+    content: " \2197";
+    font-weight: 400;
+}
+
+.sphinx-head-github {
+    margin: 0 0 1rem;
+    font-size: .8rem;
+    text-align: center;
+    color: #777;
 }
 
 .sphinx-controls {

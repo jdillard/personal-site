@@ -157,11 +157,14 @@ def test_render(tmp_path, config, packages):
     furo = (tmp_path / "_sphinx" / "furo.md").read_text()
     assert "<dt>Used by" in furo and '<a class="sphinx-related-chip" href="/sphinx/sphinx-autobuild">' in furo
     assert 'id="timeline"' in furo
-    assert '1 <a class="fancy-link" href="https://github.com/pradyunsg/furo/issues" rel="noopener">open issue</a>' in furo
-    assert '15 <a class="fancy-link" href="https://github.com/pradyunsg/furo/pulls" rel="noopener">open pull requests</a>' in furo
+    assert '1 <a class="fancy-link" href="https://github.com/pradyunsg/furo/issues" rel="noopener">issue</a>' in furo
+    assert '15 <a class="fancy-link" href="https://github.com/pradyunsg/furo/pulls" rel="noopener">PRs</a>' in furo
     assert '1.2k <a class="fancy-link" href="https://github.com/pradyunsg/furo/forks" rel="noopener">forks</a>' in furo
+    # header: category chips and links
+    assert '<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">' in furo
+    assert 'class="sphinx-head-link" href="https://pypi.org/project/furo/"' in furo and "<h2>Details</h2>" not in furo
     # no GitHub counts, no row
-    assert "open pull request" not in page
+    assert "sphinx-head-github" not in page
     # topics feed categories but aren't listed
     assert "<th>GitHub topics</th>" not in furo
     noindex = (tmp_path / "_sphinx" / "sphinx-old-thing.md").read_text()

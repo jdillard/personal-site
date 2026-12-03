@@ -241,3 +241,4 @@ document.querySelectorAll(".sphinx-timeline-track[data-events]").forEach(track =
     show(order[Math.min(order.length - 1, Math.max(0, at))]);
   });
 });
+
