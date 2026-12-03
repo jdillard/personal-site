@@ -2274,11 +2274,12 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     border-bottom: var(--avy-card-bw) solid #e2e2e2;
 }
 
+// under the summary, which grows to fill the card, so they sit just above the stats on every card
 .sphinx-chips {
     display: flex;
     flex-wrap: wrap;
     gap: .35rem;
-    margin: .5rem 0 0;
+    margin: -.25rem 0 .6rem;
 }
 
 // a card with no category or flags has no chips left
@@ -2332,6 +2333,31 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 .sphinx-chip-cat {
     border-color: #ccc;
     color: #777;
+}
+
+// card chips link to their category: above the card-wide name link, with a tap area a bit
+// bigger than the chip
+.sphinx-card .sphinx-chip-cat {
+    position: relative;
+    z-index: 1;
+    text-decoration: none;
+
+    &::after {
+        content: "";
+        position: absolute;
+        inset: -6px -3px;
+    }
+
+    &:hover,
+    &:focus-visible {
+        border-color: #FF725C;
+        color: #FF725C;
+    }
+}
+
+// pointing at a chip highlights the chip, not the card's own link
+.sphinx-card:has(.sphinx-chip-cat:hover) .sphinx-name {
+    color: rgba(0, 0, 0, .8);
 }
 
 // card title icons: blue check for sphinx-doc packages, gray box for ones bundled with Sphinx

@@ -250,7 +250,7 @@ axios.get('/assets/json/sphinx.json').then(response => {
     ...p,
     // capitalized, as card.html.j2 shows it
     typeLabel: TYPE_LABELS[p.t].charAt(0).toUpperCase() + TYPE_LABELS[p.t].slice(1),
-    catNameList: p.c.filter(c => c !== TYPE_CATEGORIES[p.t] && catNames[c]).map(c => catNames[c]),
+    catList: p.c.filter(c => c !== TYPE_CATEGORIES[p.t] && catNames[c]).map(c => ({ slug: c, name: catNames[c] })),
     downloads: human(p.dl),
     released: monthYear(p.r),
     // inactive packages have no page here: their card links to PyPI
@@ -280,6 +280,16 @@ axios.get('/assets/json/sphinx.json').then(response => {
     update();
   });
   window.addEventListener("hashchange", () => { readHash(); render(); });
+  // a card's category chip filters the list in place (a modified click still opens the category's page)
+  els.list.addEventListener("click", event => {
+    const chip = event.target.closest("[data-cat]");
+    if (!chip || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (![...els.cat.options].some(option => option.value === chip.dataset.cat)) return;
+    event.preventDefault();
+    els.cat.value = chip.dataset.cat;
+    update();
+    if (els.list.getBoundingClientRect().top < 0) els.list.scrollIntoView({ behavior: "smooth" });
+  });
 }).catch(error => {
   // keep the server-rendered top list; just say filtering is unavailable
   console.log(error);
