@@ -186,17 +186,23 @@ def test_render(tmp_path, config, packages):
     assert data["history"]["issues"] == history["issues"]
     index = (tmp_path / "sphinx" / "index.md").read_text()
     stats = (tmp_path / "sphinx" / "stats.md").read_text()
-    # the charts live on their own page; the overview links to it and keeps how it's ranked
+    # the charts live on their own page, and how it's all worked out on the About page; the
+    # overview links to both
     assert "permalink: /sphinx/stats" in stats and 'id="sphinx-history"' in stats
     assert 'class="sphinx-chart' not in index and 'href="/sphinx/stats"' in index
-    assert 'id="how-its-ranked"' in index
+    about = (tmp_path / "sphinx" / "about.md").read_text()
+    assert "permalink: /sphinx/about/" in about and 'id="scoring"' in about and 'id="how-its-ranked"' not in index
+    # every page ends with the shared footer
+    for page in (index, stats, about, (tmp_path / "_sphinx" / "furo.md").read_text()):
+        assert 'class="sphinx-footer"' in page and "updated Nov 24, 2025" in page
     # the overview previews the top packages and links to the explorer, which has the controls
     assert 'action="/sphinx/packages/"' in index and 'id="sphinxQuery"' not in index
     # top extensions and top themes get separate rows, each linking to the full list
     assert "Top extensions" in index and 'href="/sphinx/packages/#type=extension"' in index
     assert "Top themes" in index and 'href="/sphinx/themes"' in index
-    # category cards name each category's top packages
-    assert 'class="sphinx-card sphinx-cat-card"' in index and '<span>Top</span> furo' in index
+    # the category directory, grouped as projects.yaml says, names each category's top packages as links
+    assert 'class="sphinx-directory"' in index and "<h3>Look and feel</h3>" in index
+    assert '<a href="/sphinx/furo">furo</a>' in index
     explorer = (tmp_path / "sphinx" / "packages.md").read_text()
     assert "permalink: /sphinx/packages/" in explorer and 'id="sphinxQuery"' in explorer
     assert 'id="sphinx-more"' not in explorer
@@ -645,6 +651,16 @@ def test_attach_scorecard():
     assert furo["counts"] == {"pass": 1, "partly": 0, "fail": 0, "unscored": 1}
     assert pkgs[1]["scorecard"] is None and pkgs[2]["scorecard"] is None  # off GitHub; not fetched
     assert pkgs[3]["scorecard"] is None  # fetched, but Scorecard hasn't scanned it
+
+
+def test_category_groups():
+    config = {"category_groups": [{"slug": "look", "name": "Look and feel"}, {"slug": "empty", "name": "Empty"}]}
+    cats = [{"slug": "layout", "group": "look"}, {"slug": "themes", "group": "look"}, {"slug": "odd"}]
+    by_cat = {"layout": [1], "themes": [1, 2, 3], "odd": [1]}
+    groups = build.category_groups(config, cats, by_cat)
+    # in projects.yaml's order, biggest category first; empty groups dropped, strays in "More"
+    assert [(g["name"], [c["slug"] for c in g["categories"]]) for g in groups] == \
+        [("Look and feel", ["themes", "layout"]), ("More", ["odd"])]
 
 
 def test_dependency_graph():

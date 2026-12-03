@@ -71,9 +71,18 @@ overrides:
 #   keywords:    regexes matched (case-insensitive, word-bounded) against
 #                summary + PyPI keywords + GitHub topics
 #   packages:    explicit package names
+# The /sphinx category directory groups categories by what you're trying to do, in this order;
+# each category names its `group`. Within a group, categories are listed by package count.
+category_groups:
+  - {slug: look, name: Look and feel}
+  - {slug: writing, name: Writing content}
+  - {slug: code, name: Documenting code}
+  - {slug: publishing, name: Building and publishing}
+
 categories:
   - slug: themes
     name: Themes
+    group: look
     title: Sphinx Themes
     description: >-
       HTML themes change how a Sphinx site looks and how readers move through it:
@@ -88,6 +97,7 @@ categories:
 
   - slug: domains
     name: Domains
+    group: code
     title: Sphinx Domains for Other Languages
     description: >-
       A domain teaches Sphinx how to document objects in a particular language or
@@ -99,6 +109,7 @@ categories:
 
   - slug: markdown
     name: Markdown & Notebooks
+    group: writing
     title: Markdown and Notebook Support for Sphinx
     description: >-
       Sphinx reads reStructuredText out of the box. These extensions let it read
@@ -110,6 +121,7 @@ categories:
 
   - slug: api-docs
     name: API Reference
+    group: code
     title: Sphinx Extensions for API Reference Docs
     description: >-
       Generate reference documentation from source code: docstrings, type hints,
@@ -121,6 +133,7 @@ categories:
 
   - slug: diagrams
     name: Diagrams & Charts
+    group: writing
     title: Sphinx Extensions for Diagrams and Charts
     description: >-
       Draw diagrams and charts from text in your docs: Mermaid, PlantUML, Graphviz,
@@ -132,6 +145,7 @@ categories:
 
   - slug: layout
     name: Layout & Components
+    group: look
     title: Sphinx Extensions for Layout and Components
     description: >-
       Tabs, cards, grids, dropdowns, buttons, and copy buttons for code blocks.
@@ -142,6 +156,7 @@ categories:
 
   - slug: media
     name: Media, Math & Icons
+    group: writing
     title: Sphinx Extensions for Media, Math, and Icons
     description: >-
       Embed videos, terminal recordings, images, icons, emoji, and math in Sphinx
@@ -152,6 +167,7 @@ categories:
 
   - slug: content
     name: Content Reuse & Data
+    group: writing
     title: Sphinx Extensions for Content Reuse, Templating, and Data
     description: >-
       Include content from other files or URLs, render Jinja templates, generate
@@ -163,6 +179,7 @@ categories:
 
   - slug: project-info
     name: Changelogs & Project Info
+    group: publishing
     title: Sphinx Extensions for Changelogs and Project Info
     description: >-
       Changelogs, release notes, contributor lists, "last updated" dates, and other
@@ -173,6 +190,7 @@ categories:
 
   - slug: references
     name: References & Linking
+    group: code
     title: Sphinx Extensions for References, Citations, and Linking
     description: >-
       Cross-reference other projects, link to source code and issues, manage
@@ -183,6 +201,7 @@ categories:
 
   - slug: requirements
     name: Requirements & Traceability
+    group: code
     title: Sphinx Extensions for Requirements and Traceability
     description: >-
       Track requirements, specifications, test cases, and the links between them
@@ -193,6 +212,7 @@ categories:
 
   - slug: seo
     name: SEO & Publishing
+    group: publishing
     title: Sphinx Extensions for SEO and Publishing
     description: >-
       Sitemaps, Open Graph cards, redirects, analytics, 404 pages, RSS feeds,
@@ -204,6 +224,7 @@ categories:
 
   - slug: output
     name: PDF & Other Outputs
+    group: publishing
     title: Sphinx Builders for PDF, Slides, and Other Outputs
     description: >-
       Builders and tools for output beyond HTML: PDF, slides, man pages,
@@ -214,6 +235,7 @@ categories:
 
   - slug: i18n
     name: Translation & Search
+    group: publishing
     title: Sphinx Extensions for Translation and Search
     description: >-
       Translate docs into other languages and give readers better search than the
@@ -224,6 +246,7 @@ categories:
 
   - slug: authoring
     name: Authoring & Tooling
+    group: publishing
     title: Tools for Writing and Building Sphinx Docs
     description: >-
       Live-reload servers, linters, spell checkers, and other tools that make

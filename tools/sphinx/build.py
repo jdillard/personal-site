@@ -1019,6 +1019,24 @@ def clear_generated(directory):
             path.unlink()
 
 
+def nice_date(value):
+    """2026-12-03 -> Dec 3, 2026."""
+    return date.fromisoformat(str(value)[:10]).strftime("%b %-d, %Y")
+
+
+def category_groups(config, categories, by_cat):
+    """The /sphinx category directory: projects.yaml's category_groups in order, each with its
+    categories, biggest first; a category without a known group goes in a last "More" group."""
+    groups = [{**g, "categories": []} for g in config.get("category_groups", [])]
+    by_slug = {g["slug"]: g for g in groups}
+    more = {"slug": "more", "name": "More", "categories": []}
+    for cat in categories:
+        by_slug.get(cat.get("group"), more)["categories"].append(cat)
+    for g in groups + [more]:
+        g["categories"].sort(key=lambda c: (-len(by_cat[c["slug"]]), c["slug"]))
+    return [g for g in groups + [more] if g["categories"]]
+
+
 def render(packages, config, out_root, generated, history=None, inactive=(), deps=None, dependencies=(),
            scorecard_loaded=False):
     check_collisions(packages, config.get("categories", []))
@@ -1029,7 +1047,7 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
 
     env = Environment(loader=FileSystemLoader(TOOL_DIR / "templates"), keep_trailing_newline=True,
                       trim_blocks=True, lstrip_blocks=True)
-    env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld)
+    env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld, nice_date=nice_date)
     common = {"generated": generated, "cat_names": cat_names, "dormant_years": DORMANT_YEARS,
               "scorecard_loaded": scorecard_loaded, "type_counts": {
         t: sum(1 for p in packages if p["type"] == t) for t in TYPE_LABELS}}
@@ -1055,10 +1073,13 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
                             weekly_size=WEEKLY_SIZE, shown=CATEGORY_SHOWN, **common))
 
     ranked = [p for p in packages if not p["bundled"]]
-    (page_dir / "stats.md").write_text(env.get_template("stats.md.j2").render(
+    stats = env.get_template("stats.md.j2").render(
         history=history, growth=growth_summary(packages), scores=score_distribution(packages),
         starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"] and not repo_follower(p)),
-        **common))
+        **common)
+    (page_dir / "stats.md").write_text(stats)
+    graph = deps and dependency_graph(deps, {p["slug"] for p in packages} | {p["slug"] for p in dependencies},
+                                      {p["slug"] for p in packages} | {p["slug"] for p in inactive})
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
         top_extensions=[p for p in ranked if p["type"] == "extension"][:INDEX_TOP],
         top_themes=[p for p in ranked if p["type"] == "theme"][:INDEX_TOP], categories=categories,
@@ -1068,13 +1089,15 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
                       "months": round(GROWTH_MIN_AGE / 30.4)},
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
         cat_top={k: [p for p in v if not p["bundled"]][:CATEGORY_TOP] for k, v in by_cat.items()},
+        cat_groups=category_groups(config, categories, by_cat),
+        # the Explore band's numbers: what Sphinx installs, and how many charts the stats page draws
+        dep_count=len(graph["nodes"]) - 1 if graph else None, chart_count=stats.count("<figure"),
         **common))
     (page_dir / "packages.md").write_text(env.get_template("explorer.md.j2").render(
         top=packages[:EXPLORER_TOP], categories=categories, total=len(packages),
         release_years=release_years(packages + list(inactive)), inactive_count=len(inactive), **common))
 
-    graph = deps and dependency_graph(deps, {p["slug"] for p in packages} | {p["slug"] for p in dependencies},
-                                      {p["slug"] for p in packages} | {p["slug"] for p in inactive})
+    (page_dir / "about.md").write_text(env.get_template("about.md.j2").render(graph=graph, **common))
     if graph:
         (page_dir / "dependencies.md").write_text(env.get_template("dependencies.md.j2").render(
             graph=graph, **common))

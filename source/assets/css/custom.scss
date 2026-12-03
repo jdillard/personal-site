@@ -2578,33 +2578,233 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
-// category cards on /sphinx: the package card frame; like those, the whole card is the link
-.sphinx-cat-cards {
-    margin-top: .75rem;
+// /sphinx: a one-sentence intro and the package counts around the search
+.sphinx-home-intro {
+    max-width: 40rem;
+    margin: 1rem auto .75rem;
+    padding: 0 .5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    text-align: center;
 }
 
-.sphinx-cat-count {
-    margin: .2rem 0 .6rem;
+.sphinx-home-intro a {
+    text-decoration: none;
+    color: #FF725C;
+}
+
+.sphinx-home-counts {
+    margin: .9rem auto 0;
+    padding: 0 .5rem;
     font-size: .8rem;
+    text-align: center;
     color: #777;
 }
 
-.sphinx-cat-top {
-    margin: auto 0 0;
-    padding-top: .5rem;
-    font-size: .8rem;
-    line-height: 1.4;
+.sphinx-home-counts a {
+    text-decoration: none;
     color: #555;
-    border-top: 1px solid #eee;
 }
 
-.sphinx-cat-top span {
-    margin-right: .25rem;
+.sphinx-home-counts a:hover {
+    color: #e8553f;
+}
+
+.sphinx-home-counts b {
+    color: #333;
+}
+
+// /sphinx Explore band: the section's other pages, part of the header and set apart from the
+// category directory below
+.sphinx-explore.sphinx-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem 2rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem 1.25rem 1.1rem;
+    background: #f6f6f6;
+    border-top: 3px solid #FF725C;
+}
+
+.sphinx-explore-item h2 {
+    margin: 0;
     font-size: .65rem;
     font-weight: 700;
     letter-spacing: .1em;
     text-transform: uppercase;
+    color: #e8553f;
+}
+
+.sphinx-explore-item > a {
+    display: block;
+    padding-top: .15rem;
+    font-size: .95rem;
+    text-decoration: none;
+    color: #333;
+}
+
+.sphinx-explore-item > a b {
+    font-size: 1.15rem;
+}
+
+.sphinx-explore-item > a::after {
+    content: " \2192";
+    color: #FF725C;
+}
+
+.sphinx-explore-item > a:hover {
+    color: #e8553f;
+}
+
+.sphinx-explore-item p,
+.sphinx-directory li p {
+    margin: .15rem 0 0;
+    font-size: .78rem;
+    line-height: 1.4;
+    color: #888;
+}
+
+// /sphinx category directory: a column per group, a row per category with its count and top packages
+.sphinx-directory {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem 2rem;
+    margin-top: .5rem;
+
+    @media (max-width: 1100px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (max-width: 640px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.sphinx-directory-group h3 {
+    margin: 0 0 .25rem;
+    padding-bottom: .35rem;
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #777;
+    border-bottom: 2px solid #333;
+}
+
+.sphinx-directory-group ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sphinx-directory li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: .5rem;
+    padding: .5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.sphinx-directory li p {
+    grid-column: 1 / -1;
+}
+
+.sphinx-directory-name {
+    font-weight: 700;
+    text-decoration: none;
+    color: #333;
+}
+
+.sphinx-directory-count {
+    font-size: .8rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
     color: #999;
+}
+
+.sphinx-directory li p a {
+    text-decoration: none;
+    color: #777;
+}
+
+.sphinx-directory-name:hover,
+.sphinx-directory li p a:hover {
+    color: #e8553f;
+}
+
+.sphinx-directory li p a:hover {
+    text-decoration: underline;
+}
+
+// the footer every Sphinx page ends with (footer.html.j2)
+.sphinx-footer {
+    margin: 3.5rem 0 1rem;
+    padding: 1.1rem .5rem 0;
+    font-size: .8rem;
+    text-align: center;
+    color: #777;
+    border-top: 1px solid #ddd;
+}
+
+.sphinx-footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: baseline;
+    gap: .35rem 1.1rem;
+}
+
+.sphinx-footer nav a {
+    font-weight: 700;
+    text-decoration: none;
+    color: #444;
+}
+
+.sphinx-footer nav a:hover {
+    color: #e8553f;
+}
+
+.sphinx-footer nav a.sphinx-footer-home {
+    font-size: .65rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #e8553f;
+}
+
+.sphinx-footer nav a.sphinx-footer-home:hover {
+    color: #c43c27;
+}
+
+.sphinx-footer p {
+    margin: .6rem 0 0;
+}
+
+// /sphinx/about: a reading column with a row of section links
+.sphinx-prose.sphinx-about {
+    max-width: 46rem;
+}
+
+.sphinx-about-toc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .3rem 1rem;
+    margin: .5rem 0 1.5rem;
+    padding: .7rem 0;
+    font-size: .8rem;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.sphinx-about-toc a {
+    font-weight: 700;
+    text-decoration: none;
+    color: #555;
+}
+
+.sphinx-about-toc a:hover {
+    color: #e8553f;
 }
 
 // .brutal-button sets display, which beats the hidden attribute

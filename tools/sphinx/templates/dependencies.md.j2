@@ -53,5 +53,7 @@ js_includes:
   </figure>
 
   <p class="sphinx-footnote">Resolved by pip for {{ graph.platform | default("Linux", true) | replace("linux", "Linux") }}, Python {{ graph.python }}, with no
-    optional extras{% if graph.skipped %}; other platforms also install {{ graph.skipped | join(", ") }}{% endif %}. Updated {{ generated }}.</p>
+    optional extras{% if graph.skipped %}; other platforms also install {{ graph.skipped | join(", ") }}{% endif %}.</p>
+
+  {% include "footer.html.j2" %}
 </section>
