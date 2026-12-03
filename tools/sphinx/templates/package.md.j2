@@ -107,7 +107,7 @@ robots: noindex
   {# a tick per release, taller and labelled at major versions, and the last commit; js/sphinx-weekly.js
      adds the hover readout #}
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary">
       {%- if pkg.release_count > 1 %}<b>{{ pkg.release_count }} releases</b>{% if pkg.release_span %} {{ pkg.release_span }}{% endif %}{% else %}<b>One release</b>{% endif %}
@@ -134,20 +134,20 @@ robots: noindex
 
   {# related packages as chips: the first `used_by_shown`, then a "+N more" toggle for the rest
      (a checkbox and CSS, so it works without JS) #}
-  {% macro chips(id, items, downloads=false) -%}
+  {% macro chips(id, items) -%}
   {%- set extra = items | length - used_by_shown %}
   {%- for p in items %}
   {%- if loop.index0 == used_by_shown %}<input type="checkbox" id="more-{{ id }}" class="sphinx-more-toggle tw-sr-only"><label for="more-{{ id }}" class="sphinx-related-chip sphinx-related-more">+{{ extra }} more</label><span class="sphinx-related-rest">{% endif %}
-  <a class="sphinx-related-chip" href="/sphinx/{{ p.slug }}">{{ p.name | text }}{% if downloads %} <small title="downloads in the last 30 days">{{ p.downloads | human }}</small>{% endif %}</a>
+  <a class="sphinx-related-chip" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>
   {%- if loop.last and extra > 0 %}</span>{% endif %}
   {%- endfor %}
   {%- endmacro %}
   {% if pkg.depends_on or pkg.used_by or pkg.same_repo or pkg.same_owner %}
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
       {% if pkg.depends_on %}<div class="sphinx-related-row"><dt>Depends on</dt><dd>{{ chips("depends-on", pkg.depends_on) }}</dd></div>{% endif %}
-      {% if pkg.used_by %}<div class="sphinx-related-row"><dt>Used by{% if pkg.used_by | length > 1 %}<small>{{ pkg.used_by | length }} packages, most downloaded first</small>{% endif %}</dt><dd>{{ chips("used-by", pkg.used_by | sort(attribute="downloads", reverse=true), downloads=true) }}</dd></div>{% endif %}
+      {% if pkg.used_by %}<div class="sphinx-related-row"><dt>Used by</dt><dd>{{ chips("used-by", pkg.used_by | sort(attribute="downloads", reverse=true)) }}</dd></div>{% endif %}
       {% if pkg.same_repo %}<div class="sphinx-related-row"><dt>Same repository</dt><dd>{{ chips("same-repo", pkg.same_repo) }}</dd></div>{% endif %}
       {% if pkg.same_owner %}<div class="sphinx-related-row"><dt>Same GitHub owner{% if pkg.owner %}<small>{{ pkg.owner | text }}</small>{% endif %}</dt><dd>{{ chips("same-owner", pkg.same_owner) }}</dd></div>{% endif %}
     </dl>

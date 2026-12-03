@@ -2242,6 +2242,28 @@ a.sphinx-chip-cat:hover {
     background: $avy-gray;
 }
 
+// explorer cards for inactive packages (archived, inactive on PyPI, or long dormant): muted,
+// unscored, and linking to PyPI
+.sphinx-card-inactive {
+    background: #fafafa;
+}
+
+.sphinx-card-inactive .sphinx-name {
+    color: #666;
+}
+
+.sphinx-chip-inactive {
+    border-color: #999;
+    color: #fff;
+    background: #999;
+}
+
+.sphinx-inactive-note {
+    margin: .35rem 0 0;
+    font-size: .75rem;
+    color: #888;
+}
+
 .sphinx-chip-cat {
     border-color: #ccc;
     color: #777;
@@ -2793,6 +2815,7 @@ a.sphinx-chip-cat:hover {
 .sphinx-related-row dt small {
     display: block;
     margin-top: .15rem;
+    font-size: .85rem;
     font-weight: 400;
     letter-spacing: 0;
     text-transform: none;
@@ -2804,9 +2827,12 @@ a.sphinx-chip-cat:hover {
     }
 }
 
+// chips keep their own height when the label beside them runs to two lines
 .sphinx-related-row dd {
     display: flex;
     flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: flex-start;
     gap: .35rem;
     margin: 0;
 }
@@ -2818,21 +2844,16 @@ a.sphinx-chip-cat:hover {
     padding: .15rem .5rem;
     font-size: .85rem;
     text-decoration: none;
-    color: #e8553f;
+    color: #4d4d4d;
     background: #fafafa;
     border: 1px solid #ddd;
     cursor: pointer;
 }
 
 .sphinx-related-chip:hover {
+    color: #e8553f;
     background: #fff;
     border-color: #FF725C;
-}
-
-.sphinx-related-chip small {
-    font-size: .75rem;
-    font-variant-numeric: tabular-nums;
-    color: #777;
 }
 
 // "+N more" (a visually hidden checkbox) reveals the rest of the row

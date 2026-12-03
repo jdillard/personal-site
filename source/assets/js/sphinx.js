@@ -17,6 +17,8 @@ const els = {
   sort: document.getElementById("sphinxSort"),
   official: document.getElementById("sphinxOfficial"),
   noSource: document.getElementById("sphinxNoSource"),
+  // absent when there are no inactive packages
+  inactive: document.getElementById("sphinxInactive"),
   reset: document.getElementById("sphinx-reset"),
   toggle: document.getElementById("sphinx-filter-toggle"),
   panel: document.getElementById("sphinx-filters"),
@@ -40,8 +42,9 @@ function monthYear(date) {
   return `${MONTHS[Number(m) - 1]} ${y}`;
 }
 
-// packages bundled with Sphinx (b) aren't ranked: they go last in the ranking sorts
-const unranked = (a, b) => (a.b ? 1 : 0) - (b.b ? 1 : 0);
+// packages bundled with Sphinx (b) aren't ranked: they go last in the ranking sorts, and
+// inactive ones (x) after them
+const unranked = (a, b) => (a.x ? 2 : a.b ? 1 : 0) - (b.x ? 2 : b.b ? 1 : 0);
 const SORTS = {
   score: (a, b) => unranked(a, b) || b.sc - a.sc || b.dl - a.dl,
   downloads: (a, b) => unranked(a, b) || b.dl - a.dl,
@@ -157,6 +160,7 @@ function readHash() {
   ranges.forEach(range => range.read(params.get(range.key)));
   els.official.checked = params.get("official") === "1";
   els.noSource.checked = params.get("nosource") === "1";
+  if (els.inactive) els.inactive.checked = params.get("inactive") === "1";
   // older links: since=YYYY or since=YYYY-MM-DD meant "released in or after that year"
   const since = /^(\d{4})/.exec(params.get("since") || "");
   if (since && !params.get("released")) ranges[1].read(`${since[1]}-`);
@@ -176,6 +180,7 @@ function writeHash() {
   });
   if (els.official.checked) params.set("official", "1");
   if (els.noSource.checked) params.set("nosource", "1");
+  if (els.inactive?.checked) params.set("inactive", "1");
   if (els.sort.value !== "score") params.set("sort", els.sort.value);
   const hash = params.toString();
   const base = window.location.pathname + window.location.search;
@@ -184,15 +189,18 @@ function writeHash() {
 
 // filters in the collapsible panel that are set (search and sort don't count)
 function activeFilters() {
-  return [els.type.value, els.cat.value, els.official.checked, els.noSource.checked]
+  return [els.type.value, els.cat.value, els.official.checked, els.noSource.checked, els.inactive?.checked]
     .filter(Boolean).length
     + ranges.filter(range => range.active).length;
 }
 
 function filtered() {
   return Object.keys(FILTERS).some(el => els[el].value.trim()) || ranges.some(range => range.active)
-    || els.official.checked || els.noSource.checked;
+    || els.official.checked || els.noSource.checked || Boolean(els.inactive?.checked);
 }
+
+// the packages being searched: inactive ones only when asked for
+const pool = () => (els.inactive?.checked ? packages : packages.filter(p => !p.x));
 
 function matches(p, terms) {
   if (els.type.value && p.t !== els.type.value) return false;
@@ -206,11 +214,11 @@ function matches(p, terms) {
 
 function render() {
   const terms = els.q.value.toLowerCase().split(/\s+/).filter(Boolean);
-  const results = packages.filter(p => matches(p, terms)).sort(SORTS[els.sort.value]);
+  const results = pool().filter(p => matches(p, terms)).sort(SORTS[els.sort.value]);
   els.list.innerHTML = results.length
     ? template(results)
     : '<li class="sphinx-empty">No packages match.</li>';
-  const total = packages.length;
+  const total = pool().length;
   els.count.textContent = results.length === total
     ? `${results.length} packages`
     : `${results.length} of ${total} packages`;
@@ -238,13 +246,15 @@ if (searchQuery !== null) {
 
 axios.get('/assets/json/sphinx.json').then(response => {
   const catNames = Object.fromEntries(response.data.categories.map(c => [c.slug, c.name]));
-  packages = response.data.packages.map(p => ({
+  packages = [...response.data.packages, ...(response.data.inactive || [])].map(p => ({
     ...p,
     // capitalized, as card.html.j2 shows it
     typeLabel: TYPE_LABELS[p.t].charAt(0).toUpperCase() + TYPE_LABELS[p.t].slice(1),
     catNameList: p.c.filter(c => c !== TYPE_CATEGORIES[p.t] && catNames[c]).map(c => catNames[c]),
     downloads: human(p.dl),
     released: monthYear(p.r),
+    // inactive packages have no page here: their card links to PyPI
+    href: p.x ? `https://pypi.org/project/${p.s}/` : `/sphinx/${p.s}`,
     // search name, summary, type, and category names ("diagram", "theme")
     hay: [p.n, p.s, p.d, TYPE_LABELS[p.t], ...p.c.map(c => catNames[c] || "")].join(" ").toLowerCase(),
   }));
@@ -252,8 +262,8 @@ axios.get('/assets/json/sphinx.json').then(response => {
   render();
 
   els.q.addEventListener("input", update);
-  [els.type, els.cat, els.sort, els.official, els.noSource]
-    .forEach(el => el.addEventListener("change", update));
+  [els.type, els.cat, els.sort, els.official, els.noSource, els.inactive]
+    .filter(Boolean).forEach(el => el.addEventListener("change", update));
   // filter while dragging; the list is small enough to re-render per step
   ranges.forEach(range => [range.min, range.max].forEach(input => input.addEventListener("input", update)));
   els.toggle.addEventListener("click", () => {
@@ -265,6 +275,7 @@ axios.get('/assets/json/sphinx.json').then(response => {
     Object.keys(FILTERS).forEach(el => { els[el].value = ""; });
     els.official.checked = false;
     els.noSource.checked = false;
+    if (els.inactive) els.inactive.checked = false;
     ranges.forEach(range => range.reset());
     update();
   });

@@ -490,7 +490,7 @@ def test_inactive_packages_are_dropped(config):
 
 def test_recent_push_counts_as_activity(packages, config):
     row = {"project": "sphinx-stable", "name": "sphinx-stable", "summary": "A Sphinx extension",
-           "classifiers": ["Framework :: Sphinx :: Extension"], "upload_time": "2020-01-01T00:00:00+00:00",
+           "classifiers": ["Framework :: Sphinx :: Extension"], "upload_time": "2021-06-01T00:00:00+00:00",
            "project_urls": ["Repository, https://github.com/me/sphinx-stable"]}
     github = {"me/sphinx-stable": {"pushed_at": "2025-11-01T00:00:00Z"}}
     assert build.build_packages(config, [row], {}, {}, TODAY)[0]["score"] == 1
@@ -562,6 +562,30 @@ def test_archived_packages_are_dropped(config):
            "project_urls": ["Source, https://github.com/me/sphinx-old"]}
     assert build.build_packages(config, [row], {}, {}, TODAY)
     assert build.build_packages(config, [row], {}, {"me/sphinx-old": {"archived": True}}, TODAY) == []
+
+
+def test_inactive_packages_are_explorer_cards(config):
+    def row(name, released, classifiers=()):
+        return {"project": name, "name": name, "summary": "A Sphinx extension",
+                "classifiers": ["Framework :: Sphinx :: Extension", *classifiers], "upload_time": released,
+                "project_urls": [f"Source, https://github.com/me/{name}"]}
+    rows = [row("sphinx-live", "2025-01-01T00:00:00Z"),
+            row("sphinx-quiet", "2020-01-01T00:00:00Z"),  # nearly 6 years before TODAY
+            row("sphinx-pushed", "2020-01-01T00:00:00Z"),  # ...but committed to this year
+            row("sphinx-done", "2025-01-01T00:00:00Z", ["Development Status :: 7 - Inactive"]),
+            row("sphinx-frozen", "2025-01-01T00:00:00Z")]
+    github = {"me/sphinx-pushed": {"pushed_at": "2025-06-01T00:00:00Z"}, "me/sphinx-frozen": {"archived": True}}
+    inactive = []
+    packages = build.build_packages(config, rows, {"sphinx-quiet": 50}, github, TODAY, inactive)
+    assert [p["slug"] for p in packages] == ["sphinx-live", "sphinx-pushed"]
+    assert {p["slug"]: p["inactive"] for p in inactive} == \
+        {"sphinx-quiet": "dormant", "sphinx-done": "pypi", "sphinx-frozen": "archived"}
+    cards = build.explorer_json(packages, [], "2025-11-24", inactive=inactive)
+    assert [p["s"] for p in cards["packages"]] == ["sphinx-live", "sphinx-pushed"]
+    # most downloaded first, with the reason; scores and stars aren't shown for them
+    assert cards["inactive"][0] == {"n": "sphinx-quiet", "s": "sphinx-quiet", "t": "extension",
+                                    "d": "A Sphinx extension", "c": [], "dl": 50, "r": "2020-01-01",
+                                    "x": "No release or commit in 5+ years"}
 
 
 def test_stars_are_chart_data_not_score(config):

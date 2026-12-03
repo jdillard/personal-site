@@ -104,7 +104,8 @@ permalink: /sphinx/
   <p>Packages are found by their <code>Framework :: Sphinx</code> classifiers on PyPI, plus a short hand-kept list of
     packages that don't declare one. Metadata and download counts come from PyPI's public BigQuery dataset, and
     activity comes from GitHub. Categories are assigned from package names, descriptions, and topics, so a few land
-    in the wrong place. Packages whose GitHub repository is archived, or that PyPI marks as inactive, are left out.</p>
+    in the wrong place. Packages whose GitHub repository is archived, that PyPI marks as inactive, or with no release or commit in
+    the last {{ dormant_years }} years get no page or ranking; the explorer lists them as inactive.</p>
   <p>Missing a package, or found one in the wrong category?
     <a class="fancy-link" href="https://github.com/jdillard/personal-site/blob/master/tools/sphinx/projects.yaml" rel="noopener">Suggest a change</a>.</p>
 

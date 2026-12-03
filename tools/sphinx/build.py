@@ -37,6 +37,13 @@ TYPE_CATEGORIES = {"theme": "themes", "domain": "domains"}
 # that merely document themselves with Sphinx; keep them only if they say otherwise
 RELEVANT_RE = re.compile(r"sphinx|docutils|restructured|\brst\b|\brest\b|docstrings?|theme", re.I)
 INACTIVE = "Development Status :: 7 - Inactive"
+# no release or push in this many years: no page or ranking, just an inactive card in the explorer
+DORMANT_YEARS = 5
+INACTIVE_REASONS = {
+    "pypi": "Marked inactive on PyPI",
+    "archived": "GitHub repository archived",
+    "dormant": f"No release or commit in {DORMANT_YEARS}+ years",
+}
 # rows in each leaderboard table on /sphinx
 INDEX_TOP = 8
 # "new this year": first released within this many days
@@ -303,7 +310,7 @@ def maintainer_tips(pkg, row, override_type=None):
 REQUIREMENT_NAME = re.compile(r"\s*([A-Za-z0-9][A-Za-z0-9._-]*)")
 # how many "Used by" (and "Same repository", "Same GitHub owner") links a package page shows
 # before "show N more"
-USED_BY_SHOWN = 4
+USED_BY_SHOWN = 3
 
 
 def requirements(row):
@@ -480,7 +487,7 @@ def parse_time(value):
     return datetime.fromisoformat(value.replace("Z", "+00:00")).date() if value else None
 
 
-def build_packages(config, metadata, downloads, github, today):
+def build_packages(config, metadata, downloads, github, today, inactive=None):
     ignore = {normalize(p) for p in config.get("ignore", [])}
     extra = {normalize(p) for p in config.get("extra", [])}
     overrides = {normalize(k): v or {} for k, v in (config.get("overrides") or {}).items()}
@@ -501,10 +508,11 @@ def build_packages(config, metadata, downloads, github, today):
         repo = package_repo(row, repos)
         gh = github.get(repo, {}) if repo else {}
         classifiers = row.get("classifiers") or []
-        if INACTIVE in classifiers:  # the maintainer says it's done
-            continue
-        if gh.get("archived"):  # the repository is read-only: no longer maintained
-            continue
+        # no longer maintained: kept out of the pages and rankings, but listed (as inactive) in
+        # the explorer when `inactive` is given
+        reason = ("pypi" if INACTIVE in classifiers  # the maintainer says it's done
+                  else "archived" if gh.get("archived")  # the repository is read-only
+                  else None)
         ptype = package_type(classifiers, ov.get("type"), slug)
         released = parse_time(row.get("upload_time"))
         if ptype == "other" and slug not in extra and slug not in overrides \
@@ -561,6 +569,14 @@ def build_packages(config, metadata, downloads, github, today):
         pkg["card_category"] = next(iter(pkg["card_categories"]), None)
         pkg["indexable"] = indexable(pkg)
         pkg["tips"] = maintainer_tips(pkg, row, ov.get("type"))
+        # Sphinx still installs bundled packages, however quiet they are
+        if not reason and not pkg["bundled"] and dormant(active, today):
+            reason = "dormant"
+        if reason:
+            pkg["inactive"] = reason
+            if inactive is not None:
+                inactive.append(pkg)
+            continue
         requires[slug] = requirements(row)
         packages.append(pkg)
 
@@ -676,12 +692,17 @@ def repo_follower(pkg):
     return any(rank(o) < rank(pkg) for o in pkg["same_repo"] if not o["bundled"])
 
 
+def dormant(active, today):
+    """No release or push (`active`) in DORMANT_YEARS; unknown dates don't count."""
+    return bool(active) and (today - active).days > DORMANT_YEARS * 365.25
+
+
 def latest_activity(pkg):
     """The package's latest release or push to its repository, whichever is newer."""
     return max(filter(None, (pkg["released"], pkg["pushed"])), default=None)
 
 
-def explorer_json(packages, categories, generated, history=None):
+def explorer_json(packages, categories, generated, history=None, inactive=()):
     return {
         "generated": generated,
         **({"history": history} if history else {}),
@@ -705,6 +726,17 @@ def explorer_json(packages, categories, generated, history=None):
                 "f": p["first_released"].year if p["first_released"] else None,
             }
             for p in packages
+        ],
+        # no page or ranking: cards in the explorer behind its "Show inactive" filter, linking to PyPI.
+        # A separate list so the stats charts, which read "packages", leave them out
+        "inactive": [
+            {
+                "n": p["name"], "s": p["slug"], "t": p["type"], "d": p["summary"],
+                "c": p["categories"], "dl": p["downloads"],
+                "r": p["released"].isoformat() if p["released"] else None,
+                "x": INACTIVE_REASONS[p["inactive"]],
+            }
+            for p in sorted(inactive, key=lambda p: (-p["downloads"], p["slug"]))
         ],
     }
 
@@ -850,7 +882,7 @@ def clear_generated(directory):
             path.unlink()
 
 
-def render(packages, config, out_root, generated, history=None):
+def render(packages, config, out_root, generated, history=None, inactive=()):
     check_collisions(packages, config.get("categories", []))
     by_cat = {c["slug"]: [p for p in packages if c["slug"] in p["categories"]] for c in config.get("categories", [])}
     # an empty category page is thin content; leave it out until something lands in it
@@ -860,7 +892,7 @@ def render(packages, config, out_root, generated, history=None):
     env = Environment(loader=FileSystemLoader(TOOL_DIR / "templates"), keep_trailing_newline=True,
                       trim_blocks=True, lstrip_blocks=True)
     env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld)
-    common = {"generated": generated, "cat_names": cat_names, "type_counts": {
+    common = {"generated": generated, "cat_names": cat_names, "dormant_years": DORMANT_YEARS, "type_counts": {
         t: sum(1 for p in packages if p["type"] == t) for t in TYPE_LABELS}}
 
     pkg_dir = out_root / "_sphinx"
@@ -900,10 +932,10 @@ def render(packages, config, out_root, generated, history=None):
         **common))
     (page_dir / "packages.md").write_text(env.get_template("explorer.md.j2").render(
         top=packages[:EXPLORER_TOP], categories=categories, total=len(packages),
-        release_years=release_years(packages), **common))
+        release_years=release_years(packages + list(inactive)), inactive_count=len(inactive), **common))
 
     with open(json_path, "w") as f:
-        json.dump(explorer_json(packages, categories, generated, history), f, separators=(",", ":"), ensure_ascii=False)
+        json.dump(explorer_json(packages, categories, generated, history, inactive), f, separators=(",", ":"), ensure_ascii=False)
         f.write("\n")
 
 
@@ -939,10 +971,12 @@ def main():
     metadata, downloads, github, fetched = load_raw(args.raw)
     generated = (fetched or date.today().isoformat())[:10]
     today = date.fromisoformat(generated)
-    packages = build_packages(config, metadata, downloads, github, today)
+    inactive = []
+    packages = build_packages(config, metadata, downloads, github, today, inactive)
     attach_weekly(packages, load_weekly(args.raw))
-    render(packages, config, args.out, generated, history_series(load_history(args.raw), today))
-    print(f"{len(packages)} packages, {sum(p['indexable'] for p in packages)} indexable")
+    render(packages, config, args.out, generated, history_series(load_history(args.raw), today), inactive)
+    print(f"{len(packages)} packages, {sum(p['indexable'] for p in packages)} indexable, "
+          f"{len(inactive)} inactive (explorer only)")
     # GitHub Actions shows these as warnings on the run; review, then ignore or override in projects.yaml
     for pkg in packages:
         if pkg["repo_renamed"]:
