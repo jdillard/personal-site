@@ -155,8 +155,11 @@ def test_render(tmp_path, config, packages):
     # Liquid tags in package text are neutralized
     assert "{{ x }}" not in page.split("---", 2)[2]
     furo = (tmp_path / "_sphinx" / "furo.md").read_text()
-    # the Health card: our score, and the Scorecard half saying it wasn't scanned
-    assert 'id="score">Health</h2>' in furo and "Not scanned by the" in furo
+    # the Health card: our score; no Scorecard data was fetched, so nothing about Scorecard
+    assert 'id="score">Health</h2>' in furo and "Not scanned by the" not in furo
+    # once it is, a package it has no result for says so
+    build.render(pkgs, config, tmp_path, "2025-11-24", history, scorecard_loaded=True)
+    assert "Not scanned by the" in (tmp_path / "_sphinx" / "furo.md").read_text()
     assert "<dt>Used by" in furo and '<a class="sphinx-related-chip" href="/sphinx/sphinx-autobuild">' in furo
     assert 'id="timeline"' in furo
     assert '1 <a class="fancy-link" href="https://github.com/pradyunsg/furo/issues" rel="noopener">issue</a>' in furo

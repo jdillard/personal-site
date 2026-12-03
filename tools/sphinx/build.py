@@ -1033,7 +1033,8 @@ def clear_generated(directory):
             path.unlink()
 
 
-def render(packages, config, out_root, generated, history=None, inactive=(), deps=None, dependencies=()):
+def render(packages, config, out_root, generated, history=None, inactive=(), deps=None, dependencies=(),
+           scorecard_loaded=False):
     check_collisions(packages, config.get("categories", []))
     by_cat = {c["slug"]: [p for p in packages if c["slug"] in p["categories"]] for c in config.get("categories", [])}
     # an empty category page is thin content; leave it out until something lands in it
@@ -1043,7 +1044,8 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
     env = Environment(loader=FileSystemLoader(TOOL_DIR / "templates"), keep_trailing_newline=True,
                       trim_blocks=True, lstrip_blocks=True)
     env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld)
-    common = {"generated": generated, "cat_names": cat_names, "dormant_years": DORMANT_YEARS, "type_counts": {
+    common = {"generated": generated, "cat_names": cat_names, "dormant_years": DORMANT_YEARS,
+              "scorecard_loaded": scorecard_loaded, "type_counts": {
         t: sum(1 for p in packages if p["type"] == t) for t in TYPE_LABELS}}
 
     pkg_dir = out_root / "_sphinx"
@@ -1109,8 +1111,10 @@ def load_raw(raw_dir):
 
 
 def load_scorecard(raw_dir):
+    """download.py's OpenSSF Scorecard results; None when it didn't fetch any (then the pages
+    say nothing about Scorecard rather than "not scanned")."""
     path = raw_dir / "scorecard.json"
-    return json.loads(path.read_text()) if path.exists() else {}
+    return json.loads(path.read_text()) if path.exists() else None
 
 
 def attach_scorecard(packages, scorecard):
@@ -1167,9 +1171,10 @@ def main():
     deps = load_deps(args.raw)
     packages = build_packages(config, metadata, downloads, github, today, inactive, deps, dependencies)
     attach_weekly(packages + dependencies, load_weekly(args.raw))
-    attach_scorecard(packages + dependencies, load_scorecard(args.raw))
+    scorecard = load_scorecard(args.raw)
+    attach_scorecard(packages + dependencies, scorecard or {})
     render(packages, config, args.out, generated, history_series(load_history(args.raw), today), inactive,
-           deps, dependencies)
+           deps, dependencies, scorecard_loaded=scorecard is not None)
     print(f"{len(packages)} packages, {sum(p['indexable'] for p in packages)} indexable, "
           f"{len(inactive)} inactive (explorer only), "
           f"{sum(not p.get('core') for p in dependencies)} Sphinx dependencies, Sphinx itself: "

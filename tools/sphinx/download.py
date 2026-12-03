@@ -115,6 +115,55 @@ def run_query(client, sql, params, dry_run, max_gb=None):
     return rows
 
 
+# TEMPORARY: free checks of cheaper ways to get Scorecard results, printed each run, since the
+# _latest query above estimates ~230 GB. Table metadata reads and dry runs cost nothing.
+SCORECARD_TABLES = ["openssf.scorecardcron.scorecard-v2_latest", "openssf.scorecardcron.scorecard-v2"]
+SCORECARD_PROBES = {
+    "latest, overall score only": """
+        SELECT LOWER(repo.name) AS repo, date, score FROM `openssf.scorecardcron.scorecard-v2_latest`
+        WHERE LOWER(repo.name) IN UNNEST(@repos)""",
+    "history table, last 8 days, with checks": """
+        SELECT LOWER(repo.name) AS repo, date, score,
+          ARRAY(SELECT AS STRUCT c.name, c.score, c.reason FROM UNNEST(checks) AS c) AS checks
+        FROM `openssf.scorecardcron.scorecard-v2`
+        WHERE date >= DATE_SUB(CURRENT_DATE(), INTERVAL 8 DAY) AND LOWER(repo.name) IN UNNEST(@repos)""",
+    "history table, last 8 days, overall score only": """
+        SELECT LOWER(repo.name) AS repo, date, score FROM `openssf.scorecardcron.scorecard-v2`
+        WHERE date >= DATE_SUB(CURRENT_DATE(), INTERVAL 8 DAY) AND LOWER(repo.name) IN UNNEST(@repos)""",
+    "history table, last 8 days, check names and scores (no reasons)": """
+        SELECT LOWER(repo.name) AS repo, date, score,
+          ARRAY(SELECT AS STRUCT c.name, c.score FROM UNNEST(checks) AS c) AS checks
+        FROM `openssf.scorecardcron.scorecard-v2`
+        WHERE date >= DATE_SUB(CURRENT_DATE(), INTERVAL 8 DAY) AND LOWER(repo.name) IN UNNEST(@repos)""",
+}
+
+
+def probe_scorecard(client):
+    """Print what each Scorecard table is (view or table, size, partitioning) and each probe
+    query's estimated bytes, without running anything."""
+    from google.cloud import bigquery
+
+    print("scorecard probe (free: metadata and dry runs only)")
+    for name in SCORECARD_TABLES:
+        try:
+            t = client.get_table(name)
+            print(f"  {name}: {t.table_type}, {(t.num_bytes or 0) / 1e9:,.1f} GB, "
+                  f"partitioned by {t.time_partitioning.field if t.time_partitioning else None} "
+                  f"({t.time_partitioning.type_ if t.time_partitioning else '-'}), clustered by {t.clustering_fields}")
+            if t.table_type == "VIEW":
+                print(f"    view: {' '.join((t.view_query or '').split())[:300]}")
+        except Exception as error:  # noqa: BLE001 - diagnostics only
+            print(f"  {name}: {error}")
+    params = [bigquery.ArrayQueryParameter("repos", "STRING", ["github.com/pradyunsg/furo"])]
+    for label, sql in SCORECARD_PROBES.items():
+        try:
+            config = bigquery.QueryJobConfig(query_parameters=params, dry_run=True, use_query_cache=False)
+            gb = client.query(sql, job_config=config).total_bytes_processed / 1e9
+            print(f"  {label}: {gb:,.1f} GB")
+        except Exception as error:  # noqa: BLE001 - diagnostics only
+            print(f"  {label}: failed: {str(error)[:200]}")
+
+
 def fetch_scorecard(client, repos, dry_run):
     """OpenSSF Scorecard results for the packages' repositories ("github.com/owner/name"), as
     {repo: {"date", "score", "checks": [{"name", "score", "reason"}]}}; None if skipped."""
@@ -488,6 +537,7 @@ def main():
         if args.dry_run:
             # the estimate doesn't depend on which repos are asked for
             fetch_scorecard(client, [], True)
+            probe_scorecard(client)
             return
 
     metadata = drop_deleted(metadata)
@@ -506,6 +556,12 @@ def main():
         scorecard = fetch_scorecard(client, {f"github.com/{repo}" for repo in repos}, False)
         if scorecard is not None:
             write("scorecard.json", scorecard)
+        probe_scorecard(client)
+    else:
+        # dry runs and table metadata cost nothing, so the probe runs on reruns too
+        from google.cloud import bigquery
+
+        probe_scorecard(bigquery.Client(project=os.environ.get("GCP_PROJECT")))
     write("github.json", fetch_github(repos))
     previous = RAW_DIR / "history.json"
     history = fetch_history(json.loads(previous.read_text()) if previous.exists() else None)

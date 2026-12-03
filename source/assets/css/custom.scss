@@ -2943,6 +2943,11 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     }
 }
 
+// just our score (no Scorecard data fetched): full width
+.sphinx-health-totals:has(> :only-child) {
+    grid-template-columns: 1fr;
+}
+
 .sphinx-health-total {
     display: flex;
     align-items: center;
