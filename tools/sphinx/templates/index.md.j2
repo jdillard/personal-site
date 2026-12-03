@@ -41,23 +41,6 @@ permalink: /sphinx/
 </section>
 
 <section class="sphinx-results sphinx-results-full">
-  <h2 class="sphinx-section-title" id="categories">Browse by category</h2>
-  <div class="sphinx-directory">
-    {% for group in cat_groups %}
-    <div class="sphinx-directory-group">
-      <h3>{{ group.name | text }}</h3>
-      <ul>
-        {% for c in group.categories %}
-        <li><a class="sphinx-directory-name" href="/sphinx/{{ c.slug }}">{{ c.name | text }}</a><span class="sphinx-directory-count" title="packages">{{ cat_counts[c.slug] }}</span>
-          {% if cat_top[c.slug] %}<p>{% for p in cat_top[c.slug] %}<a href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}</li>
-        {% endfor %}
-      </ul>
-    </div>
-    {% endfor %}
-  </div>
-</section>
-
-<section class="sphinx-results sphinx-results-full">
   <h2 class="sphinx-section-title" id="leaderboards">Leaderboards</h2>
   <div class="sphinx-top">
   {% set ranked_note = " Ranked by score out of 10, then by PyPI downloads over the last 30 days. Packages Sphinx installs as its own dependencies aren't ranked. <a class=\"fancy-link\" href=\"/sphinx/about/#scoring\">How packages are scored</a> explains the score." %}
@@ -93,6 +76,23 @@ permalink: /sphinx/
   </div>
   {% endif %}
   {% endfor %}
+  </div>
+</section>
+
+<section class="sphinx-results sphinx-results-full sphinx-categories">
+  <h2 class="sphinx-section-title" id="categories">Browse by category</h2>
+  <div class="sphinx-directory">
+    {% for group in cat_groups %}
+    <div class="sphinx-directory-group">
+      <h3>{{ group.name | text }}</h3>
+      <ul>
+        {% for c in group.categories %}
+        <li><a class="sphinx-directory-name" href="/sphinx/{{ c.slug }}">{{ c.name | text }}</a><span class="sphinx-directory-count" title="packages">{{ cat_counts[c.slug] }}</span>
+          {% if cat_top[c.slug] %}<p>{% for p in cat_top[c.slug] %}<a href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
   </div>
 </section>
 

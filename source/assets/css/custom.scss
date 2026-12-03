@@ -2462,6 +2462,11 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 }
 
 // framed and tab-labeled like the charts (.avy-map-card); "View all" sits where the avy maps put their hint
+// /sphinx: the category directory, after the leaderboards
+.sphinx-categories {
+    margin-top: 2.5rem;
+}
+
 .sphinx-top-panel {
     display: flex;
     flex-direction: column;
