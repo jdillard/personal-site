@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Sphinx Themes"
-description: "The 200 Sphinx Themes on PyPI, ranked by downloads and recent releases."
+description: "The 161 Sphinx Themes on PyPI, ranked by downloads and recent releases."
 permalink: /sphinx/themes
 js_includes:
   - sphinxWeekly.js
@@ -34,6 +34,7 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">3.7M</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads of the 5 most downloaded packages: sphinx-rtd-theme, furo, pydata-sphinx-theme, sphinx-basic-ng, sphinx-book-theme.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,21.7 L11.8,27.5 L23.5,28.7 L35.3,45.9 L47.1,40.5 L58.8,19.8 L70.6,27.2 L82.4,39.6 L94.1,47.0 L105.9,41.5 L117.6,25.0 L129.4,23.4 L141.2,19.8 L152.9,17.0 L164.7,7.7 L176.5,14.9 L188.2,17.8 L200.0,18.2 L211.8,21.5 L223.5,11.4 L235.3,14.5 L247.1,21.7 L258.8,12.7 L270.6,10.4 L282.4,7.8 L294.1,12.0 L305.9,4.5 L317.6,4.0 L329.4,4.4 L341.2,7.5 L352.9,16.4 L364.7,16.4 L376.5,15.4 L388.2,16.4 L400.0,14.3 L411.8,19.4 L423.5,22.5 L435.3,25.2 L447.1,66.4 L458.8,75.0 L470.6,76.2 L482.4,73.5 L494.1,73.8 L505.9,72.1 L517.6,75.9 L529.4,72.9 L541.2,71.2 L552.9,68.5 L564.7,73.6 L576.5,74.6 L588.2,74.0 L600.0,75.2 L600,120 L0,120 Z" style="display: none"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,21.7 L11.8,27.5 L23.5,28.7 L35.3,45.9 L47.1,40.5 L58.8,19.8 L70.6,27.2 L82.4,39.6 L94.1,47.0 L105.9,41.5 L117.6,25.0 L129.4,23.4 L141.2,19.8 L152.9,17.0 L164.7,7.7 L176.5,14.9 L188.2,17.8 L200.0,18.2 L211.8,21.5 L223.5,11.4 L235.3,14.5 L247.1,21.7 L258.8,12.7 L270.6,10.4 L282.4,7.8 L294.1,12.0 L305.9,4.5 L317.6,4.0 L329.4,4.4 L341.2,7.5 L352.9,16.4 L364.7,16.4 L376.5,15.4 L388.2,16.4 L400.0,14.3 L411.8,19.4 L423.5,22.5 L435.3,25.2 L447.1,66.4 L458.8,75.0 L470.6,76.2 L482.4,73.5 L494.1,73.8 L505.9,72.1 L517.6,75.9 L529.4,72.9 L541.2,71.2 L552.9,68.5 L564.7,73.6 L576.5,74.6 L588.2,74.0 L600.0,75.2" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,102.7 L11.8,103.0 L23.5,102.8 L35.3,108.9 L47.1,109.7 L58.8,103.2 L70.6,102.7 L82.4,104.3 L94.1,103.2 L105.9,102.1 L117.6,102.0 L129.4,100.7 L141.2,100.3 L152.9,100.6 L164.7,101.2 L176.5,99.9 L188.2,99.3 L200.0,99.5 L211.8,100.8 L223.5,95.9 L235.3,95.2 L247.1,99.0 L258.8,99.4 L270.6,99.0 L282.4,97.7 L294.1,100.4 L305.9,100.2 L317.6,98.5 L329.4,98.2 L341.2,99.4 L352.9,101.5 L364.7,99.2 L376.5,98.3 L388.2,98.7 L400.0,97.1 L411.8,97.8 L423.5,98.1 L435.3,99.7 L447.1,104.6 L458.8,105.6 L470.6,104.3 L482.4,104.7 L494.1,105.0 L505.9,102.5 L517.6,102.2 L529.4,101.4 L541.2,101.0 L552.9,101.8 L564.7,101.8 L576.5,102.5 L588.2,102.6 L600.0,103.5" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,102.7 L11.8,103.3 L23.5,103.3 L35.3,110.2 L47.1,110.1 L58.8,102.9 L70.6,102.3 L82.4,103.5 L94.1,101.6 L105.9,100.5 L117.6,99.7 L129.4,99.1 L141.2,95.8 L152.9,96.1 L164.7,94.5 L176.5,93.1 L188.2,95.2 L200.0,97.7 L211.8,97.2 L223.5,93.1 L235.3,93.4 L247.1,96.3 L258.8,97.2 L270.6,95.9 L282.4,88.6 L294.1,93.7 L305.9,92.1 L317.6,88.7 L329.4,88.4 L341.2,88.7 L352.9,92.8 L364.7,90.3 L376.5,85.6 L388.2,84.5 L400.0,84.8 L411.8,84.3 L423.5,85.6 L435.3,85.9 L447.1,102.6 L458.8,105.6 L470.6,105.5 L482.4,105.6 L494.1,106.1 L505.9,104.6 L517.6,104.3 L529.4,104.3 L541.2,103.0 L552.9,102.4 L564.7,102.0 L576.5,103.3 L588.2,102.2 L600.0,103.3" vector-effect="non-scaling-stroke"/>
@@ -46,7 +47,7 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">Top 10 of 200 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=themes">see all in the explorer</a></p>
+  <p class="sphinx-count">Top 10 of 161 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=themes">see all in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">

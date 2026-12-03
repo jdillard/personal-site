@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 9 <a class="fancy-link" href="https://github.com/chilipp/autodocsumm/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/chilipp/autodocsumm/pulls" rel="noopener">PRs</a> &middot; 15 <a class="fancy-link" href="https://github.com/chilipp/autodocsumm/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#24 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#24 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>9</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -68,17 +68,18 @@ js_includes:
 
   <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:232564,&#34;series&#34;:[{&#34;name&#34;:&#34;autodocsumm&#34;,&#34;counts&#34;:[154059,129529,116230,88858,121588,148677,156905,141590,161369,156000,177245,198669,182901,183104,217706,232504,198317,184562,175227,208048,205545,183966,188215,194936,232564,184753,198328,202964,210521,213230,173184,202858,210328,205199,212084,199699,191573,188436,151960,145986,121570,110620,104407,118567,120905,118485,140807,128859,114397,108100,110935,120393],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinx-toolbox&#34;,&#34;counts&#34;:[136667,115396,105336,92709,108566,135111,134049,143642,138476,136334,142046,170822,146285,147650,161442,182339,156973,152970,150607,172228,178770,156496,163081,165105,197477,144205,160901,151924,168696,162725,126283,145050,153307,149738,156513,151840,146028,128490,117956,115207,94628,88924,80892,89520,92584,84787,99092,99778,86054,81890,81321,90292],&#34;color&#34;:2}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select a name to show or hide its line</span>
+    <span class="avy-map-tip">Select dependents to compare</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
       <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide autodocsumm"><span class="sphinx-chart-swatch sphinx-trend-1"></span> autodocsumm</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">232.6k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 232.6k the week of May 17, 2026. Also shows weekly downloads of packages that use it: sphinx-toolbox.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,43.2 L11.8,55.4 L23.5,62.0 L35.3,75.7 L47.1,59.4 L58.8,45.8 L70.6,41.7 L82.4,49.4 L94.1,39.5 L105.9,42.2 L117.6,31.6 L129.4,20.9 L141.2,28.8 L152.9,28.7 L164.7,11.4 L176.5,4.0 L188.2,21.1 L200.0,27.9 L211.8,32.6 L223.5,16.2 L235.3,17.5 L247.1,28.2 L258.8,26.1 L270.6,22.8 L282.4,4.0 L294.1,27.8 L305.9,21.1 L317.6,18.8 L329.4,15.0 L341.2,13.6 L352.9,33.6 L364.7,18.8 L376.5,15.1 L388.2,17.6 L400.0,14.2 L411.8,20.4 L423.5,24.4 L435.3,26.0 L447.1,44.2 L458.8,47.2 L470.6,59.4 L482.4,64.8 L494.1,67.9 L505.9,60.9 L517.6,59.7 L529.4,60.9 L541.2,49.8 L552.9,55.7 L564.7,62.9 L576.5,66.1 L588.2,64.7 L600.0,59.9 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,43.2 L11.8,55.4 L23.5,62.0 L35.3,75.7 L47.1,59.4 L58.8,45.8 L70.6,41.7 L82.4,49.4 L94.1,39.5 L105.9,42.2 L117.6,31.6 L129.4,20.9 L141.2,28.8 L152.9,28.7 L164.7,11.4 L176.5,4.0 L188.2,21.1 L200.0,27.9 L211.8,32.6 L223.5,16.2 L235.3,17.5 L247.1,28.2 L258.8,26.1 L270.6,22.8 L282.4,4.0 L294.1,27.8 L305.9,21.1 L317.6,18.8 L329.4,15.0 L341.2,13.6 L352.9,33.6 L364.7,18.8 L376.5,15.1 L388.2,17.6 L400.0,14.2 L411.8,20.4 L423.5,24.4 L435.3,26.0 L447.1,44.2 L458.8,47.2 L470.6,59.4 L482.4,64.8 L494.1,67.9 L505.9,60.9 L517.6,59.7 L529.4,60.9 L541.2,49.8 L552.9,55.7 L564.7,62.9 L576.5,66.1 L588.2,64.7 L600.0,59.9" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,51.8 L11.8,62.4 L23.5,67.5 L35.3,73.8 L47.1,65.8 L58.8,52.6 L70.6,53.1 L82.4,48.4 L94.1,50.9 L105.9,52.0 L117.6,49.1 L129.4,34.8 L141.2,47.0 L152.9,46.4 L164.7,39.5 L176.5,29.1 L188.2,41.7 L200.0,43.7 L211.8,44.9 L223.5,34.1 L235.3,30.8 L247.1,41.9 L258.8,38.7 L270.6,37.6 L282.4,21.5 L294.1,48.1 L305.9,39.7 L317.6,44.2 L329.4,35.9 L341.2,38.8 L352.9,57.0 L364.7,47.7 L376.5,43.5 L388.2,45.3 L400.0,41.9 L411.8,44.3 L423.5,47.2 L435.3,55.9 L447.1,61.2 L458.8,62.5 L470.6,72.8 L482.4,75.6 L494.1,79.7 L505.9,75.3 L517.6,73.8 L529.4,77.7 L541.2,70.6 L552.9,70.2 L564.7,77.1 L576.5,79.2 L588.2,79.4 L600.0,75.0" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,51.8 L11.8,62.4 L23.5,67.5 L35.3,73.8 L47.1,65.8 L58.8,52.6 L70.6,53.1 L82.4,48.4 L94.1,50.9 L105.9,52.0 L117.6,49.1 L129.4,34.8 L141.2,47.0 L152.9,46.4 L164.7,39.5 L176.5,29.1 L188.2,41.7 L200.0,43.7 L211.8,44.9 L223.5,34.1 L235.3,30.8 L247.1,41.9 L258.8,38.7 L270.6,37.6 L282.4,21.5 L294.1,48.1 L305.9,39.7 L317.6,44.2 L329.4,35.9 L341.2,38.8 L352.9,57.0 L364.7,47.7 L376.5,43.5 L388.2,45.3 L400.0,41.9 L411.8,44.3 L423.5,47.2 L435.3,55.9 L447.1,61.2 L458.8,62.5 L470.6,72.8 L482.4,75.6 L494.1,79.7 L505.9,75.3 L517.6,73.8 L529.4,77.7 L541.2,70.6 L552.9,70.2 L564.7,77.1 L576.5,79.2 L588.2,79.4 L600.0,75.0" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
@@ -88,11 +89,11 @@ js_includes:
         its downloads come from people who installed something else.</p>
       <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
         direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to hide its lines and rescale the chart.</p>
+        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
 </div></details>  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>29 releases</b> over 10 years &middot; latest <b>0.2.15</b>, Mar 26, 2026 &middot; last commit Mar 26, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -109,9 +110,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-toolbox">sphinx-toolbox <small title="downloads in the last 30 days">371.7k</small></a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-toolbox">sphinx-toolbox</a></dd></div>    </dl>
   </section>
 
 

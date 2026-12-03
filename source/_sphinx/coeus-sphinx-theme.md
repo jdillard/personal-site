@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 5 <a class="fancy-link" href="https://github.com/xames3/coeus-sphinx-theme/issues" rel="noopener">issues</a> &middot; 1 <a class="fancy-link" href="https://github.com/xames3/coeus-sphinx-theme/pulls" rel="noopener">PR</a> &middot; 7 <a class="fancy-link" href="https://github.com/xames3/coeus-sphinx-theme/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#92 of 196 themes</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#92 of 157 themes</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>4</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -72,14 +72,15 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">163</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 163 the week of May 10, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,51.0 L11.8,60.2 L23.5,100.1 L35.3,83.0 L47.1,93.7 L58.8,102.2 L70.6,46.7 L82.4,43.9 L94.1,80.1 L105.9,57.4 L117.6,6.8 L129.4,102.2 L141.2,78.7 L152.9,97.2 L164.7,67.3 L176.5,33.2 L188.2,79.4 L200.0,73.0 L211.8,78.0 L223.5,84.4 L235.3,63.1 L247.1,75.2 L258.8,60.9 L270.6,4.0 L282.4,70.2 L294.1,73.7 L305.9,23.9 L317.6,56.0 L329.4,68.0 L341.2,53.1 L352.9,30.3 L364.7,21.1 L376.5,82.3 L388.2,85.8 L400.0,90.8 L411.8,70.2 L423.5,78.7 L435.3,40.3 L447.1,60.2 L458.8,87.3 L470.6,98.7 L482.4,94.4 L494.1,107.2 L505.9,84.4 L517.6,56.7 L529.4,79.4 L541.2,102.9 L552.9,110.0 L564.7,95.1 L576.5,77.3 L588.2,63.1 L600.0,90.1 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,51.0 L11.8,60.2 L23.5,100.1 L35.3,83.0 L47.1,93.7 L58.8,102.2 L70.6,46.7 L82.4,43.9 L94.1,80.1 L105.9,57.4 L117.6,6.8 L129.4,102.2 L141.2,78.7 L152.9,97.2 L164.7,67.3 L176.5,33.2 L188.2,79.4 L200.0,73.0 L211.8,78.0 L223.5,84.4 L235.3,63.1 L247.1,75.2 L258.8,60.9 L270.6,4.0 L282.4,70.2 L294.1,73.7 L305.9,23.9 L317.6,56.0 L329.4,68.0 L341.2,53.1 L352.9,30.3 L364.7,21.1 L376.5,82.3 L388.2,85.8 L400.0,90.8 L411.8,70.2 L423.5,78.7 L435.3,40.3 L447.1,60.2 L458.8,87.3 L470.6,98.7 L482.4,94.4 L494.1,107.2 L505.9,84.4 L517.6,56.7 L529.4,79.4 L541.2,102.9 L552.9,110.0 L564.7,95.1 L576.5,77.3 L588.2,63.1 L600.0,90.1" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,51.0 L11.8,60.2 L23.5,100.1 L35.3,83.0 L47.1,93.7 L58.8,102.2 L70.6,46.7 L82.4,43.9 L94.1,80.1 L105.9,57.4 L117.6,6.8 L129.4,102.2 L141.2,78.7 L152.9,97.2 L164.7,67.3 L176.5,33.2 L188.2,79.4 L200.0,73.0 L211.8,78.0 L223.5,84.4 L235.3,63.1 L247.1,75.2 L258.8,60.9 L270.6,4.0 L282.4,70.2 L294.1,73.7 L305.9,23.9 L317.6,56.0 L329.4,68.0 L341.2,53.1 L352.9,30.3 L364.7,21.1 L376.5,82.3 L388.2,85.8 L400.0,90.8 L411.8,70.2 L423.5,78.7 L435.3,40.3 L447.1,60.2 L458.8,87.3 L470.6,98.7 L482.4,94.4 L494.1,107.2 L505.9,84.4 L517.6,56.7 L529.4,79.4 L541.2,102.9 L552.9,110.0 L564.7,95.1 L576.5,77.3 L588.2,63.1 L600.0,90.1 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,51.0 L11.8,60.2 L23.5,100.1 L35.3,83.0 L47.1,93.7 L58.8,102.2 L70.6,46.7 L82.4,43.9 L94.1,80.1 L105.9,57.4 L117.6,6.8 L129.4,102.2 L141.2,78.7 L152.9,97.2 L164.7,67.3 L176.5,33.2 L188.2,79.4 L200.0,73.0 L211.8,78.0 L223.5,84.4 L235.3,63.1 L247.1,75.2 L258.8,60.9 L270.6,4.0 L282.4,70.2 L294.1,73.7 L305.9,23.9 L317.6,56.0 L329.4,68.0 L341.2,53.1 L352.9,30.3 L364.7,21.1 L376.5,82.3 L388.2,85.8 L400.0,90.8 L411.8,70.2 L423.5,78.7 L435.3,40.3 L447.1,60.2 L458.8,87.3 L470.6,98.7 L482.4,94.4 L494.1,107.2 L505.9,84.4 L517.6,56.7 L529.4,79.4 L541.2,102.9 L552.9,110.0 L564.7,95.1 L576.5,77.3 L588.2,63.1 L600.0,90.1" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>5 releases</b> over 2 years &middot; latest <b>2024.11.1</b>, Nov 3, 2024 &middot; last commit Nov 28, 2025</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -96,9 +97,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-copybutton">sphinx-copybutton</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-design">sphinx-design</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-jquery">sphinxcontrib-jquery</a><input type="checkbox" id="more-depends-on" class="sphinx-more-toggle tw-sr-only"><label for="more-depends-on" class="sphinx-related-chip sphinx-related-more">+1 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/jupyter-cell">jupyter-cell</a></span></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>xames3</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/jupyter-cell">jupyter-cell</a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-copybutton">sphinx-copybutton</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-design">sphinx-design</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a><input type="checkbox" id="more-depends-on" class="sphinx-more-toggle tw-sr-only"><label for="more-depends-on" class="sphinx-related-chip sphinx-related-more">+2 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-jquery">sphinxcontrib-jquery</a>  <a class="sphinx-related-chip" href="/sphinx/jupyter-cell">jupyter-cell</a></span></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>xames3</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/jupyter-cell">jupyter-cell</a></dd></div>    </dl>
   </section>
 
 

@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 5 <a class="fancy-link" href="https://github.com/qiskit/qiskit_sphinx_theme/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/qiskit/qiskit_sphinx_theme/pulls" rel="noopener">PRs</a> &middot; 33 <a class="fancy-link" href="https://github.com/qiskit/qiskit_sphinx_theme/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#15 of 196 themes</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#15 of 157 themes</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>8</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -72,14 +72,15 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">23.4k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 23.4k the week of Aug 30, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,79.4 L11.8,71.9 L23.5,88.9 L35.3,107.9 L47.1,104.0 L58.8,74.8 L70.6,90.1 L82.4,107.2 L94.1,75.5 L105.9,98.9 L117.6,89.2 L129.4,94.5 L141.2,89.7 L152.9,77.5 L164.7,38.4 L176.5,27.7 L188.2,12.0 L200.0,49.5 L211.8,53.1 L223.5,49.3 L235.3,26.1 L247.1,12.4 L258.8,26.9 L270.6,49.0 L282.4,56.7 L294.1,65.1 L305.9,68.2 L317.6,62.6 L329.4,56.3 L341.2,48.9 L352.9,74.8 L364.7,77.4 L376.5,72.2 L388.2,71.9 L400.0,70.7 L411.8,72.4 L423.5,76.8 L435.3,94.8 L447.1,37.9 L458.8,4.0 L470.6,40.0 L482.4,73.1 L494.1,109.2 L505.9,100.0 L517.6,100.8 L529.4,95.1 L541.2,100.9 L552.9,100.3 L564.7,103.9 L576.5,99.0 L588.2,104.6 L600.0,105.2 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,79.4 L11.8,71.9 L23.5,88.9 L35.3,107.9 L47.1,104.0 L58.8,74.8 L70.6,90.1 L82.4,107.2 L94.1,75.5 L105.9,98.9 L117.6,89.2 L129.4,94.5 L141.2,89.7 L152.9,77.5 L164.7,38.4 L176.5,27.7 L188.2,12.0 L200.0,49.5 L211.8,53.1 L223.5,49.3 L235.3,26.1 L247.1,12.4 L258.8,26.9 L270.6,49.0 L282.4,56.7 L294.1,65.1 L305.9,68.2 L317.6,62.6 L329.4,56.3 L341.2,48.9 L352.9,74.8 L364.7,77.4 L376.5,72.2 L388.2,71.9 L400.0,70.7 L411.8,72.4 L423.5,76.8 L435.3,94.8 L447.1,37.9 L458.8,4.0 L470.6,40.0 L482.4,73.1 L494.1,109.2 L505.9,100.0 L517.6,100.8 L529.4,95.1 L541.2,100.9 L552.9,100.3 L564.7,103.9 L576.5,99.0 L588.2,104.6 L600.0,105.2" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,79.4 L11.8,71.9 L23.5,88.9 L35.3,107.9 L47.1,104.0 L58.8,74.8 L70.6,90.1 L82.4,107.2 L94.1,75.5 L105.9,98.9 L117.6,89.2 L129.4,94.5 L141.2,89.7 L152.9,77.5 L164.7,38.4 L176.5,27.7 L188.2,12.0 L200.0,49.5 L211.8,53.1 L223.5,49.3 L235.3,26.1 L247.1,12.4 L258.8,26.9 L270.6,49.0 L282.4,56.7 L294.1,65.1 L305.9,68.2 L317.6,62.6 L329.4,56.3 L341.2,48.9 L352.9,74.8 L364.7,77.4 L376.5,72.2 L388.2,71.9 L400.0,70.7 L411.8,72.4 L423.5,76.8 L435.3,94.8 L447.1,37.9 L458.8,4.0 L470.6,40.0 L482.4,73.1 L494.1,109.2 L505.9,100.0 L517.6,100.8 L529.4,95.1 L541.2,100.9 L552.9,100.3 L564.7,103.9 L576.5,99.0 L588.2,104.6 L600.0,105.2 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,79.4 L11.8,71.9 L23.5,88.9 L35.3,107.9 L47.1,104.0 L58.8,74.8 L70.6,90.1 L82.4,107.2 L94.1,75.5 L105.9,98.9 L117.6,89.2 L129.4,94.5 L141.2,89.7 L152.9,77.5 L164.7,38.4 L176.5,27.7 L188.2,12.0 L200.0,49.5 L211.8,53.1 L223.5,49.3 L235.3,26.1 L247.1,12.4 L258.8,26.9 L270.6,49.0 L282.4,56.7 L294.1,65.1 L305.9,68.2 L317.6,62.6 L329.4,56.3 L341.2,48.9 L352.9,74.8 L364.7,77.4 L376.5,72.2 L388.2,71.9 L400.0,70.7 L411.8,72.4 L423.5,76.8 L435.3,94.8 L447.1,37.9 L458.8,4.0 L470.6,40.0 L482.4,73.1 L494.1,109.2 L505.9,100.0 L517.6,100.8 L529.4,95.1 L541.2,100.9 L552.9,100.3 L564.7,103.9 L576.5,99.0 L588.2,104.6 L600.0,105.2" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>63 releases</b> over 6 years &middot; latest <b>2.1.1</b>, Oct 11, 2026 &middot; last commit Oct 11, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -96,9 +97,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/furo">furo</a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/furo">furo</a>  <a class="sphinx-related-chip" href="/sphinx/docutils">docutils</a></dd></div>    </dl>
   </section>
 
 

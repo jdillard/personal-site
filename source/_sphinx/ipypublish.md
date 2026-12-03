@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 41 <a class="fancy-link" href="https://github.com/chrisjsewell/ipypublish/issues" rel="noopener">issues</a> &middot; 2 <a class="fancy-link" href="https://github.com/chrisjsewell/ipypublish/pulls" rel="noopener">PRs</a> &middot; 37 <a class="fancy-link" href="https://github.com/chrisjsewell/ipypublish/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#447 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#438 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>3</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -72,14 +72,15 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">437</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 437 the week of Apr 19, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,61.3 L11.8,38.8 L23.5,35.3 L35.3,62.1 L47.1,65.1 L58.8,82.3 L70.6,58.9 L82.4,60.0 L94.1,30.5 L105.9,50.2 L117.6,48.6 L129.4,94.0 L141.2,87.9 L152.9,92.1 L164.7,70.6 L176.5,67.7 L188.2,64.0 L200.0,99.3 L211.8,33.2 L223.5,22.1 L235.3,4.0 L247.1,79.1 L258.8,82.3 L270.6,31.1 L282.4,79.7 L294.1,68.8 L305.9,25.2 L317.6,44.6 L329.4,41.4 L341.2,69.6 L352.9,89.2 L364.7,81.8 L376.5,33.7 L388.2,70.1 L400.0,52.3 L411.8,39.0 L423.5,70.1 L435.3,28.4 L447.1,23.4 L458.8,56.6 L470.6,92.1 L482.4,76.7 L494.1,67.7 L505.9,76.7 L517.6,26.3 L529.4,47.0 L541.2,76.5 L552.9,70.4 L564.7,85.8 L576.5,55.2 L588.2,44.9 L600.0,27.4 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,61.3 L11.8,38.8 L23.5,35.3 L35.3,62.1 L47.1,65.1 L58.8,82.3 L70.6,58.9 L82.4,60.0 L94.1,30.5 L105.9,50.2 L117.6,48.6 L129.4,94.0 L141.2,87.9 L152.9,92.1 L164.7,70.6 L176.5,67.7 L188.2,64.0 L200.0,99.3 L211.8,33.2 L223.5,22.1 L235.3,4.0 L247.1,79.1 L258.8,82.3 L270.6,31.1 L282.4,79.7 L294.1,68.8 L305.9,25.2 L317.6,44.6 L329.4,41.4 L341.2,69.6 L352.9,89.2 L364.7,81.8 L376.5,33.7 L388.2,70.1 L400.0,52.3 L411.8,39.0 L423.5,70.1 L435.3,28.4 L447.1,23.4 L458.8,56.6 L470.6,92.1 L482.4,76.7 L494.1,67.7 L505.9,76.7 L517.6,26.3 L529.4,47.0 L541.2,76.5 L552.9,70.4 L564.7,85.8 L576.5,55.2 L588.2,44.9 L600.0,27.4" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,61.3 L11.8,38.8 L23.5,35.3 L35.3,62.1 L47.1,65.1 L58.8,82.3 L70.6,58.9 L82.4,60.0 L94.1,30.5 L105.9,50.2 L117.6,48.6 L129.4,94.0 L141.2,87.9 L152.9,92.1 L164.7,70.6 L176.5,67.7 L188.2,64.0 L200.0,99.3 L211.8,33.2 L223.5,22.1 L235.3,4.0 L247.1,79.1 L258.8,82.3 L270.6,31.1 L282.4,79.7 L294.1,68.8 L305.9,25.2 L317.6,44.6 L329.4,41.4 L341.2,69.6 L352.9,89.2 L364.7,81.8 L376.5,33.7 L388.2,70.1 L400.0,52.3 L411.8,39.0 L423.5,70.1 L435.3,28.4 L447.1,23.4 L458.8,56.6 L470.6,92.1 L482.4,76.7 L494.1,67.7 L505.9,76.7 L517.6,26.3 L529.4,47.0 L541.2,76.5 L552.9,70.4 L564.7,85.8 L576.5,55.2 L588.2,44.9 L600.0,27.4 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,61.3 L11.8,38.8 L23.5,35.3 L35.3,62.1 L47.1,65.1 L58.8,82.3 L70.6,58.9 L82.4,60.0 L94.1,30.5 L105.9,50.2 L117.6,48.6 L129.4,94.0 L141.2,87.9 L152.9,92.1 L164.7,70.6 L176.5,67.7 L188.2,64.0 L200.0,99.3 L211.8,33.2 L223.5,22.1 L235.3,4.0 L247.1,79.1 L258.8,82.3 L270.6,31.1 L282.4,79.7 L294.1,68.8 L305.9,25.2 L317.6,44.6 L329.4,41.4 L341.2,69.6 L352.9,89.2 L364.7,81.8 L376.5,33.7 L388.2,70.1 L400.0,52.3 L411.8,39.0 L423.5,70.1 L435.3,28.4 L447.1,23.4 L458.8,56.6 L470.6,92.1 L482.4,76.7 L494.1,67.7 L505.9,76.7 L517.6,26.3 L529.4,47.0 L541.2,76.5 L552.9,70.4 L564.7,85.8 L576.5,55.2 L588.2,44.9 L600.0,27.4" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>40 releases</b> over 9 years &middot; latest <b>0.10.12</b>, Aug 6, 2020 &middot; last commit Jan 24, 2022</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -96,9 +97,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Same GitHub owner<small>chrisjsewell</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-autodoc2">sphinx-autodoc2</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-tippy">sphinx_tippy</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-timeline">sphinx_timeline</a>  <a class="sphinx-related-chip" href="/sphinx/furo-tb">furo_tb</a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Same GitHub owner<small>chrisjsewell</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-autodoc2">sphinx-autodoc2</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-tippy">sphinx_tippy</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-timeline">sphinx_timeline</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+1 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/furo-tb">furo_tb</a></span></dd></div>    </dl>
   </section>
 
 

@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 72 <a class="fancy-link" href="https://github.com/bskinn/sphobjinv/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/bskinn/sphobjinv/pulls" rel="noopener">PRs</a> &middot; 10 <a class="fancy-link" href="https://github.com/bskinn/sphobjinv/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#3 of 54 tools</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#3 of 44 tools</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>9</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -68,17 +68,18 @@ js_includes:
 
   <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:43468,&#34;series&#34;:[{&#34;name&#34;:&#34;sphobjinv&#34;,&#34;counts&#34;:[22850,24554,21646,9353,22848,20892,24250,21248,23573,26880,26464,21482,24031,23102,26085,25816,29409,25448,27149,29060,37637,25656,29571,31404,37923,34595,42299,43468,33305,32119,36283,30575,34468,41954,38145,32282,33831,29391,23370,22035,21362,22943,24432,27678,24282,31366,25554,27825,26436,31858,32011,27243],&#34;color&#34;:1},{&#34;name&#34;:&#34;linksmith&#34;,&#34;counts&#34;:[15,269,112,29,32,23,43,20,42,32,58,11,24,14,30,25,20,17,20,34,31,17,30,54,26,32,73,46,21,24,19,28,51,27,18,22,27,19,28,34,17,17,13,23,24,36,33,10,23,21,39,41],&#34;color&#34;:2}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select a name to show or hide its line</span>
+    <span class="avy-map-tip">Select dependents to compare</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
       <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphobjinv"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphobjinv</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">43.5k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 43.5k the week of Jun 7, 2026. Also shows weekly downloads of packages that use it: linksmith.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,59.0 L11.8,54.5 L23.5,62.2 L35.3,95.0 L47.1,59.0 L58.8,64.2 L70.6,55.3 L82.4,63.3 L94.1,57.1 L105.9,48.3 L117.6,49.4 L129.4,62.7 L141.2,55.9 L152.9,58.3 L164.7,50.4 L176.5,51.1 L188.2,41.5 L200.0,52.1 L211.8,47.5 L223.5,42.4 L235.3,19.6 L247.1,51.5 L258.8,41.1 L270.6,36.2 L282.4,18.8 L294.1,27.7 L305.9,7.1 L317.6,4.0 L329.4,31.1 L341.2,34.3 L352.9,23.2 L364.7,38.4 L376.5,28.0 L388.2,8.0 L400.0,18.2 L411.8,33.9 L423.5,29.7 L435.3,41.6 L447.1,57.6 L458.8,61.2 L470.6,63.0 L482.4,58.8 L494.1,54.8 L505.9,46.1 L517.6,55.2 L529.4,36.3 L541.2,51.8 L552.9,45.7 L564.7,49.5 L576.5,35.0 L588.2,34.6 L600.0,47.3 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,59.0 L11.8,54.5 L23.5,62.2 L35.3,95.0 L47.1,59.0 L58.8,64.2 L70.6,55.3 L82.4,63.3 L94.1,57.1 L105.9,48.3 L117.6,49.4 L129.4,62.7 L141.2,55.9 L152.9,58.3 L164.7,50.4 L176.5,51.1 L188.2,41.5 L200.0,52.1 L211.8,47.5 L223.5,42.4 L235.3,19.6 L247.1,51.5 L258.8,41.1 L270.6,36.2 L282.4,18.8 L294.1,27.7 L305.9,7.1 L317.6,4.0 L329.4,31.1 L341.2,34.3 L352.9,23.2 L364.7,38.4 L376.5,28.0 L388.2,8.0 L400.0,18.2 L411.8,33.9 L423.5,29.7 L435.3,41.6 L447.1,57.6 L458.8,61.2 L470.6,63.0 L482.4,58.8 L494.1,54.8 L505.9,46.1 L517.6,55.2 L529.4,36.3 L541.2,51.8 L552.9,45.7 L564.7,49.5 L576.5,35.0 L588.2,34.6 L600.0,47.3" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,120.0 L11.8,119.3 L23.5,119.7 L35.3,119.9 L47.1,119.9 L58.8,119.9 L70.6,119.9 L82.4,119.9 L94.1,119.9 L105.9,119.9 L117.6,119.8 L129.4,120.0 L141.2,119.9 L152.9,120.0 L164.7,119.9 L176.5,119.9 L188.2,119.9 L200.0,120.0 L211.8,119.9 L223.5,119.9 L235.3,119.9 L247.1,120.0 L258.8,119.9 L270.6,119.9 L282.4,119.9 L294.1,119.9 L305.9,119.8 L317.6,119.9 L329.4,119.9 L341.2,119.9 L352.9,119.9 L364.7,119.9 L376.5,119.9 L388.2,119.9 L400.0,120.0 L411.8,119.9 L423.5,119.9 L435.3,119.9 L447.1,119.9 L458.8,119.9 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,119.9 L517.6,119.9 L529.4,119.9 L541.2,119.9 L552.9,120.0 L564.7,119.9 L576.5,119.9 L588.2,119.9 L600.0,119.9" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,120.0 L11.8,119.3 L23.5,119.7 L35.3,119.9 L47.1,119.9 L58.8,119.9 L70.6,119.9 L82.4,119.9 L94.1,119.9 L105.9,119.9 L117.6,119.8 L129.4,120.0 L141.2,119.9 L152.9,120.0 L164.7,119.9 L176.5,119.9 L188.2,119.9 L200.0,120.0 L211.8,119.9 L223.5,119.9 L235.3,119.9 L247.1,120.0 L258.8,119.9 L270.6,119.9 L282.4,119.9 L294.1,119.9 L305.9,119.8 L317.6,119.9 L329.4,119.9 L341.2,119.9 L352.9,119.9 L364.7,119.9 L376.5,119.9 L388.2,119.9 L400.0,120.0 L411.8,119.9 L423.5,119.9 L435.3,119.9 L447.1,119.9 L458.8,119.9 L470.6,120.0 L482.4,120.0 L494.1,120.0 L505.9,119.9 L517.6,119.9 L529.4,119.9 L541.2,119.9 L552.9,120.0 L564.7,119.9 L576.5,119.9 L588.2,119.9 L600.0,119.9" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
@@ -88,11 +89,11 @@ js_includes:
         its downloads come from people who installed something else.</p>
       <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
         direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to hide its lines and rescale the chart.</p>
+        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
 </div></details>  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>20 releases</b> over 10 years &middot; latest <b>2.4</b>, Mar 23, 2026 &middot; last commit Mar 23, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -109,9 +110,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/linksmith">linksmith <small title="downloads in the last 30 days">127</small></a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/certifi">certifi</a></dd></div><div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/linksmith">linksmith</a></dd></div>    </dl>
   </section>
 
 

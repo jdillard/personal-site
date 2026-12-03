@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/r4sky0/sphinx-lumina-theme/issues" rel="noopener">issues</a> &middot; 1 <a class="fancy-link" href="https://github.com/r4sky0/sphinx-lumina-theme/pulls" rel="noopener">PR</a> &middot; 0 <a class="fancy-link" href="https://github.com/r4sky0/sphinx-lumina-theme/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#17 of 196 themes</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#17 of 157 themes</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>8</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -72,14 +72,15 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">5.6k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 5.6k the week of Apr 12, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,72.7 L211.8,84.7 L223.5,4.0 L235.3,99.9 L247.1,72.7 L258.8,89.2 L270.6,104.4 L282.4,116.9 L294.1,111.4 L305.9,113.4 L317.6,91.2 L329.4,113.2 L341.2,109.0 L352.9,105.8 L364.7,107.1 L376.5,113.4 L388.2,112.2 L400.0,116.4 L411.8,115.5 L423.5,116.7 L435.3,117.6 L447.1,114.8 L458.8,117.8 L470.6,114.6 L482.4,118.2 L494.1,19.9 L505.9,96.4 L517.6,90.4 L529.4,19.9 L541.2,88.6 L552.9,23.8 L564.7,29.8 L576.5,63.1 L588.2,86.8 L600.0,74.5 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,72.7 L211.8,84.7 L223.5,4.0 L235.3,99.9 L247.1,72.7 L258.8,89.2 L270.6,104.4 L282.4,116.9 L294.1,111.4 L305.9,113.4 L317.6,91.2 L329.4,113.2 L341.2,109.0 L352.9,105.8 L364.7,107.1 L376.5,113.4 L388.2,112.2 L400.0,116.4 L411.8,115.5 L423.5,116.7 L435.3,117.6 L447.1,114.8 L458.8,117.8 L470.6,114.6 L482.4,118.2 L494.1,19.9 L505.9,96.4 L517.6,90.4 L529.4,19.9 L541.2,88.6 L552.9,23.8 L564.7,29.8 L576.5,63.1 L588.2,86.8 L600.0,74.5" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,72.7 L211.8,84.7 L223.5,4.0 L235.3,99.9 L247.1,72.7 L258.8,89.2 L270.6,104.4 L282.4,116.9 L294.1,111.4 L305.9,113.4 L317.6,91.2 L329.4,113.2 L341.2,109.0 L352.9,105.8 L364.7,107.1 L376.5,113.4 L388.2,112.2 L400.0,116.4 L411.8,115.5 L423.5,116.7 L435.3,117.6 L447.1,114.8 L458.8,117.8 L470.6,114.6 L482.4,118.2 L494.1,19.9 L505.9,96.4 L517.6,90.4 L529.4,19.9 L541.2,88.6 L552.9,23.8 L564.7,29.8 L576.5,63.1 L588.2,86.8 L600.0,74.5 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,72.7 L211.8,84.7 L223.5,4.0 L235.3,99.9 L247.1,72.7 L258.8,89.2 L270.6,104.4 L282.4,116.9 L294.1,111.4 L305.9,113.4 L317.6,91.2 L329.4,113.2 L341.2,109.0 L352.9,105.8 L364.7,107.1 L376.5,113.4 L388.2,112.2 L400.0,116.4 L411.8,115.5 L423.5,116.7 L435.3,117.6 L447.1,114.8 L458.8,117.8 L470.6,114.6 L482.4,118.2 L494.1,19.9 L505.9,96.4 L517.6,90.4 L529.4,19.9 L541.2,88.6 L552.9,23.8 L564.7,29.8 L576.5,63.1 L588.2,86.8 L600.0,74.5" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>101 releases</b> in 8 months &middot; latest <b>2.24.0</b>, Nov 30, 2026 &middot; last commit Nov 30, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -96,9 +97,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-design">sphinx-design</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>r4sky0</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-java-autodoc">sphinx-java-autodoc</a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-design">sphinx-design</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a>  <a class="sphinx-related-chip" href="/sphinx/babel">babel</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>r4sky0</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-java-autodoc">sphinx-java-autodoc</a></dd></div>    </dl>
   </section>
 
 

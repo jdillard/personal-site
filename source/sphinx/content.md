@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Sphinx Extensions for Content Reuse, Templating, and Data"
-description: "The 92 Sphinx Extensions for Content Reuse, Templating, and Data on PyPI, ranked by downloads and recent releases."
+description: "The 76 Sphinx Extensions for Content Reuse, Templating, and Data on PyPI, ranked by downloads and recent releases."
 permalink: /sphinx/content
 js_includes:
   - sphinxWeekly.js
@@ -34,6 +34,7 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">3M</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads of the 5 most downloaded packages: sphinxcontrib-jquery, autodocsumm, sphinx_mdinclude, sphinx-data-viewer, sphinxcontrib-programoutput.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,26.2 L11.8,31.3 L23.5,32.1 L35.3,51.0 L47.1,47.0 L58.8,27.9 L70.6,27.3 L82.4,35.9 L94.1,43.0 L105.9,40.1 L117.6,25.4 L129.4,24.7 L141.2,21.8 L152.9,20.2 L164.7,9.0 L176.5,18.6 L188.2,22.1 L200.0,21.9 L211.8,24.5 L223.5,11.2 L235.3,13.5 L247.1,20.7 L258.8,12.2 L270.6,11.9 L282.4,9.1 L294.1,13.8 L305.9,4.0 L317.6,4.3 L329.4,4.7 L341.2,7.9 L352.9,18.2 L364.7,18.7 L376.5,17.3 L388.2,16.5 L400.0,16.4 L411.8,20.4 L423.5,20.6 L435.3,23.4 L447.1,60.3 L458.8,66.9 L470.6,69.0 L482.4,65.6 L494.1,65.7 L505.9,63.3 L517.6,68.2 L529.4,64.3 L541.2,62.7 L552.9,59.5 L564.7,65.4 L576.5,66.0 L588.2,65.3 L600.0,67.8 L600,120 L0,120 Z" style="display: none"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,26.2 L11.8,31.3 L23.5,32.1 L35.3,51.0 L47.1,47.0 L58.8,27.9 L70.6,27.3 L82.4,35.9 L94.1,43.0 L105.9,40.1 L117.6,25.4 L129.4,24.7 L141.2,21.8 L152.9,20.2 L164.7,9.0 L176.5,18.6 L188.2,22.1 L200.0,21.9 L211.8,24.5 L223.5,11.2 L235.3,13.5 L247.1,20.7 L258.8,12.2 L270.6,11.9 L282.4,9.1 L294.1,13.8 L305.9,4.0 L317.6,4.3 L329.4,4.7 L341.2,7.9 L352.9,18.2 L364.7,18.7 L376.5,17.3 L388.2,16.5 L400.0,16.4 L411.8,20.4 L423.5,20.6 L435.3,23.4 L447.1,60.3 L458.8,66.9 L470.6,69.0 L482.4,65.6 L494.1,65.7 L505.9,63.3 L517.6,68.2 L529.4,64.3 L541.2,62.7 L552.9,59.5 L564.7,65.4 L576.5,66.0 L588.2,65.3 L600.0,67.8" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,114.0 L11.8,115.0 L23.5,115.5 L35.3,116.6 L47.1,115.3 L58.8,114.2 L70.6,113.9 L82.4,114.5 L94.1,113.7 L105.9,113.9 L117.6,113.1 L129.4,112.3 L141.2,112.9 L152.9,112.9 L164.7,111.5 L176.5,111.0 L188.2,112.3 L200.0,112.8 L211.8,113.2 L223.5,111.9 L235.3,112.0 L247.1,112.9 L258.8,112.7 L270.6,112.4 L282.4,111.0 L294.1,112.8 L305.9,112.3 L317.6,112.1 L329.4,111.8 L341.2,111.7 L352.9,113.3 L364.7,112.1 L376.5,111.8 L388.2,112.0 L400.0,111.8 L411.8,112.2 L423.5,112.6 L435.3,112.7 L447.1,114.1 L458.8,114.3 L470.6,115.3 L482.4,115.7 L494.1,115.9 L505.9,115.4 L517.6,115.3 L529.4,115.4 L541.2,114.5 L552.9,115.0 L564.7,115.6 L576.5,115.8 L588.2,115.7 L600.0,115.3" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,116.1 L11.8,116.4 L23.5,116.7 L35.3,118.0 L47.1,118.2 L58.8,116.9 L70.6,116.5 L82.4,116.1 L94.1,115.8 L105.9,115.9 L117.6,115.7 L129.4,115.9 L141.2,115.7 L152.9,115.9 L164.7,115.1 L176.5,115.0 L188.2,114.0 L200.0,113.9 L211.8,114.9 L223.5,114.5 L235.3,115.1 L247.1,115.0 L258.8,114.5 L270.6,114.6 L282.4,114.8 L294.1,115.1 L305.9,115.0 L317.6,114.6 L329.4,114.6 L341.2,115.0 L352.9,115.5 L364.7,115.6 L376.5,115.8 L388.2,115.9 L400.0,115.7 L411.8,115.9 L423.5,116.4 L435.3,116.3 L447.1,116.9 L458.8,116.9 L470.6,117.0 L482.4,116.8 L494.1,116.7 L505.9,117.0 L517.6,117.5 L529.4,117.2 L541.2,116.9 L552.9,116.8 L564.7,116.9 L576.5,117.0 L588.2,116.7 L600.0,116.7" vector-effect="non-scaling-stroke"/>
@@ -46,7 +47,7 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">Top 10 of 92 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=content">see all in the explorer</a></p>
+  <p class="sphinx-count">Top 10 of 76 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=content">see all in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">

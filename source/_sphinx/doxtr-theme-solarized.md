@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-theme-solarized/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-theme-solarized/pulls" rel="noopener">PRs</a> &middot; 0 <a class="fancy-link" href="https://github.com/doxtr/doxtr-theme-solarized/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#230 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#230 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>6</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -68,7 +68,7 @@ js_includes:
 
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>2 releases</b> in 1 month &middot; latest <b>0.1.1</b>, Dec 2, 2026 &middot; last commit Dec 2, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -85,9 +85,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>doxtr</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-core">doxtr-pdf-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-core">doxtr-html-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-aubergine">doxtr-html-theme-aubergine</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+13 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/doxtr-doto">doxtr-doto</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-core">doxtr-epub-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-aubergine">doxtr-epub-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-aubergine">doxtr-pdf-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-aubergine">doxtr-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-music">doxtr-music</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-d2">doxtr-d2</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-roadmap">doxtr-roadmap</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-xlink">doxtr-xlink</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-asciidoc">doxtr-asciidoc</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-drawio">doxtr-drawio</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-rag">doxtr-rag</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-hugo">doxtr-hugo</a></span></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>doxtr</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-core">doxtr-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-core">doxtr-pdf-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-core">doxtr-html-theme-core</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+14 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/doxtr-html-theme-aubergine">doxtr-html-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-doto">doxtr-doto</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-core">doxtr-epub-theme-core</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-epub-theme-aubergine">doxtr-epub-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-pdf-theme-aubergine">doxtr-pdf-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-theme-aubergine">doxtr-theme-aubergine</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-music">doxtr-music</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-d2">doxtr-d2</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-roadmap">doxtr-roadmap</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-xlink">doxtr-xlink</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-asciidoc">doxtr-asciidoc</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-drawio">doxtr-drawio</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-rag">doxtr-rag</a>  <a class="sphinx-related-chip" href="/sphinx/doxtr-hugo">doxtr-hugo</a></span></dd></div>    </dl>
   </section>
 
 

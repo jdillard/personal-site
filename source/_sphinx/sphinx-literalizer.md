@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/adamtheturtle/sphinx-literalizer/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/adamtheturtle/sphinx-literalizer/pulls" rel="noopener">PRs</a> &middot; 0 <a class="fancy-link" href="https://github.com/adamtheturtle/sphinx-literalizer/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#73 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#73 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>8</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -72,14 +72,15 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">18.8k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 18.8k the week of Apr 26, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,117.2 L176.5,34.4 L188.2,59.7 L200.0,64.1 L211.8,85.0 L223.5,42.2 L235.3,46.6 L247.1,4.0 L258.8,80.6 L270.6,68.8 L282.4,27.0 L294.1,88.5 L305.9,79.7 L317.6,91.5 L329.4,86.7 L341.2,76.7 L352.9,96.2 L364.7,81.3 L376.5,41.0 L388.2,40.6 L400.0,70.7 L411.8,85.1 L423.5,41.3 L435.3,79.4 L447.1,64.5 L458.8,93.7 L470.6,81.4 L482.4,109.5 L494.1,111.4 L505.9,94.6 L517.6,96.4 L529.4,110.1 L541.2,80.6 L552.9,98.9 L564.7,86.3 L576.5,107.0 L588.2,100.5 L600.0,71.5 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,117.2 L176.5,34.4 L188.2,59.7 L200.0,64.1 L211.8,85.0 L223.5,42.2 L235.3,46.6 L247.1,4.0 L258.8,80.6 L270.6,68.8 L282.4,27.0 L294.1,88.5 L305.9,79.7 L317.6,91.5 L329.4,86.7 L341.2,76.7 L352.9,96.2 L364.7,81.3 L376.5,41.0 L388.2,40.6 L400.0,70.7 L411.8,85.1 L423.5,41.3 L435.3,79.4 L447.1,64.5 L458.8,93.7 L470.6,81.4 L482.4,109.5 L494.1,111.4 L505.9,94.6 L517.6,96.4 L529.4,110.1 L541.2,80.6 L552.9,98.9 L564.7,86.3 L576.5,107.0 L588.2,100.5 L600.0,71.5" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,117.2 L176.5,34.4 L188.2,59.7 L200.0,64.1 L211.8,85.0 L223.5,42.2 L235.3,46.6 L247.1,4.0 L258.8,80.6 L270.6,68.8 L282.4,27.0 L294.1,88.5 L305.9,79.7 L317.6,91.5 L329.4,86.7 L341.2,76.7 L352.9,96.2 L364.7,81.3 L376.5,41.0 L388.2,40.6 L400.0,70.7 L411.8,85.1 L423.5,41.3 L435.3,79.4 L447.1,64.5 L458.8,93.7 L470.6,81.4 L482.4,109.5 L494.1,111.4 L505.9,94.6 L517.6,96.4 L529.4,110.1 L541.2,80.6 L552.9,98.9 L564.7,86.3 L576.5,107.0 L588.2,100.5 L600.0,71.5 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,117.2 L176.5,34.4 L188.2,59.7 L200.0,64.1 L211.8,85.0 L223.5,42.2 L235.3,46.6 L247.1,4.0 L258.8,80.6 L270.6,68.8 L282.4,27.0 L294.1,88.5 L305.9,79.7 L317.6,91.5 L329.4,86.7 L341.2,76.7 L352.9,96.2 L364.7,81.3 L376.5,41.0 L388.2,40.6 L400.0,70.7 L411.8,85.1 L423.5,41.3 L435.3,79.4 L447.1,64.5 L458.8,93.7 L470.6,81.4 L482.4,109.5 L494.1,111.4 L505.9,94.6 L517.6,96.4 L529.4,110.1 L541.2,80.6 L552.9,98.9 L564.7,86.3 L576.5,107.0 L588.2,100.5 L600.0,71.5" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>88 releases</b> in 8 months &middot; latest <b>2026.11.25.1</b>, Nov 25, 2026 &middot; last commit Dec 3, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -96,9 +97,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Same GitHub owner<small>adamtheturtle</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-section-include">sphinx-section-include</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-hackerrank">sphinx-hackerrank</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-jinja-variants">sphinx-jinja-variants</a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/docutils">docutils</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>adamtheturtle</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-section-include">sphinx-section-include</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-hackerrank">sphinx-hackerrank</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-jinja-variants">sphinx-jinja-variants</a></dd></div>    </dl>
   </section>
 
 

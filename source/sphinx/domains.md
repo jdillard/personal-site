@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Sphinx Domains for Other Languages"
-description: "The 32 Sphinx Domains for Other Languages on PyPI, ranked by downloads and recent releases."
+description: "The 28 Sphinx Domains for Other Languages on PyPI, ranked by downloads and recent releases."
 permalink: /sphinx/domains
 js_includes:
   - sphinxWeekly.js
@@ -34,6 +34,7 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">993.9k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads of the 5 most downloaded packages: sphinxcontrib-httpdomain, sphinxcontrib-chapeldomain, sphinx-js, sphinxcontrib-phpdomain, sphinxcontrib-moderncmakedomain.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,23.9 L11.8,26.3 L23.5,28.1 L35.3,28.7 L47.1,28.9 L58.8,22.6 L70.6,24.2 L82.4,53.7 L94.1,73.1 L105.9,61.7 L117.6,32.9 L129.4,13.4 L141.2,20.0 L152.9,19.9 L164.7,4.0 L176.5,38.1 L188.2,41.7 L200.0,28.0 L211.8,33.1 L223.5,30.1 L235.3,32.4 L247.1,38.4 L258.8,30.1 L270.6,20.6 L282.4,10.0 L294.1,10.4 L305.9,17.7 L317.6,23.6 L329.4,13.2 L341.2,14.3 L352.9,19.0 L364.7,26.0 L376.5,23.9 L388.2,31.3 L400.0,31.2 L411.8,35.7 L423.5,37.5 L435.3,42.3 L447.1,88.0 L458.8,100.4 L470.6,99.3 L482.4,97.7 L494.1,100.6 L505.9,99.4 L517.6,102.3 L529.4,105.3 L541.2,103.5 L552.9,103.8 L564.7,104.3 L576.5,105.7 L588.2,104.1 L600.0,101.9 L600,120 L0,120 Z" style="display: none"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,23.9 L11.8,26.3 L23.5,28.1 L35.3,28.7 L47.1,28.9 L58.8,22.6 L70.6,24.2 L82.4,53.7 L94.1,73.1 L105.9,61.7 L117.6,32.9 L129.4,13.4 L141.2,20.0 L152.9,19.9 L164.7,4.0 L176.5,38.1 L188.2,41.7 L200.0,28.0 L211.8,33.1 L223.5,30.1 L235.3,32.4 L247.1,38.4 L258.8,30.1 L270.6,20.6 L282.4,10.0 L294.1,10.4 L305.9,17.7 L317.6,23.6 L329.4,13.2 L341.2,14.3 L352.9,19.0 L364.7,26.0 L376.5,23.9 L388.2,31.3 L400.0,31.2 L411.8,35.7 L423.5,37.5 L435.3,42.3 L447.1,88.0 L458.8,100.4 L470.6,99.3 L482.4,97.7 L494.1,100.6 L505.9,99.4 L517.6,102.3 L529.4,105.3 L541.2,103.5 L552.9,103.8 L564.7,104.3 L576.5,105.7 L588.2,104.1 L600.0,101.9" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,119.8 L11.8,119.8 L23.5,119.8 L35.3,120.0 L47.1,120.0 L58.8,119.9 L70.6,119.9 L82.4,119.8 L94.1,119.7 L105.9,119.3 L117.6,118.5 L129.4,118.9 L141.2,119.0 L152.9,118.7 L164.7,118.5 L176.5,119.0 L188.2,119.0 L200.0,119.5 L211.8,119.2 L223.5,119.3 L235.3,119.6 L247.1,119.7 L258.8,119.7 L270.6,119.7 L282.4,119.8 L294.1,119.8 L305.9,119.8 L317.6,119.9 L329.4,119.9 L341.2,119.9 L352.9,119.8 L364.7,119.8 L376.5,119.7 L388.2,118.7 L400.0,118.9 L411.8,119.0 L423.5,118.9 L435.3,118.2 L447.1,118.9 L458.8,119.1 L470.6,119.6 L482.4,119.5 L494.1,119.6 L505.9,119.3 L517.6,119.3 L529.4,119.3 L541.2,118.8 L552.9,119.1 L564.7,119.3 L576.5,119.3 L588.2,119.0 L600.0,119.1" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,119.4 L11.8,119.4 L23.5,119.4 L35.3,119.7 L47.1,119.8 L58.8,119.4 L70.6,119.4 L82.4,119.5 L94.1,119.5 L105.9,119.6 L117.6,119.4 L129.4,119.4 L141.2,119.4 L152.9,119.4 L164.7,119.4 L176.5,119.5 L188.2,119.3 L200.0,119.3 L211.8,119.4 L223.5,119.0 L235.3,119.2 L247.1,119.2 L258.8,119.3 L270.6,119.4 L282.4,119.3 L294.1,119.4 L305.9,119.4 L317.6,119.4 L329.4,119.3 L341.2,119.3 L352.9,119.3 L364.7,119.4 L376.5,119.3 L388.2,119.3 L400.0,119.3 L411.8,119.3 L423.5,119.5 L435.3,119.4 L447.1,119.6 L458.8,119.6 L470.6,119.6 L482.4,119.6 L494.1,119.4 L505.9,119.5 L517.6,119.4 L529.4,119.5 L541.2,119.5 L552.9,119.4 L564.7,119.4 L576.5,119.4 L588.2,119.4 L600.0,119.3" vector-effect="non-scaling-stroke"/>
@@ -46,7 +47,7 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">Top 10 of 32 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=domains">see all in the explorer</a></p>
+  <p class="sphinx-count">Top 10 of 28 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=domains">see all in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">

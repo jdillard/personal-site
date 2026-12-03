@@ -23,7 +23,7 @@ js_includes:
 
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#537 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#497 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>1</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -72,14 +72,15 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">215</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 215 the week of Mar 8, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,68.7 L11.8,101.1 L23.5,79.0 L35.3,103.3 L47.1,103.3 L58.8,77.4 L70.6,103.8 L82.4,100.0 L94.1,55.3 L105.9,76.3 L117.6,76.8 L129.4,103.3 L141.2,105.4 L152.9,110.8 L164.7,4.0 L176.5,64.4 L188.2,104.4 L200.0,90.9 L211.8,82.8 L223.5,89.2 L235.3,52.6 L247.1,86.0 L258.8,77.4 L270.6,67.7 L282.4,68.2 L294.1,60.1 L305.9,54.7 L317.6,84.4 L329.4,98.4 L341.2,50.4 L352.9,101.7 L364.7,100.6 L376.5,101.1 L388.2,84.9 L400.0,108.1 L411.8,104.9 L423.5,89.2 L435.3,87.6 L447.1,94.6 L458.8,110.8 L470.6,95.7 L482.4,102.7 L494.1,104.4 L505.9,99.0 L517.6,87.6 L529.4,110.3 L541.2,71.4 L552.9,106.5 L564.7,116.2 L576.5,106.5 L588.2,86.5 L600.0,91.9 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,68.7 L11.8,101.1 L23.5,79.0 L35.3,103.3 L47.1,103.3 L58.8,77.4 L70.6,103.8 L82.4,100.0 L94.1,55.3 L105.9,76.3 L117.6,76.8 L129.4,103.3 L141.2,105.4 L152.9,110.8 L164.7,4.0 L176.5,64.4 L188.2,104.4 L200.0,90.9 L211.8,82.8 L223.5,89.2 L235.3,52.6 L247.1,86.0 L258.8,77.4 L270.6,67.7 L282.4,68.2 L294.1,60.1 L305.9,54.7 L317.6,84.4 L329.4,98.4 L341.2,50.4 L352.9,101.7 L364.7,100.6 L376.5,101.1 L388.2,84.9 L400.0,108.1 L411.8,104.9 L423.5,89.2 L435.3,87.6 L447.1,94.6 L458.8,110.8 L470.6,95.7 L482.4,102.7 L494.1,104.4 L505.9,99.0 L517.6,87.6 L529.4,110.3 L541.2,71.4 L552.9,106.5 L564.7,116.2 L576.5,106.5 L588.2,86.5 L600.0,91.9" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,68.7 L11.8,101.1 L23.5,79.0 L35.3,103.3 L47.1,103.3 L58.8,77.4 L70.6,103.8 L82.4,100.0 L94.1,55.3 L105.9,76.3 L117.6,76.8 L129.4,103.3 L141.2,105.4 L152.9,110.8 L164.7,4.0 L176.5,64.4 L188.2,104.4 L200.0,90.9 L211.8,82.8 L223.5,89.2 L235.3,52.6 L247.1,86.0 L258.8,77.4 L270.6,67.7 L282.4,68.2 L294.1,60.1 L305.9,54.7 L317.6,84.4 L329.4,98.4 L341.2,50.4 L352.9,101.7 L364.7,100.6 L376.5,101.1 L388.2,84.9 L400.0,108.1 L411.8,104.9 L423.5,89.2 L435.3,87.6 L447.1,94.6 L458.8,110.8 L470.6,95.7 L482.4,102.7 L494.1,104.4 L505.9,99.0 L517.6,87.6 L529.4,110.3 L541.2,71.4 L552.9,106.5 L564.7,116.2 L576.5,106.5 L588.2,86.5 L600.0,91.9 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,68.7 L11.8,101.1 L23.5,79.0 L35.3,103.3 L47.1,103.3 L58.8,77.4 L70.6,103.8 L82.4,100.0 L94.1,55.3 L105.9,76.3 L117.6,76.8 L129.4,103.3 L141.2,105.4 L152.9,110.8 L164.7,4.0 L176.5,64.4 L188.2,104.4 L200.0,90.9 L211.8,82.8 L223.5,89.2 L235.3,52.6 L247.1,86.0 L258.8,77.4 L270.6,67.7 L282.4,68.2 L294.1,60.1 L305.9,54.7 L317.6,84.4 L329.4,98.4 L341.2,50.4 L352.9,101.7 L364.7,100.6 L376.5,101.1 L388.2,84.9 L400.0,108.1 L411.8,104.9 L423.5,89.2 L435.3,87.6 L447.1,94.6 L458.8,110.8 L470.6,95.7 L482.4,102.7 L494.1,104.4 L505.9,99.0 L517.6,87.6 L529.4,110.3 L541.2,71.4 L552.9,106.5 L564.7,116.2 L576.5,106.5 L588.2,86.5 L600.0,91.9" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>5 releases</b> over 4 years &middot; latest <b>0.3.1</b>, Jun 16, 2024</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>

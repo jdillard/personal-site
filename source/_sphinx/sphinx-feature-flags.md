@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/unidocs1/sphinx_feature_flags/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/unidocs1/sphinx_feature_flags/pulls" rel="noopener">PRs</a> &middot; 0 <a class="fancy-link" href="https://github.com/unidocs1/sphinx_feature_flags/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#403 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#403 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>4</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -72,14 +72,15 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">137</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 137 the week of Jun 21, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,74.3 L11.8,70.9 L23.5,59.9 L35.3,103.9 L47.1,102.2 L58.8,76.0 L70.6,103.9 L82.4,89.5 L94.1,113.2 L105.9,54.8 L117.6,48.9 L129.4,97.1 L141.2,98.0 L152.9,108.1 L164.7,105.6 L176.5,30.2 L188.2,91.2 L200.0,93.8 L211.8,94.6 L223.5,79.4 L235.3,35.3 L247.1,81.1 L258.8,26.0 L270.6,35.3 L282.4,65.0 L294.1,81.1 L305.9,37.0 L317.6,25.2 L329.4,25.2 L341.2,4.0 L352.9,54.0 L364.7,52.3 L376.5,92.1 L388.2,69.2 L400.0,103.1 L411.8,90.4 L423.5,89.5 L435.3,99.7 L447.1,89.5 L458.8,105.6 L470.6,93.8 L482.4,103.9 L494.1,102.2 L505.9,86.1 L517.6,74.3 L529.4,92.9 L541.2,37.9 L552.9,109.0 L564.7,103.1 L576.5,103.9 L588.2,67.5 L600.0,58.2 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,74.3 L11.8,70.9 L23.5,59.9 L35.3,103.9 L47.1,102.2 L58.8,76.0 L70.6,103.9 L82.4,89.5 L94.1,113.2 L105.9,54.8 L117.6,48.9 L129.4,97.1 L141.2,98.0 L152.9,108.1 L164.7,105.6 L176.5,30.2 L188.2,91.2 L200.0,93.8 L211.8,94.6 L223.5,79.4 L235.3,35.3 L247.1,81.1 L258.8,26.0 L270.6,35.3 L282.4,65.0 L294.1,81.1 L305.9,37.0 L317.6,25.2 L329.4,25.2 L341.2,4.0 L352.9,54.0 L364.7,52.3 L376.5,92.1 L388.2,69.2 L400.0,103.1 L411.8,90.4 L423.5,89.5 L435.3,99.7 L447.1,89.5 L458.8,105.6 L470.6,93.8 L482.4,103.9 L494.1,102.2 L505.9,86.1 L517.6,74.3 L529.4,92.9 L541.2,37.9 L552.9,109.0 L564.7,103.1 L576.5,103.9 L588.2,67.5 L600.0,58.2" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,74.3 L11.8,70.9 L23.5,59.9 L35.3,103.9 L47.1,102.2 L58.8,76.0 L70.6,103.9 L82.4,89.5 L94.1,113.2 L105.9,54.8 L117.6,48.9 L129.4,97.1 L141.2,98.0 L152.9,108.1 L164.7,105.6 L176.5,30.2 L188.2,91.2 L200.0,93.8 L211.8,94.6 L223.5,79.4 L235.3,35.3 L247.1,81.1 L258.8,26.0 L270.6,35.3 L282.4,65.0 L294.1,81.1 L305.9,37.0 L317.6,25.2 L329.4,25.2 L341.2,4.0 L352.9,54.0 L364.7,52.3 L376.5,92.1 L388.2,69.2 L400.0,103.1 L411.8,90.4 L423.5,89.5 L435.3,99.7 L447.1,89.5 L458.8,105.6 L470.6,93.8 L482.4,103.9 L494.1,102.2 L505.9,86.1 L517.6,74.3 L529.4,92.9 L541.2,37.9 L552.9,109.0 L564.7,103.1 L576.5,103.9 L588.2,67.5 L600.0,58.2 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,74.3 L11.8,70.9 L23.5,59.9 L35.3,103.9 L47.1,102.2 L58.8,76.0 L70.6,103.9 L82.4,89.5 L94.1,113.2 L105.9,54.8 L117.6,48.9 L129.4,97.1 L141.2,98.0 L152.9,108.1 L164.7,105.6 L176.5,30.2 L188.2,91.2 L200.0,93.8 L211.8,94.6 L223.5,79.4 L235.3,35.3 L247.1,81.1 L258.8,26.0 L270.6,35.3 L282.4,65.0 L294.1,81.1 L305.9,37.0 L317.6,25.2 L329.4,25.2 L341.2,4.0 L352.9,54.0 L364.7,52.3 L376.5,92.1 L388.2,69.2 L400.0,103.1 L411.8,90.4 L423.5,89.5 L435.3,99.7 L447.1,89.5 L458.8,105.6 L470.6,93.8 L482.4,103.9 L494.1,102.2 L505.9,86.1 L517.6,74.3 L529.4,92.9 L541.2,37.9 L552.9,109.0 L564.7,103.1 L576.5,103.9 L588.2,67.5 L600.0,58.2" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>5 releases</b> over 1 year &middot; latest <b>1.0.9</b>, Jan 3, 2025 &middot; last commit Jan 3, 2025</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -96,9 +97,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Same GitHub owner<small>unidocs1</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-openapi">sphinx-openapi</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-repo-manager">sphinx-repo-manager</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-image-min">sphinx-image-min</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-algolia-crawler">sphinx-algolia-crawler</a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Same GitHub owner<small>unidocs1</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-openapi">sphinx-openapi</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-repo-manager">sphinx-repo-manager</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-image-min">sphinx-image-min</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+1 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sphinx-algolia-crawler">sphinx-algolia-crawler</a></span></dd></div>    </dl>
   </section>
 
 

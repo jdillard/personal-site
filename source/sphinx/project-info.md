@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Sphinx Extensions for Changelogs and Project Info"
-description: "The 29 Sphinx Extensions for Changelogs and Project Info on PyPI, ranked by downloads and recent releases."
+description: "The 24 Sphinx Extensions for Changelogs and Project Info on PyPI, ranked by downloads and recent releases."
 permalink: /sphinx/project-info
 js_includes:
   - sphinxWeekly.js
@@ -34,6 +34,7 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">165.9k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads of the 5 most downloaded packages: sphinx-last-updated-by-git, sphinx-issues, sphinx-multiversion, sphinxcontrib-towncrier, sphinxcontrib-log-cabinet.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,72.4 L11.8,71.5 L23.5,72.8 L35.3,96.0 L47.1,100.8 L58.8,82.5 L70.6,81.1 L82.4,77.5 L94.1,72.3 L105.9,66.8 L117.6,69.5 L129.4,72.9 L141.2,69.0 L152.9,62.8 L164.7,56.6 L176.5,52.7 L188.2,47.9 L200.0,52.6 L211.8,61.1 L223.5,42.1 L235.3,34.3 L247.1,37.4 L258.8,24.8 L270.6,4.0 L282.4,37.4 L294.1,44.7 L305.9,35.8 L317.6,24.3 L329.4,24.1 L341.2,25.1 L352.9,39.5 L364.7,33.8 L376.5,40.0 L388.2,27.8 L400.0,22.8 L411.8,29.3 L423.5,17.8 L435.3,10.4 L447.1,57.0 L458.8,62.1 L470.6,65.5 L482.4,60.1 L494.1,63.2 L505.9,56.6 L517.6,54.0 L529.4,40.9 L541.2,47.1 L552.9,45.0 L564.7,47.4 L576.5,45.5 L588.2,33.0 L600.0,45.6 L600,120 L0,120 Z" style="display: none"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,72.4 L11.8,71.5 L23.5,72.8 L35.3,96.0 L47.1,100.8 L58.8,82.5 L70.6,81.1 L82.4,77.5 L94.1,72.3 L105.9,66.8 L117.6,69.5 L129.4,72.9 L141.2,69.0 L152.9,62.8 L164.7,56.6 L176.5,52.7 L188.2,47.9 L200.0,52.6 L211.8,61.1 L223.5,42.1 L235.3,34.3 L247.1,37.4 L258.8,24.8 L270.6,4.0 L282.4,37.4 L294.1,44.7 L305.9,35.8 L317.6,24.3 L329.4,24.1 L341.2,25.1 L352.9,39.5 L364.7,33.8 L376.5,40.0 L388.2,27.8 L400.0,22.8 L411.8,29.3 L423.5,17.8 L435.3,10.4 L447.1,57.0 L458.8,62.1 L470.6,65.5 L482.4,60.1 L494.1,63.2 L505.9,56.6 L517.6,54.0 L529.4,40.9 L541.2,47.1 L552.9,45.0 L564.7,47.4 L576.5,45.5 L588.2,33.0 L600.0,45.6" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,97.6 L11.8,99.7 L23.5,99.7 L35.3,107.3 L47.1,107.9 L58.8,102.2 L70.6,100.4 L82.4,97.9 L94.1,99.9 L105.9,97.9 L117.6,95.8 L129.4,89.7 L141.2,89.5 L152.9,90.8 L164.7,90.8 L176.5,91.9 L188.2,93.9 L200.0,96.4 L211.8,94.2 L223.5,83.9 L235.3,86.7 L247.1,92.7 L258.8,93.2 L270.6,90.4 L282.4,92.1 L294.1,94.6 L305.9,94.8 L317.6,87.4 L329.4,84.0 L341.2,90.7 L352.9,81.5 L364.7,85.0 L376.5,88.5 L388.2,82.3 L400.0,79.2 L411.8,81.5 L423.5,88.9 L435.3,83.2 L447.1,90.3 L458.8,86.3 L470.6,90.7 L482.4,101.5 L494.1,98.5 L505.9,94.7 L517.6,97.1 L529.4,95.9 L541.2,87.0 L552.9,92.2 L564.7,95.1 L576.5,90.5 L588.2,89.5 L600.0,85.4" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,94.2 L11.8,98.0 L23.5,95.2 L35.3,110.3 L47.1,109.8 L58.8,93.5 L70.6,92.4 L82.4,90.2 L94.1,84.9 L105.9,89.9 L117.6,81.9 L129.4,87.7 L141.2,70.9 L152.9,83.6 L164.7,78.7 L176.5,80.7 L188.2,82.6 L200.0,78.2 L211.8,80.2 L223.5,77.9 L235.3,81.2 L247.1,81.6 L258.8,80.5 L270.6,86.4 L282.4,71.7 L294.1,83.9 L305.9,83.4 L317.6,89.0 L329.4,91.9 L341.2,92.7 L352.9,96.3 L364.7,96.6 L376.5,93.9 L388.2,92.0 L400.0,92.9 L411.8,84.9 L423.5,83.7 L435.3,80.3 L447.1,100.9 L458.8,106.6 L470.6,105.8 L482.4,107.0 L494.1,106.0 L505.9,104.3 L517.6,105.6 L529.4,106.1 L541.2,106.0 L552.9,104.6 L564.7,103.6 L576.5,100.7 L588.2,105.6 L600.0,106.0" vector-effect="non-scaling-stroke"/>
@@ -46,7 +47,7 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">Top 10 of 29 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=project-info">see all in the explorer</a></p>
+  <p class="sphinx-count">Top 10 of 24 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=project-info">see all in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">

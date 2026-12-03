@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 20 <a class="fancy-link" href="https://github.com/melexis/sphinx-traceability-extension/issues" rel="noopener">issues</a> &middot; 2 <a class="fancy-link" href="https://github.com/melexis/sphinx-traceability-extension/pulls" rel="noopener">PRs</a> &middot; 8 <a class="fancy-link" href="https://github.com/melexis/sphinx-traceability-extension/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#123 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#123 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>7</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -68,18 +68,19 @@ js_includes:
 
   <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:2449,&#34;series&#34;:[{&#34;name&#34;:&#34;mlx.traceability&#34;,&#34;counts&#34;:[1053,1410,905,810,675,819,1396,775,972,1674,1178,1005,742,576,1721,1015,532,1127,1336,2449,1323,899,869,1277,1082,741,710,1323,826,897,834,381,1641,853,329,955,1239,1933,735,888,881,655,752,789,969,1036,1362,559,876,659,803,2099],&#34;color&#34;:1},{&#34;name&#34;:&#34;mlx.coverity&#34;,&#34;counts&#34;:[149,223,126,219,129,192,83,123,116,231,290,123,55,36,104,187,14,185,124,372,177,154,115,215,178,111,185,171,140,105,131,107,265,113,18,183,174,211,112,167,130,37,85,86,185,156,263,31,105,40,80,379],&#34;color&#34;:2},{&#34;name&#34;:&#34;mlx.jira-traceability&#34;,&#34;counts&#34;:[93,133,70,79,68,109,106,60,90,108,152,54,45,25,75,76,310,110,98,188,109,73,81,112,100,64,148,214,115,77,64,58,169,46,9,111,67,121,85,92,64,22,56,71,94,112,143,50,47,36,58,188],&#34;color&#34;:3}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select a name to show or hide its line</span>
+    <span class="avy-map-tip">Select dependents to compare</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
       <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide mlx.traceability"><span class="sphinx-chart-swatch sphinx-trend-1"></span> mlx.traceability</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1,2" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1,2" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">2.4k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 2.4k the week of Apr 12, 2026. Also shows weekly downloads of packages that use it: mlx.coverity, mlx.jira-traceability.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,70.1 L11.8,53.2 L23.5,77.1 L35.3,81.6 L47.1,88.0 L58.8,81.2 L70.6,53.9 L82.4,83.3 L94.1,74.0 L105.9,40.7 L117.6,64.2 L129.4,72.4 L141.2,84.9 L152.9,92.7 L164.7,38.5 L176.5,71.9 L188.2,94.8 L200.0,66.6 L211.8,56.7 L223.5,4.0 L235.3,57.3 L247.1,77.4 L258.8,78.8 L270.6,59.5 L282.4,68.7 L294.1,84.9 L305.9,86.4 L317.6,57.3 L329.4,80.9 L341.2,77.5 L352.9,80.5 L364.7,102.0 L376.5,42.3 L388.2,79.6 L400.0,104.4 L411.8,74.8 L423.5,61.3 L435.3,28.4 L447.1,85.2 L458.8,77.9 L470.6,78.3 L482.4,89.0 L494.1,84.4 L505.9,82.6 L517.6,74.1 L529.4,70.9 L541.2,55.5 L552.9,93.5 L564.7,78.5 L576.5,88.8 L588.2,82.0 L600.0,20.6 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,70.1 L11.8,53.2 L23.5,77.1 L35.3,81.6 L47.1,88.0 L58.8,81.2 L70.6,53.9 L82.4,83.3 L94.1,74.0 L105.9,40.7 L117.6,64.2 L129.4,72.4 L141.2,84.9 L152.9,92.7 L164.7,38.5 L176.5,71.9 L188.2,94.8 L200.0,66.6 L211.8,56.7 L223.5,4.0 L235.3,57.3 L247.1,77.4 L258.8,78.8 L270.6,59.5 L282.4,68.7 L294.1,84.9 L305.9,86.4 L317.6,57.3 L329.4,80.9 L341.2,77.5 L352.9,80.5 L364.7,102.0 L376.5,42.3 L388.2,79.6 L400.0,104.4 L411.8,74.8 L423.5,61.3 L435.3,28.4 L447.1,85.2 L458.8,77.9 L470.6,78.3 L482.4,89.0 L494.1,84.4 L505.9,82.6 L517.6,74.1 L529.4,70.9 L541.2,55.5 L552.9,93.5 L564.7,78.5 L576.5,88.8 L588.2,82.0 L600.0,20.6" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,112.9 L11.8,109.4 L23.5,114.0 L35.3,109.6 L47.1,113.9 L58.8,110.9 L70.6,116.1 L82.4,114.2 L94.1,114.5 L105.9,109.1 L117.6,106.3 L129.4,114.2 L141.2,117.4 L152.9,118.3 L164.7,115.1 L176.5,111.1 L188.2,119.3 L200.0,111.2 L211.8,114.1 L223.5,102.4 L235.3,111.6 L247.1,112.7 L258.8,114.6 L270.6,109.8 L282.4,111.6 L294.1,114.7 L305.9,111.2 L317.6,111.9 L329.4,113.4 L341.2,115.0 L352.9,113.8 L364.7,114.9 L376.5,107.4 L388.2,114.6 L400.0,119.1 L411.8,111.3 L423.5,111.8 L435.3,110.0 L447.1,114.7 L458.8,112.1 L470.6,113.8 L482.4,118.2 L494.1,116.0 L505.9,115.9 L517.6,111.2 L529.4,112.6 L541.2,107.5 L552.9,118.5 L564.7,115.0 L576.5,118.1 L588.2,116.2 L600.0,102.0" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,115.6 L11.8,113.7 L23.5,116.7 L35.3,116.3 L47.1,116.8 L58.8,114.8 L70.6,115.0 L82.4,117.2 L94.1,115.7 L105.9,114.9 L117.6,112.8 L129.4,117.4 L141.2,117.9 L152.9,118.8 L164.7,116.4 L176.5,116.4 L188.2,105.3 L200.0,114.8 L211.8,115.4 L223.5,111.1 L235.3,114.8 L247.1,116.5 L258.8,116.2 L270.6,114.7 L282.4,115.3 L294.1,117.0 L305.9,113.0 L317.6,109.9 L329.4,114.6 L341.2,116.4 L352.9,117.0 L364.7,117.3 L376.5,112.0 L388.2,117.8 L400.0,119.6 L411.8,114.7 L423.5,116.8 L435.3,114.3 L447.1,116.0 L458.8,115.6 L470.6,117.0 L482.4,119.0 L494.1,117.3 L505.9,116.6 L517.6,115.5 L529.4,114.7 L541.2,113.2 L552.9,117.6 L564.7,117.8 L576.5,118.3 L588.2,117.3 L600.0,111.1" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,112.9 L11.8,109.4 L23.5,114.0 L35.3,109.6 L47.1,113.9 L58.8,110.9 L70.6,116.1 L82.4,114.2 L94.1,114.5 L105.9,109.1 L117.6,106.3 L129.4,114.2 L141.2,117.4 L152.9,118.3 L164.7,115.1 L176.5,111.1 L188.2,119.3 L200.0,111.2 L211.8,114.1 L223.5,102.4 L235.3,111.6 L247.1,112.7 L258.8,114.6 L270.6,109.8 L282.4,111.6 L294.1,114.7 L305.9,111.2 L317.6,111.9 L329.4,113.4 L341.2,115.0 L352.9,113.8 L364.7,114.9 L376.5,107.4 L388.2,114.6 L400.0,119.1 L411.8,111.3 L423.5,111.8 L435.3,110.0 L447.1,114.7 L458.8,112.1 L470.6,113.8 L482.4,118.2 L494.1,116.0 L505.9,115.9 L517.6,111.2 L529.4,112.6 L541.2,107.5 L552.9,118.5 L564.7,115.0 L576.5,118.1 L588.2,116.2 L600.0,102.0" vector-effect="non-scaling-stroke" style="display: none"/>
+        <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,115.6 L11.8,113.7 L23.5,116.7 L35.3,116.3 L47.1,116.8 L58.8,114.8 L70.6,115.0 L82.4,117.2 L94.1,115.7 L105.9,114.9 L117.6,112.8 L129.4,117.4 L141.2,117.9 L152.9,118.8 L164.7,116.4 L176.5,116.4 L188.2,105.3 L200.0,114.8 L211.8,115.4 L223.5,111.1 L235.3,114.8 L247.1,116.5 L258.8,116.2 L270.6,114.7 L282.4,115.3 L294.1,117.0 L305.9,113.0 L317.6,109.9 L329.4,114.6 L341.2,116.4 L352.9,117.0 L364.7,117.3 L376.5,112.0 L388.2,117.8 L400.0,119.6 L411.8,114.7 L423.5,116.8 L435.3,114.3 L447.1,116.0 L458.8,115.6 L470.6,117.0 L482.4,119.0 L494.1,117.3 L505.9,116.6 L517.6,115.5 L529.4,114.7 L541.2,113.2 L552.9,117.6 L564.7,117.8 L576.5,118.3 L588.2,117.3 L600.0,111.1" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
@@ -89,11 +90,11 @@ js_includes:
         its downloads come from people who installed something else.</p>
       <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
         direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to hide its lines and rescale the chart.</p>
+        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
 </div></details>  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>113 releases</b> over 9 years &middot; latest <b>11.8.3</b>, Feb 24, 2026 &middot; last commit Oct 26, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -110,9 +111,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-jquery">sphinxcontrib-jquery</a></dd></div><div class="sphinx-related-row"><dt>Used by<small>2 packages, most downloaded first</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/mlx-coverity">mlx.coverity <small title="downloads in the last 30 days">688</small></a>  <a class="sphinx-related-chip" href="/sphinx/mlx-jira-traceability">mlx.jira-traceability <small title="downloads in the last 30 days">384</small></a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>melexis</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/mlx-jira-traceability">mlx.jira-traceability</a>  <a class="sphinx-related-chip" href="/sphinx/mlx-treemap">mlx.treemap</a>  <a class="sphinx-related-chip" href="/sphinx/mlx-coverity">mlx.coverity</a>  <a class="sphinx-related-chip" href="/sphinx/mlx-json-to-mako">mlx.json-to-mako</a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-jquery">sphinxcontrib-jquery</a>  <a class="sphinx-related-chip" href="/sphinx/requests">requests</a>  <a class="sphinx-related-chip" href="/sphinx/docutils">docutils</a></dd></div><div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/mlx-coverity">mlx.coverity</a>  <a class="sphinx-related-chip" href="/sphinx/mlx-jira-traceability">mlx.jira-traceability</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>melexis</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/mlx-jira-traceability">mlx.jira-traceability</a>  <a class="sphinx-related-chip" href="/sphinx/mlx-treemap">mlx.treemap</a>  <a class="sphinx-related-chip" href="/sphinx/mlx-coverity">mlx.coverity</a></dd></div>    </dl>
   </section>
 
 

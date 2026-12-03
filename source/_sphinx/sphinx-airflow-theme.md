@@ -20,10 +20,10 @@ js_includes:
 <p class="sphinx-lede">Airflow theme for Sphinx</p><p class="sphinx-chips sphinx-chips-center sphinx-head-chips"><a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes">Themes</a></p>  <div class="sphinx-head-links">
 <a class="sphinx-head-link" href="https://github.com/apache/airflow-site/tree/aip-11" target="_blank" rel="noopener">Docs</a><a class="sphinx-head-link" href="https://github.com/apache/airflow-site" target="_blank" rel="noopener">Source</a>    <a class="sphinx-head-link" href="https://pypi.org/project/sphinx-airflow-theme/" target="_blank" rel="noopener">PyPI</a>
   </div>
-<p class="sphinx-head-github">GitHub: 1 <a class="fancy-link" href="https://github.com/apache/airflow-site/issues" rel="noopener">issue</a> &middot; 1 <a class="fancy-link" href="https://github.com/apache/airflow-site/pulls" rel="noopener">PR</a> &middot; 450 <a class="fancy-link" href="https://github.com/apache/airflow-site/forks" rel="noopener">forks</a></p>
+<p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/apache/airflow-site/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/apache/airflow-site/pulls" rel="noopener">PRs</a> &middot; 450 <a class="fancy-link" href="https://github.com/apache/airflow-site/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#18 of 196 themes</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#18 of 157 themes</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>8</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -72,14 +72,15 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">9.2k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 9.2k the week of May 17, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,61.4 L11.8,70.3 L23.5,70.0 L35.3,77.8 L47.1,76.7 L58.8,72.4 L70.6,71.2 L82.4,71.6 L94.1,75.9 L105.9,69.1 L117.6,48.2 L129.4,78.9 L141.2,66.9 L152.9,23.3 L164.7,38.1 L176.5,47.0 L188.2,56.4 L200.0,42.1 L211.8,15.9 L223.5,57.7 L235.3,58.9 L247.1,28.6 L258.8,20.2 L270.6,23.2 L282.4,4.0 L294.1,24.0 L305.9,22.1 L317.6,36.7 L329.4,12.1 L341.2,7.8 L352.9,26.7 L364.7,39.5 L376.5,69.5 L388.2,85.4 L400.0,83.5 L411.8,94.9 L423.5,71.4 L435.3,34.8 L447.1,79.4 L458.8,92.6 L470.6,80.9 L482.4,84.6 L494.1,92.8 L505.9,95.8 L517.6,97.1 L529.4,92.8 L541.2,84.3 L552.9,86.4 L564.7,95.2 L576.5,89.1 L588.2,82.1 L600.0,83.6 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,61.4 L11.8,70.3 L23.5,70.0 L35.3,77.8 L47.1,76.7 L58.8,72.4 L70.6,71.2 L82.4,71.6 L94.1,75.9 L105.9,69.1 L117.6,48.2 L129.4,78.9 L141.2,66.9 L152.9,23.3 L164.7,38.1 L176.5,47.0 L188.2,56.4 L200.0,42.1 L211.8,15.9 L223.5,57.7 L235.3,58.9 L247.1,28.6 L258.8,20.2 L270.6,23.2 L282.4,4.0 L294.1,24.0 L305.9,22.1 L317.6,36.7 L329.4,12.1 L341.2,7.8 L352.9,26.7 L364.7,39.5 L376.5,69.5 L388.2,85.4 L400.0,83.5 L411.8,94.9 L423.5,71.4 L435.3,34.8 L447.1,79.4 L458.8,92.6 L470.6,80.9 L482.4,84.6 L494.1,92.8 L505.9,95.8 L517.6,97.1 L529.4,92.8 L541.2,84.3 L552.9,86.4 L564.7,95.2 L576.5,89.1 L588.2,82.1 L600.0,83.6" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,61.4 L11.8,70.3 L23.5,70.0 L35.3,77.8 L47.1,76.7 L58.8,72.4 L70.6,71.2 L82.4,71.6 L94.1,75.9 L105.9,69.1 L117.6,48.2 L129.4,78.9 L141.2,66.9 L152.9,23.3 L164.7,38.1 L176.5,47.0 L188.2,56.4 L200.0,42.1 L211.8,15.9 L223.5,57.7 L235.3,58.9 L247.1,28.6 L258.8,20.2 L270.6,23.2 L282.4,4.0 L294.1,24.0 L305.9,22.1 L317.6,36.7 L329.4,12.1 L341.2,7.8 L352.9,26.7 L364.7,39.5 L376.5,69.5 L388.2,85.4 L400.0,83.5 L411.8,94.9 L423.5,71.4 L435.3,34.8 L447.1,79.4 L458.8,92.6 L470.6,80.9 L482.4,84.6 L494.1,92.8 L505.9,95.8 L517.6,97.1 L529.4,92.8 L541.2,84.3 L552.9,86.4 L564.7,95.2 L576.5,89.1 L588.2,82.1 L600.0,83.6 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,61.4 L11.8,70.3 L23.5,70.0 L35.3,77.8 L47.1,76.7 L58.8,72.4 L70.6,71.2 L82.4,71.6 L94.1,75.9 L105.9,69.1 L117.6,48.2 L129.4,78.9 L141.2,66.9 L152.9,23.3 L164.7,38.1 L176.5,47.0 L188.2,56.4 L200.0,42.1 L211.8,15.9 L223.5,57.7 L235.3,58.9 L247.1,28.6 L258.8,20.2 L270.6,23.2 L282.4,4.0 L294.1,24.0 L305.9,22.1 L317.6,36.7 L329.4,12.1 L341.2,7.8 L352.9,26.7 L364.7,39.5 L376.5,69.5 L388.2,85.4 L400.0,83.5 L411.8,94.9 L423.5,71.4 L435.3,34.8 L447.1,79.4 L458.8,92.6 L470.6,80.9 L482.4,84.6 L494.1,92.8 L505.9,95.8 L517.6,97.1 L529.4,92.8 L541.2,84.3 L552.9,86.4 L564.7,95.2 L576.5,89.1 L588.2,82.1 L600.0,83.6" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>14 releases</b> over 5 years &middot; latest <b>0.2.2</b>, Apr 24, 2025 &middot; last commit Dec 3, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>

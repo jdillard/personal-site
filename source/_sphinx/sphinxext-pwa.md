@@ -25,7 +25,7 @@ robots: noindex
 <p class="sphinx-head-github">GitHub: 4 <a class="fancy-link" href="https://github.com/wpilibsuite/sphinxext-pwa/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/wpilibsuite/sphinxext-pwa/pulls" rel="noopener">PRs</a> &middot; 3 <a class="fancy-link" href="https://github.com/wpilibsuite/sphinxext-pwa/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#568 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#502 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>1</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -74,14 +74,15 @@ robots: noindex
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">65</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 65 the week of May 31, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,84.3 L11.8,84.3 L23.5,80.7 L35.3,100.4 L47.1,105.7 L58.8,87.9 L70.6,98.6 L82.4,100.4 L94.1,107.5 L105.9,61.1 L117.6,32.6 L129.4,93.2 L141.2,89.7 L152.9,111.1 L164.7,100.4 L176.5,18.3 L188.2,96.8 L200.0,96.8 L211.8,77.2 L223.5,84.3 L235.3,34.3 L247.1,87.9 L258.8,52.2 L270.6,62.9 L282.4,91.4 L294.1,80.7 L305.9,4.0 L317.6,68.2 L329.4,84.3 L341.2,37.9 L352.9,71.8 L364.7,105.7 L376.5,95.0 L388.2,62.9 L400.0,103.9 L411.8,95.0 L423.5,89.7 L435.3,93.2 L447.1,73.6 L458.8,109.3 L470.6,98.6 L482.4,105.7 L494.1,107.5 L505.9,93.2 L517.6,70.0 L529.4,91.4 L541.2,73.6 L552.9,112.9 L564.7,109.3 L576.5,98.6 L588.2,75.4 L600.0,84.3 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,84.3 L11.8,84.3 L23.5,80.7 L35.3,100.4 L47.1,105.7 L58.8,87.9 L70.6,98.6 L82.4,100.4 L94.1,107.5 L105.9,61.1 L117.6,32.6 L129.4,93.2 L141.2,89.7 L152.9,111.1 L164.7,100.4 L176.5,18.3 L188.2,96.8 L200.0,96.8 L211.8,77.2 L223.5,84.3 L235.3,34.3 L247.1,87.9 L258.8,52.2 L270.6,62.9 L282.4,91.4 L294.1,80.7 L305.9,4.0 L317.6,68.2 L329.4,84.3 L341.2,37.9 L352.9,71.8 L364.7,105.7 L376.5,95.0 L388.2,62.9 L400.0,103.9 L411.8,95.0 L423.5,89.7 L435.3,93.2 L447.1,73.6 L458.8,109.3 L470.6,98.6 L482.4,105.7 L494.1,107.5 L505.9,93.2 L517.6,70.0 L529.4,91.4 L541.2,73.6 L552.9,112.9 L564.7,109.3 L576.5,98.6 L588.2,75.4 L600.0,84.3" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,84.3 L11.8,84.3 L23.5,80.7 L35.3,100.4 L47.1,105.7 L58.8,87.9 L70.6,98.6 L82.4,100.4 L94.1,107.5 L105.9,61.1 L117.6,32.6 L129.4,93.2 L141.2,89.7 L152.9,111.1 L164.7,100.4 L176.5,18.3 L188.2,96.8 L200.0,96.8 L211.8,77.2 L223.5,84.3 L235.3,34.3 L247.1,87.9 L258.8,52.2 L270.6,62.9 L282.4,91.4 L294.1,80.7 L305.9,4.0 L317.6,68.2 L329.4,84.3 L341.2,37.9 L352.9,71.8 L364.7,105.7 L376.5,95.0 L388.2,62.9 L400.0,103.9 L411.8,95.0 L423.5,89.7 L435.3,93.2 L447.1,73.6 L458.8,109.3 L470.6,98.6 L482.4,105.7 L494.1,107.5 L505.9,93.2 L517.6,70.0 L529.4,91.4 L541.2,73.6 L552.9,112.9 L564.7,109.3 L576.5,98.6 L588.2,75.4 L600.0,84.3 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,84.3 L11.8,84.3 L23.5,80.7 L35.3,100.4 L47.1,105.7 L58.8,87.9 L70.6,98.6 L82.4,100.4 L94.1,107.5 L105.9,61.1 L117.6,32.6 L129.4,93.2 L141.2,89.7 L152.9,111.1 L164.7,100.4 L176.5,18.3 L188.2,96.8 L200.0,96.8 L211.8,77.2 L223.5,84.3 L235.3,34.3 L247.1,87.9 L258.8,52.2 L270.6,62.9 L282.4,91.4 L294.1,80.7 L305.9,4.0 L317.6,68.2 L329.4,84.3 L341.2,37.9 L352.9,71.8 L364.7,105.7 L376.5,95.0 L388.2,62.9 L400.0,103.9 L411.8,95.0 L423.5,89.7 L435.3,93.2 L447.1,73.6 L458.8,109.3 L470.6,98.6 L482.4,105.7 L494.1,107.5 L505.9,93.2 L517.6,70.0 L529.4,91.4 L541.2,73.6 L552.9,112.9 L564.7,109.3 L576.5,98.6 L588.2,75.4 L600.0,84.3" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>2 releases</b> over 4 years &middot; latest <b>0.0.3a0</b>, Mar 19, 2022 &middot; last commit Mar 19, 2022</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -98,9 +99,9 @@ robots: noindex
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Same GitHub owner<small>wpilibsuite</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-remoteliteralinclude">sphinxext-remoteliteralinclude</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-photofinish">sphinxext-photofinish</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-delta">sphinxext-delta</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-toptranslators">sphinxext-toptranslators</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+1 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/ohnoyoudidnt">ohnoyoudidnt</a></span></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Same GitHub owner<small>wpilibsuite</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-remoteliteralinclude">sphinxext-remoteliteralinclude</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-photofinish">sphinxext-photofinish</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-delta">sphinxext-delta</a></dd></div>    </dl>
   </section>
 
 

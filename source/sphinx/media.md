@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Sphinx Extensions for Media, Math, and Icons"
-description: "The 68 Sphinx Extensions for Media, Math, and Icons on PyPI, ranked by downloads and recent releases."
+description: "The 51 Sphinx Extensions for Media, Math, and Icons on PyPI, ranked by downloads and recent releases."
 permalink: /sphinx/media
 js_includes:
   - sphinxWeekly.js
@@ -34,6 +34,7 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">180.6k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads of the 5 most downloaded packages: sphinxcontrib-video, sphinxcontrib-svg2pdfconverter, sphinxemoji, sphinxcontrib-youtube, sphinx-favicon.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,85.4 L11.8,89.4 L23.5,86.9 L35.3,96.3 L47.1,99.1 L58.8,88.2 L70.6,83.5 L82.4,81.8 L94.1,77.5 L105.9,75.4 L117.6,71.9 L129.4,73.9 L141.2,72.3 L152.9,76.0 L164.7,65.8 L176.5,58.3 L188.2,49.6 L200.0,52.5 L211.8,63.8 L223.5,63.4 L235.3,69.5 L247.1,62.2 L258.8,60.6 L270.6,66.3 L282.4,67.8 L294.1,71.5 L305.9,71.2 L317.6,69.8 L329.4,67.5 L341.2,64.1 L352.9,76.7 L364.7,71.1 L376.5,69.0 L388.2,76.1 L400.0,79.1 L411.8,82.8 L423.5,80.3 L435.3,85.0 L447.1,89.4 L458.8,94.4 L470.6,92.5 L482.4,88.7 L494.1,94.9 L505.9,90.4 L517.6,94.6 L529.4,92.2 L541.2,89.2 L552.9,89.5 L564.7,87.6 L576.5,92.7 L588.2,88.3 L600.0,84.5 L600,120 L0,120 Z" style="display: none"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,85.4 L11.8,89.4 L23.5,86.9 L35.3,96.3 L47.1,99.1 L58.8,88.2 L70.6,83.5 L82.4,81.8 L94.1,77.5 L105.9,75.4 L117.6,71.9 L129.4,73.9 L141.2,72.3 L152.9,76.0 L164.7,65.8 L176.5,58.3 L188.2,49.6 L200.0,52.5 L211.8,63.8 L223.5,63.4 L235.3,69.5 L247.1,62.2 L258.8,60.6 L270.6,66.3 L282.4,67.8 L294.1,71.5 L305.9,71.2 L317.6,69.8 L329.4,67.5 L341.2,64.1 L352.9,76.7 L364.7,71.1 L376.5,69.0 L388.2,76.1 L400.0,79.1 L411.8,82.8 L423.5,80.3 L435.3,85.0 L447.1,89.4 L458.8,94.4 L470.6,92.5 L482.4,88.7 L494.1,94.9 L505.9,90.4 L517.6,94.6 L529.4,92.2 L541.2,89.2 L552.9,89.5 L564.7,87.6 L576.5,92.7 L588.2,88.3 L600.0,84.5" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,44.1 L11.8,38.2 L23.5,36.7 L35.3,77.6 L47.1,76.4 L58.8,60.6 L70.6,49.5 L82.4,47.6 L94.1,58.0 L105.9,63.7 L117.6,49.3 L129.4,49.5 L141.2,43.5 L152.9,12.0 L164.7,4.0 L176.5,13.3 L188.2,21.0 L200.0,32.7 L211.8,32.0 L223.5,14.6 L235.3,27.8 L247.1,37.4 L258.8,47.0 L270.6,46.2 L282.4,50.3 L294.1,50.2 L305.9,25.0 L317.6,38.7 L329.4,55.0 L341.2,60.2 L352.9,68.6 L364.7,58.1 L376.5,61.0 L388.2,63.3 L400.0,80.7 L411.8,89.2 L423.5,83.2 L435.3,79.1 L447.1,93.3 L458.8,93.2 L470.6,93.8 L482.4,94.3 L494.1,96.5 L505.9,90.6 L517.6,91.5 L529.4,90.0 L541.2,92.3 L552.9,94.9 L564.7,94.5 L576.5,93.6 L588.2,90.1 L600.0,87.5" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,83.7 L11.8,86.3 L23.5,82.6 L35.3,101.9 L47.1,102.9 L58.8,82.6 L70.6,81.2 L82.4,81.4 L94.1,75.1 L105.9,76.4 L117.6,77.1 L129.4,81.2 L141.2,72.8 L152.9,72.3 L164.7,69.4 L176.5,68.5 L188.2,73.5 L200.0,70.2 L211.8,72.3 L223.5,70.6 L235.3,70.6 L247.1,70.5 L258.8,72.9 L270.6,73.6 L282.4,60.8 L294.1,69.7 L305.9,69.3 L317.6,74.2 L329.4,76.8 L341.2,61.4 L352.9,66.0 L364.7,69.8 L376.5,73.3 L388.2,74.9 L400.0,75.3 L411.8,79.8 L423.5,73.7 L435.3,69.0 L447.1,90.7 L458.8,96.8 L470.6,98.9 L482.4,98.6 L494.1,99.4 L505.9,94.1 L517.6,93.8 L529.4,93.0 L541.2,92.6 L552.9,92.7 L564.7,94.5 L576.5,97.2 L588.2,93.8 L600.0,95.2" vector-effect="non-scaling-stroke"/>
@@ -46,7 +47,7 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">Top 10 of 68 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=media">see all in the explorer</a></p>
+  <p class="sphinx-count">Top 10 of 51 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=media">see all in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">

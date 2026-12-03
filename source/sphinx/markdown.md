@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Markdown and Notebook Support for Sphinx"
-description: "The 50 Markdown and Notebook Support for Sphinx on PyPI, ranked by downloads and recent releases."
+description: "The 46 Markdown and Notebook Support for Sphinx on PyPI, ranked by downloads and recent releases."
 permalink: /sphinx/markdown
 js_includes:
   - sphinxWeekly.js
@@ -34,6 +34,7 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">2M</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads of the 5 most downloaded packages: myst-parser, nbsphinx, jupyter-cache, myst-nb, sphinx-markdown-builder.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,53.5 L11.8,53.8 L23.5,55.5 L35.3,81.5 L47.1,77.8 L58.8,51.1 L70.6,44.3 L82.4,50.9 L94.1,46.3 L105.9,43.3 L117.6,39.3 L129.4,40.5 L141.2,34.9 L152.9,35.0 L164.7,28.3 L176.5,25.1 L188.2,33.6 L200.0,34.6 L211.8,41.3 L223.5,23.7 L235.3,24.0 L247.1,29.8 L258.8,26.6 L270.6,19.6 L282.4,17.2 L294.1,27.5 L305.9,17.9 L317.6,11.3 L329.4,15.0 L341.2,16.1 L352.9,21.7 L364.7,16.4 L376.5,14.0 L388.2,10.8 L400.0,7.4 L411.8,11.9 L423.5,4.0 L435.3,13.8 L447.1,47.6 L458.8,54.7 L470.6,53.8 L482.4,48.4 L494.1,47.5 L505.9,44.0 L517.6,48.3 L529.4,42.7 L541.2,40.3 L552.9,38.2 L564.7,39.4 L576.5,36.1 L588.2,33.4 L600.0,35.7 L600,120 L0,120 Z" style="display: none"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,53.5 L11.8,53.8 L23.5,55.5 L35.3,81.5 L47.1,77.8 L58.8,51.1 L70.6,44.3 L82.4,50.9 L94.1,46.3 L105.9,43.3 L117.6,39.3 L129.4,40.5 L141.2,34.9 L152.9,35.0 L164.7,28.3 L176.5,25.1 L188.2,33.6 L200.0,34.6 L211.8,41.3 L223.5,23.7 L235.3,24.0 L247.1,29.8 L258.8,26.6 L270.6,19.6 L282.4,17.2 L294.1,27.5 L305.9,17.9 L317.6,11.3 L329.4,15.0 L341.2,16.1 L352.9,21.7 L364.7,16.4 L376.5,14.0 L388.2,10.8 L400.0,7.4 L411.8,11.9 L423.5,4.0 L435.3,13.8 L447.1,47.6 L458.8,54.7 L470.6,53.8 L482.4,48.4 L494.1,47.5 L505.9,44.0 L517.6,48.3 L529.4,42.7 L541.2,40.3 L552.9,38.2 L564.7,39.4 L576.5,36.1 L588.2,33.4 L600.0,35.7" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,105.1 L11.8,106.4 L23.5,106.2 L35.3,110.7 L47.1,108.5 L58.8,105.2 L70.6,104.8 L82.4,106.6 L94.1,105.6 L105.9,103.6 L117.6,103.4 L129.4,102.6 L141.2,101.1 L152.9,101.7 L164.7,99.8 L176.5,96.0 L188.2,97.4 L200.0,100.3 L211.8,97.7 L223.5,96.4 L235.3,96.2 L247.1,99.9 L258.8,101.2 L270.6,100.6 L282.4,98.2 L294.1,100.8 L305.9,98.7 L317.6,95.3 L329.4,95.8 L341.2,98.8 L352.9,100.2 L364.7,97.3 L376.5,94.7 L388.2,94.3 L400.0,91.9 L411.8,97.3 L423.5,98.3 L435.3,98.6 L447.1,108.5 L458.8,108.8 L470.6,108.3 L482.4,108.6 L494.1,109.1 L505.9,107.2 L517.6,105.8 L529.4,106.5 L541.2,105.9 L552.9,106.6 L564.7,106.3 L576.5,106.6 L588.2,107.7 L600.0,108.2" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,110.4 L11.8,109.7 L23.5,109.5 L35.3,113.2 L47.1,114.2 L58.8,110.1 L70.6,108.8 L82.4,110.2 L94.1,109.5 L105.9,109.2 L117.6,109.9 L129.4,110.4 L141.2,109.2 L152.9,108.5 L164.7,107.6 L176.5,108.0 L188.2,107.8 L200.0,107.0 L211.8,109.1 L223.5,105.9 L235.3,105.9 L247.1,108.1 L258.8,108.6 L270.6,108.5 L282.4,108.2 L294.1,110.1 L305.9,109.0 L317.6,107.2 L329.4,107.5 L341.2,107.4 L352.9,108.7 L364.7,106.7 L376.5,105.6 L388.2,106.8 L400.0,108.1 L411.8,108.2 L423.5,108.1 L435.3,108.1 L447.1,111.3 L458.8,112.0 L470.6,111.8 L482.4,112.0 L494.1,111.9 L505.9,111.3 L517.6,111.1 L529.4,111.5 L541.2,110.9 L552.9,110.7 L564.7,109.5 L576.5,110.1 L588.2,109.6 L600.0,110.5" vector-effect="non-scaling-stroke"/>
@@ -46,7 +47,7 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">Top 10 of 50 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=markdown">see all in the explorer</a></p>
+  <p class="sphinx-count">Top 10 of 46 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=markdown">see all in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">

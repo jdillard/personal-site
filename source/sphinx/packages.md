@@ -4,7 +4,7 @@ layout: page
 tool: sphinx
 width: full
 title: All Sphinx Packages
-description: "Search and filter all 903 Sphinx extensions, themes, domains, and tools from PyPI by type, category, downloads, and release date."
+description: "Search and filter all 744 Sphinx extensions, themes, domains, and tools from PyPI by type, category, downloads, and release date."
 permalink: /sphinx/packages/
 js_includes:
   - sphinx.js
@@ -82,12 +82,14 @@ js_includes:
   <label class="sphinx-check" for="sphinxNoSource">
     <input id="sphinxNoSource" type="checkbox"> No source link
   </label>
-  </div>
+<label class="sphinx-check" for="sphinxInactive" title="Archived, marked inactive on PyPI, or no release or commit in 5 years">
+    <input id="sphinxInactive" type="checkbox"> Show inactive
+  </label>  </div>
 </form>
 
 <section class="sphinx-results sphinx-results-full">
   <div class="sphinx-count-row">
-    <p class="sphinx-count"><span id="sphinx-count" aria-live="polite">Top 48 of 903 packages</span>
+    <p class="sphinx-count"><span id="sphinx-count" aria-live="polite">Top 48 of 744 packages</span>
       <button id="sphinx-reset" class="sphinx-reset" type="button" hidden>Clear filters</button></p>
     <label class="sphinx-sort" for="sphinxSort">Sort
       <select id="sphinxSort">

@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 2 <a class="fancy-link" href="https://github.com/chrisjsewell/sphinx-timeline/issues" rel="noopener">issues</a> &middot; 1 <a class="fancy-link" href="https://github.com/chrisjsewell/sphinx-timeline/pulls" rel="noopener">PR</a> &middot; 4 <a class="fancy-link" href="https://github.com/chrisjsewell/sphinx-timeline/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#228 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#228 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>6</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -72,14 +72,15 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">1.1k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 1.1k the week of Apr 19, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,113.9 L11.8,113.8 L23.5,109.1 L35.3,117.6 L47.1,114.6 L58.8,115.8 L70.6,116.9 L82.4,113.0 L94.1,118.9 L105.9,113.8 L117.6,112.3 L129.4,110.8 L141.2,116.8 L152.9,117.7 L164.7,116.6 L176.5,104.9 L188.2,112.3 L200.0,83.6 L211.8,55.3 L223.5,92.1 L235.3,4.0 L247.1,108.9 L258.8,111.3 L270.6,115.6 L282.4,115.6 L294.1,108.0 L305.9,111.8 L317.6,113.9 L329.4,115.3 L341.2,114.1 L352.9,115.7 L364.7,115.2 L376.5,116.3 L388.2,114.4 L400.0,118.1 L411.8,116.8 L423.5,116.6 L435.3,113.5 L447.1,113.6 L458.8,118.6 L470.6,112.1 L482.4,118.3 L494.1,113.6 L505.9,38.5 L517.6,84.4 L529.4,57.2 L541.2,98.1 L552.9,114.0 L564.7,116.5 L576.5,113.2 L588.2,94.8 L600.0,95.7 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,113.9 L11.8,113.8 L23.5,109.1 L35.3,117.6 L47.1,114.6 L58.8,115.8 L70.6,116.9 L82.4,113.0 L94.1,118.9 L105.9,113.8 L117.6,112.3 L129.4,110.8 L141.2,116.8 L152.9,117.7 L164.7,116.6 L176.5,104.9 L188.2,112.3 L200.0,83.6 L211.8,55.3 L223.5,92.1 L235.3,4.0 L247.1,108.9 L258.8,111.3 L270.6,115.6 L282.4,115.6 L294.1,108.0 L305.9,111.8 L317.6,113.9 L329.4,115.3 L341.2,114.1 L352.9,115.7 L364.7,115.2 L376.5,116.3 L388.2,114.4 L400.0,118.1 L411.8,116.8 L423.5,116.6 L435.3,113.5 L447.1,113.6 L458.8,118.6 L470.6,112.1 L482.4,118.3 L494.1,113.6 L505.9,38.5 L517.6,84.4 L529.4,57.2 L541.2,98.1 L552.9,114.0 L564.7,116.5 L576.5,113.2 L588.2,94.8 L600.0,95.7" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,113.9 L11.8,113.8 L23.5,109.1 L35.3,117.6 L47.1,114.6 L58.8,115.8 L70.6,116.9 L82.4,113.0 L94.1,118.9 L105.9,113.8 L117.6,112.3 L129.4,110.8 L141.2,116.8 L152.9,117.7 L164.7,116.6 L176.5,104.9 L188.2,112.3 L200.0,83.6 L211.8,55.3 L223.5,92.1 L235.3,4.0 L247.1,108.9 L258.8,111.3 L270.6,115.6 L282.4,115.6 L294.1,108.0 L305.9,111.8 L317.6,113.9 L329.4,115.3 L341.2,114.1 L352.9,115.7 L364.7,115.2 L376.5,116.3 L388.2,114.4 L400.0,118.1 L411.8,116.8 L423.5,116.6 L435.3,113.5 L447.1,113.6 L458.8,118.6 L470.6,112.1 L482.4,118.3 L494.1,113.6 L505.9,38.5 L517.6,84.4 L529.4,57.2 L541.2,98.1 L552.9,114.0 L564.7,116.5 L576.5,113.2 L588.2,94.8 L600.0,95.7 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,113.9 L11.8,113.8 L23.5,109.1 L35.3,117.6 L47.1,114.6 L58.8,115.8 L70.6,116.9 L82.4,113.0 L94.1,118.9 L105.9,113.8 L117.6,112.3 L129.4,110.8 L141.2,116.8 L152.9,117.7 L164.7,116.6 L176.5,104.9 L188.2,112.3 L200.0,83.6 L211.8,55.3 L223.5,92.1 L235.3,4.0 L247.1,108.9 L258.8,111.3 L270.6,115.6 L282.4,115.6 L294.1,108.0 L305.9,111.8 L317.6,113.9 L329.4,115.3 L341.2,114.1 L352.9,115.7 L364.7,115.2 L376.5,116.3 L388.2,114.4 L400.0,118.1 L411.8,116.8 L423.5,116.6 L435.3,113.5 L447.1,113.6 L458.8,118.6 L470.6,112.1 L482.4,118.3 L494.1,113.6 L505.9,38.5 L517.6,84.4 L529.4,57.2 L541.2,98.1 L552.9,114.0 L564.7,116.5 L576.5,113.2 L588.2,94.8 L600.0,95.7" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>3 releases</b> over 4 years &middot; latest <b>0.2.1</b>, Nov 21, 2022 &middot; last commit Nov 16, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -96,9 +97,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Same GitHub owner<small>chrisjsewell</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-autodoc2">sphinx-autodoc2</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-tippy">sphinx_tippy</a>  <a class="sphinx-related-chip" href="/sphinx/ipypublish">ipypublish</a>  <a class="sphinx-related-chip" href="/sphinx/furo-tb">furo_tb</a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/jinja2">Jinja2</a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>chrisjsewell</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-autodoc2">sphinx-autodoc2</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-tippy">sphinx_tippy</a>  <a class="sphinx-related-chip" href="/sphinx/ipypublish">ipypublish</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+1 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/furo-tb">furo_tb</a></span></dd></div>    </dl>
   </section>
 
 

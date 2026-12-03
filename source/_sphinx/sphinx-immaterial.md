@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 42 <a class="fancy-link" href="https://github.com/jbms/sphinx-immaterial/issues" rel="noopener">issues</a> &middot; 5 <a class="fancy-link" href="https://github.com/jbms/sphinx-immaterial/pulls" rel="noopener">PRs</a> &middot; 45 <a class="fancy-link" href="https://github.com/jbms/sphinx-immaterial/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#8 of 196 themes</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#8 of 157 themes</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>9</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -68,17 +68,18 @@ js_includes:
 
   <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:77276,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-immaterial&#34;,&#34;counts&#34;:[27822,32624,35261,20303,15249,28218,50827,49390,49648,43396,45781,39339,41097,35090,42096,36119,39796,41033,33576,50230,50236,52751,38065,47035,54786,38007,49157,54294,60912,61719,70149,77276,57621,56639,41260,38706,42699,35475,28237,28063,31665,24673,39574,31564,26643,31953,32201,32999,25323,25936,33376,29736],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinx-immaterial-igwn&#34;,&#34;counts&#34;:[61,52,76,18,10,386,68,187,20,45,217,178,23,29,20,90,27,67,40,46,84,42,51,57,37,42,85,76,32,98,75,29,134,377,33,91,59,41,60,63,98,28,17,41,164,60,93,51,41,30,49,44],&#34;color&#34;:2}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select a name to show or hide its line</span>
+    <span class="avy-map-tip">Select dependents to compare</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
       <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinx-immaterial"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinx-immaterial</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">77.3k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 77.3k the week of Jul 5, 2026. Also shows weekly downloads of packages that use it: sphinx-immaterial-igwn.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,78.2 L11.8,71.0 L23.5,67.1 L35.3,89.5 L47.1,97.1 L58.8,77.6 L70.6,43.7 L82.4,45.9 L94.1,45.5 L105.9,54.9 L117.6,51.3 L129.4,60.9 L141.2,58.3 L152.9,67.3 L164.7,56.8 L176.5,65.8 L188.2,60.3 L200.0,58.4 L211.8,69.6 L223.5,44.6 L235.3,44.6 L247.1,40.8 L258.8,62.9 L270.6,49.4 L282.4,37.8 L294.1,62.9 L305.9,46.2 L317.6,38.5 L329.4,28.6 L341.2,27.4 L352.9,14.7 L364.7,4.0 L376.5,33.5 L388.2,35.0 L400.0,58.1 L411.8,61.9 L423.5,55.9 L435.3,66.7 L447.1,77.6 L458.8,77.9 L470.6,72.5 L482.4,83.0 L494.1,60.6 L505.9,72.6 L517.6,80.0 L529.4,72.0 L541.2,71.7 L552.9,70.5 L564.7,82.0 L576.5,81.1 L588.2,69.9 L600.0,75.4 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,78.2 L11.8,71.0 L23.5,67.1 L35.3,89.5 L47.1,97.1 L58.8,77.6 L70.6,43.7 L82.4,45.9 L94.1,45.5 L105.9,54.9 L117.6,51.3 L129.4,60.9 L141.2,58.3 L152.9,67.3 L164.7,56.8 L176.5,65.8 L188.2,60.3 L200.0,58.4 L211.8,69.6 L223.5,44.6 L235.3,44.6 L247.1,40.8 L258.8,62.9 L270.6,49.4 L282.4,37.8 L294.1,62.9 L305.9,46.2 L317.6,38.5 L329.4,28.6 L341.2,27.4 L352.9,14.7 L364.7,4.0 L376.5,33.5 L388.2,35.0 L400.0,58.1 L411.8,61.9 L423.5,55.9 L435.3,66.7 L447.1,77.6 L458.8,77.9 L470.6,72.5 L482.4,83.0 L494.1,60.6 L505.9,72.6 L517.6,80.0 L529.4,72.0 L541.2,71.7 L552.9,70.5 L564.7,82.0 L576.5,81.1 L588.2,69.9 L600.0,75.4" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,119.9 L11.8,119.9 L23.5,119.9 L35.3,120.0 L47.1,120.0 L58.8,119.4 L70.6,119.9 L82.4,119.7 L94.1,120.0 L105.9,119.9 L117.6,119.7 L129.4,119.7 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,119.9 L188.2,120.0 L200.0,119.9 L211.8,119.9 L223.5,119.9 L235.3,119.9 L247.1,119.9 L258.8,119.9 L270.6,119.9 L282.4,119.9 L294.1,119.9 L305.9,119.9 L317.6,119.9 L329.4,120.0 L341.2,119.9 L352.9,119.9 L364.7,120.0 L376.5,119.8 L388.2,119.4 L400.0,120.0 L411.8,119.9 L423.5,119.9 L435.3,119.9 L447.1,119.9 L458.8,119.9 L470.6,119.9 L482.4,120.0 L494.1,120.0 L505.9,119.9 L517.6,119.8 L529.4,119.9 L541.2,119.9 L552.9,119.9 L564.7,119.9 L576.5,120.0 L588.2,119.9 L600.0,119.9" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,119.9 L11.8,119.9 L23.5,119.9 L35.3,120.0 L47.1,120.0 L58.8,119.4 L70.6,119.9 L82.4,119.7 L94.1,120.0 L105.9,119.9 L117.6,119.7 L129.4,119.7 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,119.9 L188.2,120.0 L200.0,119.9 L211.8,119.9 L223.5,119.9 L235.3,119.9 L247.1,119.9 L258.8,119.9 L270.6,119.9 L282.4,119.9 L294.1,119.9 L305.9,119.9 L317.6,119.9 L329.4,120.0 L341.2,119.9 L352.9,119.9 L364.7,120.0 L376.5,119.8 L388.2,119.4 L400.0,120.0 L411.8,119.9 L423.5,119.9 L435.3,119.9 L447.1,119.9 L458.8,119.9 L470.6,119.9 L482.4,120.0 L494.1,120.0 L505.9,119.9 L517.6,119.8 L529.4,119.9 L541.2,119.9 L552.9,119.9 L564.7,119.9 L576.5,120.0 L588.2,119.9 L600.0,119.9" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
@@ -88,11 +89,11 @@ js_includes:
         its downloads come from people who installed something else.</p>
       <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
         direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to hide its lines and rescale the chart.</p>
+        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
 </div></details>  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>54 releases</b> over 5 years &middot; latest <b>0.13.12</b>, Nov 16, 2026 &middot; last commit Dec 1, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -109,9 +110,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-immaterial-igwn">sphinx-immaterial-igwn <small title="downloads in the last 30 days">167</small></a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/markupsafe">MarkupSafe</a>  <a class="sphinx-related-chip" href="/sphinx/requests">requests</a></dd></div><div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-immaterial-igwn">sphinx-immaterial-igwn</a></dd></div>    </dl>
   </section>
 
 

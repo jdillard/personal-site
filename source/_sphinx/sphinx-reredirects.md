@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 5 <a class="fancy-link" href="https://github.com/documatt/sphinx-reredirects/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/documatt/sphinx-reredirects/pulls" rel="noopener">PRs</a> &middot; 5 <a class="fancy-link" href="https://github.com/documatt/sphinx-reredirects/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#14 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#14 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>10</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -68,17 +68,18 @@ js_includes:
 
   <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:248482,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinx-reredirects&#34;,&#34;counts&#34;:[158853,153865,156678,81615,75358,140469,159359,156910,155384,165053,170661,170959,178489,190624,181399,241103,248482,238014,220036,242528,243774,214743,237494,233979,214377,224619,202267,225083,228053,220867,188198,201254,211700,201757,197548,211150,211945,215620,160595,156938,158644,171781,162309,162133,136865,151105,156387,158022,160022,152581,162183,151049],&#34;color&#34;:1},{&#34;name&#34;:&#34;runestone&#34;,&#34;counts&#34;:[1407,1999,3054,1968,1917,2946,2568,2226,4335,3745,6614,2268,3686,2678,7740,2454,2495,2935,5904,5233,5124,1094,1899,1927,3786,5174,4991,4784,4301,3103,2563,2112,1271,1949,2086,8074,2465,2713,2303,410,3327,3022,687,1689,860,1253,1029,668,295,2716,376,1253],&#34;color&#34;:2}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select a name to show or hide its line</span>
+    <span class="avy-map-tip">Select dependents to compare</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
       <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide sphinx-reredirects"><span class="sphinx-chart-swatch sphinx-trend-1"></span> sphinx-reredirects</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="false" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
     </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">248.5k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 248.5k the week of Mar 22, 2026. Also shows weekly downloads of packages that use it: runestone.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,45.8 L11.8,48.2 L23.5,46.9 L35.3,81.9 L47.1,84.8 L58.8,54.4 L70.6,45.6 L82.4,46.7 L94.1,47.5 L105.9,42.9 L117.6,40.3 L129.4,40.2 L141.2,36.7 L152.9,31.0 L164.7,35.3 L176.5,7.4 L188.2,4.0 L200.0,8.9 L211.8,17.3 L223.5,6.8 L235.3,6.2 L247.1,19.8 L258.8,9.1 L270.6,10.8 L282.4,19.9 L294.1,15.1 L305.9,25.6 L317.6,14.9 L329.4,13.5 L341.2,16.9 L352.9,32.1 L364.7,26.0 L376.5,21.2 L388.2,25.8 L400.0,27.8 L411.8,21.4 L423.5,21.1 L435.3,19.3 L447.1,45.0 L458.8,46.7 L470.6,45.9 L482.4,39.8 L494.1,44.2 L505.9,44.3 L517.6,56.1 L529.4,49.5 L541.2,47.0 L552.9,46.2 L564.7,45.3 L576.5,48.8 L588.2,44.3 L600.0,49.5 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,45.8 L11.8,48.2 L23.5,46.9 L35.3,81.9 L47.1,84.8 L58.8,54.4 L70.6,45.6 L82.4,46.7 L94.1,47.5 L105.9,42.9 L117.6,40.3 L129.4,40.2 L141.2,36.7 L152.9,31.0 L164.7,35.3 L176.5,7.4 L188.2,4.0 L200.0,8.9 L211.8,17.3 L223.5,6.8 L235.3,6.2 L247.1,19.8 L258.8,9.1 L270.6,10.8 L282.4,19.9 L294.1,15.1 L305.9,25.6 L317.6,14.9 L329.4,13.5 L341.2,16.9 L352.9,32.1 L364.7,26.0 L376.5,21.2 L388.2,25.8 L400.0,27.8 L411.8,21.4 L423.5,21.1 L435.3,19.3 L447.1,45.0 L458.8,46.7 L470.6,45.9 L482.4,39.8 L494.1,44.2 L505.9,44.3 L517.6,56.1 L529.4,49.5 L541.2,47.0 L552.9,46.2 L564.7,45.3 L576.5,48.8 L588.2,44.3 L600.0,49.5" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,119.3 L11.8,119.1 L23.5,118.6 L35.3,119.1 L47.1,119.1 L58.8,118.6 L70.6,118.8 L82.4,119.0 L94.1,118.0 L105.9,118.3 L117.6,116.9 L129.4,118.9 L141.2,118.3 L152.9,118.7 L164.7,116.4 L176.5,118.9 L188.2,118.8 L200.0,118.6 L211.8,117.2 L223.5,117.6 L235.3,117.6 L247.1,119.5 L258.8,119.1 L270.6,119.1 L282.4,118.2 L294.1,117.6 L305.9,117.7 L317.6,117.8 L329.4,118.0 L341.2,118.6 L352.9,118.8 L364.7,119.0 L376.5,119.4 L388.2,119.1 L400.0,119.0 L411.8,116.2 L423.5,118.8 L435.3,118.7 L447.1,118.9 L458.8,119.8 L470.6,118.4 L482.4,118.6 L494.1,119.7 L505.9,119.2 L517.6,119.6 L529.4,119.4 L541.2,119.5 L552.9,119.7 L564.7,119.9 L576.5,118.7 L588.2,119.8 L600.0,119.4" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,119.3 L11.8,119.1 L23.5,118.6 L35.3,119.1 L47.1,119.1 L58.8,118.6 L70.6,118.8 L82.4,119.0 L94.1,118.0 L105.9,118.3 L117.6,116.9 L129.4,118.9 L141.2,118.3 L152.9,118.7 L164.7,116.4 L176.5,118.9 L188.2,118.8 L200.0,118.6 L211.8,117.2 L223.5,117.6 L235.3,117.6 L247.1,119.5 L258.8,119.1 L270.6,119.1 L282.4,118.2 L294.1,117.6 L305.9,117.7 L317.6,117.8 L329.4,118.0 L341.2,118.6 L352.9,118.8 L364.7,119.0 L376.5,119.4 L388.2,119.1 L400.0,119.0 L411.8,116.2 L423.5,118.8 L435.3,118.7 L447.1,118.9 L458.8,119.8 L470.6,118.4 L482.4,118.6 L494.1,119.7 L505.9,119.2 L517.6,119.6 L529.4,119.4 L541.2,119.5 L552.9,119.7 L564.7,119.9 L576.5,118.7 L588.2,119.8 L600.0,119.4" vector-effect="non-scaling-stroke" style="display: none"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
@@ -88,11 +89,11 @@ js_includes:
         its downloads come from people who installed something else.</p>
       <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
         direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to hide its lines and rescale the chart.</p>
+        Select a name in the legend to show or hide its lines; the chart rescales to fit.</p>
 </div></details>  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>10 releases</b> over 6 years &middot; latest <b>1.1.0</b>, Dec 22, 2025 &middot; last commit Feb 27, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -109,9 +110,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/runestone">runestone <small title="downloads in the last 30 days">6.2k</small></a></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/runestone">runestone</a></dd></div>    </dl>
   </section>
 
 

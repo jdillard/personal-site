@@ -4,7 +4,7 @@ layout: page
 tool: sphinx
 width: full
 title: Sphinx Ecosystem Stats
-description: "Charts of the Sphinx ecosystem: new extensions and themes per year, GitHub stars against PyPI downloads, how 896 packages score, and open issues and pull requests in Sphinx itself."
+description: "Charts of the Sphinx ecosystem: new extensions and themes per year, GitHub stars against PyPI downloads, how 737 packages score, and open issues and pull requests in Sphinx itself."
 permalink: /sphinx/stats
 js_includes:
   - sphinxHome.js
@@ -44,10 +44,10 @@ js_includes:
     <h2 class="avy-layer-title" id="sphinx-growth-heading">New packages per year</h2>
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
-        <li><span class="sphinx-chart-swatch sphinx-type-extension"></span> Extensions <b id="sphinx-growth-extension">620</b></li>
-        <li><span class="sphinx-chart-swatch sphinx-type-theme"></span> Themes <b id="sphinx-growth-theme">197</b></li>
-        <li><span class="sphinx-chart-swatch sphinx-type-domain"></span> Domains <b id="sphinx-growth-domain">32</b></li>
-        <li><span class="sphinx-chart-swatch sphinx-type-other"></span> Tools <b id="sphinx-growth-other">54</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-type-extension"></span> Extensions <b id="sphinx-growth-extension">514</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-type-theme"></span> Themes <b id="sphinx-growth-theme">158</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-type-domain"></span> Domains <b id="sphinx-growth-domain">28</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-type-other"></span> Tools <b id="sphinx-growth-other">44</b></li>
         <li class="sphinx-chart-note" id="sphinx-growth-year">All years</li>
       </ul>
     </div>
@@ -62,12 +62,12 @@ js_includes:
     <h2 class="avy-layer-title" id="sphinx-scores-heading">Packages by score</h2>
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
-        <li><span class="sphinx-chart-swatch sphinx-score-bar"></span> Packages <b id="sphinx-scores-count">896</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-score-bar"></span> Packages <b id="sphinx-scores-count">737</b></li>
         <li class="sphinx-chart-note" id="sphinx-scores-note">All scores</li>
       </ul>
     </div>
     <div class="sphinx-chart-plot" id="sphinx-scores-chart" role="img"
-      aria-label="Bar chart of 896 packages by score out of 10; the most common score is 5, with 136 packages, and 56 score 9 or 10."></div>
+      aria-label="Bar chart of 737 packages by score out of 10; the most common score is 5, with 136 packages, and 56 score 9 or 10."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>How many packages get each score out of 10. <a class="fancy-link" href="/sphinx/#how-its-ranked">How it's ranked</a> explains the points. Packages Sphinx installs as its own dependencies aren't scored.</p></div></details>
   </figure>
   </div>
@@ -81,7 +81,7 @@ js_includes:
       </ul>
     </div>
     <div class="sphinx-chart-plot sphinx-chart-short" id="sphinx-points-chart" role="img"
-      aria-label="Stacked bar chart of the points packages earn from each signal: Downloads, 368 with 0; 182 with 1; 193 with 2; 85 with 3; 38 with 4; 30 with 5. Latest activity, 211 with 0; 117 with 1; 0 with 2; 87 with 3; 481 with 4. PyPI metadata, 156 with 0; 740 with 1."></div>
+      aria-label="Stacked bar chart of the points packages earn from each signal: Downloads, 247 with 0; 161 with 1; 176 with 2; 85 with 3; 38 with 4; 30 with 5. Latest activity, 52 with 0; 117 with 1; 0 with 2; 87 with 3; 481 with 4. PyPI metadata, 100 with 0; 637 with 1."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each bar is one of the three signals in the score, split by how many points packages earn from it. Darker means a larger share of that signal's points. Downloads are worth up to 5 points, latest activity up to 4, and PyPI metadata 1. Point at a segment to see how many packages earn those points.</p></div></details>
   </figure>
   </div>
@@ -95,7 +95,7 @@ js_includes:
         <li><span class="sphinx-chart-swatch sphinx-type-theme"></span> Themes</li>
         <li><span class="sphinx-chart-swatch sphinx-type-domain"></span> Domains</li>
         <li><span class="sphinx-chart-swatch sphinx-type-other"></span> Tools</li>
-        <li class="sphinx-chart-note" id="sphinx-scatter-note">670 packages</li>
+        <li class="sphinx-chart-note" id="sphinx-scatter-note">585 packages</li>
       </ul>
       <span class="sphinx-chart-ranges" id="sphinx-scatter-ranges" role="group" aria-label="Latest release or push">
         <button type="button" data-years="1" aria-pressed="false">1y</button>
@@ -105,7 +105,7 @@ js_includes:
       </span>
     </div>
     <div class="sphinx-chart-plot sphinx-chart-tall" id="sphinx-scatter-chart" role="img"
-      aria-label="Scatter plot of GitHub stars against monthly PyPI downloads for 670 Sphinx packages."></div>
+      aria-label="Scatter plot of GitHub stars against monthly PyPI downloads for 585 Sphinx packages."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each dot is a package with a GitHub repository, placed by its stars and its PyPI downloads over the last 30 days. Both scales are logarithmic, so packages with no stars or downloads sit on the axes. Packages without a GitHub repository, and ones Sphinx installs as its own dependencies, are left out. Stars belong to the repository, so when packages share one, only the most downloaded of them is shown. Stars aren't part of the score. The buttons keep only packages with a release or a push to their repository in the last 1, 2, or 4 years. Point at a dot to see the package, and click it to open the package's page; on a touch screen, tap once to see it and again to open it.</p></div></details>
   </figure>
   </div>

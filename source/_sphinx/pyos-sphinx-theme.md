@@ -25,7 +25,7 @@ robots: noindex
 <p class="sphinx-head-github">GitHub: 5 <a class="fancy-link" href="https://github.com/pyopensci/pyos-sphinx-theme/issues" rel="noopener">issues</a> &middot; 3 <a class="fancy-link" href="https://github.com/pyopensci/pyos-sphinx-theme/pulls" rel="noopener">PRs</a> &middot; 7 <a class="fancy-link" href="https://github.com/pyopensci/pyos-sphinx-theme/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#101 of 196 themes</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#101 of 157 themes</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>4</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -74,14 +74,15 @@ robots: noindex
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">99</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 99 the week of Apr 12, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,61.4 L11.8,68.4 L23.5,48.5 L35.3,101.3 L47.1,100.1 L58.8,97.7 L70.6,97.7 L82.4,82.5 L94.1,89.5 L105.9,88.4 L117.6,55.6 L129.4,93.1 L141.2,96.6 L152.9,114.1 L164.7,84.8 L176.5,46.2 L188.2,80.2 L200.0,50.9 L211.8,73.1 L223.5,4.0 L235.3,54.4 L247.1,76.6 L258.8,53.2 L270.6,19.2 L282.4,74.3 L294.1,79.0 L305.9,35.6 L317.6,40.3 L329.4,83.7 L341.2,73.1 L352.9,27.4 L364.7,83.7 L376.5,73.1 L388.2,93.1 L400.0,104.8 L411.8,79.0 L423.5,93.1 L435.3,70.8 L447.1,94.2 L458.8,100.1 L470.6,83.7 L482.4,88.4 L494.1,94.2 L505.9,73.1 L517.6,61.4 L529.4,95.4 L541.2,86.0 L552.9,94.2 L564.7,83.7 L576.5,104.8 L588.2,102.4 L600.0,84.8 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,61.4 L11.8,68.4 L23.5,48.5 L35.3,101.3 L47.1,100.1 L58.8,97.7 L70.6,97.7 L82.4,82.5 L94.1,89.5 L105.9,88.4 L117.6,55.6 L129.4,93.1 L141.2,96.6 L152.9,114.1 L164.7,84.8 L176.5,46.2 L188.2,80.2 L200.0,50.9 L211.8,73.1 L223.5,4.0 L235.3,54.4 L247.1,76.6 L258.8,53.2 L270.6,19.2 L282.4,74.3 L294.1,79.0 L305.9,35.6 L317.6,40.3 L329.4,83.7 L341.2,73.1 L352.9,27.4 L364.7,83.7 L376.5,73.1 L388.2,93.1 L400.0,104.8 L411.8,79.0 L423.5,93.1 L435.3,70.8 L447.1,94.2 L458.8,100.1 L470.6,83.7 L482.4,88.4 L494.1,94.2 L505.9,73.1 L517.6,61.4 L529.4,95.4 L541.2,86.0 L552.9,94.2 L564.7,83.7 L576.5,104.8 L588.2,102.4 L600.0,84.8" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,61.4 L11.8,68.4 L23.5,48.5 L35.3,101.3 L47.1,100.1 L58.8,97.7 L70.6,97.7 L82.4,82.5 L94.1,89.5 L105.9,88.4 L117.6,55.6 L129.4,93.1 L141.2,96.6 L152.9,114.1 L164.7,84.8 L176.5,46.2 L188.2,80.2 L200.0,50.9 L211.8,73.1 L223.5,4.0 L235.3,54.4 L247.1,76.6 L258.8,53.2 L270.6,19.2 L282.4,74.3 L294.1,79.0 L305.9,35.6 L317.6,40.3 L329.4,83.7 L341.2,73.1 L352.9,27.4 L364.7,83.7 L376.5,73.1 L388.2,93.1 L400.0,104.8 L411.8,79.0 L423.5,93.1 L435.3,70.8 L447.1,94.2 L458.8,100.1 L470.6,83.7 L482.4,88.4 L494.1,94.2 L505.9,73.1 L517.6,61.4 L529.4,95.4 L541.2,86.0 L552.9,94.2 L564.7,83.7 L576.5,104.8 L588.2,102.4 L600.0,84.8 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,61.4 L11.8,68.4 L23.5,48.5 L35.3,101.3 L47.1,100.1 L58.8,97.7 L70.6,97.7 L82.4,82.5 L94.1,89.5 L105.9,88.4 L117.6,55.6 L129.4,93.1 L141.2,96.6 L152.9,114.1 L164.7,84.8 L176.5,46.2 L188.2,80.2 L200.0,50.9 L211.8,73.1 L223.5,4.0 L235.3,54.4 L247.1,76.6 L258.8,53.2 L270.6,19.2 L282.4,74.3 L294.1,79.0 L305.9,35.6 L317.6,40.3 L329.4,83.7 L341.2,73.1 L352.9,27.4 L364.7,83.7 L376.5,73.1 L388.2,93.1 L400.0,104.8 L411.8,79.0 L423.5,93.1 L435.3,70.8 L447.1,94.2 L458.8,100.1 L470.6,83.7 L482.4,88.4 L494.1,94.2 L505.9,73.1 L517.6,61.4 L529.4,95.4 L541.2,86.0 L552.9,94.2 L564.7,83.7 L576.5,104.8 L588.2,102.4 L600.0,84.8" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>2 releases</b> over 2 years &middot; latest <b>0.3</b>, Nov 7, 2024 &middot; last commit Dec 2, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -98,9 +99,9 @@ robots: noindex
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-copybutton">sphinx-copybutton</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-design">sphinx-design</a>  <a class="sphinx-related-chip" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a>  <a class="sphinx-related-chip" href="/sphinx/myst-nb">myst-nb</a><input type="checkbox" id="more-depends-on" class="sphinx-more-toggle tw-sr-only"><label for="more-depends-on" class="sphinx-related-chip sphinx-related-more">+2 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a></span></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Depends on</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-copybutton">sphinx-copybutton</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-design">sphinx-design</a>  <a class="sphinx-related-chip" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a><input type="checkbox" id="more-depends-on" class="sphinx-more-toggle tw-sr-only"><label for="more-depends-on" class="sphinx-related-chip sphinx-related-more">+3 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/myst-nb">myst-nb</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-sitemap">sphinx-sitemap</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxext-opengraph">sphinxext-opengraph</a></span></dd></div>    </dl>
   </section>
 
 

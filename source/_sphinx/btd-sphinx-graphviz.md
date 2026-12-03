@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/buildthedocs/sphinx.graphviz/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/buildthedocs/sphinx.graphviz/pulls" rel="noopener">PRs</a> &middot; 0 <a class="fancy-link" href="https://github.com/buildthedocs/sphinx.graphviz/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#478 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#456 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>2</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -66,33 +66,21 @@ js_includes:
     </div></details>
   </section>
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:290,&#34;series&#34;:[{&#34;name&#34;:&#34;btd.sphinx.graphviz&#34;,&#34;counts&#34;:[159,123,50,67,47,66,106,165,290,91,169,81,133,147,103,150,84,89,59,64,87,79,96,108,106,147,131,105,123,108,122,76,93,125,70,151,130,128,82,86,88,57,49,67,68,75,84,54,67,52,94,90],&#34;color&#34;:1},{&#34;name&#34;:&#34;btd.sphinx.inheritance-diagram&#34;,&#34;counts&#34;:[86,75,35,50,44,56,54,70,165,54,110,52,89,45,73,88,53,45,37,33,26,45,61,40,49,60,104,58,40,53,83,37,43,38,22,83,80,52,29,43,30,23,7,41,24,31,47,15,39,17,49,61],&#34;color&#34;:2}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:290,&#34;series&#34;:[{&#34;name&#34;:&#34;btd.sphinx.graphviz&#34;,&#34;counts&#34;:[159,123,50,67,47,66,106,165,290,91,169,81,133,147,103,150,84,89,59,64,87,79,96,108,106,147,131,105,123,108,122,76,93,125,70,151,130,128,82,86,88,57,49,67,68,75,84,54,67,52,94,90],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select a name to show or hide its line</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide btd.sphinx.graphviz"><span class="sphinx-chart-swatch sphinx-trend-1"></span> btd.sphinx.graphviz</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
-    </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">290</span></div>
-      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 290 the week of Jan 25, 2026. Also shows weekly downloads of packages that use it: btd.sphinx.inheritance-diagram.">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 290 the week of Jan 25, 2026.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,56.4 L11.8,70.8 L23.5,100.0 L35.3,93.2 L47.1,101.2 L58.8,93.6 L70.6,77.6 L82.4,54.0 L94.1,4.0 L105.9,83.6 L117.6,52.4 L129.4,87.6 L141.2,66.8 L152.9,61.2 L164.7,78.8 L176.5,60.0 L188.2,86.4 L200.0,84.4 L211.8,96.4 L223.5,94.4 L235.3,85.2 L247.1,88.4 L258.8,81.6 L270.6,76.8 L282.4,77.6 L294.1,61.2 L305.9,67.6 L317.6,78.0 L329.4,70.8 L341.2,76.8 L352.9,71.2 L364.7,89.6 L376.5,82.8 L388.2,70.0 L400.0,92.0 L411.8,59.6 L423.5,68.0 L435.3,68.8 L447.1,87.2 L458.8,85.6 L470.6,84.8 L482.4,97.2 L494.1,100.4 L505.9,93.2 L517.6,92.8 L529.4,90.0 L541.2,86.4 L552.9,98.4 L564.7,93.2 L576.5,99.2 L588.2,82.4 L600.0,84.0 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,56.4 L11.8,70.8 L23.5,100.0 L35.3,93.2 L47.1,101.2 L58.8,93.6 L70.6,77.6 L82.4,54.0 L94.1,4.0 L105.9,83.6 L117.6,52.4 L129.4,87.6 L141.2,66.8 L152.9,61.2 L164.7,78.8 L176.5,60.0 L188.2,86.4 L200.0,84.4 L211.8,96.4 L223.5,94.4 L235.3,85.2 L247.1,88.4 L258.8,81.6 L270.6,76.8 L282.4,77.6 L294.1,61.2 L305.9,67.6 L317.6,78.0 L329.4,70.8 L341.2,76.8 L352.9,71.2 L364.7,89.6 L376.5,82.8 L388.2,70.0 L400.0,92.0 L411.8,59.6 L423.5,68.0 L435.3,68.8 L447.1,87.2 L458.8,85.6 L470.6,84.8 L482.4,97.2 L494.1,100.4 L505.9,93.2 L517.6,92.8 L529.4,90.0 L541.2,86.4 L552.9,98.4 L564.7,93.2 L576.5,99.2 L588.2,82.4 L600.0,84.0" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,85.6 L11.8,90.0 L23.5,106.0 L35.3,100.0 L47.1,102.4 L58.8,97.6 L70.6,98.4 L82.4,92.0 L94.1,54.0 L105.9,98.4 L117.6,76.0 L129.4,99.2 L141.2,84.4 L152.9,102.0 L164.7,90.8 L176.5,84.8 L188.2,98.8 L200.0,102.0 L211.8,105.2 L223.5,106.8 L235.3,109.6 L247.1,102.0 L258.8,95.6 L270.6,104.0 L282.4,100.4 L294.1,96.0 L305.9,78.4 L317.6,96.8 L329.4,104.0 L341.2,98.8 L352.9,86.8 L364.7,105.2 L376.5,102.8 L388.2,104.8 L400.0,111.2 L411.8,86.8 L423.5,88.0 L435.3,99.2 L447.1,108.4 L458.8,102.8 L470.6,108.0 L482.4,110.8 L494.1,117.2 L505.9,103.6 L517.6,110.4 L529.4,107.6 L541.2,101.2 L552.9,114.0 L564.7,104.4 L576.5,113.2 L588.2,100.4 L600.0,95.6" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
-<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">      <p>Installing a package also installs the packages it depends on, so each download of a dependent usually
-        means a download of this package too. The other lines are up to 4 of its most downloaded
-        dependents here; Used by below lists them all. When they rise, this package tends to rise with them, so part of
-        its downloads come from people who installed something else.</p>
-      <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
-        direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to hide its lines and rescale the chart.</p>
-</div></details>  </figure>
+  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>2 releases</b> over 6 years &middot; latest <b>2.3.1.post1</b>, Jan 12, 2020 &middot; last commit Jan 15, 2022</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -108,11 +96,6 @@ js_includes:
     <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
   </section>
 
-  <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
-    <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/btd-sphinx-inheritance-diagram">btd.sphinx.inheritance-diagram <small title="downloads in the last 30 days">173</small></a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>buildthedocs</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/btd-sphinx-inheritance-diagram">btd.sphinx.inheritance-diagram</a></dd></div>    </dl>
-  </section>
 
 
   <h2>Similar packages</h2>

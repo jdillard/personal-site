@@ -25,7 +25,7 @@ robots: noindex
 <p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/xinetzone/xbook/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/xinetzone/xbook/pulls" rel="noopener">PRs</a> &middot; 0 <a class="fancy-link" href="https://github.com/xinetzone/xbook/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#103 of 196 themes</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#103 of 157 themes</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>4</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -74,14 +74,15 @@ robots: noindex
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">46</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 46 the week of May 31, 2026.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,89.7 L11.8,79.7 L23.5,77.1 L35.3,87.2 L47.1,102.3 L58.8,109.9 L70.6,79.7 L82.4,99.8 L94.1,97.3 L105.9,99.8 L117.6,39.3 L129.4,97.3 L141.2,94.8 L152.9,99.8 L164.7,89.7 L176.5,87.2 L188.2,94.8 L200.0,97.3 L211.8,84.7 L223.5,94.8 L235.3,57.0 L247.1,97.3 L258.8,59.5 L270.6,69.6 L282.4,89.7 L294.1,82.2 L305.9,4.0 L317.6,77.1 L329.4,97.3 L341.2,74.6 L352.9,87.2 L364.7,99.8 L376.5,92.3 L388.2,69.6 L400.0,102.3 L411.8,87.2 L423.5,97.3 L435.3,99.8 L447.1,77.1 L458.8,102.3 L470.6,94.8 L482.4,97.3 L494.1,97.3 L505.9,97.3 L517.6,79.7 L529.4,99.8 L541.2,57.0 L552.9,104.9 L564.7,97.3 L576.5,97.3 L588.2,92.3 L600.0,67.0 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,89.7 L11.8,79.7 L23.5,77.1 L35.3,87.2 L47.1,102.3 L58.8,109.9 L70.6,79.7 L82.4,99.8 L94.1,97.3 L105.9,99.8 L117.6,39.3 L129.4,97.3 L141.2,94.8 L152.9,99.8 L164.7,89.7 L176.5,87.2 L188.2,94.8 L200.0,97.3 L211.8,84.7 L223.5,94.8 L235.3,57.0 L247.1,97.3 L258.8,59.5 L270.6,69.6 L282.4,89.7 L294.1,82.2 L305.9,4.0 L317.6,77.1 L329.4,97.3 L341.2,74.6 L352.9,87.2 L364.7,99.8 L376.5,92.3 L388.2,69.6 L400.0,102.3 L411.8,87.2 L423.5,97.3 L435.3,99.8 L447.1,77.1 L458.8,102.3 L470.6,94.8 L482.4,97.3 L494.1,97.3 L505.9,97.3 L517.6,79.7 L529.4,99.8 L541.2,57.0 L552.9,104.9 L564.7,97.3 L576.5,97.3 L588.2,92.3 L600.0,67.0" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,89.7 L11.8,79.7 L23.5,77.1 L35.3,87.2 L47.1,102.3 L58.8,109.9 L70.6,79.7 L82.4,99.8 L94.1,97.3 L105.9,99.8 L117.6,39.3 L129.4,97.3 L141.2,94.8 L152.9,99.8 L164.7,89.7 L176.5,87.2 L188.2,94.8 L200.0,97.3 L211.8,84.7 L223.5,94.8 L235.3,57.0 L247.1,97.3 L258.8,59.5 L270.6,69.6 L282.4,89.7 L294.1,82.2 L305.9,4.0 L317.6,77.1 L329.4,97.3 L341.2,74.6 L352.9,87.2 L364.7,99.8 L376.5,92.3 L388.2,69.6 L400.0,102.3 L411.8,87.2 L423.5,97.3 L435.3,99.8 L447.1,77.1 L458.8,102.3 L470.6,94.8 L482.4,97.3 L494.1,97.3 L505.9,97.3 L517.6,79.7 L529.4,99.8 L541.2,57.0 L552.9,104.9 L564.7,97.3 L576.5,97.3 L588.2,92.3 L600.0,67.0 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,89.7 L11.8,79.7 L23.5,77.1 L35.3,87.2 L47.1,102.3 L58.8,109.9 L70.6,79.7 L82.4,99.8 L94.1,97.3 L105.9,99.8 L117.6,39.3 L129.4,97.3 L141.2,94.8 L152.9,99.8 L164.7,89.7 L176.5,87.2 L188.2,94.8 L200.0,97.3 L211.8,84.7 L223.5,94.8 L235.3,57.0 L247.1,97.3 L258.8,59.5 L270.6,69.6 L282.4,89.7 L294.1,82.2 L305.9,4.0 L317.6,77.1 L329.4,97.3 L341.2,74.6 L352.9,87.2 L364.7,99.8 L376.5,92.3 L388.2,69.6 L400.0,102.3 L411.8,87.2 L423.5,97.3 L435.3,99.8 L447.1,77.1 L458.8,102.3 L470.6,94.8 L482.4,97.3 L494.1,97.3 L505.9,97.3 L517.6,79.7 L529.4,99.8 L541.2,57.0 L552.9,104.9 L564.7,97.3 L576.5,97.3 L588.2,92.3 L600.0,67.0" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>One release</b> &middot; latest <b>0.0.1</b>, Aug 26, 2022 &middot; last commit Jan 10, 2025</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -98,9 +99,9 @@ robots: noindex
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Same GitHub owner<small>xinetzone</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/xyzstyle">xyzstyle</a>  <a class="sphinx-related-chip" href="/sphinx/xinetzone">xinetzone</a>  <a class="sphinx-related-chip" href="/sphinx/dao-field">dao-field</a>  <a class="sphinx-related-chip" href="/sphinx/sanic-book">sanic-book</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+3 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/deta-hub">deta-hub</a>  <a class="sphinx-related-chip" href="/sphinx/projectx">projectx</a>  <a class="sphinx-related-chip" href="/sphinx/sqlxw">sqlxw</a></span></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Same GitHub owner<small>xinetzone</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/xyzstyle">xyzstyle</a>  <a class="sphinx-related-chip" href="/sphinx/xinetzone">xinetzone</a>  <a class="sphinx-related-chip" href="/sphinx/dao-field">dao-field</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+4 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sanic-book">sanic-book</a>  <a class="sphinx-related-chip" href="/sphinx/deta-hub">deta-hub</a>  <a class="sphinx-related-chip" href="/sphinx/projectx">projectx</a>  <a class="sphinx-related-chip" href="/sphinx/sqlxw">sqlxw</a></span></dd></div>    </dl>
   </section>
 
 

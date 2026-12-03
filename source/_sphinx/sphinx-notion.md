@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/ftnext/sphinx-notion/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/ftnext/sphinx-notion/pulls" rel="noopener">PRs</a> &middot; 0 <a class="fancy-link" href="https://github.com/ftnext/sphinx-notion/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#399 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#399 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>4</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -72,14 +72,15 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">219</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 219 the week of Dec 14, 2025.">
-<path class="sphinx-trend-area sphinx-trend-1" d="M0.0,50.1 L11.8,60.7 L23.5,4.0 L35.3,78.2 L47.1,94.0 L58.8,64.4 L70.6,96.7 L82.4,89.8 L94.1,68.1 L105.9,51.1 L117.6,19.9 L129.4,54.3 L141.2,82.4 L152.9,91.9 L164.7,95.1 L176.5,46.4 L188.2,41.1 L200.0,60.1 L211.8,51.1 L223.5,91.4 L235.3,51.1 L247.1,86.6 L258.8,78.7 L270.6,95.1 L282.4,100.4 L294.1,72.9 L305.9,49.0 L317.6,63.9 L329.4,87.2 L341.2,55.9 L352.9,85.0 L364.7,80.8 L376.5,102.0 L388.2,78.7 L400.0,103.1 L411.8,103.6 L423.5,82.9 L435.3,105.7 L447.1,88.2 L458.8,108.3 L470.6,100.4 L482.4,107.3 L494.1,101.5 L505.9,98.8 L517.6,81.9 L529.4,103.6 L541.2,54.3 L552.9,105.7 L564.7,108.9 L576.5,102.5 L588.2,68.1 L600.0,76.0 L600,120 L0,120 Z"/>        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,50.1 L11.8,60.7 L23.5,4.0 L35.3,78.2 L47.1,94.0 L58.8,64.4 L70.6,96.7 L82.4,89.8 L94.1,68.1 L105.9,51.1 L117.6,19.9 L129.4,54.3 L141.2,82.4 L152.9,91.9 L164.7,95.1 L176.5,46.4 L188.2,41.1 L200.0,60.1 L211.8,51.1 L223.5,91.4 L235.3,51.1 L247.1,86.6 L258.8,78.7 L270.6,95.1 L282.4,100.4 L294.1,72.9 L305.9,49.0 L317.6,63.9 L329.4,87.2 L341.2,55.9 L352.9,85.0 L364.7,80.8 L376.5,102.0 L388.2,78.7 L400.0,103.1 L411.8,103.6 L423.5,82.9 L435.3,105.7 L447.1,88.2 L458.8,108.3 L470.6,100.4 L482.4,107.3 L494.1,101.5 L505.9,98.8 L517.6,81.9 L529.4,103.6 L541.2,54.3 L552.9,105.7 L564.7,108.9 L576.5,102.5 L588.2,68.1 L600.0,76.0" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,50.1 L11.8,60.7 L23.5,4.0 L35.3,78.2 L47.1,94.0 L58.8,64.4 L70.6,96.7 L82.4,89.8 L94.1,68.1 L105.9,51.1 L117.6,19.9 L129.4,54.3 L141.2,82.4 L152.9,91.9 L164.7,95.1 L176.5,46.4 L188.2,41.1 L200.0,60.1 L211.8,51.1 L223.5,91.4 L235.3,51.1 L247.1,86.6 L258.8,78.7 L270.6,95.1 L282.4,100.4 L294.1,72.9 L305.9,49.0 L317.6,63.9 L329.4,87.2 L341.2,55.9 L352.9,85.0 L364.7,80.8 L376.5,102.0 L388.2,78.7 L400.0,103.1 L411.8,103.6 L423.5,82.9 L435.3,105.7 L447.1,88.2 L458.8,108.3 L470.6,100.4 L482.4,107.3 L494.1,101.5 L505.9,98.8 L517.6,81.9 L529.4,103.6 L541.2,54.3 L552.9,105.7 L564.7,108.9 L576.5,102.5 L588.2,68.1 L600.0,76.0 L600,120 L0,120 Z"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,50.1 L11.8,60.7 L23.5,4.0 L35.3,78.2 L47.1,94.0 L58.8,64.4 L70.6,96.7 L82.4,89.8 L94.1,68.1 L105.9,51.1 L117.6,19.9 L129.4,54.3 L141.2,82.4 L152.9,91.9 L164.7,95.1 L176.5,46.4 L188.2,41.1 L200.0,60.1 L211.8,51.1 L223.5,91.4 L235.3,51.1 L247.1,86.6 L258.8,78.7 L270.6,95.1 L282.4,100.4 L294.1,72.9 L305.9,49.0 L317.6,63.9 L329.4,87.2 L341.2,55.9 L352.9,85.0 L364.7,80.8 L376.5,102.0 L388.2,78.7 L400.0,103.1 L411.8,103.6 L423.5,82.9 L435.3,105.7 L447.1,88.2 L458.8,108.3 L470.6,100.4 L482.4,107.3 L494.1,101.5 L505.9,98.8 L517.6,81.9 L529.4,103.6 L541.2,54.3 L552.9,105.7 L564.7,108.9 L576.5,102.5 L588.2,68.1 L600.0,76.0" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
   </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>7 releases</b> over 1 year &middot; latest <b>0.0.7</b>, Nov 11, 2025 &middot; last commit Nov 10, 2025</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -96,9 +97,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Same GitHub owner<small>ftnext</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-new-tab-link">sphinx-new-tab-link</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-extdevhelper-kasane">sphinxcontrib-extdevhelper-kasane</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-revealjs-quickstart">sphinx-revealjs-quickstart</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-revealjs-ext-codeblock">sphinx-revealjs-ext-codeblock</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+2 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sphinx-revealjs-copycode">sphinx-revealjs-copycode</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-deck">sphinx-deck</a></span></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Same GitHub owner<small>ftnext</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinx-new-tab-link">sphinx-new-tab-link</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-extdevhelper-kasane">sphinxcontrib-extdevhelper-kasane</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-revealjs-quickstart">sphinx-revealjs-quickstart</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+3 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sphinx-revealjs-ext-codeblock">sphinx-revealjs-ext-codeblock</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-revealjs-copycode">sphinx-revealjs-copycode</a>  <a class="sphinx-related-chip" href="/sphinx/sphinx-deck">sphinx-deck</a></span></dd></div>    </dl>
   </section>
 
 

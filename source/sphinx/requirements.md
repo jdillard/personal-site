@@ -3,7 +3,7 @@
 layout: page
 tool: sphinx
 title: "Sphinx Extensions for Requirements and Traceability"
-description: "The 26 Sphinx Extensions for Requirements and Traceability on PyPI, ranked by downloads and recent releases."
+description: "The 23 Sphinx Extensions for Requirements and Traceability on PyPI, ranked by downloads and recent releases."
 permalink: /sphinx/requirements
 js_includes:
   - sphinxWeekly.js
@@ -34,6 +34,7 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">968.1k</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads of the 5 most downloaded packages: sphinx-needs, sphinx-mounts, swagger-plugin-for-sphinx, needs-config-writer, sphinx-test-reports.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,116.0 L11.8,116.1 L23.5,115.6 L35.3,118.0 L47.1,118.6 L58.8,117.0 L70.6,116.8 L82.4,116.3 L94.1,116.2 L105.9,115.8 L117.6,115.6 L129.4,116.3 L141.2,116.0 L152.9,115.9 L164.7,115.9 L176.5,115.2 L188.2,115.2 L200.0,116.0 L211.8,116.1 L223.5,115.7 L235.3,115.1 L247.1,115.4 L258.8,115.1 L270.6,115.6 L282.4,114.5 L294.1,114.7 L305.9,115.0 L317.6,114.4 L329.4,114.2 L341.2,112.8 L352.9,113.8 L364.7,113.0 L376.5,111.8 L388.2,111.7 L400.0,111.5 L411.8,112.0 L423.5,111.9 L435.3,112.1 L447.1,113.7 L458.8,114.2 L470.6,114.0 L482.4,114.0 L494.1,113.9 L505.9,112.6 L517.6,112.0 L529.4,111.4 L541.2,112.5 L552.9,111.8 L564.7,111.5 L576.5,111.7 L588.2,111.2 L600.0,112.3 L600,120 L0,120 Z" style="display: none"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,116.0 L11.8,116.1 L23.5,115.6 L35.3,118.0 L47.1,118.6 L58.8,117.0 L70.6,116.8 L82.4,116.3 L94.1,116.2 L105.9,115.8 L117.6,115.6 L129.4,116.3 L141.2,116.0 L152.9,115.9 L164.7,115.9 L176.5,115.2 L188.2,115.2 L200.0,116.0 L211.8,116.1 L223.5,115.7 L235.3,115.1 L247.1,115.4 L258.8,115.1 L270.6,115.6 L282.4,114.5 L294.1,114.7 L305.9,115.0 L317.6,114.4 L329.4,114.2 L341.2,112.8 L352.9,113.8 L364.7,113.0 L376.5,111.8 L388.2,111.7 L400.0,111.5 L411.8,112.0 L423.5,111.9 L435.3,112.1 L447.1,113.7 L458.8,114.2 L470.6,114.0 L482.4,114.0 L494.1,113.9 L505.9,112.6 L517.6,112.0 L529.4,111.4 L541.2,112.5 L552.9,111.8 L564.7,111.5 L576.5,111.7 L588.2,111.2 L600.0,112.3" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,120.0 L11.8,120.0 L23.5,120.0 L35.3,120.0 L47.1,120.0 L58.8,120.0 L70.6,120.0 L82.4,120.0 L94.1,120.0 L105.9,120.0 L117.6,120.0 L129.4,120.0 L141.2,120.0 L152.9,120.0 L164.7,120.0 L176.5,120.0 L188.2,120.0 L200.0,120.0 L211.8,120.0 L223.5,120.0 L235.3,120.0 L247.1,120.0 L258.8,120.0 L270.6,120.0 L282.4,120.0 L294.1,120.0 L305.9,120.0 L317.6,120.0 L329.4,120.0 L341.2,120.0 L352.9,120.0 L364.7,120.0 L376.5,120.0 L388.2,120.0 L400.0,119.9 L411.8,119.8 L423.5,119.6 L435.3,119.5 L447.1,119.4 L458.8,119.3 L470.6,119.5 L482.4,119.3 L494.1,119.1 L505.9,118.8 L517.6,118.7 L529.4,118.6 L541.2,118.9 L552.9,118.4 L564.7,118.2 L576.5,118.2 L588.2,118.0 L600.0,118.1" vector-effect="non-scaling-stroke"/>
         <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,119.1 L11.8,119.3 L23.5,119.4 L35.3,119.7 L47.1,119.7 L58.8,119.5 L70.6,119.3 L82.4,119.4 L94.1,119.3 L105.9,119.1 L117.6,119.1 L129.4,119.1 L141.2,118.7 L152.9,118.9 L164.7,118.9 L176.5,119.0 L188.2,119.1 L200.0,118.7 L211.8,119.0 L223.5,118.8 L235.3,118.9 L247.1,118.9 L258.8,119.0 L270.6,119.1 L282.4,118.9 L294.1,114.4 L305.9,91.0 L317.6,69.4 L329.4,39.6 L341.2,25.9 L352.9,28.0 L364.7,27.1 L376.5,14.9 L388.2,9.5 L400.0,4.0 L411.8,10.7 L423.5,10.7 L435.3,18.3 L447.1,92.8 L458.8,115.7 L470.6,115.2 L482.4,115.4 L494.1,115.1 L505.9,115.0 L517.6,115.4 L529.4,117.2 L541.2,117.0 L552.9,117.5 L564.7,118.3 L576.5,118.5 L588.2,118.5 L600.0,118.4" vector-effect="non-scaling-stroke"/>
@@ -46,7 +47,7 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">Top 10 of 26 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=requirements">see all in the explorer</a></p>
+  <p class="sphinx-count">Top 10 of 23 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=requirements">see all in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">

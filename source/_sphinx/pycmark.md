@@ -23,7 +23,7 @@ js_includes:
 <p class="sphinx-head-github">GitHub: 0 <a class="fancy-link" href="https://github.com/tk0miya/pycmark/issues" rel="noopener">issues</a> &middot; 0 <a class="fancy-link" href="https://github.com/tk0miya/pycmark/pulls" rel="noopener">PRs</a> &middot; 0 <a class="fancy-link" href="https://github.com/tk0miya/pycmark/forks" rel="noopener">forks</a></p>
   <section class="sphinx-score-card avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Score</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#519 of 614 extensions</span>    <div class="sphinx-scorecard">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#491 of 508 extensions</span>    <div class="sphinx-scorecard">
       <p class="sphinx-score-total"><b>1</b><small>/10</small></p>
       <dl class="sphinx-score-rows">
         <div class="sphinx-score-row">
@@ -66,33 +66,21 @@ js_includes:
     </div></details>
   </section>
 
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:286,&#34;series&#34;:[{&#34;name&#34;:&#34;pycmark&#34;,&#34;counts&#34;:[40,114,107,36,64,61,44,33,45,87,214,126,109,74,105,113,88,67,131,169,286,68,120,168,191,121,116,128,87,21,53,45,113,81,33,86,79,27,69,37,61,60,22,100,71,75,92,86,48,35,53,98],&#34;color&#34;:1},{&#34;name&#34;:&#34;sphinxcontrib-commonmark&#34;,&#34;counts&#34;:[20,16,27,13,8,18,11,11,9,25,44,8,15,6,12,56,11,10,18,27,30,13,22,21,18,20,55,28,18,42,31,15,13,28,16,15,14,25,12,8,10,8,7,11,19,20,42,7,8,14,27,30],&#34;color&#34;:2}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:286,&#34;series&#34;:[{&#34;name&#34;:&#34;pycmark&#34;,&#34;counts&#34;:[40,114,107,36,64,61,44,33,45,87,214,126,109,74,105,113,88,67,131,169,286,68,120,168,191,121,116,128,87,21,53,45,113,81,33,86,79,27,69,37,61,60,22,100,71,75,92,86,48,35,53,98],&#34;color&#34;:1}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads</h2>
-    <span class="avy-map-tip">Select a name to show or hide its line</span>
-    <ul class="sphinx-chart-legend sphinx-trend-legend">
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="0" title="Show or hide pycmark"><span class="sphinx-chart-swatch sphinx-trend-1"></span> pycmark</button></li>
-      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="true" data-series="1" title="Show or hide Dependents"><span class="sphinx-chart-swatch sphinx-trend-dep"></span> Dependents</button></li>
-    </ul>
     <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">286</span></div>
-      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 286 the week of Apr 19, 2026. Also shows weekly downloads of packages that use it: sphinxcontrib-commonmark.">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads since Nov 2025, peaking at 286 the week of Apr 19, 2026.">
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,103.8 L11.8,73.8 L23.5,76.6 L35.3,105.4 L47.1,94.0 L58.8,95.3 L70.6,102.2 L82.4,106.6 L94.1,101.7 L105.9,84.7 L117.6,33.2 L129.4,68.9 L141.2,75.8 L152.9,90.0 L164.7,77.4 L176.5,74.2 L188.2,84.3 L200.0,92.8 L211.8,66.9 L223.5,51.5 L235.3,4.0 L247.1,92.4 L258.8,71.3 L270.6,51.9 L282.4,42.5 L294.1,70.9 L305.9,73.0 L317.6,68.1 L329.4,84.7 L341.2,111.5 L352.9,98.5 L364.7,101.7 L376.5,74.2 L388.2,87.1 L400.0,106.6 L411.8,85.1 L423.5,88.0 L435.3,109.0 L447.1,92.0 L458.8,105.0 L470.6,95.3 L482.4,95.7 L494.1,111.1 L505.9,79.4 L517.6,91.2 L529.4,89.6 L541.2,82.7 L552.9,85.1 L564.7,100.5 L576.5,105.8 L588.2,98.5 L600.0,80.3 L600,120 L0,120 Z"/>
         <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,103.8 L11.8,73.8 L23.5,76.6 L35.3,105.4 L47.1,94.0 L58.8,95.3 L70.6,102.2 L82.4,106.6 L94.1,101.7 L105.9,84.7 L117.6,33.2 L129.4,68.9 L141.2,75.8 L152.9,90.0 L164.7,77.4 L176.5,74.2 L188.2,84.3 L200.0,92.8 L211.8,66.9 L223.5,51.5 L235.3,4.0 L247.1,92.4 L258.8,71.3 L270.6,51.9 L282.4,42.5 L294.1,70.9 L305.9,73.0 L317.6,68.1 L329.4,84.7 L341.2,111.5 L352.9,98.5 L364.7,101.7 L376.5,74.2 L388.2,87.1 L400.0,106.6 L411.8,85.1 L423.5,88.0 L435.3,109.0 L447.1,92.0 L458.8,105.0 L470.6,95.3 L482.4,95.7 L494.1,111.1 L505.9,79.4 L517.6,91.2 L529.4,89.6 L541.2,82.7 L552.9,85.1 L564.7,100.5 L576.5,105.8 L588.2,98.5 L600.0,80.3" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,111.9 L11.8,113.5 L23.5,109.0 L35.3,114.7 L47.1,116.8 L58.8,112.7 L70.6,115.5 L82.4,115.5 L94.1,116.3 L105.9,109.9 L117.6,102.2 L129.4,116.8 L141.2,113.9 L152.9,117.6 L164.7,115.1 L176.5,97.3 L188.2,115.5 L200.0,115.9 L211.8,112.7 L223.5,109.0 L235.3,107.8 L247.1,114.7 L258.8,111.1 L270.6,111.5 L282.4,112.7 L294.1,111.9 L305.9,97.7 L317.6,108.6 L329.4,112.7 L341.2,103.0 L352.9,107.4 L364.7,113.9 L376.5,114.7 L388.2,108.6 L400.0,113.5 L411.8,113.9 L423.5,114.3 L435.3,109.9 L447.1,115.1 L458.8,116.8 L470.6,115.9 L482.4,116.8 L494.1,117.2 L505.9,115.5 L517.6,112.3 L529.4,111.9 L541.2,103.0 L552.9,117.2 L564.7,116.8 L576.5,114.3 L588.2,109.0 L600.0,107.8" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
     <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
-<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">      <p>Installing a package also installs the packages it depends on, so each download of a dependent usually
-        means a download of this package too. The other lines are up to 4 of its most downloaded
-        dependents here; Used by below lists them all. When they rise, this package tends to rise with them, so part of
-        its downloads come from people who installed something else.</p>
-      <p>It's a guide, not an exact split: downloads also come from packages outside the Sphinx ecosystem and from
-        direct installs, and an install that reuses a cached copy isn't counted. Hover the chart to name each line.
-        Select a name in the legend to hide its lines and rescale the chart.</p>
-</div></details>  </figure>
+  </figure>
 
   <section class="sphinx-timeline sphinx-chart avy-map-card avy-map-framed" aria-labelledby="timeline">
-    <h2 class="avy-layer-title" id="timeline">Timeline</h2>
+    <h2 class="avy-layer-title" id="timeline">Release timeline</h2>
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>7 releases</b> over 7 years &middot; latest <b>0.9.6</b>, Jan 9, 2022 &middot; last commit Jan 9, 2022</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
@@ -109,9 +97,9 @@ js_includes:
   </section>
 
   <section class="sphinx-related sphinx-chart avy-map-card avy-map-framed" aria-labelledby="related">
-    <h2 class="avy-layer-title" id="related">Related</h2>
+    <h2 class="avy-layer-title" id="related">Related packages</h2>
     <dl class="sphinx-related-rows">
-<div class="sphinx-related-row"><dt>Used by</dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-commonmark">sphinxcontrib-commonmark <small title="downloads in the last 30 days">81</small></a></dd></div><div class="sphinx-related-row"><dt>Same GitHub owner<small>tk0miya</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-details-directive">sphinxcontrib-details-directive</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-jsonschema">sphinxcontrib-jsonschema</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-github-ribbon">sphinxcontrib-github_ribbon</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-cacoo">sphinxcontrib-cacoo</a><input type="checkbox" id="more-same-owner" class="sphinx-more-toggle tw-sr-only"><label for="more-same-owner" class="sphinx-related-chip sphinx-related-more">+5 more</label><span class="sphinx-related-rest">  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-toc">sphinxcontrib-toc</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-astah">sphinxcontrib-astah</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-apiblueprint">sphinxcontrib-apiblueprint</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-googledrive">sphinxcontrib-googledrive</a>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-markdown">sphinxcontrib-markdown</a></span></dd></div>    </dl>
+<div class="sphinx-related-row"><dt>Same GitHub owner<small>tk0miya</small></dt><dd>  <a class="sphinx-related-chip" href="/sphinx/sphinxcontrib-details-directive">sphinxcontrib-details-directive</a></dd></div>    </dl>
   </section>
 
 
