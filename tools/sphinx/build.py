@@ -219,7 +219,8 @@ def score_parts(downloads, active, today, active_kind="activity", missing=()):
          "points": act, "max": 4,
          "next": None if act == 4 else "a release or push to earn all 4 points", "scale": act_scale},
         {"label": "PyPI metadata", "value": "No " + " or ".join(missing) if missing
-         else "Sphinx classifier and source link", "points": int(not missing), "max": 1,
+         else "Sphinx classifier and source link", "short": f"{2 - len(missing)}/2",
+         "points": int(not missing), "max": 1,
          "next": "the listing tips below show how to earn the point" if missing else None},
     ]
 
@@ -300,8 +301,9 @@ def maintainer_tips(pkg, row, override_type=None):
 
 
 REQUIREMENT_NAME = re.compile(r"\s*([A-Za-z0-9][A-Za-z0-9._-]*)")
-# how many "Used by" links a package page shows before "and N more"
-USED_BY_SHOWN = 12
+# how many "Used by" (and "Same repository", "Same GitHub owner") links a package page shows
+# before "show N more"
+USED_BY_SHOWN = 4
 
 
 def requirements(row):
@@ -418,6 +420,22 @@ def stale_override(override, pypi_repo, pypi_repo_gone):
     return "redundant" if override.lower() == pypi_repo.lower() else "conflicts"
 
 
+def release_history(count, first, today):
+    """"36 releases over 4 years": how many releases, and how long since the first."""
+    if count == 1:
+        return "only release"  # its date is right beside it
+    releases = f"{count} releases"
+    if not first:
+        return releases
+    days = (today - first).days
+    if days >= 365:
+        span = f"over {days // 365} year{'s' if days >= 730 else ''}"
+    else:
+        months = max(1, days // 30)
+        span = f"in {months} month{'s' if months != 1 else ''}"
+    return f"{releases} {span}"
+
+
 def parse_time(value):
     return datetime.fromisoformat(value.replace("Z", "+00:00")).date() if value else None
 
@@ -473,6 +491,7 @@ def build_packages(config, metadata, downloads, github, today):
             "downloads": downloads.get(slug, 0),
             "forks": gh.get("forks"),
             "open_issues": gh.get("open_issues"),
+            "github_url": f"https://github.com/{repo}" if repo else None,  # for the issue, PR and fork links
             "open_prs": gh.get("open_prs"),
             "official": official(slug, repo, ov.get("official")),
             "bundled": slug in bundled,
@@ -487,6 +506,7 @@ def build_packages(config, metadata, downloads, github, today):
             "first_released": parse_time(row.get("first_upload")),
             "release_count": row.get("release_count") or 1,
         }
+        pkg["release_history"] = release_history(pkg["release_count"], pkg["first_released"], today)
         if pkg["repo_gone"]:
             del pkg["links"]["repo"]
         active = latest_activity(pkg)
@@ -692,15 +712,39 @@ def category_trend(packages):
                        + ", ".join(p["name"] for p in top) + ".")
 
 
-def trend_chart(top, label):
-    """Paths and data for trend.html.j2: the packages' weekly downloads on one scale."""
+def package_trend(pkg):
+    """A package's weekly downloads, with its most downloaded dependents in the ecosystem (each
+    install of one also installs it) on the same scale. None without data."""
+    if not pkg.get("weekly"):
+        return None
+    users = sorted((p for p in pkg["used_by"] if p.get("weekly")),
+                   key=lambda p: (-p["downloads"], p["slug"]))[:TREND_TOP - 1]
+    label = pkg["weekly"]["label"]
+    if not users:
+        return trend_chart([pkg], label)
+    label += " Also shows weekly downloads of packages that use it: " + ", ".join(p["name"] for p in users) + "."
+    # the dependents keep their own line colors but share one gray legend entry; the tooltip
+    # names each line
+    deps = list(range(1, len(users) + 1))
+    legend = [{"name": pkg["name"], "color": 1, "series": [0]},
+              {"name": "Top dependents" if len(pkg["used_by"]) > len(users) else "Dependents",
+               "color": "dep", "series": deps}]
+    return trend_chart([pkg] + users, label, legend=legend)
+
+
+def trend_chart(top, label, colors=None, legend=None):
+    """Paths and data for trend.html.j2: the packages' weekly downloads on one scale. `colors`
+    picks each line's sphinx-trend-* class (default 1, 2, ...); `legend` groups lines under one
+    toggle as [{"name", "color", "series": [index, ...]}] (default one per line)."""
     counts = [p["weekly"]["counts"] for p in top]
     peak = max(max(series) for series in counts)
-    series = [{"slug": p["slug"], "name": p["name"], "counts": c, "path": line_path(c, peak)}
-              for p, c in zip(top, counts)]
+    colors = colors or list(range(1, len(top) + 1))
+    series = [{"slug": p["slug"], "name": p["name"], "counts": c, "path": line_path(c, peak), "color": color}
+              for p, c, color in zip(top, counts, colors)]
+    legend = legend or [{"name": s["name"], "color": s["color"], "series": [n]} for n, s in enumerate(series)]
     data = {"start": top[0]["weekly"]["start"].isoformat(), "peak": peak,
-            "series": [{"name": s["name"], "counts": s["counts"]} for s in series]}
-    return {"series": series, "start": top[0]["weekly"]["start"], "peak": peak,
+            "series": [{"name": s["name"], "counts": s["counts"], "color": s["color"]} for s in series]}
+    return {"series": series, "legend": legend, "start": top[0]["weekly"]["start"], "peak": peak,
             "end": top[0]["weekly"]["end"], "json": json.dumps(data, separators=(",", ":")),
             "label": label}
 
@@ -788,8 +832,8 @@ def render(packages, config, out_root, generated, history=None):
     template = env.get_template("package.md.j2")
     for pkg in packages:
         (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(
-            pkg=pkg, used_by_shown=USED_BY_SHOWN, weekly_size=WEEKLY_SIZE,
-            trend=trend_chart([pkg], pkg["weekly"]["label"]) if pkg.get("weekly") else None, **common))
+            pkg=pkg, used_by_shown=USED_BY_SHOWN, weekly_size=WEEKLY_SIZE, trend_dependents=TREND_TOP - 1,
+            trend=package_trend(pkg), **common))
 
     template = env.get_template("category.md.j2")
     for cat in categories:

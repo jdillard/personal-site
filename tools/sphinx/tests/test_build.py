@@ -156,12 +156,13 @@ def test_render(tmp_path, config, packages):
     assert "{{ x }}" not in page.split("---", 2)[2]
     furo = (tmp_path / "_sphinx" / "furo.md").read_text()
     assert "<th>Used by</th>" in furo and 'href="/sphinx/sphinx-autobuild"' in furo
-    assert "1 open issue · 15 open pull requests · 1.2k forks" in furo
+    assert '1 <a class="fancy-link" href="https://github.com/pradyunsg/furo/issues" rel="noopener">open issue</a>' in furo
+    assert '15 <a class="fancy-link" href="https://github.com/pradyunsg/furo/pulls" rel="noopener">open pull requests</a>' in furo
+    assert '1.2k <a class="fancy-link" href="https://github.com/pradyunsg/furo/forks" rel="noopener">forks</a>' in furo
     # no GitHub counts, no row
     assert "open pull request" not in page
-    # GitHub topics link to their topic pages; no topics, no row
-    assert '<a class="fancy-link" href="https://github.com/topics/sphinx-theme" rel="noopener">sphinx-theme</a>' in furo
-    assert "<th>GitHub topics</th>" not in page
+    # topics feed categories but aren't listed
+    assert "<th>GitHub topics</th>" not in furo
     noindex = (tmp_path / "_sphinx" / "sphinx-old-thing.md").read_text()
     assert "robots: noindex" in noindex and "sitemap: false" in noindex
 
@@ -623,6 +624,36 @@ def test_category_trend():
     assert trend["end"] == date(2025, 11, 16)
     assert json.loads(trend["json"])["series"][0]["counts"] == [10, 30, 5]
     assert build.category_trend(pkgs[:1]) is None  # nothing to compare
+
+
+def test_release_history():
+    today = date(2026, 12, 1)
+    assert build.release_history(36, date(2022, 7, 1), today) == "36 releases over 4 years"
+    assert build.release_history(3, date(2025, 10, 1), today) == "3 releases over 1 year"
+    assert build.release_history(2, date(2026, 9, 1), today) == "2 releases in 3 months"
+    assert build.release_history(2, date(2026, 11, 25), today) == "2 releases in 1 month"
+    assert build.release_history(1, date(2023, 1, 1), today) == "only release"
+    assert build.release_history(4, None, today) == "4 releases"
+
+
+def test_package_trend():
+    def pkg(slug, downloads, counts, used_by=()):
+        return {"slug": slug, "name": slug, "downloads": downloads, "used_by": list(used_by),
+                "weekly": build.weekly_chart(counts, date(2025, 11, 2)) if counts else None}
+    users = [pkg(f"u{i}", i, [i, i, i]) for i in range(1, 7)] + [pkg("nodata", 999, None)]
+    trend = build.package_trend(pkg("base", 1000, [50, 40, 60], users))
+    # the package first, then its most downloaded dependents with data, up to TREND_TOP lines
+    assert [s["slug"] for s in trend["series"]] == ["base", "u6", "u5", "u4", "u3"]
+    assert "packages that use it: u6, u5, u4, u3." in trend["label"]
+    assert [s["color"] for s in trend["series"]] == [1, 2, 3, 4, 5]
+    assert [(e["name"], e["color"], e["series"]) for e in trend["legend"]] == \
+        [("base", 1, [0]), ("Top dependents", "dep", [1, 2, 3, 4])]
+    # all its dependents fit on the chart: just "Dependents"
+    few = build.package_trend(pkg("few", 1000, [5, 5, 5], users[:2]))
+    assert few["legend"][1]["name"] == "Dependents"
+    alone = build.package_trend(pkg("solo", 10, [1, 2, 3]))
+    assert [s["slug"] for s in alone["series"]] == ["solo"] and "use it" not in alone["label"]
+    assert build.package_trend(pkg("none", 10, None, users)) is None
 
 
 def test_same_owner(config):

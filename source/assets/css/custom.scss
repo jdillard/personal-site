@@ -1174,6 +1174,7 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
 .sphinx-trend-3 { color: #00b894; }
 .sphinx-trend-4 { color: #f2a600; }
 .sphinx-trend-5 { color: #008a17; }
+.sphinx-trend-dep { color: #8c96a3; } // legend entry for a package page's dependents (lines keep their colors)
 
 // legend entries toggle their line; names wear the text color, the swatch carries identity
 .sphinx-trend-toggle {
@@ -1409,6 +1410,11 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     @media (hover: none) {
         display: inline;
     }
+}
+
+// "How this works" fold: flush with the card's edges (the card is padded on the left only)
+.sphinx-score-card .avy-howto {
+    margin-left: -1rem;
 }
 
 // big total on the left, one row per signal
@@ -2509,6 +2515,32 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     margin: 0;
     font-size: .85rem;
     border-bottom: 0;
+}
+
+// package page lists: "show N more" (a visually hidden checkbox) reveals the rest
+.sphinx-more-items {
+    display: none;
+}
+
+.sphinx-more-toggle:checked ~ .sphinx-more-items {
+    display: inline;
+}
+
+.sphinx-more-toggle:checked + .sphinx-more-label {
+    display: none;
+}
+
+.sphinx-more-label {
+    color: #FF725C;
+    cursor: pointer;
+}
+
+.sphinx-more-label:hover {
+    text-decoration: underline;
+}
+
+.sphinx-more-toggle:focus-visible + .sphinx-more-label {
+    outline: 2px solid #FF725C;
 }
 
 // "How to read this chart" fold, as on the /avy layer cards: flush with the frame's

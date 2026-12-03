@@ -77,7 +77,8 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
   let peak = data.peak;
   const last = data.series[0].counts.length - 1;
   const rule = marker(plot, "sphinx-weekly-rule");
-  const dots = data.series.map((_, n) => marker(plot, `sphinx-weekly-dot sphinx-trend-dot sphinx-trend-${n + 1}`));
+  const color = n => data.series[n].color ?? n + 1;
+  const dots = data.series.map((_, n) => marker(plot, `sphinx-weekly-dot sphinx-trend-dot sphinx-trend-${color(n)}`));
   // hover tooltip: the week's visible packages, most downloaded first
   const tip = marker(plot, "sphinx-trend-tip");
   tip.setAttribute("aria-hidden", "true"); // the screen reader readout says the same
@@ -124,7 +125,7 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
       .map(({ s, n }) => {
         const row = document.createElement("div");
         const swatch = document.createElement("span");
-        swatch.className = `sphinx-chart-swatch sphinx-trend-${n + 1}`;
+        swatch.className = `sphinx-chart-swatch sphinx-trend-${color(n)}`;
         const value = document.createElement("b");
         value.textContent = human(s.counts[i]);
         row.append(swatch, ` ${s.name} `, value);
@@ -165,11 +166,14 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
 
   yTicks();
   const current = scrub(plot, last, show);
+  // each button shows or hides its lines (on package pages, one button covers all the dependents)
   legend.forEach((button, n) => button.addEventListener("click", () => {
+    const lines = button.dataset.series ? button.dataset.series.split(",").map(Number) : [n];
+    const on = !lines.every(i => visible[i]);
     // keep at least one line
-    if (visible[n] && visible.filter(Boolean).length === 1) return;
-    visible[n] = !visible[n];
-    button.setAttribute("aria-pressed", String(visible[n]));
+    if (!on && visible.every((v, i) => !v || lines.includes(i))) return;
+    lines.forEach(i => { visible[i] = on; });
+    button.setAttribute("aria-pressed", String(on));
     redraw();
     show(current());
   }));
