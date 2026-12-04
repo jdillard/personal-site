@@ -26,7 +26,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import RAW_DIR, PROJECTS_FILE, TOOL_DIR, normalize, parse_project_urls, github_repo, urls_missing, repo_overrides, package_repo  # noqa: E402
+from common import RAW_DIR, PROJECTS_FILE, TOOL_DIR, normalize, parse_project_urls, github_repo, urls_missing, repo_overrides, package_repo, parse_requirement  # noqa: E402
 
 REPO_ROOT = TOOL_DIR.parent.parent
 SOURCE = REPO_ROOT / "source"
@@ -318,7 +318,6 @@ def maintainer_tips(pkg, row, override_type=None):
     return tips
 
 
-REQUIREMENT_NAME = re.compile(r"\s*([A-Za-z0-9][A-Za-z0-9._-]*)")
 # how many "Used by" (and "Same repository", "Same GitHub owner") links a package page shows
 # before "show N more"
 USED_BY_SHOWN = 3
@@ -327,15 +326,7 @@ USED_BY_SHOWN = 3
 def requirements(row):
     """Normalized names of the release's required dependencies. Extras are skipped: they're
     mostly what a package needs to build its own docs, not to run."""
-    names = set()
-    for req in row.get("requires_dist") or []:
-        _, _, marker = req.partition(";")
-        if re.search(r"\bextra\s*==", marker):
-            continue
-        m = REQUIREMENT_NAME.match(req)
-        if m:
-            names.add(normalize(m.group(1)))
-    return names
+    return {parsed[0] for req in row.get("requires_dist") or [] if (parsed := parse_requirement(req))}
 
 
 def link_dependencies(packages, requires):

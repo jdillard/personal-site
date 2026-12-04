@@ -14,6 +14,19 @@ def normalize(name):
     return re.sub(r"[-_.]+", "-", name).lower()
 
 
+REQUIREMENT_NAME = re.compile(r"\s*([A-Za-z0-9][A-Za-z0-9._-]*)")
+
+
+def parse_requirement(req):
+    """A requires_dist entry as (normalized name, environment marker), or None for an optional
+    (extra) requirement or one without a readable name."""
+    spec, _, marker = req.partition(";")
+    m = REQUIREMENT_NAME.match(spec)
+    if not m or re.search(r"\bextra\s*==", marker):
+        return None
+    return normalize(m.group(1)), marker.strip()
+
+
 def urls_missing(row):
     """BigQuery sometimes keeps only the labels of project_urls ("Documentation" with no
     URL) for releases uploaded Mar 2024-Jan 2025; PyPI still has the URLs."""

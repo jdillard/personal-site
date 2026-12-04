@@ -28,7 +28,7 @@ import requests
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import RAW_DIR, PROJECTS_FILE, normalize, urls_missing, repo_overrides, package_repo  # noqa: E402
+from common import RAW_DIR, PROJECTS_FILE, normalize, urls_missing, repo_overrides, package_repo, parse_requirement  # noqa: E402
 
 # refuse to run a query whose dry-run estimate is above this (GB); override with SPHINX_MAX_GB
 MAX_GB = float(os.environ.get("SPHINX_MAX_GB", "100"))
@@ -475,14 +475,11 @@ def sphinx_deps(report):
     packages = []
     for slug, meta in installed.items():
         requires, skipped, markers = [], [], {}
-        for req in meta.get("requires_dist") or []:
-            name, _, marker = req.partition(";")
-            if re.search(r"\bextra\s*==", marker):
-                continue
-            dep = normalize(re.match(r"\s*([A-Za-z0-9][A-Za-z0-9._-]*)", name).group(1))
+        for parsed in filter(None, map(parse_requirement, meta.get("requires_dist") or [])):
+            dep, marker = parsed
             (requires if dep in installed else skipped).append(dep)
             if dep not in installed:
-                markers[dep] = marker.strip()
+                markers[dep] = marker
         packages.append({"name": meta["name"], "slug": slug, "version": meta["version"],
                          "requires": sorted(set(requires)), "skipped": sorted(set(skipped)),
                          # why each skipped one wasn't installed, e.g. sys_platform == 'win32'
@@ -496,6 +493,40 @@ def sphinx_deps(report):
             "packages": sorted(packages, key=lambda p: p["slug"])}
 
 
+def read_previous(name):
+    """Last run's raw file (the workflow caches raw/), or None."""
+    path = RAW_DIR / name
+    return json.loads(path.read_text()) if path.exists() else None
+
+
+def ecosystem_metadata(extra, args):
+    """metadata.json's rows: from BigQuery, or last run's with --skip-bigquery. None after a
+    BigQuery dry run."""
+    if args.skip_bigquery:
+        return json.loads((RAW_DIR / "metadata.json").read_text())
+    from google.cloud import bigquery
+
+    client = bigquery.Client(project=os.environ.get("GCP_PROJECT"))
+    metadata = fetch_metadata(client, extra, args.dry_run)
+    # save before the next query, so a refused/failed query doesn't waste this one
+    if metadata is not None:
+        write("metadata.json", metadata)
+    return metadata
+
+
+def repo_activity(metadata, github, overrides):
+    """Each repo's latest release (from PyPI) or push (from GitHub), YYYY-MM-DD: what makes a
+    Scorecard result due."""
+    activity = {}
+    for row in metadata:
+        if (repo := package_repo(row, overrides)) and row.get("upload_time"):
+            activity[repo] = max(activity.get(repo, ""), row["upload_time"][:10])
+    for repo, data in github.items():
+        if data.get("pushed_at"):
+            activity[repo] = max(activity.get(repo, ""), data["pushed_at"][:10])
+    return activity
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dry-run", action="store_true", help="estimate BigQuery bytes and exit")
@@ -503,29 +534,18 @@ def main():
                         help="reuse raw/metadata.json; refresh downloads and GitHub only")
     args = parser.parse_args()
 
-    with open(PROJECTS_FILE) as f:
-        config = yaml.safe_load(f)
-    extra = {normalize(p) for p in config.get("extra", [])}
+    config = yaml.safe_load(PROJECTS_FILE.read_text())
+    overrides = repo_overrides(config)
     # Sphinx's own dependencies (docutils, Jinja2, ...) get pages too: fetch their metadata,
     # downloads and GitHub data along with the ecosystem's
     deps = fetch_sphinx_deps()
     write("sphinx_deps.json", deps)
     dep_slugs = {p["slug"] for p in deps["packages"]} - {"sphinx"}
-    extra |= dep_slugs
+    extra = {normalize(p) for p in config.get("extra", [])} | dep_slugs
 
-    if args.skip_bigquery:
-        metadata = json.loads((RAW_DIR / "metadata.json").read_text())
-    else:
-        from google.cloud import bigquery
-
-        client = bigquery.Client(project=os.environ.get("GCP_PROJECT"))
-        metadata = fetch_metadata(client, extra, args.dry_run)
-        # save before the next query, so a refused/failed query doesn't waste this one
-        if metadata is not None:
-            write("metadata.json", metadata)
-        if args.dry_run:
-            return
-
+    metadata = ecosystem_metadata(extra, args)
+    if metadata is None:
+        return
     metadata = drop_deleted(metadata)
     downloads, weekly = fetch_downloads(sorted({normalize(r["project"]) for r in metadata} | dep_slugs))
     write("downloads.json", downloads)
@@ -533,26 +553,16 @@ def main():
     metadata = repair_project_urls(drop_empty(metadata, downloads))
     write("metadata.json", metadata)
 
-    overrides = repo_overrides(config)
+    # package_repo gives lowercased "owner/name", the keys of github.json and scorecard.json
     dep_rows = [{"project": p["slug"], "project_urls": p["project_urls"], "home_page": p["home_page"]}
                 for p in deps["packages"] if p["slug"] in dep_slugs]
     repos = {repo for row in metadata + dep_rows if (repo := package_repo(row, overrides))}
     github = fetch_github(repos)
     write("github.json", github)
-    # each repo's latest release (from PyPI) or push (from GitHub): what makes a Scorecard result due
-    activity = {}
-    for row in metadata:
-        if (repo := package_repo(row, overrides)) and row.get("upload_time"):
-            activity[repo.lower()] = max(activity.get(repo.lower(), ""), row["upload_time"][:10])
-    for repo, data in github.items():
-        if data.get("pushed_at"):
-            activity[repo] = max(activity.get(repo, ""), data["pushed_at"][:10])
-    previous = RAW_DIR / "scorecard.json"
-    write("scorecard.json", fetch_scorecard({r.lower() for r in repos}, activity,
-                                            json.loads(previous.read_text()) if previous.exists() else {},
+    write("scorecard.json", fetch_scorecard(repos, repo_activity(metadata, github, overrides),
+                                            read_previous("scorecard.json") or {},
                                             datetime.now(timezone.utc).date()))
-    previous = RAW_DIR / "history.json"
-    history = fetch_history(json.loads(previous.read_text()) if previous.exists() else None)
+    history = fetch_history(read_previous("history.json"))
     if history is not None:
         write("history.json", history)
     write("fetched.json", {"fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds")})
