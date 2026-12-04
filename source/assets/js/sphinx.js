@@ -203,16 +203,15 @@ function filtered() {
     || els.official.checked || els.noSource.checked || Boolean(els.inactive?.checked);
 }
 
-// the packages being searched: inactive ones only when asked for
-const pool = () => (els.inactive?.checked ? packages : packages.filter(p => !p.x));
+// the packages being searched: inactive ones, and ones with no working source link (none on PyPI
+// or in projects.yaml, or its GitHub repo is gone), only when asked for
+const pool = () => packages.filter(p => (els.inactive?.checked || !p.x) && (els.noSource.checked || !p.ns));
 
 function matches(p, terms) {
   if (els.type.value && p.t !== els.type.value) return false;
   if (els.cat.value && !p.c.includes(els.cat.value)) return false;
   if (!ranges.every(range => range.matches(p))) return false;
   if (els.official.checked && !p.o) return false;
-  // no working source link: none on PyPI or in projects.yaml, or its GitHub repo is gone
-  if (els.noSource.checked && !p.ns) return false;
   return terms.every(term => p.hay.includes(term));
 }
 

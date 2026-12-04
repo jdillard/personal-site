@@ -774,7 +774,7 @@ def explorer_json(packages, categories, generated, history=None, inactive=()):
                 "sc": p["score"], "o": p["official"],
                 # OpenSSF Scorecard score, for repositories it has scanned
                 **({"os": p["scorecard"]["score"]} if p.get("scorecard") else {}),
-                # no working source link (the explorer's "No source link" filter)
+                # no working source link: hidden in the explorer unless "Show no source link" is on
                 **({"ns": True} if "repo" not in p["links"] else {}),
                 # installed with Sphinx: sorted last and left off the stars/downloads chart
                 **({"b": True} if p["bundled"] else {}),
@@ -1137,8 +1137,11 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
         # the Explore band's numbers: what Sphinx installs, and how many charts the stats page draws
         dep_count=len(graph["nodes"]) - 1 if graph else None, chart_count=stats.count("<figure"),
         **common))
+    # the explorer's default list, before its script loads: no inactive packages (they're kept
+    # apart already), and none without a source link
+    listed = [p for p in packages if "repo" in p["links"]]
     (page_dir / "packages.md").write_text(env.get_template("explorer.md.j2").render(
-        top=packages[:EXPLORER_TOP], categories=categories, total=len(packages),
+        top=listed[:EXPLORER_TOP], categories=categories, total=len(listed),
         release_years=release_years(packages + list(inactive)), inactive_count=len(inactive), **common))
 
     # the package pages' number lines, without a package on them, to show how the points are earned

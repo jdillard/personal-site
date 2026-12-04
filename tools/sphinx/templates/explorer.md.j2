@@ -62,8 +62,8 @@ js_includes:
   <label class="sphinx-check" for="sphinxOfficial">
     <input id="sphinxOfficial" type="checkbox"> sphinx-doc only
   </label>
-  <label class="sphinx-check" for="sphinxNoSource">
-    <input id="sphinxNoSource" type="checkbox"> No source link
+  <label class="sphinx-check" for="sphinxNoSource" title="No source repository link on PyPI, or its GitHub repository is gone">
+    <input id="sphinxNoSource" type="checkbox"> Show no source link
   </label>
   {% if inactive_count %}<label class="sphinx-check" for="sphinxInactive" title="Archived, marked inactive on PyPI, or no release or commit in {{ dormant_years }} years">
     <input id="sphinxInactive" type="checkbox"> Show inactive
