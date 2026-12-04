@@ -5,7 +5,8 @@ import {
 
 // Charts on /sphinx, drawn from sphinx.json (build.py): open issues/PRs in sphinx-doc/sphinx
 // over time, new packages per year, stars against downloads, and how packages score. Loaded as its own chunk.
-// Hovering shows a point's values; on touch, a tap selects and the selection stays until the next tap.
+// Hovering shows a point's values; on touch, a tap selects and the selection stays until the next tap,
+// or a tap outside the chart clears it.
 
 const DAY = 864e5;
 const MARGIN = { top: 10, right: 10, bottom: 24, left: 40 };
@@ -75,6 +76,16 @@ function showTip(tip, { swatch, title, lines }, cx, cy, width, height) {
   tip.style.transform = `translate(${dx}, ${dy})`;
 }
 
+// on touch there's no pointerleave to reset a chart, so a tap outside it does. Returns a setter
+// for the reset (each redraw passes its own); one document listener per chart, not per draw
+function touchReset(el) {
+  let reset = null;
+  document.addEventListener("pointerdown", event => {
+    if (event.pointerType !== "mouse" && reset && !el.contains(event.target)) reset();
+  });
+  return fn => { reset = fn; };
+}
+
 function overlay(svg, width, height) {
   return svg.append("rect")
     .attr("class", "sphinx-chart-overlay")
@@ -116,6 +127,7 @@ function renderHistory(history) {
   const last = points[points.length - 1];
   const byDate = bisector(p => p.date).center;
   let years = 0;
+  const onReset = touchReset(chart);
 
   function show(p) {
     SERIES.forEach(s => { values[s.key].textContent = p[s.key].toLocaleString(); });
@@ -147,6 +159,11 @@ function renderHistory(history) {
     const focus = svg.append("g").attr("class", "sphinx-chart-focus").style("display", "none");
     const rule = focus.append("line").attr("y1", MARGIN.top).attr("y2", height - MARGIN.bottom);
     const dots = SERIES.map(s => focus.append("circle").attr("r", 4).attr("class", s.cls));
+    const reset = () => {
+      focus.style("display", "none");
+      show(last);
+    };
+    onReset(reset);
 
     overlay(svg, width, height)
       .on("pointermove pointerdown", event => {
@@ -158,9 +175,7 @@ function renderHistory(history) {
         show(p);
       })
       .on("pointerleave", event => {
-        if (event.pointerType !== "mouse") return;
-        focus.style("display", "none");
-        show(last);
+        if (event.pointerType === "mouse") reset();
       });
   }
 
@@ -191,6 +206,7 @@ function renderGrowth(packages) {
   dated.forEach(p => { rows[p.f - first][p.t] += 1; });
   const totals = Object.fromEntries(TYPES.map(t => [t, rows.reduce((sum, r) => sum + r[t], 0)]));
   const layers = stack().keys(TYPES)(rows);
+  const onReset = touchReset(chart);
 
   function show(row) {
     TYPES.forEach(t => { values[t].textContent = (row || totals)[t].toLocaleString(); });
@@ -227,6 +243,12 @@ function renderGrowth(packages) {
         .attr("height", d => y(d[0]) - y(d[1]));
     });
 
+    const reset = () => {
+      bars.selectAll("rect").classed("is-dim", false);
+      show(null);
+    };
+    onReset(reset);
+
     overlay(svg, width, height)
       .on("pointermove pointerdown", event => {
         const [mx] = pointer(event, svg.node());
@@ -235,9 +257,7 @@ function renderGrowth(packages) {
         show(rows[i]);
       })
       .on("pointerleave", event => {
-        if (event.pointerType !== "mouse") return;
-        bars.selectAll("rect").classed("is-dim", false);
-        show(null);
+        if (event.pointerType === "mouse") reset();
       });
   }
 
@@ -260,6 +280,7 @@ function renderScatter(packages, generated) {
     .filter(p => p.st !== null && p.st !== undefined && !p.b && !p.sr)
     .map(p => ({ ...p, x: Math.max(p.dl, 1), y: Math.max(p.st, 1), active: p.act ? utcParse("%Y-%m-%d")(p.act) : null }));
   let points = all;
+  const onReset = touchReset(chart);
   const powers = (lo, hi) => {
     const out = [];
     for (let v = 1; v <= hi; v *= 10) if (v >= lo) out.push(v);
@@ -323,6 +344,13 @@ function renderScatter(packages, generated) {
     const delaunay = Delaunay.from(points, p => x(p.x), p => y(p.y));
     let current = null;
     let tapped = null;
+    const reset = () => {
+      ring.style("display", "none");
+      tip.style.display = "none";
+      current = null;
+      tapped = null;
+    };
+    onReset(reset);
 
     svg.append("rect")
       .attr("class", "sphinx-chart-overlay")
@@ -339,10 +367,7 @@ function renderScatter(packages, generated) {
         select(this).classed("is-link", event.pointerType === "mouse");
       })
       .on("pointerleave", event => {
-        if (event.pointerType !== "mouse") return;
-        ring.style("display", "none");
-        tip.style.display = "none";
-        current = null;
+        if (event.pointerType === "mouse") reset();
       })
       // a mouse click opens the package; on touch, the first tap shows its tooltip and a
       // second tap on the same dot opens it
@@ -370,6 +395,7 @@ function renderScores(scores) {
   const countEl = document.getElementById("sphinx-scores-count");
   const noteEl = document.getElementById("sphinx-scores-note");
   const rows = scores.total.map((count, score) => ({ score, count }));
+  const onReset = touchReset(chart);
 
   function show(row) {
     countEl.textContent = (row ? row.count : scores.count).toLocaleString();
@@ -398,6 +424,12 @@ function renderScores(scores) {
       .attr("width", x.bandwidth())
       .attr("height", r => y(0) - y(r.count));
 
+    const reset = () => {
+      bars.selectAll("rect").classed("is-dim", false);
+      show(null);
+    };
+    onReset(reset);
+
     overlay(svg, width, height)
       .on("pointermove pointerdown", event => {
         const [mx] = pointer(event, svg.node());
@@ -406,9 +438,7 @@ function renderScores(scores) {
         show(rows[i]);
       })
       .on("pointerleave", event => {
-        if (event.pointerType !== "mouse") return;
-        bars.selectAll("rect").classed("is-dim", false);
-        show(null);
+        if (event.pointerType === "mouse") reset();
       });
   }
 
@@ -432,6 +462,7 @@ function renderPoints(scores) {
 
   // shade by share of the signal's points, so 1 of 1 reads as full
   const shade = seg => `sphinx-points-${Math.round(5 * seg.points / seg.max)}`;
+  const onReset = touchReset(chart);
 
   function draw() {
     const { svg, width, height } = svgFor(chart);
@@ -467,6 +498,12 @@ function renderPoints(scores) {
       .attr("text-anchor", "middle")
       .text(seg => human(seg.count));
 
+    const reset = () => {
+      bars.selectAll("rect").classed("is-dim", false);
+      tip.style.display = "none";
+    };
+    onReset(reset);
+
     svg.append("rect")
       .attr("class", "sphinx-chart-overlay")
       .attr("x", margin.left)
@@ -493,9 +530,7 @@ function renderPoints(scores) {
         }, mx, below < height / 2 ? below - 10 : y(seg.label) + 8, width, height);
       })
       .on("pointerleave", event => {
-        if (event.pointerType !== "mouse") return;
-        bars.selectAll("rect").classed("is-dim", false);
-        tip.style.display = "none";
+        if (event.pointerType === "mouse") reset();
       });
   }
 
