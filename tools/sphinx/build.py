@@ -20,6 +20,7 @@ import sys
 from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from typing import NamedTuple
 
 import yaml
 from jinja2 import Environment, FileSystemLoader
@@ -505,6 +506,107 @@ def dependency_row(dep):
             "home_page": dep.get("home_page"), "license": dep.get("license"), "requires_dist": dep["requires"]}
 
 
+class Sources(NamedTuple):
+    """What build_packages looks a package up in, besides its own metadata row."""
+    github: dict  # download.py's github.json, by "owner/name"
+    repos: dict  # projects.yaml repo overrides
+    downloads: dict  # last 30 days, by slug
+    categories: list  # compile_categories()
+    bundled: set  # installed with Sphinx itself
+    today: date
+
+
+def sphinx_framework(classifiers):
+    return any(c.startswith("Framework :: Sphinx") for c in classifiers)
+
+
+def outside_dependencies(deps, metadata):
+    """Sphinx's dependencies in download.py's sphinx_deps.json, by slug (Sphinx itself left out),
+    and metadata rows from pip's report for the ones outside the ecosystem that metadata.json lacks."""
+    info = {p["slug"]: p for p in deps["packages"] if p["slug"] != "sphinx"}
+    known = {normalize(r["project"]) for r in metadata}
+    # only outside ones: an ecosystem package missing from metadata.json isn't one to list from pip's data
+    rows = [dependency_row(d) for slug, d in sorted(info.items())
+            if slug not in known and not sphinx_framework(d.get("classifiers") or [])]
+    return info, rows
+
+
+def package_record(row, slug, ptype, ov, repo, gh, src):
+    """A package's fields for its page, its card, and the rankings."""
+    pypi_repo = github_repo(row)
+    released = parse_time(row.get("upload_time"))
+    pkg = {
+        "slug": slug,
+        "name": row.get("name") or slug,
+        "version": row.get("version"),
+        "summary": plain(ov.get("summary") or row.get("summary") or ""),
+        "keywords": row.get("keywords") or "",
+        "classifiers": row.get("classifiers") or [],
+        "type": ptype,
+        "type_label": TYPE_LABELS.get(ptype, ptype),
+        "license": clean_license(row),
+        "links": links(row, slug, repo),
+        # GitHub said NOT_FOUND: deleted, or private (download.py)
+        "repo_gone": gh.get("gone", False),
+        # PyPI itself names no repo; projects.yaml supplied it
+        "repo_override": slug in src.repos and not pypi_repo,
+        # PyPI links a repo that's gone, and projects.yaml points at where it moved
+        "pypi_repo_gone": bool(pypi_repo and pypi_repo != repo and src.github.get(pypi_repo, {}).get("gone")),
+        "downloads": src.downloads.get(slug, 0),
+        "forks": gh.get("forks"),
+        "open_issues": gh.get("open_issues"),
+        "github_url": f"https://github.com/{repo}" if repo else None,  # for the issue, PR and fork links
+        "open_prs": gh.get("open_prs"),
+        "official": official(slug, repo, ov.get("official")),
+        "bundled": slug in src.bundled,
+        "pushed": parse_time(gh.get("pushed_at")),
+        # only for the stars vs downloads chart on /sphinx/stats; not part of the score
+        "stars": gh.get("stars"),
+        "topics": gh.get("topics", []),
+        "repo_renamed": renamed_repo(repo, gh.get("renamed_to")),
+        "override_stale": stale_override(src.repos.get(slug), pypi_repo,
+                                         src.github.get(pypi_repo or "", {}).get("gone")),
+        "released": released,
+        "first_released": parse_time(row.get("first_upload")),
+        "release_count": row.get("release_count") or 1,
+    }
+    pkg["release_span"] = release_span(pkg["first_released"], src.today)
+    pkg["timeline"] = release_timeline(row.get("releases"), pkg["first_released"], released,
+                                       pkg["version"], pkg["pushed"], src.today)
+    if pkg["repo_gone"]:
+        del pkg["links"]["repo"]
+    active = latest_activity(pkg)
+    kind = "push" if pkg["pushed"] and active == pkg["pushed"] and active != released else "release"
+    pkg["score_parts"] = score_parts(pkg["downloads"], active, src.today, kind, missing_metadata(pkg, row))
+    pkg["score"] = sum(p["points"] for p in pkg["score_parts"])
+    pkg["categories"] = list(dict.fromkeys(match_categories(pkg, src.categories) + ov.get("categories", [])))
+    # cards skip a category that just restates the type ("Themes" on a theme)
+    pkg["card_categories"] = [c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)]
+    pkg["card_category"] = next(iter(pkg["card_categories"]), None)
+    pkg["indexable"] = indexable(pkg)
+    pkg["tips"] = maintainer_tips(pkg, row, ov.get("type"))
+    return pkg
+
+
+def assign_ranks(packages):
+    """Rank within each type, best first; bundled packages aren't ranked."""
+    for ptype in TYPE_LABELS:
+        ranked = [p for p in packages if p["type"] == ptype and not p["bundled"]]
+        for i, pkg in enumerate(ranked, 1):
+            pkg["rank"], pkg["rank_of"] = i, len(ranked)
+
+
+def link_related(packages):
+    """Up to RELATED packages from the same first category (else the same type), in rank order."""
+    by_cat = {}
+    for pkg in packages:
+        for c in pkg["categories"]:
+            by_cat.setdefault(c, []).append(pkg)
+    for pkg in packages:
+        pool = by_cat.get(pkg["categories"][0], []) if pkg["categories"] else [p for p in packages if p["type"] == pkg["type"]]
+        pkg["related"] = [p for p in pool if p["slug"] != pkg["slug"] and not p["bundled"]][:RELATED]
+
+
 def build_packages(config, metadata, downloads, github, today, inactive=None, deps=None, dependencies=None):
     """The ranked Sphinx packages. With `inactive`, also collects the ones that are no longer
     maintained (explorer cards only); with `deps` (download.py's sphinx_deps.json) and
@@ -512,23 +614,16 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
     ignore = {normalize(p) for p in config.get("ignore", [])}
     extra = {normalize(p) for p in config.get("extra", [])}
     overrides = {normalize(k): v or {} for k, v in (config.get("overrides") or {}).items()}
-    categories = compile_categories(config)
     repos = repo_overrides(config)
-
     # installed with Sphinx itself: their downloads are mostly Sphinx's, so they aren't ranked
     sphinx_row = next((r for r in metadata if normalize(r["project"]) == "sphinx"), {})
-    bundled = requirements(sphinx_row)
+    src = Sources(github, repos, downloads, compile_categories(config), requirements(sphinx_row), today)
 
-    dep_info = {p["slug"]: p for p in deps["packages"] if p["slug"] != "sphinx"} \
-        if deps and dependencies is not None else {}
-    known = {normalize(r["project"]) for r in metadata}
-    # only outside ones: an ecosystem package missing from metadata.json isn't one to list from pip's data
-    metadata = list(metadata) + [dependency_row(d) for slug, d in sorted(dep_info.items()) if slug not in known
-                                 and not any(c.startswith("Framework :: Sphinx") for c in d.get("classifiers") or [])]
+    dep_info, dep_rows = outside_dependencies(deps, metadata) if deps and dependencies is not None else ({}, [])
 
     packages = []
     requires = {}
-    for row in metadata:
+    for row in list(metadata) + dep_rows:
         slug = normalize(row["project"])
         # Sphinx itself: ignored as a package, but with `dependencies` it gets a page of its own,
         # unranked like its dependencies (the dependency graph's root links to it)
@@ -537,72 +632,16 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
             continue
         ov = overrides.get(slug, {})
         repo = package_repo(row, repos)
-        pypi_repo = github_repo(row)
         gh = github.get(repo, {}) if repo else {}
         classifiers = row.get("classifiers") or []
         # a Sphinx dependency from outside the ecosystem (docutils, Jinja2): a page, but no score
         is_dep = core or (slug in dep_info and slug not in extra and slug not in overrides
-                          and not any(c.startswith("Framework :: Sphinx") for c in classifiers))
-        # no longer maintained: kept out of the pages and rankings, but listed (as inactive) in
-        # the explorer when `inactive` is given
-        reason = ("pypi" if INACTIVE in classifiers  # the maintainer says it's done
-                  else "archived" if gh.get("archived")  # the repository is read-only
-                  else None) if not is_dep else None
+                          and not sphinx_framework(classifiers))
         ptype = "core" if core else "dependency" if is_dep else package_type(classifiers, ov.get("type"), slug)
-        released = parse_time(row.get("upload_time"))
         if ptype == "other" and slug not in extra and slug not in overrides \
                 and not RELEVANT_RE.search(f"{slug} {row.get('summary') or ''}"):
             continue
-        pkg = {
-            "slug": slug,
-            "name": row.get("name") or slug,
-            "version": row.get("version"),
-            "summary": plain(ov.get("summary") or row.get("summary") or ""),
-            "keywords": row.get("keywords") or "",
-            "classifiers": classifiers,
-            "type": ptype,
-            "type_label": TYPE_LABELS.get(ptype, ptype),
-            "license": clean_license(row),
-            "links": links(row, slug, repo),
-            # GitHub said NOT_FOUND: deleted, or private (download.py)
-            "repo_gone": gh.get("gone", False),
-            # PyPI itself names no repo; projects.yaml supplied it
-            "repo_override": slug in repos and not pypi_repo,
-            # PyPI links a repo that's gone, and projects.yaml points at where it moved
-            "pypi_repo_gone": bool(pypi_repo and pypi_repo != repo and github.get(pypi_repo, {}).get("gone")),
-            "downloads": downloads.get(slug, 0),
-            "forks": gh.get("forks"),
-            "open_issues": gh.get("open_issues"),
-            "github_url": f"https://github.com/{repo}" if repo else None,  # for the issue, PR and fork links
-            "open_prs": gh.get("open_prs"),
-            "official": official(slug, repo, ov.get("official")),
-            "bundled": slug in bundled,
-            "pushed": parse_time(gh.get("pushed_at")),
-            # only for the stars vs downloads chart on /sphinx/stats; not part of the score
-            "stars": gh.get("stars"),
-            "topics": gh.get("topics", []),
-            "repo_renamed": renamed_repo(repo, gh.get("renamed_to")),
-            "override_stale": stale_override(repos.get(slug), pypi_repo,
-                                             github.get(pypi_repo or "", {}).get("gone")),
-            "released": released,
-            "first_released": parse_time(row.get("first_upload")),
-            "release_count": row.get("release_count") or 1,
-        }
-        pkg["release_span"] = release_span(pkg["first_released"], today)
-        pkg["timeline"] = release_timeline(row.get("releases"), pkg["first_released"], released,
-                                           pkg["version"], pkg["pushed"], today)
-        if pkg["repo_gone"]:
-            del pkg["links"]["repo"]
-        active = latest_activity(pkg)
-        kind = "push" if pkg["pushed"] and active == pkg["pushed"] and active != released else "release"
-        pkg["score_parts"] = score_parts(pkg["downloads"], active, today, kind, missing_metadata(pkg, row))
-        pkg["score"] = sum(p["points"] for p in pkg["score_parts"])
-        pkg["categories"] = list(dict.fromkeys(match_categories(pkg, categories) + ov.get("categories", [])))
-        # cards skip a category that just restates the type ("Themes" on a theme)
-        pkg["card_categories"] = [c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)]
-        pkg["card_category"] = next(iter(pkg["card_categories"]), None)
-        pkg["indexable"] = indexable(pkg)
-        pkg["tips"] = maintainer_tips(pkg, row, ov.get("type"))
+        pkg = package_record(row, slug, ptype, ov, repo, gh, src)
         if is_dep:
             # outside the ecosystem: no categories or listing tips, and kept out of the rankings
             pkg.update(dependency=True, categories=[], card_categories=[], card_category=None, tips=[],
@@ -614,9 +653,13 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
                 requires[slug] = requirements(row)
             dependencies.append(pkg)
             continue
-        # Sphinx still installs bundled packages, however quiet they are
-        if not reason and not pkg["bundled"] and dormant(active, today):
-            reason = "dormant"
+        # no longer maintained: kept out of the pages and rankings, but listed (as inactive) in
+        # the explorer when `inactive` is given
+        reason = ("pypi" if INACTIVE in classifiers  # the maintainer says it's done
+                  else "archived" if gh.get("archived")  # the repository is read-only
+                  # Sphinx still installs bundled packages, however quiet they are
+                  else "dormant" if not pkg["bundled"] and dormant(latest_activity(pkg), today)
+                  else None)
         if reason:
             pkg["inactive"] = reason
             if inactive is not None:
@@ -629,17 +672,8 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
     link_dependencies(packages + [p for p in dependencies or [] if not p.get("core")], requires)
     link_shared_repos(packages)
     link_shared_owners(packages)
-    for ptype in TYPE_LABELS:
-        ranked = [p for p in packages if p["type"] == ptype and not p["bundled"]]
-        for i, pkg in enumerate(ranked, 1):
-            pkg["rank"], pkg["rank_of"] = i, len(ranked)
-    by_cat = {}
-    for pkg in packages:
-        for c in pkg["categories"]:
-            by_cat.setdefault(c, []).append(pkg)
-    for pkg in packages:
-        pool = by_cat.get(pkg["categories"][0], []) if pkg["categories"] else [p for p in packages if p["type"] == pkg["type"]]
-        pkg["related"] = [p for p in pool if p["slug"] != pkg["slug"] and not p["bundled"]][:RELATED]
+    assign_ranks(packages)
+    link_related(packages)
     return packages
 
 
@@ -1044,10 +1078,14 @@ def growing_packages(packages, today):
     return sorted(rows, key=lambda p: (-p["growth"], p["slug"]))
 
 
+# pages build.py writes to source/sphinx/ besides the category pages; package slugs can't take these
+PAGES = {"index", "packages", "stats", "about", "dependencies"}
+
+
 def check_collisions(packages, categories):
-    clash = {p["slug"] for p in packages} & ({c["slug"] for c in categories} | {"index", "packages", "stats"})
+    clash = {p["slug"] for p in packages} & ({c["slug"] for c in categories} | PAGES)
     if clash:
-        raise SystemExit(f"package slugs collide with category pages: {sorted(clash)}")
+        raise SystemExit(f"package slugs collide with category or site pages: {sorted(clash)}")
 
 
 def clear_generated(directory):
@@ -1077,6 +1115,52 @@ def category_groups(config, categories, by_cat):
     return [g for g in groups + [more] if g["categories"]]
 
 
+def template_env():
+    env = Environment(loader=FileSystemLoader(TOOL_DIR / "templates"), keep_trailing_newline=True,
+                      trim_blocks=True, lstrip_blocks=True)
+    env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld, nice_date=nice_date)
+    return env
+
+
+def site_graph(deps, packages, dependencies, inactive):
+    """dependency_graph() for /sphinx/dependencies and the about page, from the built packages."""
+    if not deps:
+        return None
+    paged = packages + list(dependencies)
+    slugs = lambda pkgs: {p["slug"] for p in pkgs}
+    return dependency_graph(deps, slugs(paged), slugs(packages) | slugs(inactive),
+                            {p["slug"]: p["scorecard"]["score"] for p in paged if p.get("scorecard")},
+                            # 0 means no count was fetched: nothing Sphinx installs goes undownloaded
+                            {p["slug"]: p["downloads"] for p in paged if p["downloads"]})
+
+
+def score_legend(today):
+    """The package pages' number lines, without a package on them, to show how the points are earned."""
+    parts = score_parts(0, None, today)
+    for part in parts:
+        if part.get("scale"):
+            part["scale"]["marker"] = None
+    return parts
+
+
+def index_context(packages, categories, by_cat, config, today):
+    """index.md.j2's leaderboards and category directory."""
+    ranked = [p for p in packages if not p["bundled"]]
+    return {
+        "top_extensions": [p for p in ranked if p["type"] == "extension"][:INDEX_TOP],
+        "top_themes": [p for p in ranked if p["type"] == "theme"][:INDEX_TOP],
+        "categories": categories,
+        "new_packages": new_packages(packages, today)[:INDEX_TOP],
+        "growing": growing_packages(packages, today)[:INDEX_TOP],
+        "growth_rules": {"recent": GROWTH_RECENT, "prior": GROWTH_PRIOR, "floor": GROWTH_FLOOR,
+                         "months": round(GROWTH_MIN_AGE / 30.4)},
+        "cat_counts": {k: len(v) for k, v in by_cat.items()},
+        "total": len(packages),
+        "cat_top": {k: [p for p in v if not p["bundled"]][:CATEGORY_TOP] for k, v in by_cat.items()},
+        "cat_groups": category_groups(config, categories, by_cat),
+    }
+
+
 def render(packages, config, out_root, generated, history=None, inactive=(), deps=None, dependencies=(),
            scorecard_loaded=False):
     check_collisions(packages, config.get("categories", []))
@@ -1084,14 +1168,11 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
     by_cat = {c["slug"]: [p for p in packages if c["slug"] in p["categories"]] for c in config.get("categories", [])}
     # an empty category page is thin content; leave it out until something lands in it
     categories = [c for c in config.get("categories", []) if by_cat[c["slug"]]]
-    cat_names = {c["slug"]: c["name"] for c in categories}
 
-    env = Environment(loader=FileSystemLoader(TOOL_DIR / "templates"), keep_trailing_newline=True,
-                      trim_blocks=True, lstrip_blocks=True)
-    env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld, nice_date=nice_date)
-    common = {"generated": generated, "cat_names": cat_names, "dormant_years": DORMANT_YEARS,
-              "scorecard_loaded": scorecard_loaded, "type_counts": {
-        t: sum(1 for p in packages if p["type"] == t) for t in TYPE_LABELS}}
+    env = template_env()
+    common = {"generated": generated, "cat_names": {c["slug"]: c["name"] for c in categories},
+              "dormant_years": DORMANT_YEARS, "scorecard_loaded": scorecard_loaded,
+              "type_counts": {t: sum(1 for p in packages if p["type"] == t) for t in TYPE_LABELS}}
 
     pkg_dir = out_root / "_sphinx"
     page_dir = out_root / "sphinx"
@@ -1101,60 +1182,34 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
     clear_generated(pkg_dir)
     clear_generated(page_dir)
 
-    paged = packages + list(dependencies)
-    template = env.get_template("package.md.j2")
-    for pkg in paged:
-        (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(
-            pkg=pkg, used_by_shown=USED_BY_SHOWN, weekly_size=WEEKLY_SIZE, trend_dependents=TREND_TOP - 1,
-            trend=package_trend(pkg), **common))
+    def write(path, template, **context):
+        text = env.get_template(template).render(**context, **common)
+        path.write_text(text)
+        return text
 
-    template = env.get_template("category.md.j2")
+    for pkg in packages + list(dependencies):
+        write(pkg_dir / f"{pkg['slug']}.md", "package.md.j2", pkg=pkg, used_by_shown=USED_BY_SHOWN,
+              weekly_size=WEEKLY_SIZE, trend_dependents=TREND_TOP - 1, trend=package_trend(pkg))
     for cat in categories:
-        (page_dir / f"{cat['slug']}.md").write_text(
-            template.render(cat=cat, packages=by_cat[cat["slug"]], trend=category_trend(by_cat[cat["slug"]]),
-                            weekly_size=WEEKLY_SIZE, shown=CATEGORY_SHOWN, **common))
+        members = by_cat[cat["slug"]]
+        write(page_dir / f"{cat['slug']}.md", "category.md.j2", cat=cat, packages=members,
+              trend=category_trend(members), weekly_size=WEEKLY_SIZE, shown=CATEGORY_SHOWN)
 
-    ranked = [p for p in packages if not p["bundled"]]
-    stats = env.get_template("stats.md.j2").render(
-        history=history, growth=growth_summary(packages), scores=score_distribution(packages),
-        starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"] and not repo_follower(p)),
-        **common)
-    (page_dir / "stats.md").write_text(stats)
-    slugs = lambda pkgs: {p["slug"] for p in pkgs}
-    graph = deps and dependency_graph(deps, slugs(paged), slugs(packages) | slugs(inactive),
-                                      {p["slug"]: p["scorecard"]["score"] for p in paged if p.get("scorecard")},
-                                      # 0 means no count was fetched: nothing Sphinx installs goes undownloaded
-                                      {p["slug"]: p["downloads"] for p in paged if p["downloads"]})
-    (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
-        top_extensions=[p for p in ranked if p["type"] == "extension"][:INDEX_TOP],
-        top_themes=[p for p in ranked if p["type"] == "theme"][:INDEX_TOP], categories=categories,
-        new_packages=new_packages(packages, today)[:INDEX_TOP],
-        growing=growing_packages(packages, today)[:INDEX_TOP],
-        growth_rules={"recent": GROWTH_RECENT, "prior": GROWTH_PRIOR, "floor": GROWTH_FLOOR,
-                      "months": round(GROWTH_MIN_AGE / 30.4)},
-        cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
-        cat_top={k: [p for p in v if not p["bundled"]][:CATEGORY_TOP] for k, v in by_cat.items()},
-        cat_groups=category_groups(config, categories, by_cat),
-        # the Explore band's numbers: what Sphinx installs, and how many charts the stats page draws
-        dep_count=len(graph["nodes"]) - 1 if graph else None, chart_count=stats.count("<figure"),
-        **common))
+    stats = write(page_dir / "stats.md", "stats.md.j2", history=history, growth=growth_summary(packages),
+                  scores=score_distribution(packages),
+                  starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"] and not repo_follower(p)))
+    graph = site_graph(deps, packages, dependencies, inactive)
+    write(page_dir / "index.md", "index.md.j2", **index_context(packages, categories, by_cat, config, today),
+          # the Explore band's numbers: what Sphinx installs, and how many charts the stats page draws
+          dep_count=len(graph["nodes"]) - 1 if graph else None, chart_count=stats.count("<figure"))
     # the explorer's default list, before its script loads: no inactive packages (they're kept
     # apart already), and none without a source link
     listed = [p for p in packages if "repo" in p["links"]]
-    (page_dir / "packages.md").write_text(env.get_template("explorer.md.j2").render(
-        top=listed[:EXPLORER_TOP], categories=categories, total=len(listed),
-        release_years=release_years(packages + list(inactive)), inactive_count=len(inactive), **common))
-
-    # the package pages' number lines, without a package on them, to show how the points are earned
-    score_legend = score_parts(0, None, today)
-    for part in score_legend:
-        if part.get("scale"):
-            part["scale"]["marker"] = None
-    (page_dir / "about.md").write_text(env.get_template("about.md.j2").render(
-        graph=graph, score_legend=score_legend, **common))
+    write(page_dir / "packages.md", "explorer.md.j2", top=listed[:EXPLORER_TOP], categories=categories,
+          total=len(listed), release_years=release_years(packages + list(inactive)), inactive_count=len(inactive))
+    write(page_dir / "about.md", "about.md.j2", graph=graph, score_legend=score_legend(today))
     if graph:
-        (page_dir / "dependencies.md").write_text(env.get_template("dependencies.md.j2").render(
-            graph=graph, **common))
+        write(page_dir / "dependencies.md", "dependencies.md.j2", graph=graph)
 
     with open(json_path, "w") as f:
         json.dump(explorer_json(packages, categories, generated, history, inactive), f, separators=(",", ":"), ensure_ascii=False)
