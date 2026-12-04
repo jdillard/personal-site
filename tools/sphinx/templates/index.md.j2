@@ -40,7 +40,9 @@ permalink: /sphinx/
     <p>New packages per year, stars against downloads, scores, and Sphinx's open issues.</p></div>
 </section>
 
-<section class="sphinx-results sphinx-results-full">
+{# phones put the category directory above the leaderboards, which stack into a long scroll #}
+<div class="sphinx-index-sections">
+<section class="sphinx-results sphinx-results-full sphinx-leaderboards">
   <h2 class="sphinx-section-title" id="leaderboards">Leaderboards</h2>
   <div class="sphinx-top">
   {% set ranked_note = " Ranked by score out of 10, then by PyPI downloads over the last 30 days. Packages Sphinx installs as its own dependencies aren't ranked. <a class=\"fancy-link\" href=\"/sphinx/about/#scoring\">How packages are scored</a> explains the score." %}
@@ -95,6 +97,7 @@ permalink: /sphinx/
     {% endfor %}
   </div>
 </section>
+</div>
 
 <section class="sphinx-results sphinx-results-full">
   {% include "footer.html.j2" %}

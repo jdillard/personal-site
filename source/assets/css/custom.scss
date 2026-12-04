@@ -2620,6 +2620,36 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     .sphinx-top-panel {
         padding: .25rem .75rem .25rem;
     }
+
+    // the fold stays flush with the frame: its margins undo the smaller padding
+    .sphinx-top-panel .avy-howto {
+        margin: auto -.75rem -.25rem;
+    }
+
+    // stacked, eight rows a table is a long scroll: the top five on phones
+    .sphinx-top-table tbody tr:nth-child(n+6) {
+        display: none;
+    }
+
+    // the category directory before the leaderboards (index.md.j2 wraps the two)
+    .sphinx-index-sections {
+        display: flex;
+        flex-direction: column;
+    }
+
+    // auto side margins would otherwise shrink the sections to their content
+    .sphinx-index-sections > section {
+        width: 100%;
+    }
+
+    .sphinx-index-sections > .sphinx-categories {
+        order: -1;
+        margin-top: 1rem;
+    }
+
+    .sphinx-index-sections > .sphinx-leaderboards {
+        margin-top: 2.5rem;
+    }
 }
 
 // page.html's masthead: the section name, big and linked, above the page's own (smaller) title
