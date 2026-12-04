@@ -677,6 +677,11 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
     return packages
 
 
+def explorer_order(pkg):
+    """The explorer's default (score) sort, as js/sphinx.js: bundled packages mixed in."""
+    return (-pkg["score"], -pkg["downloads"], pkg["slug"])
+
+
 def rank_key(pkg):
     """Best first; packages bundled with Sphinx go last, unranked."""
     return (pkg.get("bundled", False), -pkg["score"], -pkg["downloads"], pkg["slug"])
@@ -810,7 +815,7 @@ def explorer_json(packages, categories, generated, history=None, inactive=()):
                 **({"os": p["scorecard"]["score"]} if p.get("scorecard") else {}),
                 # no working source link: hidden in the explorer unless "Show no source link" is on
                 **({"ns": True} if "repo" not in p["links"] else {}),
-                # installed with Sphinx: sorted last and left off the stars/downloads chart
+                # installed with Sphinx: no score on its card, and left off the stars/downloads chart
                 **({"b": True} if p["bundled"] else {}),
                 # shares its repository (and so its stars) with a more downloaded package:
                 # left off the stars/downloads chart, which shows each repository once
@@ -824,7 +829,7 @@ def explorer_json(packages, categories, generated, history=None, inactive=()):
         "inactive": [
             {
                 "n": p["name"], "s": p["slug"], "t": p["type"], "d": p["summary"],
-                "c": p["categories"], "dl": p["downloads"],
+                "c": p["categories"], "dl": p["downloads"], "sc": p["score"],
                 "r": p["released"].isoformat() if p["released"] else None,
                 "x": INACTIVE_REASONS[p["inactive"]],
             }
@@ -1204,7 +1209,7 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
           dep_count=len(graph["nodes"]) - 1 if graph else None, chart_count=stats.count("<figure"))
     # the explorer's default list, before its script loads: no inactive packages (they're kept
     # apart already), and none without a source link
-    listed = [p for p in packages if "repo" in p["links"]]
+    listed = sorted((p for p in packages if "repo" in p["links"]), key=explorer_order)
     write(page_dir / "packages.md", "explorer.md.j2", top=listed[:EXPLORER_TOP], categories=categories,
           total=len(listed), release_years=release_years(packages + list(inactive)), inactive_count=len(inactive))
     write(page_dir / "about.md", "about.md.j2", graph=graph, score_legend=score_legend(today))

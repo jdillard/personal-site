@@ -38,12 +38,11 @@ function monthYear(date) {
   return `${MONTHS[Number(m) - 1]} ${y}`;
 }
 
-// packages bundled with Sphinx (b) aren't ranked: they go last in the ranking sorts, and
-// inactive ones (x) after them
-const unranked = (a, b) => (a.x ? 2 : a.b ? 1 : 0) - (b.x ? 2 : b.b ? 1 : 0);
+// every sort mixes in bundled (b) and inactive (x) packages; their cards just hide the score
+// (as build.py's explorer_order)
 const SORTS = {
-  score: (a, b) => unranked(a, b) || b.sc - a.sc || b.dl - a.dl,
-  downloads: (a, b) => unranked(a, b) || b.dl - a.dl,
+  score: (a, b) => b.sc - a.sc || b.dl - a.dl || a.s.localeCompare(b.s),
+  downloads: (a, b) => b.dl - a.dl,
   // OpenSSF Scorecard score; packages it hasn't scanned go last
   ossf: (a, b) => (b.os ?? -1) - (a.os ?? -1) || b.dl - a.dl,
   released: (a, b) => (b.r || "").localeCompare(a.r || ""),
@@ -162,7 +161,8 @@ function readHash() {
   // older links: since=YYYY or since=YYYY-MM-DD meant "released in or after that year"
   const since = /^(\d{4})/.exec(params.get("since") || "");
   if (since && !params.get("released")) ranges[1].read(`${since[1]}-`);
-  els.sort.value = SORTS[params.get("sort")] ? params.get("sort") : "score";
+  // own keys only: #sort=toString would otherwise match an inherited method
+  els.sort.value = Object.hasOwn(SORTS, params.get("sort")) ? params.get("sort") : "score";
 }
 
 // update the url hash without triggering a navigation or hashchange event

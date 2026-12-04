@@ -596,9 +596,9 @@ def test_inactive_packages_are_explorer_cards(config):
         {"sphinx-quiet": "dormant", "sphinx-done": "pypi", "sphinx-frozen": "archived"}
     cards = build.explorer_json(packages, [], "2025-11-24", inactive=inactive)
     assert [p["s"] for p in cards["packages"]] == ["sphinx-live", "sphinx-pushed"]
-    # most downloaded first, with the reason; scores and stars aren't shown for them
+    # most downloaded first, with the reason; the score is only for sorting (cards hide it), no stars
     assert cards["inactive"][0] == {"n": "sphinx-quiet", "s": "sphinx-quiet", "t": "extension",
-                                    "d": "A Sphinx extension", "c": [], "dl": 50, "r": "2020-01-01",
+                                    "d": "A Sphinx extension", "c": [], "dl": 50, "sc": 1, "r": "2020-01-01",
                                     "x": "No release or commit in 5+ years"}
 
 
