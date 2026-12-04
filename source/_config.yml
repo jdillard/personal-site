@@ -36,5 +36,17 @@ collections:
     output: true
     permalink: /sphinx/:title
 
+# page backgrounds: an SVG in /assets/images/svg by name, or "none" (see _layouts/default.html)
+defaults:
+  - scope:
+      path: "sphinx"
+    values:
+      background: circuit-board
+  - scope:
+      path: ""
+      type: sphinx
+    values:
+      background: circuit-board
+
 sass:
     style: compressed

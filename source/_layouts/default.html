@@ -36,7 +36,13 @@
     </script>
     {% endif %}
 </head>
-{% if page.url == "/" %}
+{% comment %}A page's `background` (front matter or _config.yml defaults) picks an SVG from
+/assets/images/svg by name, or "none"; otherwise it's chosen by section below.{% endcomment %}
+{% if page.background == "none" %}
+  {% assign bg_image = '' %}
+{% elsif page.background %}
+  {% capture bg_image %} style="background-image: url('/assets/images/svg/{{ page.background }}.svg');" {% endcapture %}
+{% elsif page.url == "/" %}
   {% assign bg_image = '' %}
 {% elsif page.url contains '/blog/' %}
   {% capture bg_image %} style="background-image: url('/assets/images/svg/circuit-board.svg');" {% endcapture %}
