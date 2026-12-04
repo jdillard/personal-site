@@ -1141,7 +1141,13 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
         top=packages[:EXPLORER_TOP], categories=categories, total=len(packages),
         release_years=release_years(packages + list(inactive)), inactive_count=len(inactive), **common))
 
-    (page_dir / "about.md").write_text(env.get_template("about.md.j2").render(graph=graph, **common))
+    # the package pages' number lines, without a package on them, to show how the points are earned
+    score_legend = score_parts(0, None, date.fromisoformat(generated))
+    for part in score_legend:
+        if part.get("scale"):
+            part["scale"]["marker"] = None
+    (page_dir / "about.md").write_text(env.get_template("about.md.j2").render(
+        graph=graph, score_legend=score_legend, **common))
     if graph:
         (page_dir / "dependencies.md").write_text(env.get_template("dependencies.md.j2").render(
             graph=graph, **common))

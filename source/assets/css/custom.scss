@@ -2852,31 +2852,121 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
     margin: .6rem 0 0;
 }
 
-// /sphinx/about: a reading column with a row of section links
+// /sphinx/about: a reading column
 .sphinx-prose.sphinx-about {
     max-width: 46rem;
 }
 
-.sphinx-about-toc {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: .3rem 1rem;
-    margin: .5rem 0 1.5rem;
-    padding: .7rem 0;
-    font-size: .8rem;
-    border-top: 1px solid #eee;
-    border-bottom: 1px solid #eee;
+// scoring: the package pages' score rows (name, number line, points), each with a line on how
+// its points are earned under it
+.sphinx-about-score {
+    padding: 0 1rem;
 }
 
-.sphinx-about-toc a {
-    font-weight: 700;
-    text-decoration: none;
+.sphinx-about-score .sphinx-score-row {
+    grid-template-columns: 7.75rem 1fr 3.5rem;
+    grid-template-areas: "label meter points" "desc desc desc";
+}
+
+.sphinx-about-score .sphinx-score-row > * {
+    padding-top: .8rem;
+    padding-bottom: 0;
+}
+
+.sphinx-about-score .sphinx-score-row > .sphinx-score-desc {
+    grid-area: desc;
+    display: block;
+    padding: .1rem 0 .8rem;
+    font-size: .8rem;
+    line-height: 1.45;
     color: #555;
 }
 
-.sphinx-about-toc a:hover {
-    color: #e8553f;
+.sphinx-about-score .sphinx-score-points {
+    padding-right: 0;
+    border-left: 0;
+    justify-content: flex-end;
+    gap: .15rem;
+    align-items: baseline;
+    color: #a8372a;
+
+    small {
+        font-size: .65rem;
+        font-weight: 400;
+        color: #999;
+    }
+}
+
+@media screen and (max-width: 30em) {
+    .sphinx-about-score .sphinx-score-row {
+        grid-template-columns: 1fr 3.5rem;
+        grid-template-areas: "label points" "meter meter" "desc desc";
+    }
+
+    .sphinx-about-score .sphinx-score-meter {
+        padding: .3rem 0 0;
+    }
+}
+
+// the exceptions and caveats: tabbed cards, two across when there's room
+.sphinx-about-cards {
+    display: grid;
+    gap: 0 1.5rem;
+    margin-top: 1rem;
+
+    @media screen and (min-width: 40em) {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .avy-layer {
+        margin: 2.75rem 0 .5rem;
+    }
+
+    // the tab is the card's h2: undo the prose heading styles
+    .avy-layer-title {
+        margin: 0;
+        font-size: .8rem;
+        border-bottom: 0;
+    }
+
+    p {
+        margin: 0;
+        font-size: .85rem;
+    }
+}
+
+// sources: a label over each source, two across when there's room
+.sphinx-about-sources {
+    display: grid;
+    gap: 1rem 1.5rem;
+    margin: 1rem 0 0;
+
+    @media screen and (min-width: 30em) {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    > div {
+        padding-left: .75rem;
+        border-left: 3px solid #FFDFDF;
+    }
+
+    > .is-note {
+        grid-column: 1 / -1;
+        border-left-color: #FF725C;
+    }
+
+    dt {
+        font-size: .7rem;
+        font-weight: 700;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+        color: #777;
+    }
+
+    dd {
+        margin: .1rem 0 0;
+        font-size: .85rem;
+    }
 }
 
 // .brutal-button sets display, which beats the hidden attribute
