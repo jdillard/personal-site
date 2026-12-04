@@ -753,7 +753,7 @@ def test_weekly_chart():
 
 def test_attach_weekly(packages):
     pkgs = list(packages.values())
-    build.attach_weekly(pkgs, build.load_weekly(FIXTURES))
+    build.attach_weekly(pkgs, build.read_raw(FIXTURES, "downloads_weekly.json"))
     assert packages["furo"]["weekly"]["peak"] == 350000
     assert packages["sphinx-old-thing"]["weekly"] is None  # no downloads to draw
     assert packages["myst-parser"]["weekly"] is None  # not in the file

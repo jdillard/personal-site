@@ -1,15 +1,10 @@
+import { human } from './sphinx-format';
+
 // Weekly download charts on /sphinx package and category pages, and the package page release
 // timeline. build.py draws them as static markup; this adds the hover readout (pointer, touch,
 // or arrow keys).
 const DAY = 24 * 60 * 60 * 1000;
 const fmtWeek = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
-
-// same as build.py's human(): 658394 -> 658.4k
-function human(n) {
-  if (n >= 1e6) return `${(n / 1e6).toFixed(1).replace(/\.0$/, "")}M`;
-  if (n >= 1e3) return `${(n / 1e3).toFixed(1).replace(/\.0$/, "")}k`;
-  return String(n);
-}
 
 function weekLabel(start, i) {
   return `Week of ${fmtWeek.format(new Date(start + i * 7 * DAY))}`;

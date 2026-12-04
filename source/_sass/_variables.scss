@@ -1,0 +1,6 @@
+// shared by assets/css/custom.scss and assets/css/sphinx.scss
+$avy-gray: #666;
+$avy-card-border: #c8c8c8; // avy layer cards, their folder tabs and the region map frame
+$avy-line-gray: #bbb; // separators inside avy layer cards
+$avy-tab-bg: #f5f5f5; // card tab fill
+$avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its opened text

@@ -2,6 +2,7 @@ import {
   select, pointer, scaleTime, scaleLinear, scaleLog, scaleBand, axisBottom, axisLeft, line, stack,
   bisector, max, extent, timeFormat, utcParse, Delaunay,
 } from 'd3';
+import { human } from './sphinx-format';
 
 // Charts on /sphinx, drawn from sphinx.json (build.py): open issues/PRs in sphinx-doc/sphinx
 // over time, new packages per year, stars against downloads, and how packages score. Loaded as its own chunk.
@@ -13,12 +14,6 @@ const MARGIN = { top: 10, right: 10, bottom: 24, left: 40 };
 const TYPES = ["extension", "theme", "domain", "other"];
 const fmtDate = timeFormat("%b %-d, %Y");
 const fmtMonth = timeFormat("%b %Y");
-
-function human(n) {
-  if (n >= 1e6) return `${(n / 1e6).toFixed(1).replace(/\.0$/, "")}M`;
-  if (n >= 1e3) return `${(n / 1e3).toFixed(1).replace(/\.0$/, "")}k`;
-  return String(n);
-}
 
 // draw now, and again when the container's width changes
 function responsive(el, draw) {

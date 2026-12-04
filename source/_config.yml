@@ -42,11 +42,15 @@ defaults:
       path: "sphinx"
     values:
       background: circuit-board
+      css_includes:
+        - /assets/css/sphinx.css
   - scope:
       path: ""
       type: sphinx
     values:
       background: circuit-board
+      css_includes:
+        - /assets/css/sphinx.css
 
 sass:
     style: compressed

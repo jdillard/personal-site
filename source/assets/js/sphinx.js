@@ -1,4 +1,5 @@
 import axios from 'axios';
+import { human } from './sphinx-format';
 
 // /sphinx/packages explorer: the page ships with the top packages rendered; this loads
 // every package and filters/sorts it. State lives in the URL hash so views can be shared.
@@ -30,13 +31,6 @@ const els = {
 };
 
 let packages = [];
-
-function human(n) {
-  if (n === null || n === undefined) return "-";
-  if (n >= 1e6) return `${(n / 1e6).toFixed(1).replace(/\.0$/, "")}M`;
-  if (n >= 1e3) return `${(n / 1e3).toFixed(1).replace(/\.0$/, "")}k`;
-  return String(n);
-}
 
 function monthYear(date) {
   if (!date) return "-";

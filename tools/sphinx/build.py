@@ -238,6 +238,16 @@ def score(downloads, active, today, missing=()):
     return sum(p["points"] for p in score_parts(downloads, active, today, missing=missing))
 
 
+def dormant(active, today):
+    """No release or push (`active`) in DORMANT_YEARS; unknown dates don't count."""
+    return bool(active) and (today - active).days > DORMANT_YEARS * 365.25
+
+
+def latest_activity(pkg):
+    """The package's latest release or push to its repository, whichever is newer."""
+    return max(filter(None, (pkg["released"], pkg["pushed"])), default=None)
+
+
 def indexable(pkg):
     """Whether the package page is worth a search engine's time."""
     return bool(pkg["summary"]) and pkg["downloads"] >= 100
@@ -527,6 +537,7 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
             continue
         ov = overrides.get(slug, {})
         repo = package_repo(row, repos)
+        pypi_repo = github_repo(row)
         gh = github.get(repo, {}) if repo else {}
         classifiers = row.get("classifiers") or []
         # a Sphinx dependency from outside the ecosystem (docutils, Jinja2): a page, but no score
@@ -556,10 +567,9 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
             # GitHub said NOT_FOUND: deleted, or private (download.py)
             "repo_gone": gh.get("gone", False),
             # PyPI itself names no repo; projects.yaml supplied it
-            "repo_override": slug in repos and not github_repo(row),
+            "repo_override": slug in repos and not pypi_repo,
             # PyPI links a repo that's gone, and projects.yaml points at where it moved
-            "pypi_repo_gone": bool(github_repo(row) and github_repo(row) != repo
-                                   and github.get(github_repo(row), {}).get("gone")),
+            "pypi_repo_gone": bool(pypi_repo and pypi_repo != repo and github.get(pypi_repo, {}).get("gone")),
             "downloads": downloads.get(slug, 0),
             "forks": gh.get("forks"),
             "open_issues": gh.get("open_issues"),
@@ -572,8 +582,8 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
             "stars": gh.get("stars"),
             "topics": gh.get("topics", []),
             "repo_renamed": renamed_repo(repo, gh.get("renamed_to")),
-            "override_stale": stale_override(repos.get(slug), github_repo(row),
-                                             github.get(github_repo(row) or "", {}).get("gone")),
+            "override_stale": stale_override(repos.get(slug), pypi_repo,
+                                             github.get(pypi_repo or "", {}).get("gone")),
             "released": released,
             "first_released": parse_time(row.get("first_upload")),
             "release_count": row.get("release_count") or 1,
@@ -746,16 +756,6 @@ def repo_follower(pkg):
     """Whether another unbundled package in the same repository has more downloads."""
     rank = lambda p: (-p["downloads"], p["slug"])
     return any(rank(o) < rank(pkg) for o in pkg["same_repo"] if not o["bundled"])
-
-
-def dormant(active, today):
-    """No release or push (`active`) in DORMANT_YEARS; unknown dates don't count."""
-    return bool(active) and (today - active).days > DORMANT_YEARS * 365.25
-
-
-def latest_activity(pkg):
-    """The package's latest release or push to its repository, whichever is newer."""
-    return max(filter(None, (pkg["released"], pkg["pushed"])), default=None)
 
 
 def explorer_json(packages, categories, generated, history=None, inactive=()):
@@ -1080,6 +1080,7 @@ def category_groups(config, categories, by_cat):
 def render(packages, config, out_root, generated, history=None, inactive=(), deps=None, dependencies=(),
            scorecard_loaded=False):
     check_collisions(packages, config.get("categories", []))
+    today = date.fromisoformat(generated)
     by_cat = {c["slug"]: [p for p in packages if c["slug"] in p["categories"]] for c in config.get("categories", [])}
     # an empty category page is thin content; leave it out until something lands in it
     categories = [c for c in config.get("categories", []) if by_cat[c["slug"]]]
@@ -1100,8 +1101,9 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
     clear_generated(pkg_dir)
     clear_generated(page_dir)
 
+    paged = packages + list(dependencies)
     template = env.get_template("package.md.j2")
-    for pkg in packages + list(dependencies):
+    for pkg in paged:
         (pkg_dir / f"{pkg['slug']}.md").write_text(template.render(
             pkg=pkg, used_by_shown=USED_BY_SHOWN, weekly_size=WEEKLY_SIZE, trend_dependents=TREND_TOP - 1,
             trend=package_trend(pkg), **common))
@@ -1118,17 +1120,16 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
         starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"] and not repo_follower(p)),
         **common)
     (page_dir / "stats.md").write_text(stats)
-    graph = deps and dependency_graph(deps, {p["slug"] for p in packages} | {p["slug"] for p in dependencies},
-                                      {p["slug"] for p in packages} | {p["slug"] for p in inactive},
-                                      {p["slug"]: p["scorecard"]["score"] for p in packages + dependencies
-                                       if p.get("scorecard")},
+    slugs = lambda pkgs: {p["slug"] for p in pkgs}
+    graph = deps and dependency_graph(deps, slugs(paged), slugs(packages) | slugs(inactive),
+                                      {p["slug"]: p["scorecard"]["score"] for p in paged if p.get("scorecard")},
                                       # 0 means no count was fetched: nothing Sphinx installs goes undownloaded
-                                      {p["slug"]: p["downloads"] for p in packages + dependencies if p["downloads"]})
+                                      {p["slug"]: p["downloads"] for p in paged if p["downloads"]})
     (page_dir / "index.md").write_text(env.get_template("index.md.j2").render(
         top_extensions=[p for p in ranked if p["type"] == "extension"][:INDEX_TOP],
         top_themes=[p for p in ranked if p["type"] == "theme"][:INDEX_TOP], categories=categories,
-        new_packages=new_packages(packages, date.fromisoformat(generated))[:INDEX_TOP],
-        growing=growing_packages(packages, date.fromisoformat(generated))[:INDEX_TOP],
+        new_packages=new_packages(packages, today)[:INDEX_TOP],
+        growing=growing_packages(packages, today)[:INDEX_TOP],
         growth_rules={"recent": GROWTH_RECENT, "prior": GROWTH_PRIOR, "floor": GROWTH_FLOOR,
                       "months": round(GROWTH_MIN_AGE / 30.4)},
         cat_counts={k: len(v) for k, v in by_cat.items()}, total=len(packages),
@@ -1145,7 +1146,7 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
         release_years=release_years(packages + list(inactive)), inactive_count=len(inactive), **common))
 
     # the package pages' number lines, without a package on them, to show how the points are earned
-    score_legend = score_parts(0, None, date.fromisoformat(generated))
+    score_legend = score_parts(0, None, today)
     for part in score_legend:
         if part.get("scale"):
             part["scale"]["marker"] = None
@@ -1160,23 +1161,18 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
         f.write("\n")
 
 
-def load_raw(raw_dir):
-    def read(name, default):
-        path = raw_dir / name
-        return json.loads(path.read_text()) if path.exists() else default
+def read_raw(raw_dir, name, default=None):
+    """A download.py output file, or `default` when it wasn't fetched."""
+    path = raw_dir / name
+    return json.loads(path.read_text()) if path.exists() else default
 
-    metadata = read("metadata.json", None)
+
+def load_raw(raw_dir):
+    metadata = read_raw(raw_dir, "metadata.json")
     if metadata is None:
         raise SystemExit(f"{raw_dir}/metadata.json missing; run download.py first")
-    fetched = read("fetched.json", {}).get("fetched_at")
-    return metadata, read("downloads.json", {}), read("github.json", {}), fetched
-
-
-def load_scorecard(raw_dir):
-    """download.py's OpenSSF Scorecard results; None when it didn't fetch any (then the pages
-    say nothing about Scorecard rather than "not scanned")."""
-    path = raw_dir / "scorecard.json"
-    return json.loads(path.read_text()) if path.exists() else None
+    fetched = read_raw(raw_dir, "fetched.json", {}).get("fetched_at")
+    return metadata, read_raw(raw_dir, "downloads.json", {}), read_raw(raw_dir, "github.json", {}), fetched
 
 
 def attach_scorecard(packages, scorecard):
@@ -1200,22 +1196,11 @@ def attach_scorecard(packages, scorecard):
         }
 
 
-def load_deps(raw_dir):
-    path = raw_dir / "sphinx_deps.json"
-    return json.loads(path.read_text()) if path.exists() else None
-
-
-def load_weekly(raw_dir):
-    path = raw_dir / "downloads_weekly.json"
-    return json.loads(path.read_text()) if path.exists() else None
-
-
 def load_history(raw_dir):
     """download.py's issue/PR history; its items are keyed by number (older files: plain lists)."""
-    path = raw_dir / "history.json"
-    if not path.exists():
+    history = read_raw(raw_dir, "history.json")
+    if history is None:
         return None
-    history = json.loads(path.read_text())
     for key in ("issues", "prs"):
         if isinstance(history.get(key), dict):
             history[key] = list(history[key].values())
@@ -1233,10 +1218,11 @@ def main():
     generated = (fetched or date.today().isoformat())[:10]
     today = date.fromisoformat(generated)
     inactive, dependencies = [], []
-    deps = load_deps(args.raw)
+    deps = read_raw(args.raw, "sphinx_deps.json")
     packages = build_packages(config, metadata, downloads, github, today, inactive, deps, dependencies)
-    attach_weekly(packages + dependencies, load_weekly(args.raw))
-    scorecard = load_scorecard(args.raw)
+    attach_weekly(packages + dependencies, read_raw(args.raw, "downloads_weekly.json"))
+    # None when download.py fetched none: then the pages say nothing about Scorecard rather than "not scanned"
+    scorecard = read_raw(args.raw, "scorecard.json")
     attach_scorecard(packages + dependencies, scorecard or {})
     render(packages, config, args.out, generated, history_series(load_history(args.raw), today), inactive,
            deps, dependencies, scorecard_loaded=scorecard is not None)
