@@ -308,6 +308,16 @@ def maintainer_tips(pkg, row, override_type=None):
             "snippet": "classifiers = [\n" + "\n".join(lines) + "\n]",
         })
 
+    if not plain(row.get("summary") or ""):
+        # projects.yaml can stand in a summary here, but not on PyPI
+        tips.append({
+            "title": "Add a summary",
+            "text": "PyPI shows no one-line description under the package name"
+                    + ("." if pkg.get("summary") else
+                       ", so this page has none either and isn't offered to search engines."),
+            "snippet": 'description = "<what the package does, in one line>"',
+        })
+
     raw_license = (row.get("license") or "").strip()
     pasted = len(raw_license) > 40 or "\n" in raw_license
     if not (row.get("license_expression") or "").strip() and (pkg["license"] is None or pasted):

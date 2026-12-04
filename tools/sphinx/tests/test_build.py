@@ -253,6 +253,7 @@ def tip_titles(row, ptype="extension"):
 
 
 GOOD = {
+    "summary": "Does a thing",
     "project_urls": ["Source, https://github.com/a/x"],
     "classifiers": ["Framework :: Sphinx :: Extension", "Programming Language :: Python :: 3.13"],
     "license_expression": "MIT",
@@ -292,6 +293,17 @@ def test_tips_sphinx_classifier_guess(slug, override, expected):
            "license": "MIT", "links": build.links(row, slug, "a/x")}
     tip = build.maintainer_tips(pkg, row, override)[0]
     assert [line.strip() for line in tip["snippet"].splitlines()[1:-1]] == expected
+
+
+def test_tips_summary():
+    assert "Add a summary" in tip_titles({**GOOD, "summary": None})
+    assert "Add a summary" in tip_titles({**GOOD, "summary": "  "})
+    row = {"project": "x", **GOOD, "summary": None}
+    pkg = {"type": "extension", "classifiers": GOOD["classifiers"], "license": "MIT",
+           "links": build.links(row, "x", "a/x")}
+    # without a projects.yaml summary, the page has no description and is noindexed
+    assert "search engines" in build.maintainer_tips(pkg, row)[0]["text"]
+    assert "search engines" not in build.maintainer_tips({**pkg, "summary": "Stand-in"}, row)[0]["text"]
 
 
 def test_tips_license():
