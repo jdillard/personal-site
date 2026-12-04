@@ -42,6 +42,7 @@ defaults:
       path: "sphinx"
     values:
       background: circuit-board
+      width: wide
       css_includes:
         - /assets/css/sphinx.css
   - scope:
@@ -49,6 +50,7 @@ defaults:
       type: sphinx
     values:
       background: circuit-board
+      width: wide
       css_includes:
         - /assets/css/sphinx.css
 
