@@ -213,7 +213,9 @@ def test_render(tmp_path, config, packages):
     explorer = (tmp_path / "sphinx" / "packages.md").read_text()
     assert "permalink: /sphinx/packages" in explorer and 'id="sphinxQuery"' in explorer
     assert 'id="sphinx-more"' not in explorer
-    # new-packages, score, and stars/downloads charts, and the first-release year they need
+    # new-packages, score, and stars/downloads charts, and the first-release year they need; the
+    # fixtures have no Scorecard results, so no OpenSSF toggle or checks chart
+    assert 'data-source="ossf"' not in stats and 'id="sphinx-ossf-checks"' not in stats and "ossf" not in data
     assert all(f'id="sphinx-{c}"' in stats for c in ("growth", "scores", "points", "scatter"))
     # only packages without a working source link carry "ns"
     assert all("ns" not in p for p in data["packages"])
@@ -661,6 +663,29 @@ def test_attach_scorecard():
     assert furo["counts"] == {"pass": 1, "partly": 0, "fail": 0, "unscored": 1}
     assert pkgs[1]["scorecard"] is None and pkgs[2]["scorecard"] is None  # off GitHub; not fetched
     assert pkgs[3]["scorecard"] is None  # fetched, but Scorecard hasn't scanned it
+
+
+def test_ossf_distribution():
+    def sc(score, **checks):
+        return {"score": score, "checks": [{"name": n, "score": v} for n, v in checks.items()]}
+    pkgs = [
+        {"github_url": "https://github.com/me/a", "scorecard": sc(3.4, Fuzzing=0, Maintained=10)},
+        # shares me/a's repository (case aside): counted once
+        {"github_url": "https://github.com/Me/A", "scorecard": sc(3.4, Fuzzing=0, Maintained=10)},
+        {"github_url": "https://github.com/me/b", "scorecard": sc(10.0, Fuzzing=-1, Maintained=5, Vulnerabilities=10)},
+        {"github_url": "https://github.com/me/c", "scorecard": sc(0.2, Fuzzing=0, Maintained=8)},
+        {"github_url": "https://github.com/me/d", "scorecard": None},
+        {"github_url": None},
+    ]
+    dist = build.ossf_distribution(pkgs)
+    assert dist["count"] == 3 == sum(dist["total"])
+    assert dist["total"][3] == dist["total"][10] == dist["total"][0] == 1  # rounded down
+    # most passing first; Vulnerabilities ran on 1 of 3 repositories, so it's left out
+    assert dist["checks"] == [{"label": "Maintained", "counts": [0, 1, 2], "unscored": 0},
+                              {"label": "Fuzzing", "counts": [2, 0, 0], "unscored": 1}]
+    assert [b["name"] for b in dist["bands"]] == ["Fail", "Partly", "Pass"]
+    assert build.ossf_distribution([{"github_url": None}]) == {"count": 0, "total": [0] * 11, "checks": [],
+                                                               "bands": dist["bands"]}
 
 
 def test_category_groups():

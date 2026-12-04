@@ -817,6 +817,40 @@ def score_distribution(packages):
     return {"count": len(scored), "total": total, "parts": parts}
 
 
+# an OpenSSF Scorecard check's result, in the package pages' bands: (name, level text), worst first
+OSSF_BANDS = (("Fail", "Scores 0"), ("Partly", "Scores 1 to 7"), ("Pass", "Scores 8 to 10"))
+
+
+def ossf_band(score):
+    """A check score's index in OSSF_BANDS, or None when Scorecard couldn't score it (-1)."""
+    return None if score < 0 else 0 if score == 0 else 1 if score < 8 else 2
+
+
+def ossf_distribution(packages):
+    """OpenSSF Scorecard results across the scanned repositories, each counted once however many
+    packages share it: how many land on each whole score, and how many pass, partly pass, fail or
+    couldn't be scored on each check that ran on at least half of them (most passing first)."""
+    repos = {}
+    for pkg in packages:
+        if pkg.get("scorecard"):
+            repos.setdefault((pkg.get("github_url") or pkg["slug"]).lower(), pkg["scorecard"])
+    total = [0] * 11
+    checks = {}
+    for sc in repos.values():
+        total[int(sc["score"])] += 1
+        for c in sc.get("checks", ()):
+            counts = checks.setdefault(c["name"], [0] * (len(OSSF_BANDS) + 1))
+            band = ossf_band(c["score"])
+            counts[len(OSSF_BANDS) if band is None else band] += 1
+    # Scorecard's weekly scan runs some checks (CI-Tests, Vulnerabilities, ...) on only a few repositories;
+    # left out, as a handful of results would read as the whole ecosystem's
+    rows = [{"label": name.replace("-", " "), "counts": counts[:-1], "unscored": counts[-1]}
+            for name, counts in checks.items() if 2 * sum(counts) >= len(repos)]
+    rows.sort(key=lambda r: (-r["counts"][-1], r["label"]))
+    return {"count": len(repos), "total": total, "checks": rows,
+            "bands": [{"name": n, "level": lvl} for n, lvl in OSSF_BANDS]}
+
+
 def repo_follower(pkg):
     """Whether another unbundled package in the same repository has more downloads."""
     rank = lambda p: (-p["downloads"], p["slug"])
@@ -828,6 +862,7 @@ def explorer_json(packages, categories, generated, history=None, inactive=()):
         "generated": generated,
         **({"history": history} if history else {}),
         "scores": score_distribution(packages),
+        **({"ossf": ossf} if (ossf := ossf_distribution(packages))["count"] else {}),
         "categories": [{"slug": c["slug"], "name": c["name"]} for c in categories],
         "packages": [
             {
@@ -1228,7 +1263,7 @@ def render(packages, config, out_root, generated, history=None, inactive=(), dep
               trend=category_trend(members), weekly_size=WEEKLY_SIZE, shown=CATEGORY_SHOWN)
 
     stats = write(page_dir / "stats.md", "stats.md.j2", history=history, growth=growth_summary(packages),
-                  scores=score_distribution(packages),
+                  scores=score_distribution(packages), ossf=ossf_distribution(packages),
                   starred=sum(1 for p in packages if p["stars"] is not None and not p["bundled"] and not repo_follower(p)))
     graph = site_graph(deps, packages, dependencies, inactive)
     write(page_dir / "index.md", "index.md.j2", **index_context(packages, categories, by_cat, config, today),

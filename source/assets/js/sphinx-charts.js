@@ -5,7 +5,8 @@ import {
 import { human } from './sphinx-format';
 
 // Charts on /sphinx, drawn from sphinx.json (build.py): open issues/PRs in sphinx-doc/sphinx
-// over time, new packages per year, stars against downloads, and how packages score. Loaded as its own chunk.
+// over time, new packages per year, stars against downloads, how packages score, and OpenSSF
+// Scorecard results. Loaded as its own chunk.
 // Hovering shows a point's values; on touch, a tap selects and the selection stays until the next tap,
 // or a tap outside the chart clears it.
 
@@ -267,7 +268,9 @@ function renderScatter(packages, generated) {
   const note = document.getElementById("sphinx-scatter-note");
   const buttons = document.querySelectorAll("#sphinx-scatter-ranges button");
   const asOf = utcParse("%Y-%m-%d")(generated.slice(0, 10));
+  const toggles = document.querySelectorAll("#sphinx-scatter .sphinx-trend-toggle");
   let years = 0;
+  const hidden = new Set();
   // log scales can't show 0; those sit on the axis at 1
   const all = packages
     // bundled with Sphinx: their downloads are Sphinx's, so they'd only skew the chart.
@@ -284,7 +287,7 @@ function renderScatter(packages, generated) {
 
   function draw() {
     const from = years ? new Date(asOf.getTime() - years * 365.25 * DAY) : null;
-    points = from ? all.filter(p => p.active && p.active >= from) : all;
+    points = all.filter(p => !hidden.has(p.t) && (!from || (p.active && p.active >= from)));
     note.textContent = `${points.length.toLocaleString()} packages`;
     const { svg, width, height } = svgFor(chart);
     const margin = { ...MARGIN, bottom: 36, left: 46 };
@@ -373,6 +376,14 @@ function renderScatter(packages, generated) {
       });
   }
 
+  // legend entries show or hide a type's dots
+  toggles.forEach(toggle => toggle.addEventListener("click", () => {
+    const type = toggle.dataset.type;
+    if (hidden.has(type)) hidden.delete(type); else hidden.add(type);
+    toggle.setAttribute("aria-pressed", String(!hidden.has(type)));
+    draw();
+  }));
+
   buttons.forEach(button => button.addEventListener("click", () => {
     years = +button.dataset.years;
     buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
@@ -384,17 +395,40 @@ function renderScatter(packages, generated) {
 
 // --- packages by total score ---------------------------------------------------
 
-function renderScores(scores) {
+// our score, or with OpenSSF Scorecard results, a toggle to their scores: one histogram, counts by
+// whole score 0-10. Each source's heading, noun and how-to text come from the page (data-source)
+function renderScores(scores, ossf) {
+  const root = document.getElementById("sphinx-scores");
+  if (!root || !scores) return;
   const chart = document.getElementById("sphinx-scores-chart");
-  if (!chart || !scores) return;
   const countEl = document.getElementById("sphinx-scores-count");
   const noteEl = document.getElementById("sphinx-scores-note");
-  const rows = scores.total.map((count, score) => ({ score, count }));
+  const nounEl = document.getElementById("sphinx-scores-noun");
+  const heading = document.getElementById("sphinx-scores-heading");
+  const buttons = root.querySelectorAll(".sphinx-chart-ranges button");
+  const sources = {
+    usage: { data: scores, label: row => `Score ${row.score}` },
+    ossf: { data: ossf, label: row => row.score === 10 ? "Score 10" : `Score ${row.score} to ${row.score}.9` },
+  };
+  let source = "usage";
+  let rows;
   const onReset = touchReset(chart);
 
   function show(row) {
-    countEl.textContent = (row ? row.count : scores.count).toLocaleString();
-    noteEl.textContent = row ? `Score ${row.score}` : "All scores";
+    const { data, label } = sources[source];
+    countEl.textContent = (row ? row.count : data.count).toLocaleString();
+    noteEl.textContent = row ? label(row) : "All scores";
+  }
+
+  function pick(name) {
+    source = name;
+    rows = sources[name].data.total.map((count, score) => ({ score, count }));
+    buttons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.source === name)));
+    root.querySelectorAll("[data-source-text]").forEach(el => { el.hidden = el.dataset.sourceText !== name; });
+    heading.textContent = heading.dataset[name];
+    nounEl.textContent = nounEl.dataset[name];
+    chart.setAttribute("aria-label", chart.dataset[name]);
+    show(null);
   }
 
   function draw() {
@@ -437,38 +471,77 @@ function renderScores(scores) {
       });
   }
 
-  show(null);
+  buttons.forEach(button => button.addEventListener("click", () => {
+    pick(button.dataset.source);
+    draw();
+  }));
+
+  pick(source);
   responsive(chart, draw);
 }
+
 
 // --- score breakdown by signal --------------------------------------------------
 
 function renderPoints(scores) {
-  const chart = document.getElementById("sphinx-points-chart");
-  if (!chart || !scores) return;
-  const segments = scores.parts.flatMap(part => {
+  if (!scores) return;
+  // shade by share of the signal's points, so 1 of 1 reads as full
+  const rows = scores.parts.map(part => ({
+    label: part.label,
+    segments: part.counts.map((count, points) => {
+      const most = part.counts.length - 1;
+      return {
+        count, cls: `sphinx-points-${Math.round(5 * points / most)}`,
+        title: `${part.label}: ${points} of ${most} point${most === 1 ? "" : "s"}`, level: part.levels?.[points],
+      };
+    }),
+  }));
+  renderStack("sphinx-points-chart", rows, scores.count, "packages", 112);
+}
+
+// --- OpenSSF Scorecard checks ---------------------------------------------------
+
+const OSSF_SHADES = ["sphinx-points-0", "sphinx-points-3", "sphinx-points-5"];
+
+function renderOssfChecks(ossf) {
+  if (!ossf) return;
+  const rows = ossf.checks.map(check => ({
+    label: check.label,
+    segments: [
+      ...check.counts.map((count, i) => ({
+        count, cls: OSSF_SHADES[i], title: `${check.label}: ${ossf.bands[i].name.toLowerCase()}`, level: ossf.bands[i].level,
+      })),
+      { count: check.unscored, cls: "sphinx-ossf-unscored", title: `${check.label}: not scored`, level: "Scorecard couldn't tell" },
+    ],
+  }));
+  renderStack("sphinx-ossf-checks-chart", rows, ossf.count, "repositories", 156);
+}
+
+// one horizontal bar per row, split into segments ({count, cls, title, level}) that run to `total`;
+// hovering a segment names it, with its count and share
+function renderStack(id, rows, total, noun, left) {
+  const chart = document.getElementById(id);
+  if (!chart) return;
+  const segments = rows.flatMap(row => {
     let start = 0;
-    return part.counts.map((count, points) => {
-      const seg = { label: part.label, points, max: part.counts.length - 1, count, start, level: part.levels?.[points] };
-      start += count;
-      return seg;
+    return row.segments.map(seg => {
+      const out = { ...seg, label: row.label, start };
+      start += seg.count;
+      return out;
     });
   }).filter(seg => seg.count);
-
-  // shade by share of the signal's points, so 1 of 1 reads as full
-  const shade = seg => `sphinx-points-${Math.round(5 * seg.points / seg.max)}`;
   const onReset = touchReset(chart);
 
   function draw() {
     const { svg, width, height } = svgFor(chart);
     const tip = chartTip(chart);
-    const margin = { ...MARGIN, left: 96, bottom: 4 };
-    const x = scaleLinear().domain([0, scores.count]).range([margin.left, width - margin.right]);
-    const y = scaleBand().domain(scores.parts.map(p => p.label)).range([margin.top, height - margin.bottom])
+    const margin = { ...MARGIN, left, bottom: 4 };
+    const x = scaleLinear().domain([0, total]).range([margin.left, width - margin.right]);
+    const y = scaleBand().domain(rows.map(r => r.label)).range([margin.top, height - margin.bottom])
       .padding(0.3);
 
     svg.append("g")
-      .attr("class", "sphinx-chart-axis")
+      .attr("class", "sphinx-chart-axis sphinx-chart-rows")
       .attr("transform", `translate(${margin.left},0)`)
       .call(axisLeft(y).tickSize(0).tickPadding(8))
       .call(g => g.select(".domain").remove());
@@ -477,14 +550,14 @@ function renderPoints(scores) {
     const groups = bars.selectAll("g")
       .data(segments)
       .join("g")
-      .attr("class", shade);
+      .attr("class", seg => seg.cls);
     groups.append("rect")
       .attr("x", seg => x(seg.start))
       .attr("y", seg => y(seg.label))
       .attr("width", seg => x(seg.start + seg.count) - x(seg.start))
       .attr("height", y.bandwidth());
     // counts only where they fit
-    groups.filter(seg => x(seg.start + seg.count) - x(seg.start) > 34)
+    groups.filter(seg => x(seg.start + seg.count) - x(seg.start) > 34 && y.bandwidth() >= 12)
       .append("text")
       .attr("class", "sphinx-chart-segment-label")
       .attr("x", seg => x(seg.start + seg.count / 2))
@@ -518,9 +591,9 @@ function renderPoints(scores) {
         // under (or over) the bar at the pointer, clear of the segment it describes
         const below = y(seg.label) + y.bandwidth() + 2;
         showTip(tip, {
-          swatch: shade(seg),
-          title: `${seg.label}: ${seg.points} of ${seg.max} point${seg.max === 1 ? "" : "s"}`,
-          lines: [seg.level, `${seg.count.toLocaleString()} packages (${Math.round(100 * seg.count / scores.count)}%)`]
+          swatch: seg.cls,
+          title: seg.title,
+          lines: [seg.level, `${seg.count.toLocaleString()} ${noun} (${Math.round(100 * seg.count / total)}%)`]
             .filter(Boolean),
         }, mx, below < height / 2 ? below - 10 : y(seg.label) + 8, width, height);
       })
@@ -537,8 +610,9 @@ export default function renderCharts(data) {
     () => renderHistory(data.history),
     () => renderGrowth(data.packages),
     () => renderScatter(data.packages, data.generated),
-    () => renderScores(data.scores),
+    () => renderScores(data.scores, data.ossf),
     () => renderPoints(data.scores),
+    () => renderOssfChecks(data.ossf),
   ].forEach(render => {
     // one broken chart shouldn't take the others down
     try { render(); } catch (error) { console.log(error); }

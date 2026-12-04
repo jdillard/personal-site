@@ -7,7 +7,7 @@ masthead_url: /sphinx/
 width: full
 title: Sphinx Ecosystem Stats
 title_override: Stats
-description: {{ ("Charts of the Sphinx ecosystem: new extensions and themes per year, GitHub stars against PyPI downloads, how " ~ scores.count ~ " packages score, and open issues and pull requests in Sphinx itself.") | yaml_str }}
+description: {{ ("Charts of the Sphinx ecosystem: new extensions and themes per year, GitHub stars against PyPI downloads, how " ~ scores.count ~ " packages score, OpenSSF Scorecard results, and open issues and pull requests in Sphinx itself.") | yaml_str }}
 permalink: /sphinx/stats
 js_includes:
   - sphinxStats.js
@@ -17,8 +17,8 @@ js_includes:
 
 <section class="sphinx-prose">
   <p class="sphinx-lede">How the Sphinx ecosystem has grown and how its packages are doing:
-    open issues and pull requests in Sphinx itself, new packages each year, how packages score, and how GitHub stars line
-    up with downloads. Updated weekly from PyPI and GitHub.</p>
+    open issues and pull requests in Sphinx itself, new packages each year, how packages score, how their
+    repositories do on the OpenSSF Scorecard, and how GitHub stars line up with downloads. Updated weekly from PyPI and GitHub.</p>
 </section>
 
 <section class="sphinx-prose sphinx-charts">
@@ -67,18 +67,32 @@ js_includes:
   {% endif %}
   {% if scores.count %}
   {% set peak = scores.total.index(scores.total | max) %}
+  {% set usage_label = "Bar chart of " ~ scores.count ~ " packages by score out of 10; the most common score is " ~ peak ~ ", with " ~ scores.total[peak] ~ " packages, and " ~ (scores.total[9] + scores.total[10]) ~ " score 9 or 10." %}
+  {% if ossf.count %}{% set opeak = ossf.total.index(ossf.total | max) %}{% endif %}
   <div class="sphinx-chart-panel">
   <figure class="sphinx-chart avy-map-card avy-map-framed" id="sphinx-scores" aria-labelledby="sphinx-scores-heading">
-    <h2 class="avy-layer-title" id="sphinx-scores-heading">Packages by score</h2>
+    {# with Scorecard results, buttons switch to their scores; the page carries each source's heading, noun and text #}
+    <h2 class="avy-layer-title" id="sphinx-scores-heading" data-usage="Packages by score" data-ossf="Repositories by OpenSSF score">Packages by score</h2>
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
-        <li><span class="sphinx-chart-swatch sphinx-score-bar"></span> Packages <b id="sphinx-scores-count">{{ scores.count }}</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-score-bar"></span> <span id="sphinx-scores-noun" data-usage="Packages" data-ossf="Repositories">Packages</span> <b id="sphinx-scores-count">{{ scores.count }}</b></li>
         <li class="sphinx-chart-note" id="sphinx-scores-note">All scores</li>
       </ul>
+      {% if ossf.count %}
+      <span class="sphinx-chart-ranges" role="group" aria-label="Score">
+        <button type="button" data-source="usage" aria-pressed="true" title="Usage and upkeep, scored here">Usage</button>
+        <button type="button" data-source="ossf" aria-pressed="false" title="OpenSSF Scorecard security practices">OpenSSF</button>
+      </span>
+      {% endif %}
     </div>
-    <div class="sphinx-chart-plot" id="sphinx-scores-chart" role="img"
-      aria-label="Bar chart of {{ scores.count }} packages by score out of 10; the most common score is {{ peak }}, with {{ scores.total[peak] }} packages, and {{ scores.total[9] + scores.total[10] }} score 9 or 10."></div>
-    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>How many packages get each score out of 10. <a class="fancy-link" href="/sphinx/about#scoring">How packages are scored</a> explains the points. Packages Sphinx installs as its own dependencies aren't scored.</p></div></details>
+    <div class="sphinx-chart-plot" id="sphinx-scores-chart" role="img" aria-label="{{ usage_label }}" data-usage="{{ usage_label }}"
+      {%- if ossf.count %} data-ossf="Bar chart of {{ ossf.count }} repositories by OpenSSF Scorecard score out of 10, rounded down; the most common is {{ opeak }}, with {{ ossf.total[opeak] }} repositories, and {{ ossf.total[7:] | sum }} score 7 or more."{% endif %}></div>
+    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">
+      <p data-source-text="usage">How many packages get each score out of 10. <a class="fancy-link" href="/sphinx/about#scoring">How packages are scored</a> explains the points. Packages Sphinx installs as its own dependencies aren't scored.{% if ossf.count %} OpenSSF switches to the repositories' OpenSSF Scorecard scores.{% endif %}</p>
+      {% if ossf.count %}
+      <p data-source-text="ossf" hidden>How many repositories get each <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> score, rounded down, so 3 covers 3.0 to 3.9. Scorecard rates how a GitHub repository is run (code review, pinned dependencies, a security policy, ...), not the package's code, and it isn't part of our score. It only scans some repositories, mostly larger ones, so these are the {{ ossf.count }} it has scanned. Packages that share a repository count once. Usage switches back to our score.</p>
+      {% endif %}
+    </div></details>
   </figure>
   </div>
 
@@ -97,14 +111,33 @@ js_includes:
   </div>
 
   {% endif %}
+  {% if ossf.count %}
+  <div class="sphinx-chart-panel sphinx-chart-panel-wide">
+  <figure class="sphinx-chart avy-map-card avy-map-framed" id="sphinx-ossf-checks" aria-labelledby="sphinx-ossf-checks-heading">
+    <h2 class="avy-layer-title" id="sphinx-ossf-checks-heading">OpenSSF Scorecard checks</h2>
+    <div class="sphinx-chart-bar">
+      <ul class="sphinx-chart-legend">
+        {% for band in ossf.bands %}
+        <li><span class="sphinx-chart-swatch sphinx-points-{{ (0, 3, 5)[loop.index0] }}"></span> {{ band.name }}</li>
+        {% endfor %}
+        <li><span class="sphinx-chart-swatch sphinx-ossf-unscored"></span> Not scored</li>
+      </ul>
+    </div>
+    <div class="sphinx-chart-plot sphinx-chart-checks" id="sphinx-ossf-checks-chart" role="img"
+      aria-label="Stacked bar chart of how {{ ossf.count }} repositories do on each OpenSSF Scorecard check: {% for c in ossf.checks %}{{ c.label }}, {% for band in ossf.bands %}{{ c.counts[loop.index0] }} {{ band.name | lower }}{{ ", " if not loop.last }}{% endfor %}{% if c.unscored %}, {{ c.unscored }} not scored{% endif %}{{ "; " if not loop.last else "." }}{% endfor %}"></div>
+    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each bar is one Scorecard check across the {{ ossf.count }} scanned repositories, most passing first. A check passes at 8 to 10 out of 10, partly passes at 1 to 7, and fails at 0. Not scored means Scorecard couldn't tell, often because the check doesn't apply. Checks Scorecard runs on only a few repositories (CI tests, vulnerabilities, ...) are left out. Point at a segment to see how many repositories it covers; package pages list each repository's checks and why they scored that.</p></div></details>
+  </figure>
+  </div>
+
+  {% endif %}
   {% if starred %}
-  <div class="sphinx-chart-panel">
+  <div class="sphinx-chart-panel sphinx-chart-panel-wide">
   <figure class="sphinx-chart avy-map-card avy-map-framed" id="sphinx-scatter" aria-labelledby="sphinx-scatter-heading">
     <h2 class="avy-layer-title" id="sphinx-scatter-heading">Stars vs downloads</h2>
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
         {% for t, label in type_names %}
-        <li><span class="sphinx-chart-swatch sphinx-type-{{ t }}"></span> {{ label }}</li>
+        <li><button type="button" class="sphinx-trend-toggle" data-type="{{ t }}" aria-pressed="true" title="Show or hide {{ label | lower }}"><span class="sphinx-chart-swatch sphinx-type-{{ t }}"></span> {{ label }}</button></li>
         {% endfor %}
         <li class="sphinx-chart-note" id="sphinx-scatter-note">{{ starred }} packages</li>
       </ul>
@@ -116,7 +149,7 @@ js_includes:
     </div>
     <div class="sphinx-chart-plot sphinx-chart-tall" id="sphinx-scatter-chart" role="img"
       aria-label="Scatter plot of GitHub stars against monthly PyPI downloads for {{ starred }} Sphinx packages."></div>
-    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each dot is a package with a GitHub repository, placed by its stars and its PyPI downloads over the last 30 days. Both scales are logarithmic, so packages with no stars or downloads sit on the axes. Packages without a GitHub repository, and ones Sphinx installs as its own dependencies, are left out. Stars belong to the repository, so when packages share one, only the most downloaded of them is shown. Stars aren't part of the score. The buttons keep only packages with a release or a push to their repository in the last 1, 2, or 4 years. Point at a dot to see the package, and click it to open the package's page; on a touch screen, tap once to see it and again to open it.</p></div></details>
+    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each dot is a package with a GitHub repository, placed by its stars and its PyPI downloads over the last 30 days. Both scales are logarithmic, so packages with no stars or downloads sit on the axes. Packages without a GitHub repository, and ones Sphinx installs as its own dependencies, are left out. Stars belong to the repository, so when packages share one, only the most downloaded of them is shown. Stars aren't part of the score. Select a type in the legend to show or hide its packages. The buttons keep only packages with a release or a push to their repository in the last 1, 2, or 4 years. Point at a dot to see the package, and click it to open the package's page; on a touch screen, tap once to see it and again to open it.</p></div></details>
   </figure>
   </div>
 

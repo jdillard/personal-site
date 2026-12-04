@@ -120,7 +120,8 @@
 .sphinx-trend-5 { color: #008a17; }
 .sphinx-trend-dep { color: #8c96a3; } // legend entry for a package page's dependents (lines keep their colors)
 
-// legend entries toggle their line; names wear the text color, the swatch carries identity
+// legend entries toggle their line (or, on /sphinx/stats, a type's dots); names wear the text
+// color, the swatch carries identity
 .sphinx-trend-toggle {
     padding: .1rem .25rem;
     margin: 0 -.25rem;
@@ -1867,7 +1868,8 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .sphinx-chart-panel:last-child:nth-child(odd) {
+    .sphinx-chart-panel:last-child:nth-child(odd),
+    .sphinx-chart-panel-wide {
         grid-column: 1 / -1;
     }
 }
@@ -2512,9 +2514,13 @@
 .sphinx-points-4 { color: #FF725C; }
 .sphinx-points-5 { color: #a8372a; }
 
+// an OpenSSF Scorecard check it couldn't score: off the points ramp, as it's no result at all
+.sphinx-ossf-unscored { color: #c3ccd8; }
+
 .sphinx-chart-short {
     height: 150px;
 }
+
 
 // a surface gap between stacked segments
 .sphinx-chart-segments rect {
@@ -2573,6 +2579,12 @@
     height: 320px;
 }
 
+// one bar per OpenSSF Scorecard check
+.sphinx-chart-checks {
+    height: 420px;
+}
+
+
 .sphinx-chart-plot svg {
     display: block;
     overflow: visible;
@@ -2581,6 +2593,12 @@
 .sphinx-chart-axis {
     font-size: 11px;
     color: #777;
+}
+
+// row names on the stacked bar charts: larger than the tick labels, as they name the bars
+.sphinx-chart-rows {
+    font-size: 13px;
+    color: #4d4d4d;
 }
 
 .sphinx-chart-axis-label {
