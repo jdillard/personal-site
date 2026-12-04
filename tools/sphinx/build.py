@@ -748,9 +748,39 @@ def jsonld(pkg, cat_names):
         "dateModified": pkg["released"].isoformat() if pkg["released"] else None,
         "keywords": ["Sphinx", f"Sphinx {pkg['type_label']}"] + [cat_names[c] for c in pkg["categories"]],
     }
-    out = json.dumps({k: v for k, v in data.items() if v}, indent=2, ensure_ascii=False)
+    return safe_json({k: v for k, v in data.items() if v})
+
+
+def safe_json(data):
+    out = json.dumps(data, indent=2, ensure_ascii=False)
     # keep </script> and Liquid tags in package text from breaking the page
     return out.replace("<", "\\u003c").replace("{{", "{\\u007b").replace("{%", "{\\u0025")
+
+
+SITE_URL = "{{ site.url }}"  # Liquid fills it in: breadcrumb items need absolute URLs
+
+
+def breadcrumbs(trail):
+    """BreadcrumbList JSON-LD from [(name, path)], the sphinx home first; the last entry is the
+    page itself, which Google lets go without a URL."""
+    items = [{"@type": "ListItem", "position": i, "name": name}
+             | ({"item": f"@@SITE@@{path}"} if i < len(trail) else {})
+             for i, (name, path) in enumerate(trail, 1)]
+    out = safe_json({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items})
+    return out.replace("@@SITE@@", SITE_URL)
+
+
+def package_breadcrumbs(pkg, cat_names):
+    """Sphinx Ecosystem > the package's first category with a page > the package."""
+    cat = next((c for c in pkg["categories"] if c in cat_names), None)
+    trail = [("Sphinx Ecosystem", "/sphinx/")]
+    if cat:
+        trail.append((cat_names[cat], f"/sphinx/{cat}"))
+    return breadcrumbs(trail + [(pkg["name"], f"/sphinx/{pkg['slug']}")])
+
+
+def category_breadcrumbs(cat):
+    return breadcrumbs([("Sphinx Ecosystem", "/sphinx/"), (cat["name"], f"/sphinx/{cat['slug']}")])
 
 
 def point_levels():
@@ -1119,7 +1149,8 @@ def category_groups(config, categories, by_cat):
 def template_env():
     env = Environment(loader=FileSystemLoader(TOOL_DIR / "templates"), keep_trailing_newline=True,
                       trim_blocks=True, lstrip_blocks=True)
-    env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld, nice_date=nice_date)
+    env.filters.update(human=human, text=text, yaml_str=yaml_str, jsonld=jsonld, package_breadcrumbs=package_breadcrumbs,
+                       category_breadcrumbs=category_breadcrumbs, nice_date=nice_date)
     return env
 
 

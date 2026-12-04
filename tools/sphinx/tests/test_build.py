@@ -878,3 +878,19 @@ def test_repo_follower():
     assert not build.repo_follower(main)  # a bundled package doesn't take the repo's stars
     assert build.repo_follower(minor)
     assert not build.repo_follower(alone)
+
+
+def test_package_breadcrumbs():
+    pkg = {"name": "furo", "slug": "furo", "categories": ["no-page", "themes"]}
+    data = json.loads(build.package_breadcrumbs(pkg, {"themes": "Themes"}).replace(build.SITE_URL, "https://x"))
+    items = data["itemListElement"]
+    assert data["@type"] == "BreadcrumbList"
+    assert [i["name"] for i in items] == ["Sphinx Ecosystem", "Themes", "furo"]
+    assert [i.get("item") for i in items] == ["https://x/sphinx/", "https://x/sphinx/themes", None]
+    assert [i["position"] for i in items] == [1, 2, 3]
+
+
+def test_breadcrumbs_escape_package_text():
+    out = build.package_breadcrumbs({"name": "</script>{{ x }}", "slug": "p", "categories": []}, {})
+    assert "</script>" not in out and "{{ x" not in out
+    assert len(json.loads(out.replace(build.SITE_URL, ""))["itemListElement"]) == 2
