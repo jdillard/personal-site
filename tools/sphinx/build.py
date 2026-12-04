@@ -249,9 +249,14 @@ def latest_activity(pkg):
     return max(filter(None, (pkg["released"], pkg["pushed"])), default=None)
 
 
+# downloads over the last 30 days a package page needs to be indexed; long-dead packages
+# still get 50-100 a month from mirrors and bots, so thin pages below this get noindex
+INDEXABLE_MIN_DOWNLOADS = 300
+
+
 def indexable(pkg):
     """Whether the package page is worth a search engine's time."""
-    return bool(pkg["summary"]) and pkg["downloads"] >= 100
+    return bool(pkg["summary"]) and pkg["downloads"] >= INDEXABLE_MIN_DOWNLOADS
 
 
 # --- maintainer tips ------------------------------------------------------------

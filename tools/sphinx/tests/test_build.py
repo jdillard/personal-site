@@ -117,6 +117,13 @@ def test_indexable(packages):
     assert not packages["sphinx-old-thing"]["indexable"]
 
 
+def test_indexable_threshold():
+    pkg = {"summary": "An extension.", "downloads": build.INDEXABLE_MIN_DOWNLOADS}
+    assert build.indexable(pkg)
+    assert not build.indexable({**pkg, "downloads": build.INDEXABLE_MIN_DOWNLOADS - 1})
+    assert not build.indexable({**pkg, "summary": ""})
+
+
 def test_related_excludes_self(packages):
     for pkg in packages.values():
         assert pkg["slug"] not in {p["slug"] for p in pkg["related"]}
