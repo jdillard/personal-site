@@ -184,7 +184,7 @@ def test_render(tmp_path, config, packages):
 
     # categories with no packages get no page
     assert (tmp_path / "sphinx" / "themes.md").exists()
-    assert 'href="/sphinx/packages/#cat=themes"' in (tmp_path / "sphinx" / "themes.md").read_text()
+    assert 'href="/sphinx/packages#cat=themes"' in (tmp_path / "sphinx" / "themes.md").read_text()
     assert not (tmp_path / "sphinx" / "requirements.md").exists()
 
     data = json.loads((tmp_path / "assets" / "json" / "sphinx.json").read_text())
@@ -198,20 +198,20 @@ def test_render(tmp_path, config, packages):
     assert "permalink: /sphinx/stats" in stats and 'id="sphinx-history"' in stats
     assert 'class="sphinx-chart' not in index and 'href="/sphinx/stats"' in index
     about = (tmp_path / "sphinx" / "about.md").read_text()
-    assert "permalink: /sphinx/about/" in about and 'id="scoring"' in about and 'id="how-its-ranked"' not in index
+    assert "permalink: /sphinx/about" in about and 'id="scoring"' in about and 'id="how-its-ranked"' not in index
     # every page ends with the shared footer
     for page in (index, stats, about, (tmp_path / "_sphinx" / "furo.md").read_text()):
         assert 'class="sphinx-footer"' in page and "updated Nov 24, 2025" in page
     # the overview previews the top packages and links to the explorer, which has the controls
-    assert 'action="/sphinx/packages/"' in index and 'id="sphinxQuery"' not in index
+    assert 'action="/sphinx/packages"' in index and 'id="sphinxQuery"' not in index
     # top extensions and top themes get separate rows, each linking to the full list
-    assert "Top extensions" in index and 'href="/sphinx/packages/#type=extension"' in index
+    assert "Top extensions" in index and 'href="/sphinx/packages#type=extension"' in index
     assert "Top themes" in index and 'href="/sphinx/themes"' in index
     # the category directory, grouped as projects.yaml says, names each category's top packages as links
     assert 'class="sphinx-directory"' in index and "<h3>Look and feel</h3>" in index
     assert '<a href="/sphinx/furo">furo</a>' in index
     explorer = (tmp_path / "sphinx" / "packages.md").read_text()
-    assert "permalink: /sphinx/packages/" in explorer and 'id="sphinxQuery"' in explorer
+    assert "permalink: /sphinx/packages" in explorer and 'id="sphinxQuery"' in explorer
     assert 'id="sphinx-more"' not in explorer
     # new-packages, score, and stars/downloads charts, and the first-release year they need
     assert all(f'id="sphinx-{c}"' in stats for c in ("growth", "scores", "points", "scatter"))

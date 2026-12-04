@@ -14,7 +14,7 @@ permalink: /sphinx/
 <p class="sphinx-home-intro">Every <a href="https://www.sphinx-doc.org/" rel="noopener">Sphinx</a> extension, theme,
   domain and tool on PyPI, ranked by how widely used and actively maintained they are. Refreshed weekly from PyPI and GitHub.</p>
 
-<form class="sphinx-search sphinx-home-search" action="/sphinx/packages/" method="get" role="search" aria-label="Search packages">
+<form class="sphinx-search sphinx-home-search" action="/sphinx/packages" method="get" role="search" aria-label="Search packages">
   <label class="tw-sr-only" for="sphinxHomeQuery">Search packages</label>
   <span class="sphinx-searchbar">
     <input class="sphinx-input sphinx-home-input" id="sphinxHomeQuery" name="q" type="search" placeholder="markdown, mermaid, dark mode…" autocomplete="off">
@@ -27,12 +27,12 @@ permalink: /sphinx/
 
 <p class="sphinx-home-counts">
   {%- for t, noun in [("extension", "extensions"), ("theme", "themes"), ("domain", "domains"), ("other", "tools")] %}
-  <a href="/sphinx/packages/#type={{ t }}"><b>{{ type_counts[t] }}</b> {{ noun }}</a>{{ " &middot;" if not loop.last }}
+  <a href="/sphinx/packages#type={{ t }}"><b>{{ type_counts[t] }}</b> {{ noun }}</a>{{ " &middot;" if not loop.last }}
   {%- endfor %} <span>&middot; updated {{ generated | nice_date }}</span></p>
 
 {# the section's other pages, set apart from the category directory below on a band #}
 <section class="sphinx-results sphinx-results-full sphinx-explore" aria-label="Explore">
-  <div class="sphinx-explore-item"><h2>Explorer</h2><a href="/sphinx/packages/"><b>{{ total }}</b> packages</a>
+  <div class="sphinx-explore-item"><h2>Explorer</h2><a href="/sphinx/packages"><b>{{ total }}</b> packages</a>
     <p>Search and filter by type, category, downloads and release date.</p></div>
   {% if dep_count %}<div class="sphinx-explore-item"><h2>Dependency graph</h2><a href="/sphinx/dependencies"><b>{{ dep_count }}</b> packages come with it</a>
     <p>Everything <code>pip install sphinx</code> installs, in the ecosystem and beyond.</p></div>{% endif %}
@@ -45,9 +45,9 @@ permalink: /sphinx/
 <section class="sphinx-results sphinx-results-full sphinx-leaderboards">
   <h2 class="sphinx-section-title" id="leaderboards">Leaderboards</h2>
   <div class="sphinx-top">
-  {% set ranked_note = " Ranked by score out of 10, then by PyPI downloads over the last 30 days. Packages Sphinx installs as its own dependencies aren't ranked. <a class=\"fancy-link\" href=\"/sphinx/about/#scoring\">How packages are scored</a> explains the score." %}
+  {% set ranked_note = " Ranked by score out of 10, then by PyPI downloads over the last 30 days. Packages Sphinx installs as its own dependencies aren't ranked. <a class=\"fancy-link\" href=\"/sphinx/about#scoring\">How packages are scored</a> explains the score." %}
   {% for id, heading, href, count, noun, top, note in [
-    ("top-extensions", "Top extensions", "/sphinx/packages/#type=extension", type_counts.extension, "extensions", top_extensions,
+    ("top-extensions", "Top extensions", "/sphinx/packages#type=extension", type_counts.extension, "extensions", top_extensions,
      "Sphinx extensions." ~ ranked_note),
     ("top-themes", "Top themes", "/sphinx/themes", cat_counts.themes, "themes", top_themes,
      "Sphinx HTML themes." ~ ranked_note),
