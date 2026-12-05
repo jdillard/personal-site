@@ -988,6 +988,9 @@ select{
 .tw-inline-block{
   display: inline-block;
 }
+.tw-inline{
+  display: inline;
+}
 .tw-flex{
   display: flex;
 }
@@ -1023,6 +1026,9 @@ select{
 }
 .tw-w-1\/5{
   width: 20%;
+}
+.tw-w-12{
+  width: 3rem;
 }
 .tw-w-16{
   width: 4rem;
@@ -1188,6 +1194,11 @@ select{
 }
 .tw-overflow-x-auto{
   overflow-x: auto;
+}
+.tw-truncate{
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .tw-whitespace-nowrap{
   white-space: nowrap;
@@ -1834,6 +1845,13 @@ select{
     padding-right: 1rem;
   }
 }
+@media (min-width: 1280px){
+
+  .xl\:tw--mx-10{
+    margin-left: -2.5rem;
+    margin-right: -2.5rem;
+  }
+}
 @media (min-width: 30em){
 
   .ns\:tw-float-right{
@@ -1842,11 +1860,6 @@ select{
 
   .ns\:tw-float-left{
     float: left;
-  }
-
-  .ns\:tw--mx-10{
-    margin-left: -2.5rem;
-    margin-right: -2.5rem;
   }
 
   .ns\:tw-mx-16{
@@ -1924,6 +1937,10 @@ select{
     display: inline-block;
   }
 
+  .ns\:tw-inline{
+    display: inline;
+  }
+
   .ns\:tw-flex{
     display: flex;
   }
@@ -1974,6 +1991,10 @@ select{
 
   .ns\:tw-w-\[70\%\]{
     width: 70%;
+  }
+
+  .ns\:tw-w-auto{
+    width: auto;
   }
 
   .ns\:tw-max-w-2xl{
