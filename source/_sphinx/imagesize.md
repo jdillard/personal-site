@@ -21,7 +21,7 @@ js_includes:
     </div>
     <dl class="sphinx-pkg-facts">
       <div><dt>Type</dt><dd>Dependency</dd></div>
-<div><dt>Latest</dt><dd>2.0.1<small>Aug 24, 2026</small></dd></div><div><dt>First release</dt><dd>Feb 2016<small>13 releases</small></dd></div>      <div><dt>Downloads</dt><dd>21.4M<small>last 30 days</small></dd></div>
+<div><dt>Latest</dt><dd>2.0.1<small>Aug 24, 2026</small></dd></div><div><dt>First release</dt><dd>Feb 2016<small>13 releases</small></dd></div>      <div><dt>Downloads</dt><dd>21.3M<small>last 30 days</small></dd></div>
 <div><dt>License</dt><dd>MIT</dd></div><div><dt>GitHub</dt><dd>2 <a class="fancy-link" href="https://github.com/shibukawa/imagesize_py/issues" rel="noopener">issues</a> &middot; 2 <a class="fancy-link" href="https://github.com/shibukawa/imagesize_py/pulls" rel="noopener">PRs</a>
         <small>56 <a class="fancy-link" href="https://github.com/shibukawa/imagesize_py/forks" rel="noopener">forks</a> &middot; last commit Aug 24, 2026</small></dd></div>    </dl>
   </aside>
@@ -107,14 +107,14 @@ js_includes:
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>13 releases</b> over 10 years &middot; latest <b>2.0.1</b>, Aug 24, 2026 &middot; last commit Aug 24, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
-    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2016-02-01&#34;,&#34;date&#34;:&#34;Feb 1, 2016&#34;,&#34;label&#34;:&#34;0.5.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0.03,&#34;day&#34;:&#34;2016-02-02&#34;,&#34;date&#34;:&#34;Feb 2, 2016&#34;,&#34;label&#34;:&#34;0.6.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0.18,&#34;day&#34;:&#34;2016-02-08&#34;,&#34;date&#34;:&#34;Feb 8, 2016&#34;,&#34;label&#34;:&#34;0.7.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:2.07,&#34;day&#34;:&#34;2016-04-23&#34;,&#34;date&#34;:&#34;Apr 23, 2016&#34;,&#34;label&#34;:&#34;0.7.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:18.82,&#34;day&#34;:&#34;2018-02-15&#34;,&#34;date&#34;:&#34;Feb 15, 2018&#34;,&#34;label&#34;:&#34;1.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:23.88,&#34;day&#34;:&#34;2018-09-03&#34;,&#34;date&#34;:&#34;Sep 3, 2018&#34;,&#34;label&#34;:&#34;1.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:35.98,&#34;day&#34;:&#34;2019-12-26&#34;,&#34;date&#34;:&#34;Dec 26, 2019&#34;,&#34;label&#34;:&#34;1.2.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:53.26,&#34;day&#34;:&#34;2021-11-09&#34;,&#34;date&#34;:&#34;Nov 9, 2021&#34;,&#34;label&#34;:&#34;1.3.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:59.17,&#34;day&#34;:&#34;2022-07-01&#34;,&#34;date&#34;:&#34;Jul 1, 2022&#34;,&#34;label&#34;:&#34;1.4.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:59.17,&#34;day&#34;:&#34;2022-07-01&#34;,&#34;date&#34;:&#34;Jul 1, 2022&#34;,&#34;label&#34;:&#34;1.4.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:93.05,&#34;day&#34;:&#34;2026-03-03&#34;,&#34;date&#34;:&#34;Mar 3, 2026&#34;,&#34;label&#34;:&#34;1.5.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:93.05,&#34;day&#34;:&#34;2026-03-03&#34;,&#34;date&#34;:&#34;Mar 3, 2026&#34;,&#34;label&#34;:&#34;2.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:97.45,&#34;day&#34;:&#34;2026-08-24&#34;,&#34;date&#34;:&#34;Aug 24, 2026&#34;,&#34;label&#34;:&#34;2.0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:97.45,&#34;date&#34;:&#34;Aug 24, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2016-02-01&#34;,&#34;date&#34;:&#34;Feb 1, 2016&#34;,&#34;label&#34;:&#34;0.5.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0.03,&#34;day&#34;:&#34;2016-02-02&#34;,&#34;date&#34;:&#34;Feb 2, 2016&#34;,&#34;label&#34;:&#34;0.6.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0.18,&#34;day&#34;:&#34;2016-02-08&#34;,&#34;date&#34;:&#34;Feb 8, 2016&#34;,&#34;label&#34;:&#34;0.7.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:2.07,&#34;day&#34;:&#34;2016-04-23&#34;,&#34;date&#34;:&#34;Apr 23, 2016&#34;,&#34;label&#34;:&#34;0.7.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:18.81,&#34;day&#34;:&#34;2018-02-15&#34;,&#34;date&#34;:&#34;Feb 15, 2018&#34;,&#34;label&#34;:&#34;1.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:23.86,&#34;day&#34;:&#34;2018-09-03&#34;,&#34;date&#34;:&#34;Sep 3, 2018&#34;,&#34;label&#34;:&#34;1.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:35.96,&#34;day&#34;:&#34;2019-12-26&#34;,&#34;date&#34;:&#34;Dec 26, 2019&#34;,&#34;label&#34;:&#34;1.2.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:53.23,&#34;day&#34;:&#34;2021-11-09&#34;,&#34;date&#34;:&#34;Nov 9, 2021&#34;,&#34;label&#34;:&#34;1.3.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:59.14,&#34;day&#34;:&#34;2022-07-01&#34;,&#34;date&#34;:&#34;Jul 1, 2022&#34;,&#34;label&#34;:&#34;1.4.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:59.14,&#34;day&#34;:&#34;2022-07-01&#34;,&#34;date&#34;:&#34;Jul 1, 2022&#34;,&#34;label&#34;:&#34;1.4.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:93.01,&#34;day&#34;:&#34;2026-03-03&#34;,&#34;date&#34;:&#34;Mar 3, 2026&#34;,&#34;label&#34;:&#34;1.5.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:93.01,&#34;day&#34;:&#34;2026-03-03&#34;,&#34;date&#34;:&#34;Mar 3, 2026&#34;,&#34;label&#34;:&#34;2.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:97.4,&#34;day&#34;:&#34;2026-08-24&#34;,&#34;date&#34;:&#34;Aug 24, 2026&#34;,&#34;label&#34;:&#34;2.0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:97.4,&#34;date&#34;:&#34;Aug 24, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
       aria-label="13 releases since February 2016; use the arrow keys to step through them">
       <span class="sphinx-timeline-line"></span>
-<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0.03%"></span><span class="sphinx-timeline-tick" style="left: 0.18%"></span><span class="sphinx-timeline-tick" style="left: 2.07%"></span><span class="sphinx-timeline-tick is-major" style="left: 18.82%"><span class="sphinx-timeline-label">1.0</span></span><span class="sphinx-timeline-tick" style="left: 23.88%"></span><span class="sphinx-timeline-tick" style="left: 35.98%"></span><span class="sphinx-timeline-tick" style="left: 53.26%"></span><span class="sphinx-timeline-tick" style="left: 59.17%"></span><span class="sphinx-timeline-tick" style="left: 59.17%"></span><span class="sphinx-timeline-tick" style="left: 93.05%"></span><span class="sphinx-timeline-tick is-major" style="left: 93.05%"><span class="sphinx-timeline-label">2.0</span></span><span class="sphinx-timeline-tick" style="left: 97.45%"></span><span class="sphinx-timeline-commit" style="left: 97.45%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0.03%"></span><span class="sphinx-timeline-tick" style="left: 0.18%"></span><span class="sphinx-timeline-tick" style="left: 2.07%"></span><span class="sphinx-timeline-tick is-major" style="left: 18.81%"><span class="sphinx-timeline-label">1.0</span></span><span class="sphinx-timeline-tick" style="left: 23.86%"></span><span class="sphinx-timeline-tick" style="left: 35.96%"></span><span class="sphinx-timeline-tick" style="left: 53.23%"></span><span class="sphinx-timeline-tick" style="left: 59.14%"></span><span class="sphinx-timeline-tick" style="left: 59.14%"></span><span class="sphinx-timeline-tick" style="left: 93.01%"></span><span class="sphinx-timeline-tick is-major" style="left: 93.01%"><span class="sphinx-timeline-label">2.0</span></span><span class="sphinx-timeline-tick" style="left: 97.4%"></span><span class="sphinx-timeline-commit" style="left: 97.4%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
     </div>
     <div class="sphinx-timeline-axis" aria-hidden="true">
       <span class="sphinx-timeline-end">Feb 2016</span>
-<span class="is-near-end" style="left: 8.46%">2017</span><span class="is-near-end" style="left: 17.69%">2018</span><span style="left: 26.91%">2019</span><span style="left: 36.13%">2020</span><span style="left: 45.38%">2021</span><span style="left: 54.6%">2022</span><span style="left: 63.82%">2023</span><span style="left: 73.04%">2024</span><span style="left: 82.29%">2025</span><span class="is-near-end" style="left: 91.51%">2026</span>      <span class="sphinx-timeline-end is-right">today</span>
+<span class="is-near-end" style="left: 8.46%">2017</span><span class="is-near-end" style="left: 17.68%">2018</span><span style="left: 26.89%">2019</span><span style="left: 36.11%">2020</span><span style="left: 45.35%">2021</span><span style="left: 54.57%">2022</span><span style="left: 63.79%">2023</span><span style="left: 73.01%">2024</span><span style="left: 82.25%">2025</span><span class="is-near-end" style="left: 91.46%">2026</span>      <span class="sphinx-timeline-end is-right">today</span>
     </div>
     <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-major"></span> major release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
   </section>
@@ -128,9 +128,9 @@ js_includes:
 
 <footer class="sphinx-footer" aria-label="Sphinx ecosystem">
   <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
-    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
-      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
-  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+    <a href="/sphinx/packages">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 5, 2026</p>
 </footer>
 </section>
 
@@ -149,6 +149,25 @@ js_includes:
   "keywords": [
     "Sphinx",
     "Sphinx dependency"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Sphinx Ecosystem",
+      "item": "{{ site.url }}/sphinx/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "imagesize"
+    }
   ]
 }
 </script>

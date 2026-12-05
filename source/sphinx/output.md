@@ -45,136 +45,136 @@ js_includes:
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">Top 10 of 57 packages &middot; <a class="fancy-link" href="/sphinx/packages/#cat=output">see all in the explorer</a></p>
+  <p class="sphinx-count">Top 10 of 57 packages &middot; <a class="fancy-link" href="/sphinx/packages#cat=output">see all in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-markdown-builder">sphinx-markdown-builder</a></h3>
-<span class="sphinx-score" title="score out of 10">9</span>      </div>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-markdown-builder">sphinx-markdown-builder</a></h3>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-summary">A Sphinx extension to add markdown generation support.</p>
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/markdown" data-cat="markdown">Markdown &amp; Notebooks</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>496k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>509.2k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinxcontrib-confluencebuilder">sphinxcontrib-confluencebuilder</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><a class="sphinx-name" href="/sphinx/sphinxcontrib-confluencebuilder">sphinxcontrib-confluencebuilder</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-summary">Sphinx extension to build Atlassian Confluence Storage Markup</p>
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>271.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>275k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>4.1</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinxcontrib-svg2pdfconverter">sphinxcontrib-svg2pdfconverter</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><a class="sphinx-name" href="/sphinx/sphinxcontrib-svg2pdfconverter">sphinxcontrib-svg2pdfconverter</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-summary">Sphinx SVG to PDF or PNG converter extension</p>
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/media" data-cat="media">Media, Math &amp; Icons</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>200k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>204.4k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>3.5</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/rinohtype">rinohtype</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><a class="sphinx-name" href="/sphinx/rinohtype">rinohtype</a></h3>
 <span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-summary">The Python document processor</p>
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>24.8k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>25.8k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>3.8</dd></div>
         <div><dt>Released</dt><dd>May 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Tool"><title>Tool</title><path d="M10.5 2a3.5 3.5 0 0 0-3.3 4.6l-4.7 4.7a1.4 1.4 0 0 0 2 2l4.7-4.7A3.5 3.5 0 0 0 13.8 5l-2 2-1.8-.5-.5-1.8 2-2A3.5 3.5 0 0 0 10.5 2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-theme-builder">sphinx-theme-builder</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Tool"><title>Tool</title><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-theme-builder">sphinx-theme-builder</a></h3>
 <span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-summary">A tool for authoring Sphinx themes with a simple (opinionated) workflow.</p>
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/authoring" data-cat="authoring">Authoring &amp; Tooling</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>19.6k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>18.2k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-icon">sphinx-icon</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-icon">sphinx-icon</a></h3>
 <span class="sphinx-score" title="score out of 10">8</span>      </div>
       <p class="sphinx-summary">A sphinx custom role to embed inline fontawesome incon in the latex and html outputs</p>
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/media" data-cat="media">Media, Math &amp; Icons</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>10.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>10.9k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Mar 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-simplepdf">sphinx-simplepdf</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-simplepdf">sphinx-simplepdf</a></h3>
 <span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-summary">An easy to use PDF Builder for Sphinx with a modern PDF-Theme.</p>
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>70.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>71.1k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinxcontrib-restbuilder">sphinxcontrib-restbuilder</a></h3>
-<span class="sphinx-score" title="score out of 10">7</span>      </div>
-      <p class="sphinx-summary">Sphinx extension to output reST files.</p>
-      <p class="sphinx-chips">
-      </p>
-      <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>8.2k<small>/mo</small></dd></div>
-        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>3.1</dd></div>
-        <div><dt>Released</dt><dd>Feb 2021</dd></div>
-      </dl>
-    </li>
-    <li class="sphinx-card">
-      <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/atsphinx-mini18n">atsphinx-mini18n</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><a class="sphinx-name" href="/sphinx/atsphinx-mini18n">atsphinx-mini18n</a></h3>
 <span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-summary">Sphinx builder for i18n site on single deployment</p>
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/i18n" data-cat="i18n">Translation &amp; Search</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>7k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-revealjs">sphinx-revealjs</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z M13.5 6.5h.01 M17.5 10.5h.01 M6.5 12.5h.01 M8.5 7.5h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-revealjs">sphinx-revealjs</a></h3>
 <span class="sphinx-score" title="score out of 10">7</span>      </div>
       <p class="sphinx-summary">Sphinx extension with theme to generate Reveal.js presentation</p>
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.1k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>4.5</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
+      </dl>
+    </li>
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-typst-render">sphinx-typst-render</a></h3>
+<span class="sphinx-score" title="score out of 10">7</span>      </div>
+      <p class="sphinx-summary">Render Typst sources into downloadable PDFs and inline previews in Sphinx and Jupyter Book.</p>
+      <p class="sphinx-chips">
+<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/markdown" data-cat="markdown">Markdown &amp; Notebooks</a>      </p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>3.9k<small>/mo</small></dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
+        <div><dt>Released</dt><dd>Dec 2026</dd></div>
       </dl>
     </li>
   </ol>
@@ -182,7 +182,27 @@ js_includes:
 
 <footer class="sphinx-footer" aria-label="Sphinx ecosystem">
   <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
-    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
-      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
-  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+    <a href="/sphinx/packages">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 5, 2026</p>
 </footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Sphinx Ecosystem",
+      "item": "{{ site.url }}/sphinx/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "PDF & Other Outputs"
+    }
+  ]
+}
+</script>

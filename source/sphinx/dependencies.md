@@ -6,7 +6,7 @@ masthead: Sphinx Ecosystem
 masthead_url: /sphinx/
 title: Sphinx's dependencies
 description: "Everything pip installs with Sphinx 9.1.1: 21 packages from the Sphinx ecosystem and beyond, as a dependency graph."
-permalink: /sphinx/dependencies/
+permalink: /sphinx/dependencies
 js_includes:
   - sphinxDeps.js
 ---
@@ -32,7 +32,7 @@ js_includes:
 <path class="sphinx-deps-edge" data-from="sphinx" data-to="alabaster" d="M260.0,662.0 C269.0,662.0 269.0,33.0 278.0,33.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="babel" d="M260.0,662.0 C269.0,662.0 269.0,551.0 278.0,551.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="docutils" d="M260.0,662.0 C269.0,662.0 269.0,699.0 278.0,699.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="imagesize" d="M260.0,662.0 C269.0,662.0 269.0,773.0 278.0,773.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="jinja2" d="M260.0,662.0 C269.0,662.0 269.0,847.0 278.0,847.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="packaging" d="M260.0,662.0 C269.0,662.0 269.0,921.0 278.0,921.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="pygments" d="M260.0,662.0 C269.0,662.0 269.0,995.0 278.0,995.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="requests" d="M260.0,662.0 C269.0,662.0 269.0,1069.0 278.0,1069.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="roman-numerals" d="M260.0,662.0 C269.0,662.0 269.0,1143.0 278.0,1143.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="snowballstemmer" d="M260.0,662.0 C269.0,662.0 269.0,1217.0 278.0,1217.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="sphinxcontrib-applehelp" d="M260.0,662.0 C269.0,662.0 269.0,107.0 278.0,107.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="sphinxcontrib-devhelp" d="M260.0,662.0 C269.0,662.0 269.0,181.0 278.0,181.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="sphinxcontrib-htmlhelp" d="M260.0,662.0 C269.0,662.0 269.0,255.0 278.0,255.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="sphinxcontrib-jsmath" d="M260.0,662.0 C269.0,662.0 269.0,329.0 278.0,329.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="sphinxcontrib-qthelp" d="M260.0,662.0 C269.0,662.0 269.0,403.0 278.0,403.0"/><path class="sphinx-deps-edge" data-from="sphinx" data-to="sphinxcontrib-serializinghtml" d="M260.0,662.0 C269.0,662.0 269.0,477.0 278.0,477.0"/><path class="sphinx-deps-edge is-platform" data-from="sphinx" data-to="colorama" d="M260.0,662.0 C269.0,662.0 269.0,625.0 278.0,625.0"/><path class="sphinx-deps-edge" data-from="jinja2" data-to="markupsafe" d="M538.0,847.0 C547.0,847.0 547.0,847.0 556.0,847.0"/><path class="sphinx-deps-edge" data-from="requests" data-to="certifi" d="M538.0,1069.0 C547.0,1069.0 547.0,1069.0 556.0,1069.0"/><path class="sphinx-deps-edge" data-from="requests" data-to="charset-normalizer" d="M538.0,1069.0 C547.0,1069.0 547.0,1143.0 556.0,1143.0"/><path class="sphinx-deps-edge" data-from="requests" data-to="idna" d="M538.0,1069.0 C547.0,1069.0 547.0,1217.0 556.0,1217.0"/><path class="sphinx-deps-edge" data-from="requests" data-to="urllib3" d="M538.0,1069.0 C547.0,1069.0 547.0,1291.0 556.0,1291.0"/>        <a class="sphinx-deps-node is-ecosystem" href="/sphinx/sphinx" data-node="sphinx" data-requires="alabaster,babel,docutils,imagesize,jinja2,packaging,pygments,requests,roman-numerals,snowballstemmer,sphinxcontrib-applehelp,sphinxcontrib-devhelp,sphinxcontrib-htmlhelp,sphinxcontrib-jsmath,sphinxcontrib-qthelp,sphinxcontrib-serializinghtml,colorama">
           <rect x="0" y="629.0" width="260" height="66"/>
           <text x="10" y="649.0" class="sphinx-deps-name">Sphinx</text>
-          <text x="10" y="685.0" class="sphinx-deps-stat">20.5M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="10" y="685.0" class="sphinx-deps-stat">20.3M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="250" y="685.0" text-anchor="end" class="sphinx-deps-stat">9.1.1</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 5.8 out of 10</title>
             <path d="M230,629.0V655.0H260"/>
@@ -40,13 +40,13 @@ js_includes:
         <a class="sphinx-deps-node is-ecosystem" href="/sphinx/alabaster" data-node="alabaster" data-requires="">
           <rect x="278" y="0" width="260" height="66"/>
           <text x="288" y="20" class="sphinx-deps-name">alabaster</text>
-          <text x="288" y="56" class="sphinx-deps-stat">19M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="56" class="sphinx-deps-stat">18.9M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="56" text-anchor="end" class="sphinx-deps-stat">1.0.0</text>
         </a>
         <a class="sphinx-deps-node is-ecosystem" href="/sphinx/sphinxcontrib-applehelp" data-node="sphinxcontrib-applehelp" data-requires="">
           <rect x="278" y="74" width="260" height="66"/>
           <text x="288" y="94" class="sphinx-deps-name">sphinxcontrib-applehelp</text>
-          <text x="288" y="130" class="sphinx-deps-stat">18.2M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="130" class="sphinx-deps-stat">18M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="130" text-anchor="end" class="sphinx-deps-stat">2.0.0</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 3.8 out of 10</title>
             <path d="M508,74V100H538"/>
@@ -54,7 +54,7 @@ js_includes:
         <a class="sphinx-deps-node is-ecosystem" href="/sphinx/sphinxcontrib-devhelp" data-node="sphinxcontrib-devhelp" data-requires="">
           <rect x="278" y="148" width="260" height="66"/>
           <text x="288" y="168" class="sphinx-deps-name">sphinxcontrib-devhelp</text>
-          <text x="288" y="204" class="sphinx-deps-stat">18.2M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="204" class="sphinx-deps-stat">18M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="204" text-anchor="end" class="sphinx-deps-stat">2.0.0</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 3.8 out of 10</title>
             <path d="M508,148V174H538"/>
@@ -62,7 +62,7 @@ js_includes:
         <a class="sphinx-deps-node is-ecosystem" href="/sphinx/sphinxcontrib-htmlhelp" data-node="sphinxcontrib-htmlhelp" data-requires="">
           <rect x="278" y="222" width="260" height="66"/>
           <text x="288" y="242" class="sphinx-deps-name">sphinxcontrib-htmlhelp</text>
-          <text x="288" y="278" class="sphinx-deps-stat">18.2M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="278" class="sphinx-deps-stat">18M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="278" text-anchor="end" class="sphinx-deps-stat">2.1.0</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 3.8 out of 10</title>
             <path d="M508,222V248H538"/>
@@ -70,7 +70,7 @@ js_includes:
         <a class="sphinx-deps-node is-ecosystem" href="/sphinx/sphinxcontrib-jsmath" data-node="sphinxcontrib-jsmath" data-requires="">
           <rect x="278" y="296" width="260" height="66"/>
           <text x="288" y="316" class="sphinx-deps-name">sphinxcontrib-jsmath</text>
-          <text x="288" y="352" class="sphinx-deps-stat">18.5M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="352" class="sphinx-deps-stat">18.4M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="352" text-anchor="end" class="sphinx-deps-stat">2.0.0</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 4.3 out of 10</title>
             <path d="M508,296V322H538"/>
@@ -78,7 +78,7 @@ js_includes:
         <a class="sphinx-deps-node is-ecosystem" href="/sphinx/sphinxcontrib-qthelp" data-node="sphinxcontrib-qthelp" data-requires="">
           <rect x="278" y="370" width="260" height="66"/>
           <text x="288" y="390" class="sphinx-deps-name">sphinxcontrib-qthelp</text>
-          <text x="288" y="426" class="sphinx-deps-stat">18.2M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="426" class="sphinx-deps-stat">18M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="426" text-anchor="end" class="sphinx-deps-stat">2.0.0</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 3.8 out of 10</title>
             <path d="M508,370V396H538"/>
@@ -86,7 +86,7 @@ js_includes:
         <a class="sphinx-deps-node is-ecosystem" href="/sphinx/sphinxcontrib-serializinghtml" data-node="sphinxcontrib-serializinghtml" data-requires="">
           <rect x="278" y="444" width="260" height="66"/>
           <text x="288" y="464" class="sphinx-deps-name">sphinxcontrib-serializinghtml</text>
-          <text x="288" y="500" class="sphinx-deps-stat">18.4M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="500" class="sphinx-deps-stat">18.2M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="500" text-anchor="end" class="sphinx-deps-stat">2.0.0</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 3.8 out of 10</title>
             <path d="M508,444V470H538"/>
@@ -94,7 +94,7 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/babel" data-node="babel" data-requires="" rel="noopener">
           <rect x="278" y="518" width="260" height="66"/>
           <text x="288" y="538" class="sphinx-deps-name">babel</text>
-          <text x="288" y="574" class="sphinx-deps-stat">126.9M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="574" class="sphinx-deps-stat">126.5M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="574" text-anchor="end" class="sphinx-deps-stat">2.19.0</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 7.9 out of 10</title>
             <path d="M508,518V544H538"/>
@@ -108,13 +108,13 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/docutils" data-node="docutils" data-requires="" rel="noopener">
           <rect x="278" y="666" width="260" height="66"/>
           <text x="288" y="686" class="sphinx-deps-name">docutils</text>
-          <text x="288" y="722" class="sphinx-deps-stat">141.9M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="722" class="sphinx-deps-stat">141.5M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="722" text-anchor="end" class="sphinx-deps-stat">0.22.4</text>
         </a>
         <a class="sphinx-deps-node is-outside" href="/sphinx/imagesize" data-node="imagesize" data-requires="" rel="noopener">
           <rect x="278" y="740" width="260" height="66"/>
           <text x="288" y="760" class="sphinx-deps-name">imagesize</text>
-          <text x="288" y="796" class="sphinx-deps-stat">21.4M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="796" class="sphinx-deps-stat">21.3M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="796" text-anchor="end" class="sphinx-deps-stat">2.0.1</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 3.0 out of 10</title>
             <path d="M508,740V766H538"/>
@@ -122,7 +122,7 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/jinja2" data-node="jinja2" data-requires="markupsafe" rel="noopener">
           <rect x="278" y="814" width="260" height="66"/>
           <text x="288" y="834" class="sphinx-deps-name">Jinja2</text>
-          <text x="288" y="870" class="sphinx-deps-stat">712.5M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="870" class="sphinx-deps-stat">708.1M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="870" text-anchor="end" class="sphinx-deps-stat">3.1.6</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 5.9 out of 10</title>
             <path d="M508,814V840H538"/>
@@ -130,7 +130,7 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/packaging" data-node="packaging" data-requires="" rel="noopener">
           <rect x="278" y="888" width="260" height="66"/>
           <text x="288" y="908" class="sphinx-deps-name">packaging</text>
-          <text x="288" y="944" class="sphinx-deps-stat">2020.2M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="944" class="sphinx-deps-stat">2041.7M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="944" text-anchor="end" class="sphinx-deps-stat">26.4</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 8.8 out of 10</title>
             <path d="M508,888V914H538"/>
@@ -138,7 +138,7 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/pygments" data-node="pygments" data-requires="" rel="noopener">
           <rect x="278" y="962" width="260" height="66"/>
           <text x="288" y="982" class="sphinx-deps-name">Pygments</text>
-          <text x="288" y="1018" class="sphinx-deps-stat">1231.6M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="1018" class="sphinx-deps-stat">1235.8M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="1018" text-anchor="end" class="sphinx-deps-stat">2.21.0</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 5.2 out of 10</title>
             <path d="M508,962V988H538"/>
@@ -146,7 +146,7 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/requests" data-node="requests" data-requires="certifi,charset-normalizer,idna,urllib3" rel="noopener">
           <rect x="278" y="1036" width="260" height="66"/>
           <text x="288" y="1056" class="sphinx-deps-name">requests</text>
-          <text x="288" y="1092" class="sphinx-deps-stat">1496.7M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="1092" class="sphinx-deps-stat">1490.8M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="1092" text-anchor="end" class="sphinx-deps-stat">2.34.2</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 7.7 out of 10</title>
             <path d="M508,1036V1062H538"/>
@@ -160,7 +160,7 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/snowballstemmer" data-node="snowballstemmer" data-requires="" rel="noopener">
           <rect x="278" y="1184" width="260" height="66"/>
           <text x="288" y="1204" class="sphinx-deps-name">snowballstemmer</text>
-          <text x="288" y="1240" class="sphinx-deps-stat">34.7M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="288" y="1240" class="sphinx-deps-stat">34.6M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="528" y="1240" text-anchor="end" class="sphinx-deps-stat">3.2.1</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 4.2 out of 10</title>
             <path d="M508,1184V1210H538"/>
@@ -168,7 +168,7 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/markupsafe" data-node="markupsafe" data-requires="" rel="noopener">
           <rect x="556" y="814.0" width="260" height="66"/>
           <text x="566" y="834.0" class="sphinx-deps-name">MarkupSafe</text>
-          <text x="566" y="870.0" class="sphinx-deps-stat">857.4M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="566" y="870.0" class="sphinx-deps-stat">853M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="806" y="870.0" text-anchor="end" class="sphinx-deps-stat">3.0.4</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 7.3 out of 10</title>
             <path d="M786,814.0V840.0H816"/>
@@ -176,7 +176,7 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/certifi" data-node="certifi" data-requires="" rel="noopener">
           <rect x="556" y="1036.0" width="260" height="66"/>
           <text x="566" y="1056.0" class="sphinx-deps-name">certifi</text>
-          <text x="566" y="1092.0" class="sphinx-deps-stat">1747.3M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="566" y="1092.0" class="sphinx-deps-stat">1745.7M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="806" y="1092.0" text-anchor="end" class="sphinx-deps-stat">2026.11.20</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 6.7 out of 10</title>
             <path d="M786,1036.0V1062.0H816"/>
@@ -184,7 +184,7 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/charset-normalizer" data-node="charset-normalizer" data-requires="" rel="noopener">
           <rect x="556" y="1110.0" width="260" height="66"/>
           <text x="566" y="1130.0" class="sphinx-deps-name">charset-normalizer</text>
-          <text x="566" y="1166.0" class="sphinx-deps-stat">1559M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="566" y="1166.0" class="sphinx-deps-stat">1560.9M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="806" y="1166.0" text-anchor="end" class="sphinx-deps-stat">3.5.3</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 9.0 out of 10</title>
             <path d="M786,1110.0V1136.0H816"/>
@@ -192,15 +192,15 @@ js_includes:
         <a class="sphinx-deps-node is-outside" href="/sphinx/idna" data-node="idna" data-requires="" rel="noopener">
           <rect x="556" y="1184.0" width="260" height="66"/>
           <text x="566" y="1204.0" class="sphinx-deps-name">idna</text>
-          <text x="566" y="1240.0" class="sphinx-deps-stat">1719.4M<tspan class="sphinx-deps-unit">/mo</tspan></text>
-          <text x="806" y="1240.0" text-anchor="end" class="sphinx-deps-stat">3.20</text>
+          <text x="566" y="1240.0" class="sphinx-deps-stat">1723.4M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="806" y="1240.0" text-anchor="end" class="sphinx-deps-stat">3.21</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 8.7 out of 10</title>
             <path d="M786,1184.0V1210.0H816"/>
             <text x="802" y="1201.5" text-anchor="middle">8.7</text></g>        </a>
         <a class="sphinx-deps-node is-outside" href="/sphinx/urllib3" data-node="urllib3" data-requires="" rel="noopener">
           <rect x="556" y="1258.0" width="260" height="66"/>
           <text x="566" y="1278.0" class="sphinx-deps-name">urllib3</text>
-          <text x="566" y="1314.0" class="sphinx-deps-stat">1602M<tspan class="sphinx-deps-unit">/mo</tspan></text>
+          <text x="566" y="1314.0" class="sphinx-deps-stat">1595M<tspan class="sphinx-deps-unit">/mo</tspan></text>
           <text x="806" y="1314.0" text-anchor="end" class="sphinx-deps-stat">2.8.0</text>
 <g class="sphinx-deps-ossf"><title>OpenSSF Scorecard: 8.7 out of 10</title>
             <path d="M786,1258.0V1284.0H816"/>
@@ -211,8 +211,8 @@ js_includes:
 
 <footer class="sphinx-footer" aria-label="Sphinx ecosystem">
   <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
-    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
-      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
-  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+    <a href="/sphinx/packages">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 5, 2026</p>
 </footer>
 </section>

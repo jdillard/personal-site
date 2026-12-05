@@ -47,14 +47,14 @@ js_includes:
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>8 releases</b> over 9 years &middot; latest <b>4.1.0</b>, Dec 17, 2025 &middot; last commit Apr 2, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
-    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2017-05-24&#34;,&#34;date&#34;:&#34;May 24, 2017&#34;,&#34;label&#34;:&#34;0.0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0.03,&#34;day&#34;:&#34;2017-05-25&#34;,&#34;date&#34;:&#34;May 25, 2017&#34;,&#34;label&#34;:&#34;0.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:81.87,&#34;day&#34;:&#34;2025-03-12&#34;,&#34;date&#34;:&#34;Mar 12, 2025&#34;,&#34;label&#34;:&#34;1.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:81.87,&#34;day&#34;:&#34;2025-03-12&#34;,&#34;date&#34;:&#34;Mar 12, 2025&#34;,&#34;label&#34;:&#34;2.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:81.87,&#34;day&#34;:&#34;2025-03-12&#34;,&#34;date&#34;:&#34;Mar 12, 2025&#34;,&#34;label&#34;:&#34;3.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:81.87,&#34;day&#34;:&#34;2025-03-12&#34;,&#34;date&#34;:&#34;Mar 12, 2025&#34;,&#34;label&#34;:&#34;3.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:89.89,&#34;day&#34;:&#34;2025-12-16&#34;,&#34;date&#34;:&#34;Dec 16, 2025&#34;,&#34;label&#34;:&#34;4.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:89.91,&#34;day&#34;:&#34;2025-12-17&#34;,&#34;date&#34;:&#34;Dec 17, 2025&#34;,&#34;label&#34;:&#34;4.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:92.96,&#34;date&#34;:&#34;Apr 2, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2017-05-24&#34;,&#34;date&#34;:&#34;May 24, 2017&#34;,&#34;label&#34;:&#34;0.0.1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0.03,&#34;day&#34;:&#34;2017-05-25&#34;,&#34;date&#34;:&#34;May 25, 2017&#34;,&#34;label&#34;:&#34;0.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:81.82,&#34;day&#34;:&#34;2025-03-12&#34;,&#34;date&#34;:&#34;Mar 12, 2025&#34;,&#34;label&#34;:&#34;1.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:81.82,&#34;day&#34;:&#34;2025-03-12&#34;,&#34;date&#34;:&#34;Mar 12, 2025&#34;,&#34;label&#34;:&#34;2.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:81.82,&#34;day&#34;:&#34;2025-03-12&#34;,&#34;date&#34;:&#34;Mar 12, 2025&#34;,&#34;label&#34;:&#34;3.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:81.82,&#34;day&#34;:&#34;2025-03-12&#34;,&#34;date&#34;:&#34;Mar 12, 2025&#34;,&#34;label&#34;:&#34;3.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:89.83,&#34;day&#34;:&#34;2025-12-16&#34;,&#34;date&#34;:&#34;Dec 16, 2025&#34;,&#34;label&#34;:&#34;4.0.0&#34;,&#34;major&#34;:true},{&#34;pos&#34;:89.86,&#34;day&#34;:&#34;2025-12-17&#34;,&#34;date&#34;:&#34;Dec 17, 2025&#34;,&#34;label&#34;:&#34;4.1.0&#34;,&#34;major&#34;:false},{&#34;pos&#34;:92.91,&#34;date&#34;:&#34;Apr 2, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
       aria-label="8 releases since May 2017; use the arrow keys to step through them">
       <span class="sphinx-timeline-line"></span>
-<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0.03%"></span><span class="sphinx-timeline-tick is-major" style="left: 81.87%"><span class="sphinx-timeline-label">1.0</span></span><span class="sphinx-timeline-tick is-major" style="left: 81.87%"></span><span class="sphinx-timeline-tick is-major" style="left: 81.87%"></span><span class="sphinx-timeline-tick" style="left: 81.87%"></span><span class="sphinx-timeline-tick is-major" style="left: 89.89%"><span class="sphinx-timeline-label">4.0</span></span><span class="sphinx-timeline-tick" style="left: 89.91%"></span><span class="sphinx-timeline-commit" style="left: 92.96%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0.03%"></span><span class="sphinx-timeline-tick is-major" style="left: 81.82%"><span class="sphinx-timeline-label">1.0</span></span><span class="sphinx-timeline-tick is-major" style="left: 81.82%"></span><span class="sphinx-timeline-tick is-major" style="left: 81.82%"></span><span class="sphinx-timeline-tick" style="left: 81.82%"></span><span class="sphinx-timeline-tick is-major" style="left: 89.83%"><span class="sphinx-timeline-label">4.0</span></span><span class="sphinx-timeline-tick" style="left: 89.86%"></span><span class="sphinx-timeline-commit" style="left: 92.91%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
     </div>
     <div class="sphinx-timeline-axis" aria-hidden="true">
       <span class="sphinx-timeline-end">May 2017</span>
-<span class="is-near-end" style="left: 16.87%">2019</span><span style="left: 27.36%">2020</span><span style="left: 37.87%">2021</span><span style="left: 48.36%">2022</span><span style="left: 58.85%">2023</span><span style="left: 69.34%">2024</span><span style="left: 79.86%">2025</span><span class="is-near-end" style="left: 90.34%">2026</span>      <span class="sphinx-timeline-end is-right">today</span>
+<span class="is-near-end" style="left: 16.86%">2019</span><span style="left: 27.34%">2020</span><span style="left: 37.85%">2021</span><span style="left: 48.33%">2022</span><span style="left: 58.82%">2023</span><span style="left: 69.3%">2024</span><span style="left: 79.81%">2025</span><span class="is-near-end" style="left: 90.29%">2026</span>      <span class="sphinx-timeline-end is-right">today</span>
     </div>
     <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-major"></span> major release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
   </section>
@@ -68,9 +68,9 @@ js_includes:
 
 <footer class="sphinx-footer" aria-label="Sphinx ecosystem">
   <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
-    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
-      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
-  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+    <a href="/sphinx/packages">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 5, 2026</p>
 </footer>
 </section>
 
@@ -89,6 +89,25 @@ js_includes:
   "keywords": [
     "Sphinx",
     "Sphinx dependency"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Sphinx Ecosystem",
+      "item": "{{ site.url }}/sphinx/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "roman-numerals"
+    }
   ]
 }
 </script>

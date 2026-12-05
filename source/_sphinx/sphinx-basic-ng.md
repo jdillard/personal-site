@@ -29,7 +29,7 @@ js_includes:
 
   <section class="sphinx-score-card sphinx-health avy-map-card avy-map-framed" aria-labelledby="score">
     <h2 class="avy-layer-title" id="score">Health</h2>
-<span class="avy-map-tip" title="Ranked by score, then downloads">#4 of 157 themes</span>    <div class="sphinx-health-totals">
+<span class="avy-map-tip" title="Ranked by score, then downloads">#4 of 158 themes</span>    <div class="sphinx-health-totals">
       <div class="sphinx-health-total">
         <p class="sphinx-score-total"><b>10</b><small>/10</small></p>
         <p class="sphinx-health-text"><b>Usage and upkeep</b>Downloads, recent activity and PyPI metadata, scored here and ranked</p>
@@ -56,7 +56,7 @@ js_includes:
           <dd class="sphinx-score-meter" role="img"
             aria-label="4 of 4 points: Push in Oct 2026" title="Push in Oct 2026">
             <span class="sphinx-score-track">
-<span class="sphinx-score-seg sphinx-points-0" style="left: 0%; width: 33.3%"></span><span class="sphinx-score-seg sphinx-points-1" style="left: 33.3%; width: 33.3%"></span><span class="sphinx-score-seg sphinx-points-4" style="left: 66.7%; width: 16.7%"></span><span class="sphinx-score-seg sphinx-points-5" style="left: 83.3%; width: 16.7%"></span><span class="sphinx-score-tick" style="left: 33.3%"><span>4y</span></span><span class="sphinx-score-tick" style="left: 66.7%"><span>2y</span></span><span class="sphinx-score-tick" style="left: 83.3%"><span>1y</span></span><span class="sphinx-score-tick" style="left: 100%"><span>now</span></span><span class="sphinx-score-marker" style="left: 98.1%"></span>            </span>
+<span class="sphinx-score-seg sphinx-points-0" style="left: 0%; width: 33.3%"></span><span class="sphinx-score-seg sphinx-points-1" style="left: 33.3%; width: 33.3%"></span><span class="sphinx-score-seg sphinx-points-4" style="left: 66.7%; width: 16.7%"></span><span class="sphinx-score-seg sphinx-points-5" style="left: 83.3%; width: 16.7%"></span><span class="sphinx-score-tick" style="left: 33.3%"><span>4y</span></span><span class="sphinx-score-tick" style="left: 66.7%"><span>2y</span></span><span class="sphinx-score-tick" style="left: 83.3%"><span>1y</span></span><span class="sphinx-score-tick" style="left: 100%"><span>now</span></span><span class="sphinx-score-marker" style="left: 98.0%"></span>            </span>
           </dd>
           <dd class="sphinx-score-short">Oct 2026</dd>
           <dd class="sphinx-score-points" aria-hidden="true">4</dd>
@@ -77,7 +77,7 @@ js_includes:
       <h3 class="sphinx-health-h">Usage and upkeep</h3>
       <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
         quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
-        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/about/#scoring">How scoring works</a>
+        classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/about#scoring">How scoring works</a>
         lists the thresholds for each point.</p>
       <h3 class="sphinx-health-h">Security practices</h3>
       <p>The <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> project checks how
@@ -165,14 +165,14 @@ js_includes:
     <span class="avy-map-tip">Hover the timeline for versions and dates</span>
     <p class="sphinx-timeline-summary"><b>14 releases</b> over 5 years &middot; latest <b>1.0.0b2</b>, Jul 8, 2023 &middot; last commit Oct 22, 2026</p>
     <p class="tw-sr-only sphinx-timeline-readout" aria-live="polite"></p>
-    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2021-03-14&#34;,&#34;date&#34;:&#34;Mar 14, 2021&#34;,&#34;label&#34;:&#34;0.0.1a1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0.81,&#34;day&#34;:&#34;2021-03-31&#34;,&#34;date&#34;:&#34;Mar 31, 2021&#34;,&#34;label&#34;:&#34;0.0.1a2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:1.87,&#34;day&#34;:&#34;2021-04-22&#34;,&#34;date&#34;:&#34;Apr 22, 2021&#34;,&#34;label&#34;:&#34;0.0.1a3&#34;,&#34;major&#34;:false},{&#34;pos&#34;:2.15,&#34;day&#34;:&#34;2021-04-28&#34;,&#34;date&#34;:&#34;Apr 28, 2021&#34;,&#34;label&#34;:&#34;0.0.1a4&#34;,&#34;major&#34;:false},{&#34;pos&#34;:2.2,&#34;day&#34;:&#34;2021-04-29&#34;,&#34;date&#34;:&#34;Apr 29, 2021&#34;,&#34;label&#34;:&#34;0.0.1a5&#34;,&#34;major&#34;:false},{&#34;pos&#34;:5.74,&#34;day&#34;:&#34;2021-07-12&#34;,&#34;date&#34;:&#34;Jul 12, 2021&#34;,&#34;label&#34;:&#34;0.0.1a6&#34;,&#34;major&#34;:false},{&#34;pos&#34;:10.05,&#34;day&#34;:&#34;2021-10-10&#34;,&#34;date&#34;:&#34;Oct 10, 2021&#34;,&#34;label&#34;:&#34;0.0.1a7&#34;,&#34;major&#34;:false},{&#34;pos&#34;:13.16,&#34;day&#34;:&#34;2021-12-14&#34;,&#34;date&#34;:&#34;Dec 14, 2021&#34;,&#34;label&#34;:&#34;0.0.1a8&#34;,&#34;major&#34;:false},{&#34;pos&#34;:14.21,&#34;day&#34;:&#34;2022-01-05&#34;,&#34;date&#34;:&#34;Jan 5, 2022&#34;,&#34;label&#34;:&#34;0.0.1a9&#34;,&#34;major&#34;:false},{&#34;pos&#34;:17.7,&#34;day&#34;:&#34;2022-03-19&#34;,&#34;date&#34;:&#34;Mar 19, 2022&#34;,&#34;label&#34;:&#34;0.0.1a10&#34;,&#34;major&#34;:false},{&#34;pos&#34;:21.24,&#34;day&#34;:&#34;2022-06-01&#34;,&#34;date&#34;:&#34;Jun 1, 2022&#34;,&#34;label&#34;:&#34;0.0.1a11&#34;,&#34;major&#34;:false},{&#34;pos&#34;:22.49,&#34;day&#34;:&#34;2022-06-27&#34;,&#34;date&#34;:&#34;Jun 27, 2022&#34;,&#34;label&#34;:&#34;0.0.1a12&#34;,&#34;major&#34;:false},{&#34;pos&#34;:26.99,&#34;day&#34;:&#34;2022-09-29&#34;,&#34;date&#34;:&#34;Sep 29, 2022&#34;,&#34;label&#34;:&#34;1.0.0b1&#34;,&#34;major&#34;:true},{&#34;pos&#34;:40.48,&#34;day&#34;:&#34;2023-07-08&#34;,&#34;date&#34;:&#34;Jul 8, 2023&#34;,&#34;label&#34;:&#34;1.0.0b2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:97.99,&#34;date&#34;:&#34;Oct 22, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
+    <div class="sphinx-timeline-track" tabindex="0" role="img" data-events="[{&#34;pos&#34;:0,&#34;day&#34;:&#34;2021-03-14&#34;,&#34;date&#34;:&#34;Mar 14, 2021&#34;,&#34;label&#34;:&#34;0.0.1a1&#34;,&#34;major&#34;:false},{&#34;pos&#34;:0.81,&#34;day&#34;:&#34;2021-03-31&#34;,&#34;date&#34;:&#34;Mar 31, 2021&#34;,&#34;label&#34;:&#34;0.0.1a2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:1.86,&#34;day&#34;:&#34;2021-04-22&#34;,&#34;date&#34;:&#34;Apr 22, 2021&#34;,&#34;label&#34;:&#34;0.0.1a3&#34;,&#34;major&#34;:false},{&#34;pos&#34;:2.15,&#34;day&#34;:&#34;2021-04-28&#34;,&#34;date&#34;:&#34;Apr 28, 2021&#34;,&#34;label&#34;:&#34;0.0.1a4&#34;,&#34;major&#34;:false},{&#34;pos&#34;:2.2,&#34;day&#34;:&#34;2021-04-29&#34;,&#34;date&#34;:&#34;Apr 29, 2021&#34;,&#34;label&#34;:&#34;0.0.1a5&#34;,&#34;major&#34;:false},{&#34;pos&#34;:5.74,&#34;day&#34;:&#34;2021-07-12&#34;,&#34;date&#34;:&#34;Jul 12, 2021&#34;,&#34;label&#34;:&#34;0.0.1a6&#34;,&#34;major&#34;:false},{&#34;pos&#34;:10.04,&#34;day&#34;:&#34;2021-10-10&#34;,&#34;date&#34;:&#34;Oct 10, 2021&#34;,&#34;label&#34;:&#34;0.0.1a7&#34;,&#34;major&#34;:false},{&#34;pos&#34;:13.15,&#34;day&#34;:&#34;2021-12-14&#34;,&#34;date&#34;:&#34;Dec 14, 2021&#34;,&#34;label&#34;:&#34;0.0.1a8&#34;,&#34;major&#34;:false},{&#34;pos&#34;:14.2,&#34;day&#34;:&#34;2022-01-05&#34;,&#34;date&#34;:&#34;Jan 5, 2022&#34;,&#34;label&#34;:&#34;0.0.1a9&#34;,&#34;major&#34;:false},{&#34;pos&#34;:17.69,&#34;day&#34;:&#34;2022-03-19&#34;,&#34;date&#34;:&#34;Mar 19, 2022&#34;,&#34;label&#34;:&#34;0.0.1a10&#34;,&#34;major&#34;:false},{&#34;pos&#34;:21.22,&#34;day&#34;:&#34;2022-06-01&#34;,&#34;date&#34;:&#34;Jun 1, 2022&#34;,&#34;label&#34;:&#34;0.0.1a11&#34;,&#34;major&#34;:false},{&#34;pos&#34;:22.47,&#34;day&#34;:&#34;2022-06-27&#34;,&#34;date&#34;:&#34;Jun 27, 2022&#34;,&#34;label&#34;:&#34;0.0.1a12&#34;,&#34;major&#34;:false},{&#34;pos&#34;:26.96,&#34;day&#34;:&#34;2022-09-29&#34;,&#34;date&#34;:&#34;Sep 29, 2022&#34;,&#34;label&#34;:&#34;1.0.0b1&#34;,&#34;major&#34;:true},{&#34;pos&#34;:40.44,&#34;day&#34;:&#34;2023-07-08&#34;,&#34;date&#34;:&#34;Jul 8, 2023&#34;,&#34;label&#34;:&#34;1.0.0b2&#34;,&#34;major&#34;:false},{&#34;pos&#34;:97.9,&#34;date&#34;:&#34;Oct 22, 2026&#34;,&#34;label&#34;:&#34;Last commit&#34;,&#34;commit&#34;:true}]"
       aria-label="14 releases since March 2021; use the arrow keys to step through them">
       <span class="sphinx-timeline-line"></span>
-<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0.81%"></span><span class="sphinx-timeline-tick" style="left: 1.87%"></span><span class="sphinx-timeline-tick" style="left: 2.15%"></span><span class="sphinx-timeline-tick" style="left: 2.2%"></span><span class="sphinx-timeline-tick" style="left: 5.74%"></span><span class="sphinx-timeline-tick" style="left: 10.05%"></span><span class="sphinx-timeline-tick" style="left: 13.16%"></span><span class="sphinx-timeline-tick" style="left: 14.21%"></span><span class="sphinx-timeline-tick" style="left: 17.7%"></span><span class="sphinx-timeline-tick" style="left: 21.24%"></span><span class="sphinx-timeline-tick" style="left: 22.49%"></span><span class="sphinx-timeline-tick is-major" style="left: 26.99%"><span class="sphinx-timeline-label">1.0</span></span><span class="sphinx-timeline-tick" style="left: 40.48%"></span><span class="sphinx-timeline-commit" style="left: 97.99%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
+<span class="sphinx-timeline-tick" style="left: 0%"></span><span class="sphinx-timeline-tick" style="left: 0.81%"></span><span class="sphinx-timeline-tick" style="left: 1.86%"></span><span class="sphinx-timeline-tick" style="left: 2.15%"></span><span class="sphinx-timeline-tick" style="left: 2.2%"></span><span class="sphinx-timeline-tick" style="left: 5.74%"></span><span class="sphinx-timeline-tick" style="left: 10.04%"></span><span class="sphinx-timeline-tick" style="left: 13.15%"></span><span class="sphinx-timeline-tick" style="left: 14.2%"></span><span class="sphinx-timeline-tick" style="left: 17.69%"></span><span class="sphinx-timeline-tick" style="left: 21.22%"></span><span class="sphinx-timeline-tick" style="left: 22.47%"></span><span class="sphinx-timeline-tick is-major" style="left: 26.96%"><span class="sphinx-timeline-label">1.0</span></span><span class="sphinx-timeline-tick" style="left: 40.44%"></span><span class="sphinx-timeline-commit" style="left: 97.9%"></span>      <span class="sphinx-timeline-rule"></span><span class="sphinx-timeline-tip" aria-hidden="true"></span>
     </div>
     <div class="sphinx-timeline-axis" aria-hidden="true">
       <span class="sphinx-timeline-end">Mar 2021</span>
-<span class="is-near-end" style="left: 14.02%">2022</span><span style="left: 31.48%">2023</span><span style="left: 48.95%">2024</span><span style="left: 66.46%">2025</span><span style="left: 83.92%">2026</span>      <span class="sphinx-timeline-end is-right">today</span>
+<span class="is-near-end" style="left: 14.01%">2022</span><span style="left: 31.45%">2023</span><span style="left: 48.9%">2024</span><span style="left: 66.4%">2025</span><span style="left: 83.84%">2026</span>      <span class="sphinx-timeline-end is-right">today</span>
     </div>
     <p class="sphinx-timeline-legend" aria-hidden="true"><span class="sphinx-timeline-key"></span> release <span class="sphinx-timeline-key is-major"></span> major release <span class="sphinx-timeline-key is-commit"></span> last commit</p>
   </section>
@@ -192,33 +192,33 @@ js_includes:
   <ul class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z M13.5 6.5h.01 M17.5 10.5h.01 M6.5 12.5h.01 M8.5 7.5h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-rtd-theme">sphinx-rtd-theme</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-summary">Read the Docs theme for Sphinx</p>
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>6.4M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>6.3M<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>2.9</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z M13.5 6.5h.01 M17.5 10.5h.01 M6.5 12.5h.01 M8.5 7.5h.01"/></svg><a class="sphinx-name" href="/sphinx/furo">furo</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-summary">A clean customisable Sphinx documentation theme.</p>
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>2.5M<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>2.4M<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>6.4</dd></div>
         <div><dt>Released</dt><dd>Dec 2025</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z M13.5 6.5h.01 M17.5 10.5h.01 M6.5 12.5h.01 M8.5 7.5h.01"/></svg><a class="sphinx-name" href="/sphinx/pydata-sphinx-theme">pydata-sphinx-theme</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-summary">Bootstrap-based Sphinx theme from the PyData community</p>
       <p class="sphinx-chips">
@@ -231,39 +231,39 @@ js_includes:
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z M13.5 6.5h.01 M17.5 10.5h.01 M6.5 12.5h.01 M8.5 7.5h.01"/></svg><a class="sphinx-name" href="/sphinx/sphinx-book-theme">sphinx-book-theme</a></h3>
 <span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-summary">A clean book theme for scientific explanations and documentation with Sphinx</p>
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>876k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>864.8k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M2 5.5h2.6a2.1 2.1 0 1 1 4.2 0H11v2.6a2.1 2.1 0 1 1 0 4.2V14.5H2Z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-rtd-dark-mode">sphinx-rtd-dark-mode</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><a class="sphinx-name" href="/sphinx/sphinx-rtd-dark-mode">sphinx-rtd-dark-mode</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-summary">Dark mode for the Sphinx Read the Docs theme.</p>
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/themes" data-cat="themes">Themes</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>199.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>196.7k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
       <div class="sphinx-card-head">
-        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 16 16" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M8 2a6 6 0 1 0 0 12c1 0 1.4-.8.9-1.6-.5-.9 0-1.9 1.1-1.9H12a2 2 0 0 0 2-2A6 6 0 0 0 8 2Z M5 7.5h.01 M7.5 5h.01 M10.5 6h.01"/></svg><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Theme"><title>Theme</title><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z M13.5 6.5h.01 M17.5 10.5h.01 M6.5 12.5h.01 M8.5 7.5h.01"/></svg><a class="sphinx-name" href="/sphinx/shibuya">shibuya</a></h3>
 <span class="sphinx-score" title="score out of 10">9</span>      </div>
       <p class="sphinx-summary">A clean, responsive, and customizable Sphinx documentation theme with light/dark mode.</p>
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>189.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>188.7k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jul 2026</dd></div>
       </dl>
@@ -272,9 +272,9 @@ js_includes:
 
 <footer class="sphinx-footer" aria-label="Sphinx ecosystem">
   <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
-    <a href="/sphinx/packages/">All packages</a><a href="/sphinx/#categories">Categories</a><a
-      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about/">About this data</a></nav>
-  <p>Data from PyPI and GitHub, updated Dec 3, 2026</p>
+    <a href="/sphinx/packages">All packages</a><a href="/sphinx/#categories">Categories</a><a
+      href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about">About this data</a></nav>
+  <p>Data from PyPI and GitHub, updated Dec 5, 2026</p>
 </footer>
 </section>
 
@@ -294,6 +294,31 @@ js_includes:
     "Sphinx",
     "Sphinx theme",
     "Themes"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Sphinx Ecosystem",
+      "item": "{{ site.url }}/sphinx/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Themes",
+      "item": "{{ site.url }}/sphinx/themes"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "sphinx-basic-ng"
+    }
   ]
 }
 </script>
