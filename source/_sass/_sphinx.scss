@@ -988,6 +988,29 @@
     display: none;
 }
 
+// the link-only OpenSSF check filter (#check=...&band=...): shown beside the count, clicked to remove
+.sphinx-check-chip {
+    margin-left: .5rem;
+    padding: 0 .35rem;
+    font: inherit;
+    font-size: .75rem;
+    font-weight: 700;
+    color: #333;
+    background: #fff;
+    border: 2px solid #333;
+    cursor: pointer;
+}
+
+.sphinx-check-chip:hover,
+.sphinx-check-chip:focus-visible {
+    color: #fff;
+    background: #333;
+}
+
+.sphinx-check-chip[hidden] {
+    display: none;
+}
+
 // text input dressed like the avy pickers, without the dropdown arrow
 .sphinx-input {
     box-sizing: border-box; // inputs default to content-box, unlike selects

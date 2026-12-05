@@ -492,23 +492,31 @@ function renderPoints(scores) {
 // --- OpenSSF Scorecard checks ---------------------------------------------------
 
 const OSSF_SHADES = ["sphinx-points-0", "sphinx-points-3", "sphinx-points-5"];
+// the explorer's #band= values, in the order of ossf.bands, then the unscored segment
+const OSSF_BAND_KEYS = ["fail", "partly", "pass", "unscored"];
 
 function renderOssfChecks(ossf) {
   if (!ossf) return;
+  // each segment links to its packages in the explorer (older sphinx.json has no check names)
+  const href = (check, i) => check.name
+    && `/sphinx/packages#check=${encodeURIComponent(check.name)}&band=${OSSF_BAND_KEYS[i]}`;
   const rows = ossf.checks.map(check => ({
     label: check.label,
     segments: [
       ...check.counts.map((count, i) => ({
         count, cls: OSSF_SHADES[i], title: `${check.label}: ${ossf.bands[i].name.toLowerCase()}`, level: ossf.bands[i].level,
+        href: href(check, i),
       })),
-      { count: check.unscored, cls: "sphinx-ossf-unscored", title: `${check.label}: not scored`, level: "Scorecard couldn't tell" },
+      { count: check.unscored, cls: "sphinx-ossf-unscored", title: `${check.label}: not scored`, level: "Scorecard couldn't tell",
+        href: href(check, 3) },
     ],
   }));
   renderStack("sphinx-ossf-checks-chart", rows, ossf.count, "repositories", 156);
 }
 
-// one horizontal bar per row, split into segments ({count, cls, title, level}) that run to `total`;
-// hovering a segment names it, with its count and share
+// one horizontal bar per row, split into segments ({count, cls, title, level, href?}) that run to `total`;
+// hovering a segment names it, with its count and share. A segment with an href opens it on click;
+// on touch, the first tap names it and a second tap on it opens it
 function renderStack(id, rows, total, noun, left) {
   const chart = document.getElementById(id);
   if (!chart) return;
@@ -556,24 +564,36 @@ function renderStack(id, rows, total, noun, left) {
       .attr("text-anchor", "middle")
       .text(seg => human(seg.count));
 
+    let shown = null; // the segment the tip names
+    let open = false; // whether the click that follows a pointerdown opens its segment
     const reset = () => {
       bars.selectAll("rect").classed("is-dim", false);
       tip.style.display = "none";
+      shown = null;
     };
     onReset(reset);
 
-    svg.append("rect")
+    const segmentAt = event => {
+      const [mx, my] = pointer(event, svg.node());
+      const label = y.domain().find(l => my >= y(l) - y.step() * y.paddingInner() / 2 && my < y(l) + y.step());
+      const value = x.invert(mx);
+      return [mx, segments.find(s => s.label === label && value >= s.start && value < s.start + s.count)];
+    };
+
+    const overlayRect = svg.append("rect")
       .attr("class", "sphinx-chart-overlay")
       .attr("x", margin.left)
       .attr("y", margin.top)
       .attr("width", width - margin.left - margin.right)
       .attr("height", height - margin.top - margin.bottom)
       .on("pointermove pointerdown", event => {
-        const [mx, my] = pointer(event, svg.node());
-        const label = y.domain().find(l => my >= y(l) - y.step() * y.paddingInner() / 2 && my < y(l) + y.step());
-        const value = x.invert(mx);
-        const seg = segments.find(s => s.label === label && value >= s.start && value < s.start + s.count);
+        const [mx, seg] = segmentAt(event);
+        const mouse = event.pointerType === "mouse";
+        // a click opens a segment; a tap opens it only once an earlier tap has named it
+        if (event.type === "pointerdown") open = Boolean(seg?.href) && (mouse || seg === shown);
+        shown = seg || null;
         bars.selectAll("rect").classed("is-dim", s => seg && s !== seg);
+        overlayRect.style("cursor", seg?.href ? "pointer" : null);
         if (!seg) {
           tip.style.display = "none";
           return;
@@ -583,9 +603,16 @@ function renderStack(id, rows, total, noun, left) {
         showTip(tip, {
           swatch: seg.cls,
           title: seg.title,
-          lines: [seg.level, `${seg.count.toLocaleString()} ${noun} (${Math.round(100 * seg.count / total)}%)`]
+          lines: [seg.level, `${seg.count.toLocaleString()} ${noun} (${Math.round(100 * seg.count / total)}%)`,
+            seg.href && (mouse ? "Click to list its packages" : "Tap again to list its packages")]
             .filter(Boolean),
         }, mx, below < height / 2 ? below - 10 : y(seg.label) + 8, width, height);
+      })
+      .on("click", event => {
+        const [, seg] = segmentAt(event);
+        if (!open || !seg?.href) return;
+        if (event.metaKey || event.ctrlKey) window.open(seg.href, "_blank", "noopener");
+        else window.location.href = seg.href;
       })
       .on("pointerleave", event => {
         if (event.pointerType === "mouse") reset();

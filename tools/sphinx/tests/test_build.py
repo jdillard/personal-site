@@ -693,8 +693,8 @@ def test_ossf_distribution():
     assert dist["count"] == 3 == sum(dist["total"])
     assert dist["total"][3] == dist["total"][10] == dist["total"][0] == 1  # rounded down
     # most passing first; Vulnerabilities ran on 1 of 3 repositories, so it's left out
-    assert dist["checks"] == [{"label": "Maintained", "counts": [0, 1, 2], "unscored": 0},
-                              {"label": "Fuzzing", "counts": [2, 0, 0], "unscored": 1}]
+    assert dist["checks"] == [{"name": "Maintained", "label": "Maintained", "counts": [0, 1, 2], "unscored": 0},
+                              {"name": "Fuzzing", "label": "Fuzzing", "counts": [2, 0, 0], "unscored": 1}]
     assert [b["name"] for b in dist["bands"]] == ["Fail", "Partly", "Pass"]
     assert build.ossf_distribution([{"github_url": None}]) == {"count": 0, "total": [0] * 11, "checks": [],
                                                                "bands": dist["bands"]}
@@ -761,6 +761,25 @@ def test_stars_are_chart_data_not_score(config):
     # the OpenSSF Scorecard score rides along only for scanned repositories
     assert "os" not in build.explorer_json([many], [], "2025-11-24")["packages"][0]
     assert build.explorer_json([{**many, "scorecard": {"score": 6.4}}], [], "2025-11-24")["packages"][0]["os"] == 6.4
+
+
+def test_explorer_check_scores(config):
+    """Each scanned package carries its score on every charted check, in the chart's order,
+    for the explorer's #check= filter."""
+    row = {"project": "sphinx-x", "name": "sphinx-x", "summary": "A Sphinx extension",
+           "classifiers": ["Framework :: Sphinx :: Extension"],
+           "project_urls": ["Source, https://github.com/me/sphinx-x"]}
+    base = build.build_packages(config, [row], {}, {}, TODAY)[0]
+    def scanned(slug, url, **checks):
+        return {**base, "slug": slug, "github_url": url,
+                "scorecard": {"score": 5.0, "checks": [{"name": n.replace("_", "-"), "score": v} for n, v in checks.items()]}}
+    pkgs = [scanned("a", "https://github.com/me/a", Maintained=10, Code_Review=0),
+            scanned("b", "https://github.com/me/b", Maintained=-1),
+            {**base, "slug": "c"}]
+    data = build.explorer_json(pkgs, [], "2025-11-24")
+    assert [c["name"] for c in data["ossf"]["checks"]] == ["Maintained", "Code-Review"]
+    oc = {p["s"]: p.get("oc") for p in data["packages"]}
+    assert oc == {"a": [10, 0], "b": [-1, None], "c": None}  # None: the check didn't run; no list: not scanned
 
 
 def test_same_repo(config):

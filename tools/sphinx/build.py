@@ -854,7 +854,7 @@ def ossf_distribution(packages):
             counts[len(OSSF_BANDS) if band is None else band] += 1
     # Scorecard's weekly scan runs some checks (CI-Tests, Vulnerabilities, ...) on only a few repositories;
     # left out, as a handful of results would read as the whole ecosystem's
-    rows = [{"label": name.replace("-", " "), "counts": counts[:-1], "unscored": counts[-1]}
+    rows = [{"name": name, "label": name.replace("-", " "), "counts": counts[:-1], "unscored": counts[-1]}
             for name, counts in checks.items() if 2 * sum(counts) >= len(repos)]
     rows.sort(key=lambda r: (-r["counts"][-1], r["label"]))
     return {"count": len(repos), "total": total, "checks": rows,
@@ -867,12 +867,20 @@ def repo_follower(pkg):
     return any(rank(o) < rank(pkg) for o in pkg["same_repo"] if not o["bundled"])
 
 
+def check_scores(scorecard, names):
+    """A Scorecard result's score on each named check, in order; None where it didn't run."""
+    by_name = {c["name"]: c["score"] for c in scorecard.get("checks", ())}
+    return [by_name.get(name) for name in names]
+
+
 def explorer_json(packages, categories, generated, history=None, inactive=()):
+    ossf = ossf_distribution(packages)
+    check_names = [c["name"] for c in ossf["checks"]]
     return {
         "generated": generated,
         **({"history": history} if history else {}),
         "scores": score_distribution(packages),
-        **({"ossf": ossf} if (ossf := ossf_distribution(packages))["count"] else {}),
+        **({"ossf": ossf} if ossf["count"] else {}),
         "categories": [{"slug": c["slug"], "name": c["name"]} for c in categories],
         "packages": [
             {
@@ -884,6 +892,9 @@ def explorer_json(packages, categories, generated, history=None, inactive=()):
                 "sc": p["score"], "o": p["official"],
                 # OpenSSF Scorecard score, for repositories it has scanned
                 **({"os": p["scorecard"]["score"]} if p.get("scorecard") else {}),
+                # its score on each check in ossf.checks, in order: the explorer's #check= filter,
+                # linked from the stats page's checks chart
+                **({"oc": check_scores(p["scorecard"], check_names)} if p.get("scorecard") and check_names else {}),
                 # no working source link: hidden in the explorer unless "Show no source link" is on
                 **({"ns": True} if "repo" not in p["links"] else {}),
                 # installed with Sphinx: no score on its card, and left off the stars/downloads chart

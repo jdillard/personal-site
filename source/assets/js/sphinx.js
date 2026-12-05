@@ -31,6 +31,23 @@ const els = {
 };
 
 let packages = [];
+// OpenSSF Scorecard checks, in the order of each package's oc scores (sphinx.json's ossf.checks)
+let checks = [];
+
+// a link-only filter, not in the panel: #check=Maintained&band=fail lists the packages whose
+// repository lands in that segment of the stats page's checks chart (bands as build.py's ossf_band)
+const BANDS = {
+  fail: { name: "fail", test: s => s === 0 },
+  partly: { name: "partly pass", test: s => s >= 1 && s < 8 },
+  pass: { name: "pass", test: s => s >= 8 },
+  unscored: { name: "not scored", test: s => s < 0 },
+};
+const checkFilter = { name: "", band: "" };
+const checkChip = document.createElement("button");
+checkChip.type = "button";
+checkChip.className = "sphinx-check-chip";
+checkChip.hidden = true;
+els.count.parentNode.insertBefore(checkChip, els.reset);
 
 function monthYear(date) {
   if (!date) return "-";
@@ -163,6 +180,9 @@ function readHash() {
   if (since && !params.get("released")) ranges[1].read(`${since[1]}-`);
   // own keys only: #sort=toString would otherwise match an inherited method
   els.sort.value = Object.hasOwn(SORTS, params.get("sort")) ? params.get("sort") : "score";
+  // unknown checks or bands are dropped
+  checkFilter.name = checks.some(c => c.name === params.get("check")) ? params.get("check") : "";
+  checkFilter.band = checkFilter.name && Object.hasOwn(BANDS, params.get("band")) ? params.get("band") : "";
 }
 
 // update the url hash without triggering a navigation or hashchange event
@@ -180,6 +200,8 @@ function writeHash() {
   if (els.noSource.checked) params.set("nosource", "1");
   if (els.inactive?.checked) params.set("inactive", "1");
   if (els.sort.value !== "score") params.set("sort", els.sort.value);
+  if (checkFilter.name) params.set("check", checkFilter.name);
+  if (checkFilter.band) params.set("band", checkFilter.band);
   const hash = params.toString();
   const base = window.location.pathname + window.location.search;
   history.replaceState(null, "", hash ? `${base}#${hash}` : base);
@@ -187,14 +209,15 @@ function writeHash() {
 
 // filters in the collapsible panel that are set (search and sort don't count)
 function activeFilters() {
-  return [els.type.value, els.cat.value, els.official.checked, els.noSource.checked, els.inactive?.checked]
+  return [els.type.value, els.cat.value, els.official.checked, els.noSource.checked, els.inactive?.checked,
+    checkFilter.name]
     .filter(Boolean).length
     + ranges.filter(range => range.active).length;
 }
 
 function filtered() {
   return Object.keys(FILTERS).some(el => els[el].value.trim()) || ranges.some(range => range.active)
-    || els.official.checked || els.noSource.checked || Boolean(els.inactive?.checked);
+    || els.official.checked || els.noSource.checked || Boolean(els.inactive?.checked) || Boolean(checkFilter.name);
 }
 
 // the packages being searched: inactive ones, and ones with no working source link (none on PyPI
@@ -206,6 +229,11 @@ function matches(p, terms) {
   if (els.cat.value && !p.c.includes(els.cat.value)) return false;
   if (!ranges.every(range => range.matches(p))) return false;
   if (els.official.checked && !p.o) return false;
+  if (checkFilter.name) {
+    // packages Scorecard hasn't scanned, or where the check didn't run, drop out
+    const score = p.oc?.[checks.findIndex(c => c.name === checkFilter.name)];
+    if (score == null || (checkFilter.band && !BANDS[checkFilter.band].test(score))) return false;
+  }
   return terms.every(term => p.hay.includes(term));
 }
 
@@ -224,6 +252,13 @@ function render() {
   els.badge.hidden = !count;
   els.badge.textContent = count;
   els.toggle.title = count ? `Filters (${count} active)` : "Filters";
+  const check = checks.find(c => c.name === checkFilter.name);
+  checkChip.hidden = !check;
+  if (check) {
+    const label = `OpenSSF ${check.label}${checkFilter.band ? `: ${BANDS[checkFilter.band].name}` : ""}`;
+    checkChip.textContent = `${label} ×`;
+    checkChip.setAttribute("aria-label", `Remove filter: ${label}`);
+  }
 }
 
 function update() {
@@ -242,6 +277,7 @@ if (searchQuery !== null) {
 }
 
 axios.get('/assets/json/sphinx.json').then(response => {
+  checks = response.data.ossf?.checks || [];
   const catNames = Object.fromEntries(response.data.categories.map(c => [c.slug, c.name]));
   packages = [...response.data.packages, ...(response.data.inactive || [])].map(p => ({
     ...p,
@@ -276,6 +312,11 @@ axios.get('/assets/json/sphinx.json').then(response => {
     els.noSource.checked = false;
     if (els.inactive) els.inactive.checked = false;
     ranges.forEach(range => range.reset());
+    checkFilter.name = checkFilter.band = "";
+    update();
+  });
+  checkChip.addEventListener("click", () => {
+    checkFilter.name = checkFilter.band = "";
     update();
   });
   window.addEventListener("hashchange", () => { readHash(); render(); });
