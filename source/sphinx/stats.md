@@ -31,12 +31,6 @@ js_includes:
         <li><span class="sphinx-chart-swatch sphinx-history-prs"></span> Pull requests <b id="sphinx-history-prs">307</b></li>
         <li class="sphinx-chart-note" id="sphinx-history-date">2026-12-05</li>
       </ul>
-      <span class="sphinx-chart-ranges" role="group" aria-label="Time range">
-        <button type="button" data-years="1" aria-pressed="false">1y</button>
-        <button type="button" data-years="3" aria-pressed="false">3y</button>
-        <button type="button" data-years="5" aria-pressed="false">5y</button>
-        <button type="button" data-years="0" aria-pressed="true">All</button>
-      </span>
     </div>
     <div class="sphinx-chart-plot" id="sphinx-history-chart" role="img"
       aria-label="Line chart of open issues and pull requests in sphinx-doc/sphinx since 2015; 1049 issues and 307 pull requests open on 2026-12-05."></div>
