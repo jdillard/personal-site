@@ -1,0 +1,373 @@
+# Hand-curated inputs for the /sphinx explorer. Everything else comes from
+# PyPI (via BigQuery) and GitHub; see download.py and build.py.
+#
+# Package names are PyPI names; they're normalized (lowercase, runs of -_. -> -)
+# before matching, so "Sphinx_RTD_Theme" and "sphinx-rtd-theme" are the same.
+
+# Packages that don't declare a "Framework :: Sphinx" classifier but belong here.
+extra:
+  - breathe
+  - doxysphinx
+  - exhale
+  - myst-nb
+  - myst-parser
+  - nbsphinx
+  - numpydoc
+  - sphinx-autobuild
+  - sphinx-copybutton
+  - sphinx-intl
+  - sphinx-lint
+  - sphinx-llm
+  - sphinx-multiversion
+  - sphinx-toolbox
+  - sphinxcontrib-bibtex
+  - sphinxcontrib-mermaid
+  - sphinxcontrib-spelling
+
+# Packages to drop even though they match.
+ignore:
+  - sphinx  # the core itself
+  - gxsphinx  # a fork of Sphinx itself
+  # republished copies of other packages
+  - ashk-sphinx-theme  # sphinx-rtd-theme
+  - sphinx-markdown-builder-reloaded  # sphinx-markdown-builder
+  # renamed: the old name's repo redirects to the new package
+  - sphinxcontrib-needs  # now sphinx-needs
+  # abandoned, and the repo now redirects to an unrelated project whose pushes it'd borrow
+  - sphinx-fossasia-theme  # last release 2017; repo became fossasia/eventyay-plugin-cookiecutter
+  # general-purpose libraries that happen to ship a small Sphinx helper
+  - humanfriendly
+  - pyotrs
+
+# Per-package corrections. Keys:
+#   type:       extension | theme | other
+#   categories: extra category slugs to add
+#   summary:    replace a missing or unhelpful PyPI summary
+#   official:   true/false to override the sphinx-doc badge (normally: the repo is
+#               sphinx-doc/<package name>)
+#   repo:       GitHub "owner/name" when PyPI's metadata names none (activity,
+#               archived status, and the Source link come from it)
+overrides:
+  sphinx-autobuild: {type: other}
+  sphinx-intl: {type: other}
+  sphinx-lint: {type: other}
+  sphinx-multiversion: {type: extension, repo: sphinx-contrib/multiversion}
+  numpydoc: {type: extension}
+  sphinxcontrib-bibtex: {type: extension}
+  sphinx-immaterial: {type: theme}
+  sponge-docs-theme: {type: theme}
+  readonly-docs-theme: {type: theme}
+  sphinxcontrib-napoleon: {repo: sphinx-contrib/napoleon}
+  sphinx-simplepdf: {repo: useblocks/sphinx-simplepdf}
+  sunpy-sphinx-theme: {repo: sunpy/sunpy-sphinx-theme}
+  sphinxcontrib-autoyaml: {repo: jakski/sphinxcontrib-autoyaml}
+  sphinx-pyscript: {repo: sphinx-extensions2/sphinx-pyscript}
+  pyos-sphinx-theme: {repo: pyOpenSci/pyos-sphinx-theme}
+  sphinx-llm: {type: extension, summary: "Sphinx extensions for LLMs: llms.txt output for agents, and LLM-generated content during the build"}
+
+# Category landing pages (/sphinx/<slug>). A package lands in a category when
+# any rule matches:
+#   type:        package type equals this
+#   classifiers: any of these PyPI classifiers
+#   names:       regexes matched against the normalized package name
+#   keywords:    regexes matched (case-insensitive, word-bounded) against
+#                summary + PyPI keywords + GitHub topics
+#   packages:    explicit package names
+# The /sphinx category directory groups categories by what you're trying to do, in this order;
+# each category names its `group`. Within a group, categories are listed by package count.
+category_groups:
+  - {slug: look, name: Look and feel}
+  - {slug: writing, name: Writing content}
+  - {slug: code, name: Documenting code}
+  - {slug: publishing, name: Building and publishing}
+
+categories:
+  - slug: themes
+    name: Themes
+    group: look
+    title: Sphinx Themes
+    description: >-
+      HTML themes change how a Sphinx site looks and how readers move through it:
+      layout, navigation, search, dark mode, and mobile support. Set one with
+      <code>html_theme</code> in <code>conf.py</code>, and adjust it with
+      <code>html_theme_options</code>.
+
+      Sphinx ships with a few themes of its own. Most third-party
+      themes are installed with pip and add their own options for sidebars, color schemes, version
+      switchers, and announcement banners. Some are general purpose, and others are built for a
+      company's or project's own docs but are free for anyone to use.
+
+      When picking one, check that it's still released for current Sphinx versions, how it handles
+      small screens and long API pages, and whether it supports the extensions you rely on. The list
+      below is ranked by monthly downloads and how recently each theme shipped a release.
+    match:
+      type: theme
+      names: ['dark-mode']
+      # extensions that restyle an existing theme
+      packages: [sphinx-rtd-theme-ext-color-contrast, furo50]
+
+  - slug: domains
+    name: Domains
+    group: code
+    title: Sphinx Domains for Other Languages
+    description: >-
+      A domain teaches Sphinx how to document objects in a particular language or
+      system, with its own directives, roles, cross-references, and index entries.
+      Sphinx ships domains for Python, C, C++, JavaScript, and reStructuredText;
+      these add HTTP APIs, Rust, MATLAB, CMake, PHP, Chapel, and more.
+
+      With a domain, a function, class, or endpoint gets a proper anchor, shows up in the index,
+      and can be linked from anywhere in the docs with a short role, the same way Python objects
+      can. Some domains also come with tools that read the source and write the directives for you,
+      much like <code>autodoc</code> does for Python.
+    match:
+      type: domain
+
+  - slug: markdown
+    name: Markdown & Notebooks
+    group: writing
+    title: Markdown and Notebook Support for Sphinx
+    description: >-
+      Sphinx reads reStructuredText out of the box. These extensions let it read
+      Markdown, MyST, and Jupyter notebooks too, so you can write docs in the format
+      your project already uses, or mix formats in one site.
+
+      MyST is Markdown extended with the directives and roles Sphinx needs, so cross-references,
+      admonitions, and <code>autodoc</code> output all still work. Notebook extensions can render
+      saved outputs as they are or run the notebooks during the build, which keeps examples honest
+      but makes builds slower.
+
+      You can usually switch one page at a time: <code>.rst</code> and <code>.md</code> files can
+      sit side by side in the same project.
+    match:
+      names: ['^myst', 'markdown', 'nbsphinx', 'jupyter', 'notebook', 'recommonmark']
+      keywords: ['markdown', 'myst', 'jupyter', 'notebooks?', 'commonmark']
+
+  - slug: api-docs
+    name: API Reference
+    group: code
+    title: Sphinx Extensions for API Reference Docs
+    description: >-
+      Generate reference documentation from source code: docstrings, type hints,
+      and API docs for Python and other languages. Most build on or replace
+      Sphinx's built-in <code>autodoc</code>.
+
+      Sphinx already includes <code>autodoc</code>, <code>autosummary</code>, and
+      <code>napoleon</code> (for Google- and NumPy-style docstrings). The packages here go further:
+      documenting a whole package without writing a directive per module, rendering type hints
+      cleanly, documenting command-line tools, JSON schemas, and OpenAPI specs, or pulling in API
+      docs from C, C++, and JavaScript through tools like Doxygen.
+
+      Some import your code to read it, which means the build needs your dependencies installed;
+      others parse the source without importing it.
+    match:
+      names: ['autodoc', 'autoapi', 'apidoc', 'numpydoc', 'napoleon', 'breathe', 'exhale', 'doxy', 'typehints', 'automodapi', '^sphinx-js$', 'click', 'argparse', 'typer', 'openapi', 'swagger', 'jsonschema', 'pydantic', 'programoutput', 'autosummary', 'packagesummary', 'trio', 'enum-tools', 'lua']
+      keywords: ['autodoc', 'docstrings?', 'api (reference|documentation|docs)', 'type hints', 'doxygen', 'argparse', 'click', 'command[- ]line', 'cli', 'openapi', 'json schema', 'autosummary']
+
+  - slug: diagrams
+    name: Diagrams & Charts
+    group: writing
+    title: Sphinx Extensions for Diagrams and Charts
+    description: >-
+      Draw diagrams and charts from text in your docs: Mermaid, PlantUML, Graphviz,
+      draw.io, and plotting libraries. Diagrams live next to the docs and rebuild
+      with them.
+
+      Sphinx includes a Graphviz extension and can draw inheritance diagrams for Python classes.
+      Most others wrap a diagram language, and either render it during the build, which may need an
+      extra tool such as Java or Node installed, or leave it to JavaScript in the reader's browser.
+
+      Rendering at build time works offline and in PDF output; rendering in the browser keeps the
+      build simple but only works in HTML.
+    match:
+      names: ['mermaid', 'plantuml', 'graphviz', 'drawio', 'diagram', 'plot', 'kroki', 'blockdiag', 'diag$', 'svgbob', 'tikz', 'd2']
+      keywords: ['diagrams?', 'mermaid', 'plantuml', 'graphviz', 'charts?', 'plots?', 'uml']
+
+  - slug: layout
+    name: Layout & Components
+    group: look
+    title: Sphinx Extensions for Layout and Components
+    description: >-
+      Tabs, cards, grids, dropdowns, buttons, and copy buttons for code blocks.
+      These add interactive and layout components on top of any theme.
+
+      They're written as directives, so they work in reStructuredText and MyST alike, and they
+      degrade to plain content in output that can't show them, such as PDF. Tabs that stay in sync
+      across a page (for example, one tab per operating system) and a copy button on code blocks
+      are among the most common additions to a Sphinx site.
+
+      Some themes include their own versions of these components, so check your theme's docs before
+      adding an extension.
+    match:
+      names: ['design', 'tabs', 'copybutton', 'togglebutton', 'panels', 'tippy', 'tooltip', 'details', 'prompt', 'inline-tabs', 'gallery', 'carousel', 'collapse']
+      keywords: ['tabs', 'cards?', 'grids?', 'dropdowns?', 'copy button', 'toggle', 'components?']
+
+  - slug: media
+    name: Media, Math & Icons
+    group: writing
+    title: Sphinx Extensions for Media, Math, and Icons
+    description: >-
+      Embed videos, terminal recordings, images, icons, emoji, and math in Sphinx
+      pages, with a directive or role instead of raw HTML.
+
+      Sphinx renders math with MathJax by default, and can use LaTeX to render it to images
+      instead; extensions here add faster or offline alternatives. Others embed YouTube and other
+      videos, play back terminal sessions, zoom images, add icon sets, or generate favicons.
+
+      Using a directive instead of pasted HTML keeps pages readable as source and lets Sphinx leave
+      out or replace the media in output formats that can't show it.
+    match:
+      names: ['video', 'youtube', 'asciinema', 'emoji', 'icon', 'image', 'lightbox', 'figure', 'math', 'katex', 'mathjax', 'favicon', 'svg', 'audio', 'iframe', 'embed']
+      keywords: ['videos?', 'youtube', 'images?', 'icons?', 'emoji', 'math', 'latex math', 'equations?', 'favicons?', 'embed(ding)?']
+
+  - slug: content
+    name: Content Reuse & Data
+    group: writing
+    title: Sphinx Extensions for Content Reuse, Templating, and Data
+    description: >-
+      Include content from other files or URLs, render Jinja templates, generate
+      pages from data, and show tables and structured data without copying it by
+      hand.
+
+      Sphinx's own <code>include</code> and <code>literalinclude</code> directives cover files in
+      the same project. These go further: pulling in content from remote URLs or other
+      repositories, filling pages from YAML, JSON, or CSV, rendering Jinja templates inside pages,
+      and turning data into sortable, searchable tables.
+
+      Keeping one source of truth means a version number, a config reference, or a table of
+      supported platforms only has to change in one place.
+    match:
+      names: ['jinja', 'include', 'collections', 'literal', 'data-viewer', 'datatables', 'csv', 'excel', 'yaml', 'json', 'toml', 'snippet', 'variables', 'substitution', 'macro', 'template', 'external']
+      keywords: ['include', 'jinja2?', 'templates?', 'tables?', 'data', 'csv', 'yaml', 'json', 'snippets?', 'variables', 'substitutions?']
+
+  - slug: project-info
+    name: Changelogs & Project Info
+    group: publishing
+    title: Sphinx Extensions for Changelogs and Project Info
+    description: >-
+      Changelogs, release notes, contributor lists, "last updated" dates, and other
+      project metadata, pulled from Git, GitHub, or your packaging config.
+
+      Some render a changelog kept in a file, or assemble release notes from small fragments added
+      with each change. Others link versions to issues and pull requests, mark when an API was
+      added or removed, or stamp each page with the date it was last changed in Git.
+
+      Reading this from the repository or <code>pyproject.toml</code> keeps the docs in step with
+      the project without anyone having to remember to update them.
+    match:
+      names: ['changelog', 'release', 'contributors', 'git', 'last-updated', 'packaging', 'news', 'towncrier', 'authors', 'log-cabinet', 'removed-in', 'deprecat']
+      keywords: ['changelogs?', 'release notes', 'contributors', 'git', 'last updated', 'versions? history']
+
+  - slug: references
+    name: References & Linking
+    group: code
+    title: Sphinx Extensions for References, Citations, and Linking
+    description: >-
+      Cross-reference other projects, link to source code and issues, manage
+      bibliographies and citations, and check that links still work.
+
+      Sphinx includes <code>intersphinx</code>, for linking to objects in other projects' docs,
+      along with <code>extlinks</code>, <code>linkcode</code>, and the <code>linkcheck</code>
+      builder. The packages here add BibTeX citations and bibliographies, previews of a link's
+      target on hover, automatic labels for sections, and shorter roles for issues and commits.
+
+      Good links matter most in large or multi-project docs, where readers jump between pages and
+      projects more than they read straight through.
+    match:
+      names: ['intersphinx', 'bibtex', 'extlinks', 'linkcode', 'issues', 'hoverxref', 'citation', 'external-toc', 'autosectionlabel', 'linkcheck']
+      keywords: ['cross[- ]references?', 'citations?', 'bibliograph(y|ies)', 'bibtex', 'links?', 'intersphinx']
+
+  - slug: requirements
+    name: Requirements & Traceability
+    group: code
+    title: Sphinx Extensions for Requirements and Traceability
+    description: >-
+      Track requirements, specifications, test cases, and the links between them
+      inside your documentation, for engineering and safety-critical projects.
+
+      Each requirement, spec, or test becomes an object with an ID, a status, and links to the
+      others, which can then be filtered into tables, drawn as diagrams, and checked for gaps such
+      as a requirement with no test.
+
+      Keeping them in the docs, under version control beside the code, gives teams working to
+      standards such as ISO 26262 or IEC 62304 a reviewable record of what was built and how it
+      was verified.
+    match:
+      names: ['needs', 'traceability', 'requirements', 'trace']
+      keywords: ['requirements?', 'traceability', 'specifications?', 'safety', 'compliance']
+
+  - slug: seo
+    name: SEO & Publishing
+    group: publishing
+    title: Sphinx Extensions for SEO and Publishing
+    description: >-
+      Sitemaps, Open Graph cards, redirects, analytics, 404 pages, RSS feeds,
+      llms.txt, and versioned docs: the pieces that help a Sphinx site get found
+      and stay navigable once it's published.
+
+      Sphinx builds HTML but leaves most of what happens after deployment to you. These extensions
+      add the sitemap and canonical URLs search engines look for, the preview cards shown when a
+      page is shared, redirects so old links keep working after pages move, and a proper page for
+      links that don't.
+
+      Others publish a copy of the docs for language models to read, or build and switch between
+      docs for several versions of a project.
+    match:
+      names: ['sitemap', 'opengraph', 'ogp', 'reredirects', 'redirects', 'notfound', 'analytics', 'gtagjs', 'feed', 'rss', 'multiversion', 'version', 'social', 'seo', 'canonical', 'llm', 'robots']
+      keywords: ['seo', 'sitemaps?', 'open ?graph', 'redirects?', 'analytics', 'rss', 'feeds?', '404', 'versions?', 'social cards?', 'llms?(-full)?(\\.txt)?', 'ai']
+
+  - slug: output
+    name: PDF & Other Outputs
+    group: publishing
+    title: Sphinx Builders for PDF, Slides, and Other Outputs
+    description: >-
+      Builders and tools for output beyond HTML: PDF, slides, man pages,
+      Confluence, single-page HTML, and more.
+
+      Sphinx can already write LaTeX (and from it PDF), EPUB, man pages, Texinfo, and plain text.
+      The packages here add PDF without a LaTeX install, slide decks, Word documents, Markdown, and
+      publishing straight to Confluence or other wikis.
+
+      Directives from HTML-only extensions may be dropped or shown plainly in these formats, so
+      it's worth building each output you publish as part of your checks.
+    match:
+      names: ['pdf', 'latex', 'rst2pdf', 'simplepdf', 'revealjs', 'slides', 'confluence', 'markdown-builder', 'builder', 'epub', 'docx', 'help$']
+      keywords: ['pdf', 'latex', 'slides', 'presentations?', 'confluence', 'builders?', 'epub']
+
+  - slug: i18n
+    name: Translation & Search
+    group: publishing
+    title: Sphinx Extensions for Translation and Search
+    description: >-
+      Translate docs into other languages and give readers better search than the
+      built-in index.
+
+      Sphinx can extract text into gettext catalogs and build the docs in each language; tools here
+      help manage the translation files, sync them with services such as Transifex or Weblate, and
+      add language switchers.
+
+      The built-in search runs in the browser from an index Sphinx writes at build time. Search
+      extensions add better ranking, typo tolerance, results as you type, or hosted services that
+      search across several projects.
+    match:
+      names: ['intl', 'i18n', 'translat', 'search', 'lunr', 'algolia', 'typesense']
+      keywords: ['translations?', 'i18n', 'localization', 'gettext', 'search']
+
+  - slug: authoring
+    name: Authoring & Tooling
+    group: publishing
+    title: Tools for Writing and Building Sphinx Docs
+    description: >-
+      Live-reload servers, linters, spell checkers, and other tools that make
+      writing and building Sphinx docs faster and less error-prone.
+
+      A live-reload server rebuilds the docs and refreshes the browser as you save. Linters check
+      reStructuredText and Markdown for broken syntax and style, spell checkers catch typos with a
+      project word list, and other tools inspect a project's <code>objects.inv</code> to find the
+      right target for a cross-reference.
+
+      Most can run in CI as well, so problems get caught in review rather than after the docs are
+      published.
+    match:
+      names: ['autobuild', 'lint', 'spelling', 'vale', 'doc8', 'sphobjinv', 'pyproject', 'watch', 'quickstart', 'incrbuild', 'theme-builder']
+      keywords: ['live reload', 'hot reload', 'lint(er|ing)?', 'spell ?check(er|ing)?', 'spelling', 'objects\\.inv']

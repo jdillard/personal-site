@@ -1,0 +1,20 @@
+    {# mirrors source/assets/js/templates/sphinx_packages.hbs #}
+    {# Lucide (lucide.dev, ISC) puzzle, palette, braces, wrench #}
+    {% set type_icons = {"extension": "M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z", "theme": "M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z M13.5 6.5h.01 M17.5 10.5h.01 M6.5 12.5h.01 M8.5 7.5h.01", "domain": "M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1 M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1", "other": "M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"} %}
+    <li class="sphinx-card">
+      <div class="sphinx-card-head">
+        <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="{{ p.type_label | capitalize }}"><title>{{ p.type_label | capitalize }}</title><path d="{{ type_icons[p.type] }}"/></svg><a class="sphinx-name" href="/sphinx/{{ p.slug }}">{{ p.name | text }}</a>{% if p.official %}<svg class="sphinx-badge sphinx-official" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Official sphinx-doc package"><title>Official sphinx-doc package</title><circle cx="8" cy="8" r="8"/><path d="M4.5 8.3 7 10.7l4.5-5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endif %}{% if p.bundled %}<svg class="sphinx-badge sphinx-bundled" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Bundled with Sphinx"><title>Bundled with Sphinx</title><path d="M8 1.5 14 4.5v7L8 14.5 2 11.5v-7Z M2 4.5 8 7.5 14 4.5 M8 7.5v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>{% endif %}</h3>
+        {% if not p.bundled %}<span class="sphinx-score" title="score out of 10">{{ p.score }}</span>{% endif %}
+      </div>
+      <p class="sphinx-summary">{{ p.summary | text if p.summary else "No description on PyPI." }}</p>
+      {# a category page leaves out its own category: every card there has it. Chips link to the category's
+         page; in the explorer, js/sphinx.js filters by data-cat in place instead #}
+      <p class="sphinx-chips">
+        {% for c in p.card_categories if c != hide_cat %}<a class="sphinx-chip sphinx-chip-cat" href="/sphinx/{{ c }}" data-cat="{{ c }}">{{ cat_names[c] | text }}</a>{% endfor %}
+      </p>
+      <dl class="sphinx-card-stats">
+        <div><dt>Downloads</dt><dd>{{ p.downloads | human }}<small>/mo</small></dd></div>
+        <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>{{ "%.1f" | format(p.scorecard.score) if p.scorecard else "-" }}</dd></div>
+        <div><dt>Released</dt><dd>{{ p.released.strftime("%b %Y") if p.released else "-" }}</dd></div>
+      </dl>
+    </li>

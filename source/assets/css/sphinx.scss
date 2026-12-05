@@ -1,0 +1,8 @@
+---
+---
+
+// /sphinx pages only (css_includes in _config.yml defaults); loads after custom.css, whose
+// .avy-* card styles some of these rules build on
+@import "variables";
+
+@import "sphinx";

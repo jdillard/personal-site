@@ -1,0 +1,30 @@
+{# Weekly downloads chart, framed with a tab label: one or more packages' lines on a shared scale,
+   drawn by build.py's trend_chart() and made interactive by js/sphinx-weekly.js (tooltip, axis
+   ticks, and with `toggles`, legend buttons that show or hide each line). Set `trend`, `heading`,
+   and optionally `toggles`, `toggle_tip` (the hint beside the tab) and `howto` (a "How to read this chart" fold's HTML) before including. #}
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{{ trend.json | e }}" aria-labelledby="sphinx-trend-heading">
+    <h2 class="avy-layer-title" id="sphinx-trend-heading">{{ heading }}</h2>
+    {% if toggles %}
+    <span class="avy-map-tip">{{ toggle_tip or "Select a name to show or hide its line" }}</span>
+    <ul class="sphinx-chart-legend sphinx-trend-legend">
+      {% for entry in trend.legend %}
+      <li><button type="button" class="sphinx-trend-toggle" aria-pressed="{{ 'false' if entry.hidden else 'true' }}" data-series="{{ entry.series | join(',') }}" title="Show or hide {{ entry.name | text }}"><span class="sphinx-chart-swatch sphinx-trend-{{ entry.color }}"></span> {{ entry.name | text }}</button></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    <p class="tw-sr-only sphinx-trend-readout" aria-live="polite"></p>
+    <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
+      <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">{{ trend.peak | human }}</span></div>
+      <svg viewBox="0 0 {{ weekly_size[0] }} {{ weekly_size[1] }}" preserveAspectRatio="none" role="img" aria-label="{{ trend.label | e }}">
+        {# the fill under the first line, shown while it's the only line (js/sphinx-weekly.js keeps it in step) #}
+        {% set shown = trend.series | rejectattr("hidden") | list %}
+        {% set first = trend.series[0] %}
+        <path class="sphinx-trend-area sphinx-trend-{{ first.color }}" d="{{ first.path }} L{{ weekly_size[0] }},{{ weekly_size[1] }} L0,{{ weekly_size[1] }} Z"{% if shown | length != 1 %} style="display: none"{% endif %}/>
+        {% for s in trend.series %}
+        <path class="sphinx-trend-line sphinx-trend-{{ s.color }}" d="{{ s.path }}" vector-effect="non-scaling-stroke"{% if s.hidden %} style="display: none"{% endif %}/>
+        {% endfor %}
+      </svg>
+    </div>
+    <figcaption class="sphinx-trend-xaxis"><span>{{ trend.start.strftime("%b %Y") }}</span><span>{{ trend.end.strftime("%b %-d") }}</span></figcaption>
+    {% if howto %}<details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">{{ howto }}</div></details>{% endif %}
+  </figure>

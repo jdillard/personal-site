@@ -1,0 +1,67 @@
+name: Build Sphinx Explorer
+on:
+  # PAUSED to save BigQuery quota during development; restore to run at 09:00 UTC on Mondays
+  # schedule: [{cron: "0 9 * * 1"}]
+  # by hand only for now: gh workflow run build-sphinx.yml --ref <branch> [-f skip_bigquery=true]
+  workflow_dispatch:
+    inputs:
+      skip_bigquery:
+        description: "Reuse the cached BigQuery metadata (e.g. to rerun after a failure without paying for the query again)"
+        type: boolean
+        default: false
+jobs:
+  sphinx:
+    name: Build Sphinx explorer data
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # commit built data
+    steps:
+    - name: Checkout repo
+      uses: actions/checkout@v5
+
+    - name: Authenticate to Google Cloud
+      uses: google-github-actions/auth@v2
+      with:
+        credentials_json: ${{ secrets.GCP_SA_KEY }}
+
+    - name: Set up Python
+      uses: actions/setup-python@v7
+      with:
+        python-version: "3.12"
+        cache: pip
+
+    # the last run's raw data: the issue/PR history then updates incrementally, and a rerun can
+    # skip BigQuery. Saved below even when a step fails (caches can't be overwritten: one per run)
+    - name: Restore raw data
+      uses: actions/cache/restore@v4
+      with:
+        path: tools/sphinx/raw
+        key: sphinx-raw-${{ github.run_id }}
+        restore-keys: sphinx-raw-
+
+    - name: Run python scripts
+      env:
+        GCP_PROJECT: ${{ secrets.GCP_PROJECT }}
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: |
+        set -xe
+        python -m pip install --upgrade pip
+        pip install -r tools/sphinx/requirements.txt
+        python tools/sphinx/download.py ${{ inputs.skip_bigquery && '--skip-bigquery' || '' }}
+        python tools/sphinx/build.py
+
+    - name: Save raw data
+      if: always()
+      uses: actions/cache/save@v4
+      with:
+        path: tools/sphinx/raw
+        key: sphinx-raw-${{ github.run_id }}
+
+    - name: Commit changes
+      uses: EndBug/add-and-commit@v11
+      with:
+        default_author: github_actions
+        message: "Update built sphinx data"
+        add: '["source/_sphinx", "source/sphinx", "source/assets/json/sphinx.json"]'
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

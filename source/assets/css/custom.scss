@@ -3,6 +3,7 @@
 
 // Import partials from `sass_dir` (defaults to `_sass`)
 @import
+    "variables",
     "syntax",
     "comments"
 ;
@@ -539,11 +540,6 @@ header.post-cover {
 .tippy-popper[x-placement^=top] .tippy-tooltip.light-theme .tippy-arrow{border-top:7px solid #fff;border-right:7px solid transparent;border-left:7px solid transparent}.tippy-popper[x-placement^=bottom] .tippy-tooltip.light-theme .tippy-arrow{border-bottom:7px solid #fff;border-right:7px solid transparent;border-left:7px solid transparent}.tippy-popper[x-placement^=left] .tippy-tooltip.light-theme .tippy-arrow{border-left:7px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}.tippy-popper[x-placement^=right] .tippy-tooltip.light-theme .tippy-arrow{border-right:7px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}.tippy-tooltip.light-theme{color:#26323d;box-shadow:0 0 20px 4px rgba(154,161,177,.15),0 4px 80px -8px rgba(36,40,47,.25),0 4px 4px -2px rgba(91,94,105,.15);background-color:#fff}.tippy-tooltip.light-theme .tippy-backdrop{background-color:#fff}.tippy-tooltip.light-theme .tippy-roundarrow{fill:#fff}.tippy-tooltip.light-theme[data-animatefill]{background-color:transparent}
 
 // Brutalist dropdowns (avy zone/region pickers)
-$avy-gray: #666;
-$avy-card-border: #c8c8c8; // avy layer cards, their folder tabs and the region map frame
-$avy-line-gray: #bbb; // separators inside avy layer cards
-$avy-tab-bg: #f5f5f5; // card tab fill
-$avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its opened text
 .avy-picker {
     display: inline-block;
     text-align: left;
@@ -1048,5 +1044,41 @@ $avy-howto-bg: lighten($avy-tab-bg, 2%); // "How to use this layer" row and its 
         #map.avy-map {
             height: 420px;
         }
+    }
+}
+
+// page.html's masthead: the section name, big and linked, above the page's own (smaller) title
+.page-masthead {
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.page-masthead a {
+    text-decoration: none;
+    color: rgba(0, 0, 0, .7);
+}
+
+.page-masthead a:hover {
+    color: #e8553f;
+}
+
+.page-subtitle {
+    margin-top: .9rem;
+    margin-bottom: .25rem;
+    font-size: 1.9rem;
+    line-height: 1.2;
+    color: #333;
+    overflow-wrap: anywhere;
+
+    @media (max-width: 30em) {
+        font-size: 1.4rem;
+    }
+}
+
+// page.html `width: full`: edge to edge, but with a gutter on wider screens
+article.page-full {
+    @media (min-width: 30em) {
+        padding-left: 2.5rem;
+        padding-right: 2.5rem;
     }
 }

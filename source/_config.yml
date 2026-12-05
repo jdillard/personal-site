@@ -32,6 +32,48 @@ collections:
   trips:
     output: true
     permalink: /trips/:title
+  sphinx:
+    output: true
+    permalink: /sphinx/:title
+
+# per-section front matter defaults: `width` (see _layouts/page.html), `background` = an SVG in
+# /assets/images/svg by name or "none" (see _layouts/default.html)
+defaults:
+  - scope:
+      path: "avy"
+    values:
+      width: wide
+  - scope:
+      path: "sphinx"
+    values:
+      background: circuit-board
+      width: wide
+      css_includes:
+        - /assets/css/sphinx.css
+      # link previews: a square icon, so a thumbnail card rather than a large banner
+      image:
+        path: /assets/images/sphinx/sphinx-ecosystem.png
+        width: 600
+        height: 600
+        alt: Eye of Horus
+      twitter:
+        card: summary
+  - scope:
+      path: ""
+      type: sphinx
+    values:
+      background: circuit-board
+      width: wide
+      css_includes:
+        - /assets/css/sphinx.css
+      # link previews: a square icon, so a thumbnail card rather than a large banner
+      image:
+        path: /assets/images/sphinx/sphinx-ecosystem.png
+        width: 600
+        height: 600
+        alt: Eye of Horus
+      twitter:
+        card: summary
 
 sass:
     style: compressed

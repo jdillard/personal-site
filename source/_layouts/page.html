@@ -9,11 +9,29 @@ cover: false
   {% assign title = page.title %}
 {% endif %}
 
+{% comment %} page width from front matter `width:` full | wide | (default); section defaults live in _config.yml {% endcomment %}
+{% if page.width == 'full' %}
+  {% assign width = 'tw-max-w-none page-full' %}
+{% elsif page.width == 'wide' %}
+  {% assign width = 'tw-max-w-5xl' %}
+{% else %}
+  {% assign width = 'tw-max-w-3xl' %}
+{% endif %}
+
 <main>
-  <article style="box-shadow: 0px 15px 17px rgb(50 50 50 / 26%);" class="tw-font-avenir tw-p-2 {% if page.tool == 'avy' %}tw-max-w-5xl{% else %}tw-max-w-3xl{% endif %} tw-mx-auto tw-text-black/70 tw-bg-white tw-border-solid tw-border-x tw-border-y-0 tw-border-near-white">
+  <article style="box-shadow: 0px 15px 17px rgb(50 50 50 / 26%);" class="tw-font-avenir tw-p-2 {{ width }} tw-mx-auto tw-text-black/70 tw-bg-white tw-border-solid tw-border-x tw-border-y-0 tw-border-near-white">
     <header>
+      {% comment %} front matter `masthead`: a section name shown big above the page's own title, which
+         stays the h1 (search engines and screen readers name the page by it) but is set smaller below
+         the rule; `masthead_url` links it {% endcomment %}
+      {% if page.masthead %}
+      <p class="page-masthead ns:tw-text-5xl tw-text-2xl tw-mx-auto tw-text-center tw-max-w-5xl tw-mt-8 tw-mb-4 tw-font-athelas"><a href="{{ page.masthead_url | default: '/' }}">{{ page.masthead }}</a></p>
+      <hr class="tw-max-w-[4rem] tw-p-0 tw-border-0 tw-border-t-4 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+      <h1 class="page-subtitle tw-mx-auto tw-text-center tw-max-w-5xl tw-font-athelas">{{ title }}</h1>
+      {% else %}
       <h1 class="ns:tw-text-5xl tw-text-2xl tw-mx-auto tw-text-center tw-max-w-5xl tw-mt-8 tw-mb-4 tw-text-black/70 tw-font-athelas">{{ title }}</h1>
       <hr class="tw-max-w-[4rem] tw-p-0 tw-border-0 tw-border-t-4 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+      {% endif %}
     </header>
     {{content}}
   </article>
