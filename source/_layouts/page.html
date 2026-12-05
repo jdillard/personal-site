@@ -23,11 +23,8 @@ cover: false
     <header>
       {% comment %} front matter `masthead`: a section name shown big above the page's own title, which
          stays the h1 (search engines and screen readers name the page by it) but is set smaller below
-         the rule; `masthead_url` links it, `masthead_only` shows just the masthead, as the h1 {% endcomment %}
-      {% if page.masthead and page.masthead_only %}
-      <h1 class="ns:tw-text-5xl tw-text-2xl tw-mx-auto tw-text-center tw-max-w-5xl tw-mt-8 tw-mb-4 tw-text-black/70 tw-font-athelas">{{ page.masthead }}</h1>
-      <hr class="tw-max-w-[4rem] tw-p-0 tw-border-0 tw-border-t-4 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
-      {% elsif page.masthead %}
+         the rule; `masthead_url` links it {% endcomment %}
+      {% if page.masthead %}
       <p class="page-masthead ns:tw-text-5xl tw-text-2xl tw-mx-auto tw-text-center tw-max-w-5xl tw-mt-8 tw-mb-4 tw-font-athelas"><a href="{{ page.masthead_url | default: '/' }}">{{ page.masthead }}</a></p>
       <hr class="tw-max-w-[4rem] tw-p-0 tw-border-0 tw-border-t-4 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
       <h1 class="page-subtitle tw-mx-auto tw-text-center tw-max-w-5xl tw-font-athelas">{{ title }}</h1>
