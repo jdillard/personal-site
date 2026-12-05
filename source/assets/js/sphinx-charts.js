@@ -112,7 +112,6 @@ function renderHistory(history) {
   const chart = document.getElementById("sphinx-history-chart");
   const dateEl = document.getElementById("sphinx-history-date");
   const values = Object.fromEntries(SERIES.map(s => [s.key, document.getElementById(`sphinx-history-${s.key}`)]));
-  const buttons = root.querySelectorAll(".sphinx-chart-ranges button");
 
   const start = utcParse("%Y-%m-%d")(history.start);
   const points = history.issues.map((issues, i) => ({
@@ -122,7 +121,6 @@ function renderHistory(history) {
   }));
   const last = points[points.length - 1];
   const byDate = bisector(p => p.date).center;
-  let years = 0;
   const onReset = touchReset(chart);
 
   function show(p) {
@@ -132,11 +130,9 @@ function renderHistory(history) {
 
   function draw() {
     const { svg, width, height } = svgFor(chart);
-    const from = years ? new Date(last.date.getTime() - years * 365.25 * DAY) : points[0].date;
-    const visible = points.filter(p => p.date >= from);
-    const x = scaleTime().domain([visible[0].date, last.date]).range([MARGIN.left, width - MARGIN.right]);
+    const x = scaleTime().domain([points[0].date, last.date]).range([MARGIN.left, width - MARGIN.right]);
     const y = scaleLinear()
-      .domain([0, max(visible, p => Math.max(p.issues, p.prs))]).nice()
+      .domain([0, max(points, p => Math.max(p.issues, p.prs))]).nice()
       .range([height - MARGIN.bottom, MARGIN.top]);
 
     svg.append("g")
@@ -147,7 +143,7 @@ function renderHistory(history) {
 
     SERIES.forEach(s => {
       svg.append("path")
-        .datum(visible)
+        .datum(points)
         .attr("class", `sphinx-chart-line ${s.cls}`)
         .attr("d", line().x(p => x(p.date)).y(p => y(p[s.key])));
     });
@@ -164,7 +160,7 @@ function renderHistory(history) {
     overlay(svg, width, height)
       .on("pointermove pointerdown", event => {
         const [mx] = pointer(event, svg.node());
-        const p = visible[byDate(visible, x.invert(mx))];
+        const p = points[byDate(points, x.invert(mx))];
         focus.style("display", null);
         rule.attr("x1", x(p.date)).attr("x2", x(p.date));
         dots.forEach((dot, i) => dot.attr("cx", x(p.date)).attr("cy", y(p[SERIES[i].key])));
@@ -174,12 +170,6 @@ function renderHistory(history) {
         if (event.pointerType === "mouse") reset();
       });
   }
-
-  buttons.forEach(button => button.addEventListener("click", () => {
-    years = +button.dataset.years;
-    buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
-    draw();
-  }));
 
   show(last);
   responsive(chart, draw);

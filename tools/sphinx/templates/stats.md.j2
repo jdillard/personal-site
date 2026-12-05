@@ -32,11 +32,6 @@ js_includes:
         <li><span class="sphinx-chart-swatch sphinx-history-prs"></span> Pull requests <b id="sphinx-history-prs">{{ history.prs[-1] }}</b></li>
         <li class="sphinx-chart-note" id="sphinx-history-date">{{ generated }}</li>
       </ul>
-      <span class="sphinx-chart-ranges" role="group" aria-label="Time range">
-        {% for years, label in [(1, "1y"), (3, "3y"), (5, "5y"), (0, "All")] %}
-        <button type="button" data-years="{{ years }}"{% if not years %} aria-pressed="true"{% else %} aria-pressed="false"{% endif %}>{{ label }}</button>
-        {% endfor %}
-      </span>
     </div>
     <div class="sphinx-chart-plot" id="sphinx-history-chart" role="img"
       aria-label="Line chart of open issues and pull requests in {{ history.repo }} since {{ history.start[:4] }}; {{ history.issues[-1] }} issues and {{ history.prs[-1] }} pull requests open on {{ generated }}."></div>
