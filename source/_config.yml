@@ -50,6 +50,14 @@ defaults:
       width: wide
       css_includes:
         - /assets/css/sphinx.css
+      # link previews: a square icon, so a thumbnail card rather than a large banner
+      image:
+        path: /assets/images/sphinx/sphinx-ecosystem.png
+        width: 600
+        height: 600
+        alt: Eye of Horus
+      twitter:
+        card: summary
   - scope:
       path: ""
       type: sphinx
@@ -58,6 +66,14 @@ defaults:
       width: wide
       css_includes:
         - /assets/css/sphinx.css
+      # link previews: a square icon, so a thumbnail card rather than a large banner
+      image:
+        path: /assets/images/sphinx/sphinx-ecosystem.png
+        width: 600
+        height: 600
+        alt: Eye of Horus
+      twitter:
+        card: summary
 
 sass:
     style: compressed
