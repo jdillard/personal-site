@@ -1048,6 +1048,9 @@ select{
 .tw-w-64{
   width: 16rem;
 }
+.tw-w-8{
+  width: 2rem;
+}
 .tw-w-\[30\%\]{
   width: 30%;
 }
@@ -1114,6 +1117,9 @@ select{
 .tw-flex-auto{
   flex: 1 1 auto;
 }
+.tw-shrink-0{
+  flex-shrink: 0;
+}
 .tw-border-collapse{
   border-collapse: collapse;
 }
@@ -1162,6 +1168,9 @@ select{
 }
 .tw-justify-items-center{
   justify-items: center;
+}
+.tw-gap-2{
+  gap: 0.5rem;
 }
 .tw-gap-y-6{
   row-gap: 1.5rem;
