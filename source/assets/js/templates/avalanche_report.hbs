@@ -11,7 +11,7 @@
         <tr>
             <td></td>
             {{#each data.danger}}
-            <td>{{ valid_day }}</td>
+            <td><span class="ns:tw-hidden">{{ short_day }}</span><span class="tw-hidden ns:tw-inline">{{ valid_day }}</span></td>
             {{/each}}
         </tr>
     </thead>
@@ -19,33 +19,33 @@
         <tr class="tw-bg-near-white">
             <td class="tw-font-bold tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-2 tw-text-center">Above Treeline</td>
             {{#each data.danger}}
-            <td class="tw-text-center tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-4">
-                {{upper_name}}
-                <a href="{{ @root.data.url }}"><img class="tw-align-middle" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ upper_num }}.svg" /></a>
+            <td class="tw-text-center tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-1 ns:tw-px-4">
+                <span class="tw-block">{{ upper_name }}</span>
+                <a href="{{ @root.data.url }}"><img class="tw-align-middle tw-w-12 ns:tw-w-auto" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ upper_num }}.svg" /></a>
             </td>
             {{/each}}
         </tr>
         <tr class="tw-bg-light-gray">
             <td class="tw-font-bold tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-2 tw-text-center">Near Treeline</td>
             {{#each data.danger}}
-            <td class="tw-text-center tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-4">
-                {{ middle_name }}
-                <a href="{{ @root.data.url }}"><img class="tw-align-middle" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ middle_num }}.svg" /></a>
+            <td class="tw-text-center tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-1 ns:tw-px-4">
+                <span class="tw-block">{{ middle_name }}</span>
+                <a href="{{ @root.data.url }}"><img class="tw-align-middle tw-w-12 ns:tw-w-auto" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ middle_num }}.svg" /></a>
             </td>
             {{/each}}
         </tr>
         <tr class="tw-bg-moon-gray">
             <td class="tw-font-bold tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-2 tw-text-center">Below Treeline</td>
             {{#each data.danger}}
-            <td class="tw-text-center tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-4">
-                {{ lower_name }}
-                <a href="{{ @root.data.url }}"><img class="tw-align-middle" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ lower_num }}.svg" /></a>
+            <td class="tw-text-center tw-border-4 tw-border-solid tw-border-white tw-py-4 tw-px-1 ns:tw-px-4">
+                <span class="tw-block">{{ lower_name }}</span>
+                <a href="{{ @root.data.url }}"><img class="tw-align-middle tw-w-12 ns:tw-w-auto" src="/assets/images/svg/avalanche-ratings/NAPADS_{{ lower_num }}.svg" /></a>
             </td>
             {{/each}}
         </tr>
     </tbody>
 </table>
-<p class="tw-text-black/70 tw-text-sm tw-text-center"><strong>Issued:</strong> {{ data.published }} <strong>Expires:</strong> {{ data.expires }} <strong>Provided By:</strong> <a class="tw-no-underline fancy-link tw-relative tw-text-light-red hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{ data.url }}">{{ data.name }}</a></p>
+<p class="tw-text-black/70 tw-text-sm tw-text-center tw-leading-normal"><span class="tw-block ns:tw-inline"><strong>Issued:</strong> {{ data.published }}</span> <span class="tw-block ns:tw-inline"><strong>Expires:</strong> {{ data.expires }}</span> <span class="tw-block ns:tw-inline"><strong>Provided By:</strong> <a class="tw-no-underline fancy-link tw-relative tw-text-light-red hover:tw-text-light-red focus-visible:tw-text-light-red" href="{{ data.url }}">{{ data.name }}</a></span></p>
 <div class="tw-p-4 tw-text-center tw-max-w-lg tw-mx-auto tw-border tw-border-solid tw-border-light-gray tw-text-black/70 tw-bg-near-white tw-shadow-5 tw-mt-8">
   <a href="{{ map_url }}" class="tw-font-bold tw-text-mid-gray">View CalTopo Avalanche Layers</a>
 </div>

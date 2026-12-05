@@ -63,6 +63,11 @@ if(report_element) {
       if (data && data.expires_at) {
         data.expired = new Date(data.expires_at) <= new Date();
       }
+      // a short day for narrow screens: "Saturday, December 05, 2026" -> "Sat, Dec 5"
+      (data && data.danger || []).forEach((day) => {
+        const m = /^(\w+), (\w+) (\d+), \d{4}$/.exec(day.valid_day || "");
+        day.short_day = m ? `${m[1].slice(0, 3)}, ${m[2].slice(0, 3)} ${Number(m[3])}` : day.valid_day;
+      });
       report_element.innerHTML = report_template({"map_url": avyMapUrl, "data": data});
     } catch (error) {
       // call local file on 403

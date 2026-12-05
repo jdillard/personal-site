@@ -91,6 +91,7 @@
 }
 
 .post-content code.highlighter-rouge {
+    overflow-wrap: anywhere; // long paths and URLs wrap instead of widening the page
     padding: 0px 2px;
     margin: 0 3px;
     font-size: 0.85em;
@@ -108,21 +109,25 @@
     margin: 0 auto;
 }
 
-.post-content img.oversized {
-    width: 152%;
+// oversized media bleeds past the text column, but never past the screen: `--bleed` is the
+// wanted width, capped at the viewport less a gutter (so a desktop scrollbar doesn't cause
+// sideways scrolling), and centered on the column with equal negative margins
+.post-content img.oversized,
+.post-content .video.oversized {
+    --bleed: 152%;
+    --gutter: 2rem;
+    width: min(var(--bleed), 100vw - var(--gutter));
     max-width: none;
-    margin: 0 -26%;
+    margin: 0 calc((100% - min(var(--bleed), 100vw - var(--gutter))) / 2);
     display: block;
 }
 
 .post-content .video.oversized {
-    width: 150%;
-    margin: 0 -25%;
+    --bleed: 150%;
 }
 
 .post-content .video.oversized.landscape {
-    width: 182%;
-    margin: 0 -41%;
+    --bleed: 182%;
 }
 
 .post-content .video.oversized iframe {
@@ -142,9 +147,18 @@
 }
 
 .post-content div.highlighter-rouge {
-    margin: 1.75em -13em 1.75em -13em;
+    // bleeds 13em past each side of the column, capped at the screen like oversized media
+    --bleed: calc(100% + 26em);
+    --gutter: 2rem;
+    width: min(var(--bleed), 100vw - var(--gutter));
+    margin: 1.75em calc((100% - min(var(--bleed), 100vw - var(--gutter))) / 2);
     border-radius: 10px;
     box-shadow: 4px 4px 8px 0px rgba(0,0,0,0.2);
+}
+
+.post-content li div.highlighter-rouge {
+    // inside a list the column is indented, so stay within it rather than bleed
+    --bleed: 100%;
 }
 
 .post-content pre code, .post-content tt {
@@ -472,22 +486,38 @@ header.post-cover {
     }
 }
 
+// phones have overlay scrollbars, so oversized media can run edge to edge
+@media only screen and (max-width: 30em) {
+    .post-content img.oversized,
+    .post-content .video.oversized,
+    .post-content div.highlighter-rouge {
+        --gutter: 0px;
+    }
+    .post-content pre {
+        padding: 1.5em 1em;
+    }
+}
+
 @media only screen and (max-width: 900px) {
     .post-content blockquote {
         margin-left: 0;
+        margin-right: 0;
     }
     .post-content img, .crag-weather {
-        width: 106%;
+        width: min(106%, 100vw);
         max-width: none;
-        margin: 0 -3%;
-        margin-top: 5px;
+        margin: 5px calc((100% - min(106%, 100vw)) / 2) 0;
     }
     .post-content img.oversized {
-        width: 122%;
-        margin: 0 -11%;
+        --bleed: 122%;
     }
     .post-content div.highlighter-rouge {
-        margin: 1.75em -3em 1.75em -3em;
+        --bleed: calc(100% + 6em);
+    }
+    // a wide table scrolls inside itself rather than widening the page
+    .post-content table {
+        display: block;
+        overflow-x: auto;
     }
     .post-content .video.oversized.landscape {
         position: relative;
