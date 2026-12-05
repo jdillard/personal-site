@@ -36,8 +36,13 @@ collections:
     output: true
     permalink: /sphinx/:title
 
-# page backgrounds: an SVG in /assets/images/svg by name, or "none" (see _layouts/default.html)
+# per-section front matter defaults: `width` (see _layouts/page.html), `background` = an SVG in
+# /assets/images/svg by name or "none" (see _layouts/default.html)
 defaults:
+  - scope:
+      path: "avy"
+    values:
+      width: wide
   - scope:
       path: "sphinx"
     values:
