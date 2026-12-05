@@ -1024,9 +1024,6 @@ select{
 .tw-w-1\/2{
   width: 50%;
 }
-.tw-w-1\/5{
-  width: 20%;
-}
 .tw-w-12{
   width: 3rem;
 }
@@ -1035,6 +1032,9 @@ select{
 }
 .tw-w-2\/5{
   width: 40%;
+}
+.tw-w-20{
+  width: 5rem;
 }
 .tw-w-3\/4{
   width: 75%;
@@ -2014,12 +2014,24 @@ select{
     max-width: 32rem;
   }
 
+  .ns\:tw-flex-1{
+    flex: 1 1 0%;
+  }
+
   .ns\:tw-flex-row{
     flex-direction: row;
   }
 
   .ns\:tw-flex-col{
     flex-direction: column;
+  }
+
+  .ns\:tw-items-center{
+    align-items: center;
+  }
+
+  .ns\:tw-gap-6{
+    gap: 1.5rem;
   }
 
   .ns\:tw-border-t{
@@ -2051,6 +2063,11 @@ select{
     padding-right: 1.25rem;
   }
 
+  .ns\:tw-px-6{
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
   .ns\:tw-py-0{
     padding-top: 0px;
     padding-bottom: 0px;
@@ -2064,6 +2081,11 @@ select{
   .ns\:tw-py-4{
     padding-top: 1rem;
     padding-bottom: 1rem;
+  }
+
+  .ns\:tw-py-5{
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
   }
 
   .ns\:tw-py-8{
