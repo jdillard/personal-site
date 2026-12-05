@@ -137,7 +137,7 @@ css_includes:
 <div class="tw-flex tw-flex-col ns:tw-flex-row tw-mt-8">
     <div id="regional_zones" class="tw-px-4 tw-w-full ns:tw-w-1/2">
         
-        <div id="KPAC-2990-report" class="avy-zone" data-id="KPAC-2990" data-color="#939598" data-published="Friday, December 04, 2026 8:29AM">
+        <div id="KPAC-2990-report" class="avy-zone" data-id="KPAC-2990" data-color="#939598" data-published="False">
             
             
             
