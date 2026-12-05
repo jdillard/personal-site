@@ -65,6 +65,14 @@ def test_plain(text, expected):
     assert build.plain(text) == expected
 
 
+@pytest.mark.parametrize("n, expected", [
+    (None, "-"), (999, "999"), (658394, "658.4k"), (2_000_000, "2M"),
+    (1_745_700_000, "1.7B"), (2_041_700_000, "2B"),
+])
+def test_human(n, expected):
+    assert build.human(n) == expected
+
+
 @pytest.mark.parametrize("slug, repo, override, expected", [
     ("sphinx-intl", "sphinx-doc/sphinx-intl", None, True),
     ("sphinxcontrib-jsmath", "sphinx-doc/sphinxcontrib-jsmath", None, True),
