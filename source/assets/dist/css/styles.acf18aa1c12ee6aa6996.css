@@ -1054,9 +1054,6 @@ select{
 .tw-w-\[30\%\]{
   width: 30%;
 }
-.tw-w-\[70\%\]{
-  width: 70%;
-}
 .tw-w-\[90\%\]{
   width: 90%;
 }
@@ -1089,9 +1086,6 @@ select{
 }
 .tw-max-w-7{
   max-width: 44rem;
-}
-.tw-max-w-8{
-  max-width: 2rem;
 }
 .tw-max-w-\[4rem\]{
   max-width: 4rem;
@@ -1490,9 +1484,6 @@ select{
 }
 .tw-pl-1{
   padding-left: 0.25rem;
-}
-.tw-pl-2{
-  padding-left: 0.5rem;
 }
 .tw-pl-4{
   padding-left: 1rem;
