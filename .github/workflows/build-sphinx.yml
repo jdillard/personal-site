@@ -62,6 +62,7 @@ jobs:
       with:
         default_author: github_actions
         message: "Update built sphinx data"
+        pull: "--rebase --autostash"
         add: '["source/_sphinx", "source/sphinx", "source/assets/json/sphinx.json"]'
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

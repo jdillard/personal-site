@@ -57,6 +57,7 @@ jobs:
       with:
         default_author: github_actions
         message: "Update built avalanche data"
+        pull: "--rebase --autostash"
         add: '["source/assets/json/avalanche-reports", "source/avy", "source/assets/json/avalanche-zones"]' 
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -25,6 +25,7 @@ jobs:
       with:
         default_author: github_actions
         message: "Update built crag data"
+        pull: "--rebase --autostash"
         add: "source/_crags source/crags.html"
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
