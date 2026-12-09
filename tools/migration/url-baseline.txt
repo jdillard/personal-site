@@ -37,7 +37,6 @@ file /assets/images/favicons/favicon-16x16.png
 file /assets/images/favicons/favicon-32x32.png
 file /assets/images/favicons/mstile-150x150.png
 file /assets/images/favicons/safari-pinned-tab.svg
-file /assets/images/kofi3.png
 file /assets/images/posts/crater-lake.jpg
 file /assets/images/posts/crater-mountain.jpg
 file /assets/images/posts/devils-park-shelter.jpg

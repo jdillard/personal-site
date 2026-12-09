@@ -82,7 +82,6 @@ def create_crag_page(crags)
       f << "</ul>\n"
     end
     f << "</section>\n\n"
-    f << "{% include feedback.html %}\n"
   end
 end
 
@@ -262,7 +261,6 @@ def create_crags(crags)
       # f << '        <div id="resources" data-state="{{ page.state }}" data-type="{{ page.type }}"></div>'+"\n"
       # f << '    </div>'+"\n"
       # f << '</section>'+"\n"
-      f << "{% include feedback.html %}\n"
       f << '<p id="issues-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red tw-text-black/70 tw-cursor-pointer">Show Known Issues</p>'+"\n"
       f << '<section id="issues" class="tw-overflow-hidden tw-text-center tw-text-sm">'+"\n"
       f << "</section>\n\n"
@@ -385,7 +383,6 @@ def create_metros(crags)
       end
       f << '  </script>'+"\n"
       f << '</section>'+"\n"
-      f << "{% include feedback.html %}\n"
       f << '<p id="issues-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red tw-text-black/70 tw-cursor-pointer">Show Known Issues</p>'+"\n"
       f << '<section id="issues" class="tw-overflow-hidden tw-text-center tw-text-sm">'+"\n"
       f << "</section>\n\n"
