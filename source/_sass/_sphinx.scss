@@ -1755,12 +1755,6 @@
 }
 
 // /sphinx/about: third-party credits, under the sources
-.sphinx-about-credits {
-    margin-top: 2rem;
-    font-size: .85rem;
-    color: #777;
-}
-
 // /sphinx/about: a reading column
 .sphinx-prose.sphinx-about {
     max-width: 46rem;
@@ -1840,40 +1834,6 @@
 
     p {
         margin: 0;
-        font-size: .85rem;
-    }
-}
-
-// sources: a label over each source, two across when there's room
-.sphinx-about-sources {
-    display: grid;
-    gap: 1rem 1.5rem;
-    margin: 1rem 0 0;
-
-    @media screen and (min-width: 30em) {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    > div {
-        padding-left: .75rem;
-        border-left: 3px solid #FFDFDF;
-    }
-
-    > .is-note {
-        grid-column: 1 / -1;
-        border-left-color: #FF725C;
-    }
-
-    dt {
-        font-size: .7rem;
-        font-weight: 700;
-        letter-spacing: .1em;
-        text-transform: uppercase;
-        color: #777;
-    }
-
-    dd {
-        margin: .1rem 0 0;
         font-size: .85rem;
     }
 }
@@ -2687,26 +2647,61 @@
     cursor: pointer;
 }
 
-// "Listing tips for maintainers" on sphinx package pages
+// /sphinx/about "For maintainers": a row per fix with its pyproject.toml snippet
 .sphinx-tips {
-    padding-left: 1.25rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
 }
 
-.sphinx-tips li {
-    margin-bottom: 1rem;
+.sphinx-tip {
+    padding: .75rem 0;
+    border-top: 1px solid #eee;
 }
 
-.sphinx-tips pre {
-    margin: .4rem 0 0;
+.sphinx-tip:last-child {
+    padding-bottom: 0;
+}
+
+.sphinx-prose .sphinx-tip-title {
+    margin: 0 0 .2rem;
+    font-size: .95rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.sphinx-tip-text {
+    margin: 0;
+    font-size: .9rem;
+}
+
+.sphinx-tip-snippet {
+    margin: .6rem 0 0;
+    border: 1px solid #e5e5e5;
+    border-left: 3px solid #FF725C;
+    background: #fafafa;
+}
+
+.sphinx-tip-snippet figcaption {
+    padding: .2rem .75rem;
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #999;
+    border-bottom: 1px solid #eee;
+}
+
+.sphinx-tip-snippet pre {
+    margin: 0;
     padding: .5rem .75rem;
     overflow-x: auto;
     font-size: .8rem;
-    line-height: 1.4;
-    background: #f6f6f6;
-    border-left: 4px solid #FF725C;
+    line-height: 1.45;
+    background: none;
 }
 
-.sphinx-tips pre code {
+.sphinx-tip-snippet pre code {
     padding: 0;
     background: none;
     color: #333;

@@ -114,7 +114,8 @@ robots: noindex
       <p>The score is a rough guide to how widely used and actively maintained a package is, not a review of its
         quality. Downloads over the last 30 days earn up to 5 points, a recent release or push up to 4, and a Sphinx
         classifier and source link on PyPI 1. <a class="fancy-link" href="/sphinx/about#scoring">How scoring works</a>
-        lists the thresholds for each point.</p>
+        lists the thresholds for each point, and <a class="fancy-link" href="/sphinx/about#maintainers">For
+        maintainers</a> how to improve a package's listing.</p>
       {% endif %}
       {% if security %}
       <h3 class="sphinx-health-h">Security practices</h3>
@@ -123,7 +124,9 @@ robots: noindex
         review the package's code{% if scored %}, and it isn't part of the score above{% endif %}.
         {%- if sc %} <b>{{ sc.counts.pass }}</b> pass &middot; <b>{{ sc.counts.partly }}</b> partly &middot;
         <b>{{ sc.counts.fail }}</b> fail{% if sc.counts.unscored %} &middot; <b>{{ sc.counts.unscored }}</b> not scored{% endif %}
-        &middot; <a class="fancy-link" href="{{ sc.url }}" rel="noopener">full report</a>. Hover a check for why it scored that.
+        &middot; <a class="fancy-link" href="{{ sc.url }}" rel="noopener">full report</a>. Hover a check for why it scored that;
+        <a class="fancy-link" href="https://github.com/ossf/scorecard/blob/main/docs/checks.md" rel="noopener">Scorecard's
+        check guide</a> says how to raise each one.
         {%- else %} This package's repository isn't in its scans.{% endif %}</p>
       {% if sc %}
       <ul class="sphinx-ossf-checks">
@@ -212,18 +215,6 @@ robots: noindex
   {% endif %}
 
 
-  {% if pkg.tips %}
-  <h2 id="maintainer-tips">Listing tips for maintainers</h2>
-  <p>Generated from the package's latest PyPI metadata. These <code>pyproject.toml</code> changes help people find
-    and evaluate the package, here and on PyPI.</p>
-  <ul class="sphinx-tips">
-    {% for tip in pkg.tips %}
-    <li><strong>{{ tip.title | text }}.</strong> {{ tip.text | text }}
-      <pre><code>{{ tip.snippet | text }}</code></pre></li>
-    {% endfor %}
-  </ul>
-
-  {% endif %}
   </div>
   </div>
 

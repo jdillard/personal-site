@@ -251,13 +251,11 @@ def test_history_series():
     assert build.history_series({"repo": "a/b", "issues": [], "prs": []}, TODAY) is None
 
 
-def tip_titles(row, ptype="extension"):
+def missing(row, ptype="extension"):
     row = {"project": "x", "project_urls": [], **row}
-    pkg = {
-        "slug": "x", "type": ptype, "classifiers": row.get("classifiers") or [],
-        "license": build.clean_license(row), "links": build.links(row, "x", github_repo(row)),
-    }
-    return [t["title"] for t in build.maintainer_tips(pkg, row)]
+    pkg = {"slug": "x", "type": ptype, "classifiers": row.get("classifiers") or [],
+           "links": build.links(row, "x", github_repo(row))}
+    return build.missing_metadata(pkg, row)
 
 
 GOOD = {
@@ -268,64 +266,26 @@ GOOD = {
 }
 
 
-def test_tips_none_when_complete():
-    assert tip_titles(GOOD) == []
+def test_missing_none_when_complete():
+    assert missing(GOOD) == []
 
 
-def test_tips_source_link():
-    assert tip_titles({**GOOD, "project_urls": []}) == ["Link the source code"]
-    # labels without URLs (a BigQuery quirk): unknown, so no tip
-    assert tip_titles({**GOOD, "project_urls": ["Documentation", "Source"]}) == []
+def test_missing_source_link():
+    assert missing({**GOOD, "project_urls": []}) == ["source link"]
+    # labels without URLs (a BigQuery quirk): unknown, so not counted as missing
+    assert missing({**GOOD, "project_urls": ["Documentation", "Source"]}) == []
 
 
-@pytest.mark.parametrize("ptype, classifiers, expected", [
-    ("extension", ["Framework :: Sphinx"], "Add the Sphinx extension classifier"),
-    ("theme", [], "Add the Sphinx theme classifier"),
-    ("other", [], "Add the Sphinx classifiers"),
-    ("other", ["Framework :: Sphinx"], None),
-    ("domain", ["Framework :: Sphinx :: Extension"], None),
+@pytest.mark.parametrize("ptype, classifiers, lacking", [
+    ("extension", ["Framework :: Sphinx"], True),
+    ("theme", [], True),
+    ("other", [], True),
+    ("other", ["Framework :: Sphinx"], False),
+    ("domain", ["Framework :: Sphinx :: Extension"], False),
 ])
-def test_tips_sphinx_classifier(ptype, classifiers, expected):
-    titles = tip_titles({**GOOD, "classifiers": classifiers + ["Programming Language :: Python :: 3.13"]}, ptype)
-    assert (expected in titles) if expected else not any("classifier" in t for t in titles)
-
-
-@pytest.mark.parametrize("slug, override, expected", [
-    ("m2r2", None, ['"Framework :: Sphinx",', '"Framework :: Sphinx :: Extension",']),
-    ("ou-book-theme", None, ['"Framework :: Sphinx",', '"Framework :: Sphinx :: Theme",']),
-    ("sphinx-lint", "other", ['"Framework :: Sphinx",']),
-])
-def test_tips_sphinx_classifier_guess(slug, override, expected):
-    row = {"project": slug, **GOOD, "classifiers": ["Programming Language :: Python :: 3.13"]}
-    pkg = {"slug": slug, "type": "other", "classifiers": row["classifiers"],
-           "license": "MIT", "links": build.links(row, slug, "a/x")}
-    tip = build.maintainer_tips(pkg, row, override)[0]
-    assert [line.strip() for line in tip["snippet"].splitlines()[1:-1]] == expected
-
-
-def test_tips_summary():
-    assert "Add a summary" in tip_titles({**GOOD, "summary": None})
-    assert "Add a summary" in tip_titles({**GOOD, "summary": "  "})
-    row = {"project": "x", **GOOD, "summary": None}
-    pkg = {"type": "extension", "classifiers": GOOD["classifiers"], "license": "MIT",
-           "links": build.links(row, "x", "a/x")}
-    # without a projects.yaml summary, the page has no description and is noindexed
-    assert "search engines" in build.maintainer_tips(pkg, row)[0]["text"]
-    assert "search engines" not in build.maintainer_tips({**pkg, "summary": "Stand-in"}, row)[0]["text"]
-
-
-def test_tips_license():
-    no_license = {**GOOD, "license_expression": None}
-    assert "Declare the license" in tip_titles(no_license)
-    pasted = {**no_license, "license": "MIT License\n\nPermission is hereby granted...",
-              "classifiers": GOOD["classifiers"] + ["License :: OSI Approved :: MIT License"]}
-    row = {"project": "x", **pasted}
-    pkg = {"type": "extension", "classifiers": pasted["classifiers"],
-           "license": build.clean_license(row), "links": build.links(row, "x", "a/x")}
-    tip = [t for t in build.maintainer_tips(pkg, row) if t["title"] == "Declare the license"][0]
-    assert "full license text" in tip["text"] and 'license = "MIT"' in tip["snippet"]
-    # a license classifier alone is enough
-    assert "Declare the license" not in tip_titles({**no_license, "classifiers": pasted["classifiers"]})
+def test_missing_sphinx_classifier(ptype, classifiers, lacking):
+    lacks = missing({**GOOD, "classifiers": classifiers + ["Programming Language :: Python :: 3.13"]}, ptype)
+    assert ("Sphinx classifier" in lacks) == lacking
 
 
 def test_repair_project_urls(monkeypatch):
@@ -465,11 +425,9 @@ def test_gone_repos(config):
     metadata, downloads, github, _ = build.load_raw(FIXTURES)
     github = {**github, "mgaitan/sphinxcontrib-mermaid": {"gone": True}}
     pkgs = {p["slug"]: p for p in build.build_packages(config, metadata, downloads, github, TODAY)}
-    # no Source button, and a tip to fix the link instead of adding one
+    # no Source button
     mermaid = pkgs["sphinxcontrib-mermaid"]
     assert "repo" not in mermaid["links"] and mermaid["pushed"] is None
-    titles = [t["title"] for t in mermaid["tips"]]
-    assert "Fix the source link" in titles and "Link the source code" not in titles
     assert "repo" in pkgs["furo"]["links"]
     # the explorer's "No source link" filter
     flags = {p["s"]: p.get("ns") for p in build.explorer_json(list(pkgs.values()), [], "2025-11-24")["packages"]}
@@ -491,9 +449,6 @@ def test_repo_override(config):
     furo = {p["slug"]: p for p in build.build_packages(config, metadata, downloads, github, TODAY)}["furo"]
     assert furo["links"]["repo"] == "https://github.com/pradyunsg/furo"
     assert furo["pushed"] == date(2025, 10, 1)
-    # PyPI still lacks the link, so the tip stays
-    tip = next(t for t in furo["tips"] if t["title"] == "Link the source code")
-    assert tip["text"] == "PyPI lists no repository URL."
 
 
 def test_moved_repo(config):
@@ -503,8 +458,6 @@ def test_moved_repo(config):
     github = {**github, "mgaitan/sphinxcontrib-mermaid": {"gone": True}, "new-org/mermaid": {"pushed_at": "2025-06-01T00:00:00Z"}}
     mermaid = {p["slug"]: p for p in build.build_packages(config, metadata, downloads, github, TODAY)}["sphinxcontrib-mermaid"]
     assert mermaid["links"]["repo"] == "https://github.com/new-org/mermaid" and mermaid["pushed"] == date(2025, 6, 1)
-    tip = next(t for t in mermaid["tips"] if t["title"] == "Fix the source link")
-    assert "now lives" in tip["text"] and 'Source = "https://github.com/new-org/mermaid"' in tip["snippet"]
 
 
 def test_bundled_with_sphinx(config):

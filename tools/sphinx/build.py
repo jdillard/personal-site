@@ -229,7 +229,7 @@ def score_parts(downloads, active, today, active_kind="activity", missing=()):
         {"label": "PyPI metadata", "value": "No " + " or ".join(missing) if missing
          else "Sphinx classifier and source link", "short": f"{2 - len(missing)}/2",
          "points": int(not missing), "max": 1,
-         "next": "the listing tips below show how to earn the point" if missing else None},
+         "next": None},
     ]
 
 
@@ -257,80 +257,6 @@ INDEXABLE_MIN_DOWNLOADS = 300
 def indexable(pkg):
     """Whether the package page is worth a search engine's time."""
     return bool(pkg["summary"]) and pkg["downloads"] >= INDEXABLE_MIN_DOWNLOADS
-
-
-# --- maintainer tips ------------------------------------------------------------
-
-
-def maintainer_tips(pkg, row, override_type=None):
-    """Metadata fixes that would improve the package's listing here and on PyPI:
-    a list of {"title", "text", "snippet"} (snippet is pyproject.toml)."""
-    tips = []
-
-    source = source_problem(pkg, row)
-    if source == "gone":
-        tips.append({
-            "title": "Fix the source link",
-            "text": "The GitHub repository linked from PyPI doesn't exist or isn't public."
-                    + (" The project now lives at the repository below." if pkg.get("pypi_repo_gone") else ""),
-            "snippet": '[project.urls]\nSource = "'
-                       + (pkg["links"]["repo"] if pkg.get("pypi_repo_gone") else "https://<host>/<owner>/<repo>") + '"',
-        })
-    elif source == "missing":
-        tips.append({
-            "title": "Link the source code",
-            "text": "PyPI lists no repository URL"
-                    + ("." if pkg.get("repo_override") else ", so activity and the Source link can't be shown."),
-            "snippet": '[project.urls]\nSource = "https://github.com/<owner>/<repo>"',
-        })
-
-    specific = SPHINX_CLASSIFIERS.get(pkg["type"])
-    classified = sphinx_classifier(pkg["type"], pkg["classifiers"])[1]
-    if specific and not classified:
-        tips.append({
-            "title": f"Add the Sphinx {specific.lower()} classifier",
-            "text": f"Without it, PyPI and this explorer can't tell the package is a Sphinx {specific.lower()}.",
-            "snippet": f'classifiers = [\n    "Framework :: Sphinx :: {specific}",\n]',
-        })
-    elif not specific and not classified:
-        lines = ['    "Framework :: Sphinx",']
-        text = "Without it, the package doesn't show up in PyPI's Sphinx listings."
-        # a tool by override (sphinx-lint) only needs the plain one; otherwise the type is
-        # unknown for lack of classifiers, and most packages here are extensions or themes
-        if not override_type:
-            guess = "Theme" if re.search(r"theme", pkg["slug"]) else "Extension"
-            lines.append(f'    "Framework :: Sphinx :: {guess}",')
-            text = ("Without these, the package doesn't show up in PyPI's Sphinx listings. "
-                    "The second says what kind of package it is: Extension, Theme, or Domain.")
-        tips.append({
-            "title": "Add the Sphinx classifier" + ("s" if len(lines) > 1 else ""),
-            "text": text,
-            "snippet": "classifiers = [\n" + "\n".join(lines) + "\n]",
-        })
-
-    if not plain(row.get("summary") or ""):
-        # projects.yaml can stand in a summary here, but not on PyPI
-        tips.append({
-            "title": "Add a summary",
-            "text": "PyPI shows no one-line description under the package name"
-                    + ("." if pkg.get("summary") else
-                       ", so this page has none either and isn't offered to search engines."),
-            "snippet": 'description = "<what the package does, in one line>"',
-        })
-
-    raw_license = (row.get("license") or "").strip()
-    pasted = len(raw_license) > 40 or "\n" in raw_license
-    if not (row.get("license_expression") or "").strip() and (pkg["license"] is None or pasted):
-        spdx = pkg["license"] if pkg["license"] and re.fullmatch(r"[\w.+-]+", pkg["license"]) else "<SPDX identifier>"
-        tips.append({
-            "title": "Declare the license",
-            "text": ("The license field holds the full license text instead of a license name."
-                     if pasted else "PyPI lists no license.")
-            + " An SPDX expression (PEP 639) is the current way to declare it.",
-            "snippet": f'license = "{spdx}"\nlicense-files = ["LICENSE"]',
-        })
-
-    return tips
 
 
 # how many "Used by" (and "Same repository", "Same GitHub owner") links a package page shows
@@ -590,7 +516,6 @@ def package_record(row, slug, ptype, ov, repo, gh, src):
     pkg["card_categories"] = [c for c in pkg["categories"] if c != TYPE_CATEGORIES.get(ptype)]
     pkg["card_category"] = next(iter(pkg["card_categories"]), None)
     pkg["indexable"] = indexable(pkg)
-    pkg["tips"] = maintainer_tips(pkg, row, ov.get("type"))
     return pkg
 
 
@@ -649,8 +574,8 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
             continue
         pkg = package_record(row, slug, ptype, ov, repo, gh, src)
         if is_dep:
-            # outside the ecosystem: no categories or listing tips, and kept out of the rankings
-            pkg.update(dependency=True, categories=[], card_categories=[], card_category=None, tips=[],
+            # outside the ecosystem: no categories, and kept out of the rankings
+            pkg.update(dependency=True, categories=[], card_categories=[], card_category=None,
                        same_repo=[], same_owner=[], related=[], depends_on=[], used_by=[])
             if core:
                 # kept out of "Depends on" and "Used by": nearly every package needs Sphinx
