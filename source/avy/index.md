@@ -813,4 +813,3 @@ css_includes:
 </div>
 
 
-{% include feedback.html %}
