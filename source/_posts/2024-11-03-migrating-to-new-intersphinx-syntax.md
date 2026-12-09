@@ -4,7 +4,6 @@ title: "Migrating to the New Intersphinx Reference Syntax"
 date: 2024-11-03
 published: true
 popularity: 17
-comment_issue_id: 10
 type: sphinx
 categories:
   - sphinx

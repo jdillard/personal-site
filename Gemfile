@@ -1,6 +1,5 @@
 source 'https://rubygems.org'
 
-gem "octokit", "~> 4.0"
 gem 'kramdown-parser-gfm', '1.1.0'
 
 group :jekyll_plugins do

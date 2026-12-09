@@ -5,7 +5,6 @@ title: "Managing Sphinx with CMake"
 date: 2025-11-11
 published: false
 popularity: 17
-comment_issue_id: 11
 type: ssg
 categories:
   - docs-as-code

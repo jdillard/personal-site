@@ -4,7 +4,6 @@ title:  "Custom Google Analytics Reports and Alerts That Every Website Should Ha
 date:   2018-11-28
 published: true
 popularity: 6
-comment_issue_id: 6
 type: misc
 categories:
   - google analytics
