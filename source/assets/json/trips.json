@@ -6,7 +6,7 @@
     "page": 1,
     "per_page": {{ site.trips | size }},
     "data": [
-    {% assign sorted = (site.trips | sort: 'date') | reverse %}
+    {% assign sorted = site.trips | sort: 'date' | reverse %}
     {% for post in sorted %}
         {
             "id": "{{ post.id }}",

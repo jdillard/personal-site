@@ -5,7 +5,7 @@ description: Recent trips taken by Jared Dillard
 cover: false
 ---
 
-{% assign sorted = (site.trips | sort: 'date') | reverse %}
+{% assign sorted = site.trips | sort: 'date' | reverse %}
 {% for post in sorted %}
 
 <article style="margin-left: -8px;margin-right: -8px;" class="tw-group tw-font-sans tw-mx-auto tw-text-base tw-leading-normal tw-my-5 ns:tw-pt-3 tw-pt-2 tw-pb-3 hover:tw-bg-near-white focus-within:tw-bg-near-white tw-border-0 tw-border-l-4 tw-border-solid tw-border-white hover:tw-border-light-red focus-within:tw-border-light-red">
