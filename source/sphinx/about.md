@@ -96,27 +96,78 @@ permalink: /sphinx/about
     </section>
   </div>
 
-  <h2 id="sources">Sources and updates</h2>
-  <dl class="sphinx-about-sources">
-    <div><dt>Package metadata</dt><dd>PyPI's public BigQuery dataset: classifiers, links, versions and release dates</dd></div>
-    <div><dt>Downloads</dt><dd>PyPI download counts from ClickHouse's public PyPI dataset (ClickPy): the last 30 days, and weekly for the last year</dd></div>
-    <div><dt>Activity</dt><dd>GitHub: last push, stars, forks, open issues and pull requests, topics, and archived status</dd></div>
-    <div><dt>Security</dt><dd>The OpenSSF Scorecard API</dd></div>
-    <div><dt>Dependencies</dt><dd>pip's own resolution of <code>pip install sphinx</code></dd></div>
-    <div class="is-note"><dt>Updates</dt><dd>Everything is refreshed weekly. The code that gathers and builds it is in
-      <a class="fancy-link" href="https://github.com/jdillard/personal-site/tree/master/tools/sphinx" rel="noopener">tools/sphinx</a>.</dd></div>
-  </dl>
+  <h2 id="maintainers">For maintainers</h2>
+  <p>Most of what these pages show comes from a package's PyPI metadata, so a few lines of <code>pyproject.toml</code>
+    go a long way, here and on PyPI. PyPI metadata changes with each release, so a fix shows up here in the weekly
+    update after the next one.</p>
+  <ol class="sphinx-tips">
+    <li class="sphinx-tip" id="fix-source">
+      <h3 class="sphinx-tip-title">Link the source code</h3>
+      <p class="sphinx-tip-text">Half of the PyPI metadata point. It also brings in the repository's activity, the
+        Source link and, for GitHub repositories, the OpenSSF Scorecard. Keep it current if the repository moves: a
+        dead link counts as missing.</p>
+      <figure class="sphinx-tip-snippet"><figcaption>pyproject.toml</figcaption><pre><code>[project.urls]
+Source = "https://github.com/&lt;owner&gt;/&lt;repo&gt;"</code></pre></figure>
+    </li>
+    <li class="sphinx-tip" id="fix-classifiers">
+      <h3 class="sphinx-tip-title">Add the Sphinx classifiers</h3>
+      <p class="sphinx-tip-text">The other half of the PyPI metadata point. <code>Framework :: Sphinx</code> puts the
+        package in PyPI's Sphinx listings; the second says what kind of package it is: <code>Extension</code>,
+        <code>Theme</code> or <code>Domain</code>. Other packages, such as tools, only need the first.</p>
+      <figure class="sphinx-tip-snippet"><figcaption>pyproject.toml</figcaption><pre><code>classifiers = [
+    "Framework :: Sphinx",
+    "Framework :: Sphinx :: Extension",
+]</code></pre></figure>
+    </li>
+    <li class="sphinx-tip" id="fix-summary">
+      <h3 class="sphinx-tip-title">Add a summary</h3>
+      <p class="sphinx-tip-text">The one-line description under the package name, on PyPI and on every card here.
+        Package pages without one aren't offered to search engines.</p>
+      <figure class="sphinx-tip-snippet"><figcaption>pyproject.toml</figcaption><pre><code>description = "&lt;what the package does, in one line&gt;"</code></pre></figure>
+    </li>
+    <li class="sphinx-tip" id="fix-license">
+      <h3 class="sphinx-tip-title">Declare the license</h3>
+      <p class="sphinx-tip-text">As an SPDX expression (PEP 639), not the full license text, so PyPI and this site can
+        show its name.</p>
+      <figure class="sphinx-tip-snippet"><figcaption>pyproject.toml</figcaption><pre><code>license = "MIT"
+license-files = ["LICENSE"]</code></pre></figure>
+    </li>
+    <li class="sphinx-tip" id="fix-security">
+      <h3 class="sphinx-tip-title">Raise the security score</h3>
+      <p class="sphinx-tip-text">The OpenSSF Scorecard checks how a repository is run, and
+        <a class="fancy-link" href="https://github.com/ossf/scorecard/blob/main/docs/checks.md" rel="noopener">its
+        check guide</a> has remediation steps for each check. Package pages list each check's score under
+        <em>How this works</em>.</p>
+    </li>
+  </ol>
 
-  <p class="sphinx-about-credits">Package type icons from <a class="fancy-link" href="https://lucide.dev"
-    rel="noopener">Lucide</a>, under the <a class="fancy-link" href="https://lucide.dev/license" rel="noopener">ISC
-    license</a>. Eye of Horus logo adapted from <a class="fancy-link"
-    href="https://commons.wikimedia.org/wiki/File:Eye_of_Horus_bw.svg" rel="noopener">Jeff Dahl's drawing</a>, under
-    <a class="fancy-link" href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>.</p>
+  <h2 id="sources">Sources and updates</h2>
+  <ul>
+    <li><b>Package metadata:</b> PyPI's public BigQuery dataset: classifiers, links, versions and release dates.</li>
+    <li><b>Downloads:</b> PyPI download counts from ClickHouse's public PyPI dataset (ClickPy): the last 30 days, and
+      weekly for the last year.</li>
+    <li><b>Activity:</b> GitHub: last push, stars, forks, open issues and pull requests, topics, and archived
+      status.</li>
+    <li><b>Security:</b> the OpenSSF Scorecard API.</li>
+    <li><b>Dependencies:</b> pip's own resolution of <code>pip install sphinx</code>.</li>
+  </ul>
+  <p>Everything is refreshed weekly.</p>
+
+  <h2 id="attribution">Attribution</h2>
+  <ul>
+    <li>Inspired by <a class="fancy-link" href="https://awesomesphinx.useblocks.com/" rel="noopener">Awesome
+      Sphinx</a> from useblocks.</li>
+    <li>Package type icons from <a class="fancy-link" href="https://lucide.dev" rel="noopener">Lucide</a>, under the
+      <a class="fancy-link" href="https://lucide.dev/license" rel="noopener">ISC license</a>.</li>
+    <li>Eye of Horus logo adapted from <a class="fancy-link"
+      href="https://commons.wikimedia.org/wiki/File:Eye_of_Horus_bw.svg" rel="noopener">Jeff Dahl's drawing</a>, under
+      <a class="fancy-link" href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>.</li>
+  </ul>
 
 <footer class="sphinx-footer" aria-label="Sphinx ecosystem">
   <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
     <a href="/sphinx/packages">All packages</a><a href="/sphinx/#categories">Categories</a><a
       href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about">About this data</a></nav>
-  <p>Data from PyPI and GitHub, updated Dec 5, 2026</p>
+  <p>Data from PyPI and GitHub, updated Dec 9, 2026</p>
 </footer>
 </section>

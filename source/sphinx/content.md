@@ -5,7 +5,7 @@ tool: sphinx
 masthead: Sphinx Ecosystem
 masthead_url: /sphinx/
 title: "Sphinx Extensions for Content Reuse, Templating, and Data"
-description: "The 78 Sphinx Extensions for Content Reuse, Templating, and Data on PyPI, ranked by downloads and recent releases."
+description: "The 79 Sphinx Extensions for Content Reuse, Templating, and Data on PyPI, ranked by downloads and recent releases."
 permalink: /sphinx/content
 js_includes:
   - sphinxWeekly.js
@@ -18,7 +18,7 @@ js_includes:
 <p>Include content from other files or URLs, render Jinja templates, generate pages from data, and show tables and structured data without copying it by hand.</p><p>Sphinx's own <code>include</code> and <code>literalinclude</code> directives cover files in the same project. These go further: pulling in content from remote URLs or other repositories, filling pages from YAML, JSON, or CSV, rendering Jinja templates inside pages, and turning data into sortable, searchable tables.</p><p>Keeping one source of truth means a version number, a config reference, or a table of supported platforms only has to change in one place.</p></section>
 
 <section class="sphinx-results">
-  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-11-30&#34;,&#34;peak&#34;:2987721,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-jquery&#34;,&#34;counts&#34;:[2415602,2284705,2263222,1775920,1880842,2371071,2388820,2166241,1982406,2058952,2436471,2454344,2530204,2570982,2859309,2610909,2522730,2527768,2460851,2801070,2742212,2557426,2775832,2785272,2856109,2736023,2987721,2980295,2968625,2888155,2623082,2608079,2645978,2666513,2669187,2564865,2559426,2489074,1536842,1367873,1314390,1401358,1397471,1459321,1333242,1435595,1474945,1558664,1407559,1391877,1408399,1345425],&#34;color&#34;:1},{&#34;name&#34;:&#34;autodocsumm&#34;,&#34;counts&#34;:[154059,129529,116230,88858,121588,148677,156905,141590,161369,156000,177245,198669,182901,183104,217706,232504,198317,184562,175227,208048,205545,183966,188215,194936,232564,184753,198328,202964,210521,213230,173184,202858,210328,205199,212084,199699,191573,188436,151960,145986,121570,110620,104407,118567,120905,118485,140807,128859,114397,108100,110935,120393],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinx_mdinclude&#34;,&#34;counts&#34;:[101087,92321,84336,51676,46375,80555,91387,100507,107158,106567,109870,106839,111788,104614,126156,128943,155304,156149,130919,140416,127040,128903,141241,139457,133008,125047,127529,139947,138268,128004,116830,112439,109103,106583,109717,106235,92231,96456,79500,79385,76736,82197,84179,76856,64481,71403,81028,83125,80963,77730,84980,84004],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinx-data-viewer&#34;,&#34;counts&#34;:[52667,38742,41695,44188,63540,59148,48813,42682,42643,44084,46790,38125,38406,40440,42632,54059,50958,44819,44186,49986,54082,49058,48739,43058,54180,46652,46583,49226,56243,72804,71348,73292,77439,79753,80611,77231,81264,77561,53928,47968,49663,47988,48136,59403,65592,68877,60685,67084,68313,64539,72077,63391],&#34;color&#34;:4},{&#34;name&#34;:&#34;sphinxcontrib-programoutput&#34;,&#34;counts&#34;:[32629,29286,27971,17479,23397,23690,29707,28477,32488,32874,32089,32976,33001,40985,51097,54857,56813,51253,54500,65834,66013,58610,57057,56635,57875,50507,53733,66747,69496,64159,61631,60196,56375,56846,60363,66232,72048,73685,49561,49921,53868,49870,42297,46308,54294,53999,53632,56082,47145,48467,50537,59928],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
+  <figure class="sphinx-trend sphinx-chart avy-map-card avy-map-framed" data-trend="{&#34;start&#34;:&#34;2025-12-07&#34;,&#34;peak&#34;:2987721,&#34;series&#34;:[{&#34;name&#34;:&#34;sphinxcontrib-jquery&#34;,&#34;counts&#34;:[2284705,2263222,1775920,1880842,2371071,2388820,2166241,1982406,2058952,2436471,2454344,2530204,2570982,2859309,2610909,2522730,2527768,2460851,2801070,2742212,2557426,2775832,2785272,2856109,2736023,2987721,2980295,2968625,2888155,2623082,2608079,2645978,2666513,2669187,2564865,2559426,2489074,1536842,1367873,1314390,1401358,1397471,1459321,1333242,1435595,1474945,1558664,1407559,1391877,1408399,1345425,1413167],&#34;color&#34;:1},{&#34;name&#34;:&#34;autodocsumm&#34;,&#34;counts&#34;:[129529,116230,88858,121588,148677,156905,141590,161369,156000,177245,198669,182901,183104,217706,232504,198317,184562,175227,208048,205545,183966,188215,194936,232564,184753,198328,202964,210521,213230,173184,202858,210328,205199,212084,199699,191573,188436,151960,145986,121570,110620,104407,118567,120905,118485,140807,128859,114397,108100,110935,120393,118237],&#34;color&#34;:2},{&#34;name&#34;:&#34;sphinx_mdinclude&#34;,&#34;counts&#34;:[92321,84336,51676,46375,80555,91387,100507,107158,106567,109870,106839,111788,104614,126156,128943,155304,156149,130919,140416,127040,128903,141241,139457,133008,125047,127529,139947,138268,128004,116830,112439,109103,106583,109717,106235,92231,96456,79500,79385,76736,82197,84179,76856,64481,71403,81028,83125,80963,77730,84980,84004,79843],&#34;color&#34;:3},{&#34;name&#34;:&#34;sphinx-data-viewer&#34;,&#34;counts&#34;:[38742,41695,44188,63540,59148,48813,42682,42643,44084,46790,38125,38406,40440,42632,54059,50958,44819,44186,49986,54082,49058,48739,43058,54180,46652,46583,49226,56243,72804,71348,73292,77439,79753,80611,77231,81264,77561,53928,47968,49663,47988,48136,59403,65592,68877,60685,67084,68313,64539,72077,63391,67657],&#34;color&#34;:4},{&#34;name&#34;:&#34;sphinxcontrib-programoutput&#34;,&#34;counts&#34;:[29286,27971,17479,23397,23690,29707,28477,32488,32874,32089,32976,33001,40985,51097,54857,56813,51253,54500,65834,66013,58610,57057,56635,57875,50507,53733,66747,69496,64159,61631,60196,56375,56846,60363,66232,72048,73685,49561,49921,53868,49870,42297,46308,54294,53999,53632,56082,47145,48467,50537,59928,53134],&#34;color&#34;:5}]}" aria-labelledby="sphinx-trend-heading">
     <h2 class="avy-layer-title" id="sphinx-trend-heading">Weekly downloads, top 5</h2>
     <span class="avy-map-tip">Select a name to show or hide its line</span>
     <ul class="sphinx-chart-legend sphinx-trend-legend">
@@ -32,30 +32,30 @@ js_includes:
     <div class="sphinx-weekly-plot sphinx-trend-plot" tabindex="0">
       <div class="sphinx-trend-grid" aria-hidden="true"><span class="sphinx-trend-ylabel" style="top: 3.3%">3M</span></div>
       <svg viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Weekly downloads of the 5 most downloaded packages: sphinxcontrib-jquery, autodocsumm, sphinx_mdinclude, sphinx-data-viewer, sphinxcontrib-programoutput.">
-        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,26.2 L11.8,31.3 L23.5,32.1 L35.3,51.0 L47.1,47.0 L58.8,27.9 L70.6,27.3 L82.4,35.9 L94.1,43.0 L105.9,40.1 L117.6,25.4 L129.4,24.7 L141.2,21.8 L152.9,20.2 L164.7,9.0 L176.5,18.6 L188.2,22.1 L200.0,21.9 L211.8,24.5 L223.5,11.2 L235.3,13.5 L247.1,20.7 L258.8,12.2 L270.6,11.9 L282.4,9.1 L294.1,13.8 L305.9,4.0 L317.6,4.3 L329.4,4.7 L341.2,7.9 L352.9,18.2 L364.7,18.7 L376.5,17.3 L388.2,16.5 L400.0,16.4 L411.8,20.4 L423.5,20.6 L435.3,23.4 L447.1,60.3 L458.8,66.9 L470.6,69.0 L482.4,65.6 L494.1,65.7 L505.9,63.3 L517.6,68.2 L529.4,64.3 L541.2,62.7 L552.9,59.5 L564.7,65.4 L576.5,66.0 L588.2,65.3 L600.0,67.8 L600,120 L0,120 Z" style="display: none"/>
-        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,26.2 L11.8,31.3 L23.5,32.1 L35.3,51.0 L47.1,47.0 L58.8,27.9 L70.6,27.3 L82.4,35.9 L94.1,43.0 L105.9,40.1 L117.6,25.4 L129.4,24.7 L141.2,21.8 L152.9,20.2 L164.7,9.0 L176.5,18.6 L188.2,22.1 L200.0,21.9 L211.8,24.5 L223.5,11.2 L235.3,13.5 L247.1,20.7 L258.8,12.2 L270.6,11.9 L282.4,9.1 L294.1,13.8 L305.9,4.0 L317.6,4.3 L329.4,4.7 L341.2,7.9 L352.9,18.2 L364.7,18.7 L376.5,17.3 L388.2,16.5 L400.0,16.4 L411.8,20.4 L423.5,20.6 L435.3,23.4 L447.1,60.3 L458.8,66.9 L470.6,69.0 L482.4,65.6 L494.1,65.7 L505.9,63.3 L517.6,68.2 L529.4,64.3 L541.2,62.7 L552.9,59.5 L564.7,65.4 L576.5,66.0 L588.2,65.3 L600.0,67.8" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,114.0 L11.8,115.0 L23.5,115.5 L35.3,116.6 L47.1,115.3 L58.8,114.2 L70.6,113.9 L82.4,114.5 L94.1,113.7 L105.9,113.9 L117.6,113.1 L129.4,112.3 L141.2,112.9 L152.9,112.9 L164.7,111.5 L176.5,111.0 L188.2,112.3 L200.0,112.8 L211.8,113.2 L223.5,111.9 L235.3,112.0 L247.1,112.9 L258.8,112.7 L270.6,112.4 L282.4,111.0 L294.1,112.8 L305.9,112.3 L317.6,112.1 L329.4,111.8 L341.2,111.7 L352.9,113.3 L364.7,112.1 L376.5,111.8 L388.2,112.0 L400.0,111.8 L411.8,112.2 L423.5,112.6 L435.3,112.7 L447.1,114.1 L458.8,114.3 L470.6,115.3 L482.4,115.7 L494.1,115.9 L505.9,115.4 L517.6,115.3 L529.4,115.4 L541.2,114.5 L552.9,115.0 L564.7,115.6 L576.5,115.8 L588.2,115.7 L600.0,115.3" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,116.1 L11.8,116.4 L23.5,116.7 L35.3,118.0 L47.1,118.2 L58.8,116.9 L70.6,116.5 L82.4,116.1 L94.1,115.8 L105.9,115.9 L117.6,115.7 L129.4,115.9 L141.2,115.7 L152.9,115.9 L164.7,115.1 L176.5,115.0 L188.2,114.0 L200.0,113.9 L211.8,114.9 L223.5,114.5 L235.3,115.1 L247.1,115.0 L258.8,114.5 L270.6,114.6 L282.4,114.8 L294.1,115.1 L305.9,115.0 L317.6,114.6 L329.4,114.6 L341.2,115.0 L352.9,115.5 L364.7,115.6 L376.5,115.8 L388.2,115.9 L400.0,115.7 L411.8,115.9 L423.5,116.4 L435.3,116.3 L447.1,116.9 L458.8,116.9 L470.6,117.0 L482.4,116.8 L494.1,116.7 L505.9,117.0 L517.6,117.5 L529.4,117.2 L541.2,116.9 L552.9,116.8 L564.7,116.9 L576.5,117.0 L588.2,116.7 L600.0,116.7" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-4" d="M0.0,118.0 L11.8,118.5 L23.5,118.4 L35.3,118.3 L47.1,117.5 L58.8,117.7 L70.6,118.1 L82.4,118.3 L94.1,118.3 L105.9,118.3 L117.6,118.2 L129.4,118.5 L141.2,118.5 L152.9,118.4 L164.7,118.3 L176.5,117.9 L188.2,118.0 L200.0,118.3 L211.8,118.3 L223.5,118.1 L235.3,117.9 L247.1,118.1 L258.8,118.1 L270.6,118.3 L282.4,117.9 L294.1,118.2 L305.9,118.2 L317.6,118.1 L329.4,117.8 L341.2,117.2 L352.9,117.2 L364.7,117.2 L376.5,117.0 L388.2,116.9 L400.0,116.9 L411.8,117.0 L423.5,116.8 L435.3,117.0 L447.1,117.9 L458.8,118.1 L470.6,118.1 L482.4,118.1 L494.1,118.1 L505.9,117.7 L517.6,117.5 L529.4,117.3 L541.2,117.6 L552.9,117.4 L564.7,117.3 L576.5,117.5 L588.2,117.2 L600.0,117.5" vector-effect="non-scaling-stroke"/>
-        <path class="sphinx-trend-line sphinx-trend-5" d="M0.0,118.7 L11.8,118.9 L23.5,118.9 L35.3,119.3 L47.1,119.1 L58.8,119.1 L70.6,118.8 L82.4,118.9 L94.1,118.7 L105.9,118.7 L117.6,118.8 L129.4,118.7 L141.2,118.7 L152.9,118.4 L164.7,118.0 L176.5,117.9 L188.2,117.8 L200.0,118.0 L211.8,117.9 L223.5,117.4 L235.3,117.4 L247.1,117.7 L258.8,117.8 L270.6,117.8 L282.4,117.8 L294.1,118.0 L305.9,117.9 L317.6,117.4 L329.4,117.3 L341.2,117.5 L352.9,117.6 L364.7,117.7 L376.5,117.8 L388.2,117.8 L400.0,117.7 L411.8,117.4 L423.5,117.2 L435.3,117.1 L447.1,118.1 L458.8,118.1 L470.6,117.9 L482.4,118.1 L494.1,118.4 L505.9,118.2 L517.6,117.9 L529.4,117.9 L541.2,117.9 L552.9,117.8 L564.7,118.2 L576.5,118.1 L588.2,118.0 L600.0,117.7" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-area sphinx-trend-1" d="M0.0,31.3 L11.8,32.1 L23.5,51.0 L35.3,47.0 L47.1,27.9 L58.8,27.3 L70.6,35.9 L82.4,43.0 L94.1,40.1 L105.9,25.4 L117.6,24.7 L129.4,21.8 L141.2,20.2 L152.9,9.0 L164.7,18.6 L176.5,22.1 L188.2,21.9 L200.0,24.5 L211.8,11.2 L223.5,13.5 L235.3,20.7 L247.1,12.2 L258.8,11.9 L270.6,9.1 L282.4,13.8 L294.1,4.0 L305.9,4.3 L317.6,4.7 L329.4,7.9 L341.2,18.2 L352.9,18.7 L364.7,17.3 L376.5,16.5 L388.2,16.4 L400.0,20.4 L411.8,20.6 L423.5,23.4 L435.3,60.3 L447.1,66.9 L458.8,69.0 L470.6,65.6 L482.4,65.7 L494.1,63.3 L505.9,68.2 L517.6,64.3 L529.4,62.7 L541.2,59.5 L552.9,65.4 L564.7,66.0 L576.5,65.3 L588.2,67.8 L600.0,65.1 L600,120 L0,120 Z" style="display: none"/>
+        <path class="sphinx-trend-line sphinx-trend-1" d="M0.0,31.3 L11.8,32.1 L23.5,51.0 L35.3,47.0 L47.1,27.9 L58.8,27.3 L70.6,35.9 L82.4,43.0 L94.1,40.1 L105.9,25.4 L117.6,24.7 L129.4,21.8 L141.2,20.2 L152.9,9.0 L164.7,18.6 L176.5,22.1 L188.2,21.9 L200.0,24.5 L211.8,11.2 L223.5,13.5 L235.3,20.7 L247.1,12.2 L258.8,11.9 L270.6,9.1 L282.4,13.8 L294.1,4.0 L305.9,4.3 L317.6,4.7 L329.4,7.9 L341.2,18.2 L352.9,18.7 L364.7,17.3 L376.5,16.5 L388.2,16.4 L400.0,20.4 L411.8,20.6 L423.5,23.4 L435.3,60.3 L447.1,66.9 L458.8,69.0 L470.6,65.6 L482.4,65.7 L494.1,63.3 L505.9,68.2 L517.6,64.3 L529.4,62.7 L541.2,59.5 L552.9,65.4 L564.7,66.0 L576.5,65.3 L588.2,67.8 L600.0,65.1" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-line sphinx-trend-2" d="M0.0,115.0 L11.8,115.5 L23.5,116.6 L35.3,115.3 L47.1,114.2 L58.8,113.9 L70.6,114.5 L82.4,113.7 L94.1,113.9 L105.9,113.1 L117.6,112.3 L129.4,112.9 L141.2,112.9 L152.9,111.5 L164.7,111.0 L176.5,112.3 L188.2,112.8 L200.0,113.2 L211.8,111.9 L223.5,112.0 L235.3,112.9 L247.1,112.7 L258.8,112.4 L270.6,111.0 L282.4,112.8 L294.1,112.3 L305.9,112.1 L317.6,111.8 L329.4,111.7 L341.2,113.3 L352.9,112.1 L364.7,111.8 L376.5,112.0 L388.2,111.8 L400.0,112.2 L411.8,112.6 L423.5,112.7 L435.3,114.1 L447.1,114.3 L458.8,115.3 L470.6,115.7 L482.4,115.9 L494.1,115.4 L505.9,115.3 L517.6,115.4 L529.4,114.5 L541.2,115.0 L552.9,115.6 L564.7,115.8 L576.5,115.7 L588.2,115.3 L600.0,115.4" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-line sphinx-trend-3" d="M0.0,116.4 L11.8,116.7 L23.5,118.0 L35.3,118.2 L47.1,116.9 L58.8,116.5 L70.6,116.1 L82.4,115.8 L94.1,115.9 L105.9,115.7 L117.6,115.9 L129.4,115.7 L141.2,115.9 L152.9,115.1 L164.7,115.0 L176.5,114.0 L188.2,113.9 L200.0,114.9 L211.8,114.5 L223.5,115.1 L235.3,115.0 L247.1,114.5 L258.8,114.6 L270.6,114.8 L282.4,115.1 L294.1,115.0 L305.9,114.6 L317.6,114.6 L329.4,115.0 L341.2,115.5 L352.9,115.6 L364.7,115.8 L376.5,115.9 L388.2,115.7 L400.0,115.9 L411.8,116.4 L423.5,116.3 L435.3,116.9 L447.1,116.9 L458.8,117.0 L470.6,116.8 L482.4,116.7 L494.1,117.0 L505.9,117.5 L517.6,117.2 L529.4,116.9 L541.2,116.8 L552.9,116.9 L564.7,117.0 L576.5,116.7 L588.2,116.7 L600.0,116.9" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-line sphinx-trend-4" d="M0.0,118.5 L11.8,118.4 L23.5,118.3 L35.3,117.5 L47.1,117.7 L58.8,118.1 L70.6,118.3 L82.4,118.3 L94.1,118.3 L105.9,118.2 L117.6,118.5 L129.4,118.5 L141.2,118.4 L152.9,118.3 L164.7,117.9 L176.5,118.0 L188.2,118.3 L200.0,118.3 L211.8,118.1 L223.5,117.9 L235.3,118.1 L247.1,118.1 L258.8,118.3 L270.6,117.9 L282.4,118.2 L294.1,118.2 L305.9,118.1 L317.6,117.8 L329.4,117.2 L341.2,117.2 L352.9,117.2 L364.7,117.0 L376.5,116.9 L388.2,116.9 L400.0,117.0 L411.8,116.8 L423.5,117.0 L435.3,117.9 L447.1,118.1 L458.8,118.1 L470.6,118.1 L482.4,118.1 L494.1,117.7 L505.9,117.5 L517.6,117.3 L529.4,117.6 L541.2,117.4 L552.9,117.3 L564.7,117.5 L576.5,117.2 L588.2,117.5 L600.0,117.4" vector-effect="non-scaling-stroke"/>
+        <path class="sphinx-trend-line sphinx-trend-5" d="M0.0,118.9 L11.8,118.9 L23.5,119.3 L35.3,119.1 L47.1,119.1 L58.8,118.8 L70.6,118.9 L82.4,118.7 L94.1,118.7 L105.9,118.8 L117.6,118.7 L129.4,118.7 L141.2,118.4 L152.9,118.0 L164.7,117.9 L176.5,117.8 L188.2,118.0 L200.0,117.9 L211.8,117.4 L223.5,117.4 L235.3,117.7 L247.1,117.8 L258.8,117.8 L270.6,117.8 L282.4,118.0 L294.1,117.9 L305.9,117.4 L317.6,117.3 L329.4,117.5 L341.2,117.6 L352.9,117.7 L364.7,117.8 L376.5,117.8 L388.2,117.7 L400.0,117.4 L411.8,117.2 L423.5,117.1 L435.3,118.1 L447.1,118.1 L458.8,117.9 L470.6,118.1 L482.4,118.4 L494.1,118.2 L505.9,117.9 L517.6,117.9 L529.4,117.9 L541.2,117.8 L552.9,118.2 L564.7,118.1 L576.5,118.0 L588.2,117.7 L600.0,117.9" vector-effect="non-scaling-stroke"/>
       </svg>
     </div>
-    <figcaption class="sphinx-trend-xaxis"><span>Nov 2025</span><span>Nov 22</span></figcaption>
+    <figcaption class="sphinx-trend-xaxis"><span>Dec 2025</span><span>Nov 29</span></figcaption>
   </figure>
 </section>
 
 <section class="sphinx-results">
-  <p class="sphinx-count">Top 10 of 78 packages &middot; <a class="fancy-link" href="/sphinx/packages#cat=content">see all in the explorer</a></p>
+  <p class="sphinx-count">Top 10 of 79 packages &middot; <a class="fancy-link" href="/sphinx/packages#cat=content">see all in the explorer</a></p>
   <ol class="sphinx-cards">
     <li class="sphinx-card">
       <div class="sphinx-card-head">
         <h3 class="sphinx-card-title"><svg class="sphinx-type-icon" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Extension"><title>Extension</title><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg><a class="sphinx-name" href="/sphinx/autodocsumm">autodocsumm</a></h3>
-<span class="sphinx-score" title="score out of 10">9</span>      </div>
+<span class="sphinx-score" title="score out of 10">10</span>      </div>
       <p class="sphinx-summary">Extended sphinx autodoc including automatic autosummaries</p>
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/api-docs" data-cat="api-docs">API Reference</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>494.5k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>506.4k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Mar 2026</dd></div>
       </dl>
@@ -68,7 +68,7 @@ js_includes:
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/api-docs" data-cat="api-docs">API Reference</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>225.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>228.7k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Jun 2026</dd></div>
       </dl>
@@ -81,7 +81,7 @@ js_includes:
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/references" data-cat="references">References &amp; Linking</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>189.9k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>190.5k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>3.3</dd></div>
         <div><dt>Released</dt><dd>Jan 2026</dd></div>
       </dl>
@@ -94,7 +94,7 @@ js_includes:
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/api-docs" data-cat="api-docs">API Reference</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>165k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>174.3k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>4.8</dd></div>
         <div><dt>Released</dt><dd>Oct 2026</dd></div>
       </dl>
@@ -107,7 +107,7 @@ js_includes:
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/markdown" data-cat="markdown">Markdown &amp; Notebooks</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>352.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>355.2k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -120,7 +120,7 @@ js_includes:
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>292.4k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>295.1k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>3.2</dd></div>
         <div><dt>Released</dt><dd>Aug 2024</dd></div>
       </dl>
@@ -133,7 +133,7 @@ js_includes:
       <p class="sphinx-chips">
 <a class="sphinx-chip sphinx-chip-cat" href="/sphinx/diagrams" data-cat="diagrams">Diagrams &amp; Charts</a>      </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>52.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>51.6k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Sep 2023</dd></div>
       </dl>
@@ -146,7 +146,7 @@ js_includes:
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>30.2k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>37k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -159,9 +159,9 @@ js_includes:
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>23.3k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>29.7k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
-        <div><dt>Released</dt><dd>Nov 2026</dd></div>
+        <div><dt>Released</dt><dd>Dec 2026</dd></div>
       </dl>
     </li>
     <li class="sphinx-card">
@@ -172,7 +172,7 @@ js_includes:
       <p class="sphinx-chips">
       </p>
       <dl class="sphinx-card-stats">
-        <div><dt>Downloads</dt><dd>22.1k<small>/mo</small></dd></div>
+        <div><dt>Downloads</dt><dd>25.5k<small>/mo</small></dd></div>
         <div title="OpenSSF Scorecard score, out of 10"><dt>OpenSSF</dt><dd>-</dd></div>
         <div><dt>Released</dt><dd>Nov 2026</dd></div>
       </dl>
@@ -184,7 +184,7 @@ js_includes:
   <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
     <a href="/sphinx/packages">All packages</a><a href="/sphinx/#categories">Categories</a><a
       href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about">About this data</a></nav>
-  <p>Data from PyPI and GitHub, updated Dec 5, 2026</p>
+  <p>Data from PyPI and GitHub, updated Dec 9, 2026</p>
 </footer>
 
 <script type="application/ld+json">
