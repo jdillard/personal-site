@@ -63,7 +63,6 @@ precipitation-focused reports of current, past, and forecasted climbing weather 
 <a class="tw-whitespace-nowrap tw-no-underline fancy-link tw-relative tw-text-light-red tw-mx-4" href="/crags/foster-falls-tennessee-weather.html">Foster Falls</a>
 <a class="tw-whitespace-nowrap tw-no-underline fancy-link tw-relative tw-text-light-red tw-mx-4" href="/crags/seneca-rocks-west-virginia-weather.html">Seneca Rocks</a>
 </section>
-{% include feedback.html %}
 <p id="issues-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red tw-text-black/70 tw-cursor-pointer">Show Known Issues</p>
 <section id="issues" class="tw-overflow-hidden tw-text-center tw-text-sm">
 </section>

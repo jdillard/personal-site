@@ -67,7 +67,6 @@ precipitation-focused reports of current, past, and forecasted climbing weather 
 <a class="tw-whitespace-nowrap tw-no-underline fancy-link tw-relative tw-text-light-red tw-mx-4" href="/crags/smith-rock-oregon-weather.html">Smith Rock</a>
 <a class="tw-whitespace-nowrap tw-no-underline fancy-link tw-relative tw-text-light-red tw-mx-4" href="/crags/trout-creek-oregon-weather.html">Trout Creek</a>
 </section>
-{% include feedback.html %}
 <p id="issues-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red tw-text-black/70 tw-cursor-pointer">Show Known Issues</p>
 <section id="issues" class="tw-overflow-hidden tw-text-center tw-text-sm">
 </section>
