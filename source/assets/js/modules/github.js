@@ -1,7 +1,7 @@
 /**
  * GitHub section module
  */
-import axios from 'axios';
+import { getJSON } from './utils/http.js';
 import moment from 'moment';
 import { toggleActiveNav, setupNavListeners } from './utils/nav.js';
 import { timeSince } from './utils/time.js';
@@ -223,13 +223,13 @@ function displayActivity(activities = []) {
  * Fetch with fallback to local JSON on API failure
  */
 function fetchWithFallback(primaryUrl, fallbackUrl, displayFn) {
-  axios.get(primaryUrl)
-    .then(response => displayFn(response.data))
+  getJSON(primaryUrl)
+    .then(data => displayFn(data))
     .catch(error => {
       console.log(error);
       // Fallback to local file on 403 (rate limit)
-      axios.get(fallbackUrl)
-        .then(response => displayFn(response.data))
+      getJSON(fallbackUrl)
+        .then(data => displayFn(data))
         .catch(fallbackError => {
           displayFn();
           console.log(fallbackError);

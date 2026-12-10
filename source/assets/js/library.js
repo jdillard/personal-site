@@ -1,4 +1,3 @@
-//import 'babel-polyfill';
 
 const template = require("./templates/library.hbs");
 

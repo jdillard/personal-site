@@ -1,6 +1,6 @@
 import * as d3 from 'd3';
 import u from 'umbrellajs';
-import axios from 'axios';
+import { getJSON } from './modules/utils/http.js';
 
 // currently selected piece, persisted across resize rebuilds
 let selectedKey = null;
@@ -738,10 +738,10 @@ function toggleBrand(brand, domElement) {
 }
 
 function getIssues() {
-    axios.get('https://api.github.com/repos/jdillard/personal-site/issues?labels=trad&state=open')
-      .then(function (response) {
-        for (let c in response.data) {
-          let temp_html = '<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="'+response.data[c].html_url+'">'+response.data[c].title+'</a></div>';
+    getJSON('https://api.github.com/repos/jdillard/personal-site/issues?labels=trad&state=open')
+      .then(function (data) {
+        for (let c in data) {
+          let temp_html = '<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="'+data[c].html_url+'">'+data[c].title+'</a></div>';
           document.getElementById("issues").insertAdjacentHTML("beforeend", temp_html);
         }
       })

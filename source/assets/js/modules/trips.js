@@ -1,7 +1,7 @@
 /**
  * Trips section module
  */
-import axios from 'axios';
+import { getJSON } from './utils/http.js';
 
 const template = require('../templates/latest_trips.hbs');
 
@@ -26,7 +26,7 @@ function displayTrips(trips) {
  * Initialize the trips section
  */
 export function init() {
-  axios.get(TRIPS_URL)
-    .then(response => displayTrips(response.data))
+  getJSON(TRIPS_URL)
+    .then(data => displayTrips(data))
     .catch(error => console.log(error));
 }

@@ -1,5 +1,5 @@
 import u from 'umbrellajs';
-import axios from 'axios';
+import { getJSON } from './modules/utils/http.js';
 
 const indexSel = document.getElementById("indexSel");
 const zoneSel = document.getElementById("zoneSel");
@@ -10,8 +10,7 @@ let issuesRequest = null;
 
 function getIssues() {
   if (!issuesRequest) {
-    issuesRequest = axios.get('https://api.github.com/repos/jdillard/personal-site/issues?labels=avy&state=open')
-      .then(response => response.data)
+    issuesRequest = getJSON('https://api.github.com/repos/jdillard/personal-site/issues?labels=avy&state=open')
       .catch(error => {
         console.log(error);
         issuesRequest = null; // retry on the next open

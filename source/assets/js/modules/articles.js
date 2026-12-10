@@ -1,7 +1,7 @@
 /**
  * Articles section module
  */
-import axios from 'axios';
+import { getJSON } from './utils/http.js';
 import moment from 'moment';
 
 const template = require('../templates/latest_articles.hbs');
@@ -33,7 +33,7 @@ function displayArticles(articles) {
  * Initialize the articles section
  */
 export function init() {
-  axios.get(ARTICLES_URL)
-    .then(response => displayArticles(response.data))
+  getJSON(ARTICLES_URL)
+    .then(data => displayArticles(data))
     .catch(error => console.log(error));
 }

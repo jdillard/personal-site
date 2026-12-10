@@ -1,6 +1,6 @@
 import tippy from 'tippy.js';
 import u from 'umbrellajs';
-import axios from 'axios';
+import { getJSON } from './modules/utils/http.js';
 
 const articles_template = require("./templates/recent_articles.hbs");
 
@@ -65,10 +65,10 @@ const tip = tippy('a[href*="wikipedia.org"]', {
 });
 
 /* Populate Related Articles */
-axios.get('/assets/json/articles.json')
-  .then(function (response) {
+getJSON('/assets/json/articles.json')
+  .then(function (data) {
     const articles_element = document.getElementById("articles");
-    articles(response.data, articles_element.dataset.article, false, articles_element.dataset.type);
+    articles(data, articles_element.dataset.article, false, articles_element.dataset.type);
   })
   .catch(function (error) {
     // call local file on 403
@@ -114,11 +114,11 @@ function articles(items=[], current_item, active_item, active_type) {
 
 /* Recent articles nav */
 u("#articles").on('click', '.related-top-nav', function(node) {
-  axios.get('/assets/json/articles.json')
-    .then(function (response) {
+  getJSON('/assets/json/articles.json')
+    .then(function (data) {
       const articles_element = document.getElementById("articles");
       articles_element.dataset.type = u(node.target).data('type');
-      articles(response.data, articles_element.dataset.article, false, u(node.target).data('type'));
+      articles(data, articles_element.dataset.article, false, u(node.target).data('type'));
     })
     .catch(function (error) {
       // call local file on 403
@@ -126,10 +126,10 @@ u("#articles").on('click', '.related-top-nav', function(node) {
     });
 })
 u("#articles").on('click', '.related-side-nav', function(node) {
-  axios.get('/assets/json/articles.json')
-    .then(function (response) {
+  getJSON('/assets/json/articles.json')
+    .then(function (data) {
       const articles_element = document.getElementById("articles");
-      articles(response.data, articles_element.dataset.article, u(node.target).data('article'), articles_element.dataset.type);
+      articles(data, articles_element.dataset.article, u(node.target).data('article'), articles_element.dataset.type);
     })
     .catch(function (error) {
       // call local file on 403

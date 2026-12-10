@@ -1,4 +1,4 @@
-import axios from 'axios';
+import { getJSON } from './modules/utils/http.js';
 import { human } from './sphinx-format';
 
 // /sphinx/packages explorer: the page ships with the top packages rendered; this loads
@@ -276,10 +276,10 @@ if (searchQuery !== null) {
   els.q.value = params.get("q") || "";
 }
 
-axios.get('/assets/json/sphinx.json').then(response => {
-  checks = response.data.ossf?.checks || [];
-  const catNames = Object.fromEntries(response.data.categories.map(c => [c.slug, c.name]));
-  packages = [...response.data.packages, ...(response.data.inactive || [])].map(p => ({
+getJSON('/assets/json/sphinx.json').then(data => {
+  checks = data.ossf?.checks || [];
+  const catNames = Object.fromEntries(data.categories.map(c => [c.slug, c.name]));
+  packages = [...data.packages, ...(data.inactive || [])].map(p => ({
     ...p,
     // capitalized, as card.html.j2 shows it
     typeLabel: TYPE_LABELS[p.t].charAt(0).toUpperCase() + TYPE_LABELS[p.t].slice(1),

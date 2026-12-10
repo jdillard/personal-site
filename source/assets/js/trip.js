@@ -1,5 +1,5 @@
 import u from 'umbrellajs';
-import axios from 'axios';
+import { getJSON } from './modules/utils/http.js';
 
 const report_template = require("./templates/avalanche_report.hbs");
 const resources_template = require("./templates/resources-simple.hbs");
@@ -17,8 +17,8 @@ window.addEventListener('scroll', () => {
 /* Populate Get Involved section */
 (async () => {
   try {
-    const response = await axios.get('/assets/json/get-involved.json');
-    resources(response.data);
+    const data = await getJSON('/assets/json/get-involved.json');
+    resources(data);
   } catch (error) {
     // call local file on 403
     console.log(error);
@@ -51,8 +51,7 @@ if(report_element) {
 
   (async () => {
     try {
-      const response = await axios.get(`/assets/json/avalanche-reports/${left}-${right}.json`);
-      const data = response.data;
+      const data = await getJSON(`/assets/json/avalanche-reports/${left}-${right}.json`);
       // Canada reports link to their forecast area on the Canada region page
       if (data && data.area_id) {
         avyMapUrl = `/avy/canada.html#zone-${data.area_id}`;
@@ -79,9 +78,9 @@ if(report_element) {
 /* Populate Recent Trips */
 (async () => {
   try {
-    const response = await axios.get('/assets/json/trips.json');
+    const data = await getJSON('/assets/json/trips.json');
     const trips_element = document.getElementById("trips");
-    trips(response.data, trips_element.dataset.trip, false, trips_element.dataset.type);
+    trips(data, trips_element.dataset.trip, false, trips_element.dataset.type);
   } catch (error) {
     // call local file on 403
     console.log(error);
@@ -129,7 +128,7 @@ function trips(trips=[], current_trip, active_trip, active_type) {
 /* fetch trips data */
 const fetchTripsData = async () => {
   try {
-    return await axios.get('/assets/json/trips.json');
+    return await getJSON('/assets/json/trips.json');
   } catch (error) {
     console.log(error);
     throw error;
@@ -139,10 +138,10 @@ const fetchTripsData = async () => {
 /* recent trips nav */
 u("#trips").on('click', '.related-top-nav', async node => {
   try {
-    const response = await fetchTripsData();
+    const data = await fetchTripsData();
     const trips_element = document.getElementById("trips");
     trips_element.dataset.type = u(node.target).data('type');
-    trips(response.data, trips_element.dataset.trip, false, u(node.target).data('type'));
+    trips(data, trips_element.dataset.trip, false, u(node.target).data('type'));
   } catch (error) {
     // call local file on 403
     console.log(error);
@@ -151,9 +150,9 @@ u("#trips").on('click', '.related-top-nav', async node => {
 
 u("#trips").on('click', '.related-side-nav', async node => {
   try {
-    const response = await fetchTripsData();
+    const data = await fetchTripsData();
     const trips_element = document.getElementById("trips");
-    trips(response.data, trips_element.dataset.trip, u(node.target).data('trip'), trips_element.dataset.type);
+    trips(data, trips_element.dataset.trip, u(node.target).data('trip'), trips_element.dataset.type);
   } catch (error) {
     // call local file on 403
     console.log(error);

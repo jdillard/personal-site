@@ -1,4 +1,4 @@
-import axios from 'axios';
+import { getJSON } from './modules/utils/http.js';
 
 const template = require("./templates/resources.hbs");
 
@@ -48,8 +48,8 @@ if(!urlHash || urlHash.length === 0 || urlHash.substr(0,2) === "20") {
 }
 
 async function grabArticles() {
-    let response = await axios.get('/assets/json/get-involved.json');
-    return response.data;
+    let data = await getJSON('/assets/json/get-involved.json');
+    return data;
 }
 
 function sortArticles(sort='state') {

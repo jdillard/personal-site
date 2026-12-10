@@ -1,24 +1,23 @@
 import * as d3 from 'd3';
 import u from 'umbrellajs';
-import axios from 'axios';
+import { getJSON } from './modules/utils/http.js';
 
 const template_logbook = require("./templates/logbook.hbs");
 
 function getTicks(email) {
-  axios.get(`/.netlify/functions/get-mp-ticks?email=${email}`)
-  .then(response => {
-    document.getElementById("log-owner").innerHTML = response.data.name + "'s Ticks";
-    localStorage.setItem('logbook-routes', JSON.stringify(response.data.routes));
+  getJSON('/.netlify/functions/get-mp-ticks', { params: { email } })
+  .then(data => {
+    document.getElementById("log-owner").innerHTML = data.name + "'s Ticks";
+    localStorage.setItem('logbook-routes', JSON.stringify(data.routes));
     localStorage.setItem('logbook-status', Date.now());
-    filterRoutes(response.data.routes);
+    filterRoutes(data.routes);
   })
   .catch(error => {
-    if (error.response) {
-      alert(error.response.data.error)
-    } else if (error.request) {
-      console.log('Error', error.request);
+    // the function answers bad requests with a non-2xx status and {error: "..."}
+    if (error.body?.error) {
+      alert(error.body.error)
     } else {
-      console.log('Error', error.message);
+      console.log('Error', error);
     }
   });
 }
@@ -330,10 +329,10 @@ function reDrawGraph(firstLoad = false) {
     }
     filterRoutes(JSON.parse(localStorage.getItem("logbook-routes")), selectedType, selectedStyles, selectedYears);
   } else {
-    axios.get('/assets/json/ticks.json')
-      .then(function (response) {
-        localStorage.setItem('logbook-routes', JSON.stringify(response.data));
-        filterRoutes(response.data);
+    getJSON('/assets/json/ticks.json')
+      .then(function (data) {
+        localStorage.setItem('logbook-routes', JSON.stringify(data));
+        filterRoutes(data);
       })
       .catch(function (error) {
         console.log(error);

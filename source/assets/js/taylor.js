@@ -7,7 +7,7 @@
  */
 
 import u from 'umbrellajs';
-import axios from 'axios';
+import { getJSON } from './modules/utils/http.js';
 import template_tide_predictions from './templates/taylor_tides.hbs';
 
 // Max tide height (ft, MLLW) that keeps the slackline dry
@@ -22,7 +22,7 @@ const LAST_HOUR = 21;
  */
 async function getIssues() {
     try {
-        const response = await axios.get(
+        const data = await getJSON(
         'https://api.github.com/repos/jdillard/personal-site/issues',
         {
             params: {
@@ -34,8 +34,8 @@ async function getIssues() {
 
         const issuesContainer = document.getElementById("issues");
 
-        if(response.data.length) {
-            const issuesHTML = response.data.map(issue =>
+        if(data.length) {
+            const issuesHTML = data.map(issue =>
                 `<div class="tw-my-2">
                   <a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="${issue.html_url}">
                     ${issue.title}
@@ -81,7 +81,7 @@ async function fetchTidePredictions() {
       const todayString = formatDateYYYYMMDD(today);
       const lastdayString = formatDateYYYYMMDD(lastday);
 
-      const response = await axios.get(
+      const data = await getJSON(
         'https://api.tidesandcurrents.noaa.gov/api/prod/datagetter',
         {
             params: {
@@ -99,7 +99,7 @@ async function fetchTidePredictions() {
         }
       );
 
-      const predictions = response.data.predictions;
+      const predictions = data.predictions;
       if (!predictions || !Array.isArray(predictions)) {
         throw new Error('Invalid predictions data');
       }

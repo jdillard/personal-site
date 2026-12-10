@@ -1,7 +1,7 @@
 import * as d3 from 'd3';
 import moment from 'moment-timezone';
 import u from 'umbrellajs';
-import axios from 'axios';
+import { getJSON } from './modules/utils/http.js';
 
 var SunCalc = require('suncalc');
 var tzlookup = require("tz-lookup");
@@ -48,10 +48,10 @@ function getCrags(location) {
 }
 
 function getIssues() {
-  axios.get('https://api.github.com/repos/jdillard/personal-site/issues?labels=crags&state=open')
-    .then(function (response) {
-      for (let c in response.data) {
-        let temp_html = '<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="'+response.data[c].html_url+'">'+response.data[c].title+'</a></div>';
+  getJSON('https://api.github.com/repos/jdillard/personal-site/issues?labels=crags&state=open')
+    .then(function (data) {
+      for (let c in data) {
+        let temp_html = '<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="'+data[c].html_url+'">'+data[c].title+'</a></div>';
         document.getElementById("issues").insertAdjacentHTML("beforeend", temp_html);
       }
     })
@@ -85,9 +85,9 @@ function populate(crags, menu = true, element = 'weather', adjacent = 'beforeend
     if(crags[c].active) {
       document.getElementById(element).insertAdjacentHTML(adjacent, template_crag_boilerplate(crags[c]));
 
-      axios.get('https://api.weather.gov/stations/' + crags[c].station + '/observations')
-        .then(function (response) {
-          populateObservations(crags[c], response.data.features);
+      getJSON('https://api.weather.gov/stations/' + crags[c].station + '/observations')
+        .then(function (data) {
+          populateObservations(crags[c], data.features);
         })
         .catch(function (error) {
           console.log(error);
