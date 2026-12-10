@@ -5,18 +5,18 @@ const js = name => `source/assets/js/${name}`;
 
 // One bundle per page script; Jekyll pages list the ones they need in `js_includes`.
 const entries = {
-  archive: js('archive.js'),
+  archive: js('archive.ts'),
   index: js('index.ts'),
-  post: js('post.js'),
+  post: js('post.ts'),
   commons: js('commons.ts'),
   avy: js('avy.js'),
   logBook: js('logBook.js'),
-  getInvolved: js('get-involved.js'),
+  getInvolved: js('get-involved.ts'),
   taylor: js('taylor.js'),
   trad: js('trad.js'),
-  trip: js('trip.js'),
+  trip: js('trip.ts'),
   gpxMap: js('gpx-map.js'),
-  tripArchive: js('trip-archive.js'),
+  tripArchive: js('trip-archive.ts'),
   weather: js('weather.js'),
   sphinx: js('sphinx.js'),
   sphinxStats: js('sphinx-stats.ts'),

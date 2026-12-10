@@ -3,7 +3,8 @@ import { html } from '../modules/utils/html.ts';
 export interface ResourceGroup {
   slug: string;
   heading: string;
-  data: { url: string; desc: string; title: string }[];
+  /** desc is optional: the Get Involved page lists titles only */
+  data: { url: string; desc?: string; title: string }[];
 }
 
 /**

@@ -30,3 +30,14 @@ export interface Feed<T extends FeedItem> {
   per_page: number;
   data: T[];
 }
+
+/** An entry in get-involved.json */
+export interface Resource {
+  name: string;
+  url: string;
+  desc: string;
+  /** state names, or "All" */
+  states: string[];
+  /** trip types, e.g. "kayaking" */
+  types: string[];
+}
