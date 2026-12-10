@@ -1,7 +1,7 @@
 import * as d3 from 'd3';
 import { getJSON } from './modules/utils/http.js';
 
-const template_logbook = require("./templates/logbook.hbs");
+import template_logbook from './templates/logbook.js';
 
 function getTicks(email) {
   getJSON('/.netlify/functions/get-mp-ticks', { params: { email } })
