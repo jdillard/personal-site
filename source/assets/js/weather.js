@@ -5,39 +5,47 @@ import { parseDate, timeSince } from './modules/utils/time.js';
 var SunCalc = require('suncalc');
 var tzlookup = require("tz-lookup");
 
-// Dates show in the visitor's time zone, except sunrise/sunset, which use the crag's.
+// Everything shows in the crag's time zone (crag.timeZone, from tz-lookup), so the days,
+// hourly columns and sunrise/sunset line up the same wherever the visitor is.
+const formatters = new Map();
+function formatter(timeZone, options) {
+  const key = timeZone + JSON.stringify(options);
+  if (!formatters.has(key)) formatters.set(key, new Intl.DateTimeFormat('en-US', { timeZone, ...options }));
+  return formatters.get(key);
+}
+/** Named date parts ({year, month, day, hour, minute, weekday, ...}) of a time in a time zone */
+function partsIn(value, timeZone, options = { year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', weekday: 'long' }) {
+  const parts = {};
+  for (const { type, value: v } of formatter(timeZone, options).formatToParts(new Date(value))) parts[type] = v;
+  return parts;
+}
 const pad = n => String(n).padStart(2, '0');
-const formatter = options => {
-  const f = new Intl.DateTimeFormat('en-US', options);
-  return value => f.format(parseDate(value));
-};
-const weekday = formatter({ weekday: 'long' });                                 // Wednesday
-const monthDay = formatter({ month: 'short', day: '2-digit' });                  // Dec 09
-const longDate = formatter({ month: 'short', day: '2-digit', year: 'numeric' }); // Dec 09, 2026
-const isoDay = value => { const d = parseDate(value); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
-const isoMinute = value => { const d = parseDate(value); return `${isoDay(d)} ${pad(d.getHours())}:${pad(d.getMinutes())}`; };
-const hour = value => pad(parseDate(value).getHours());                        // 07
+const weekday = (value, tz) => partsIn(value, tz).weekday;                    // Wednesday
+const hour = (value, tz) => partsIn(value, tz).hour;                          // 07
+const isoDay = (value, tz) => { const p = partsIn(value, tz); return `${p.year}-${p.month}-${p.day}`; };
+const isoMinute = (value, tz) => { const p = partsIn(value, tz); return `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}`; };
+const longDate = (value, tz) => formatter(tz, { month: 'short', day: '2-digit', year: 'numeric' }).format(new Date(value)); // Dec 09, 2026
 /** 12/09 03:04 pm */
-const updatedAt = value => {
-  const d = parseDate(value);
-  return `${pad(d.getMonth() + 1)}/${pad(d.getDate())} ${pad(d.getHours() % 12 || 12)}:${pad(d.getMinutes())} ${d.getHours() < 12 ? 'am' : 'pm'}`;
+const updatedAt = (value, tz) => {
+  const p = partsIn(value, tz), h = +p.hour;
+  return `${p.month}/${p.day} ${pad(h % 12 || 12)}:${p.minute} ${h < 12 ? 'am' : 'pm'}`;
 };
-/** Hour of the day (0-23) at a crag */
-const hourAt = (date, lat, long) =>
-  +new Intl.DateTimeFormat('en-US', { hour: 'numeric', hourCycle: 'h23', timeZone: tzlookup(lat, long) }).format(date);
-/** Time of day at a crag, like 7:21am */
-const clockAt = (date, lat, long) => {
-  const parts = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit', timeZone: tzlookup(lat, long) }).formatToParts(date);
-  const get = type => parts.find(part => part.type === type).value;
-  return `${get('hour')}:${get('minute')}${get('dayPeriod').toLowerCase()}`;
+/** Time of day, like 7:21am */
+const clock = (value, tz) => {
+  const p = partsIn(value, tz, { hour: 'numeric', minute: '2-digit' });
+  return `${p.hour}:${p.minute}${p.dayPeriod.toLowerCase()}`;
 };
-/** Whether a time falls on one of the seven calendar days starting with weekStart's day */
-const inWeek = (value, weekStart) => {
-  const start = parseDate(weekStart); start.setHours(0, 0, 0, 0);
-  const end = new Date(start); end.setDate(end.getDate() + 7);
-  const d = parseDate(value);
-  return d >= start && d < end;
+/** Whether a time falls on one of the seven days starting with weekStart's day */
+const inWeek = (value, weekStart, tz) => {
+  const start = isoDay(weekStart, tz);
+  const end = new Date(start); end.setUTCDate(end.getUTCDate() + 7);
+  const day = isoDay(value, tz);
+  return day >= start && day < end.toISOString().slice(0, 10);
 };
+// data-date attributes hold the crag's calendar day ("2026-12-09"); new Date() reads that as
+// UTC midnight, so format it in UTC to get the same day back.
+const dayName = ymd => formatter('UTC', { weekday: 'long' }).format(new Date(ymd));               // Wednesday
+const dayMonth = ymd => formatter('UTC', { month: 'short', day: '2-digit' }).format(new Date(ymd)); // Dec 09
 
 
 const days = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"];
@@ -174,7 +182,7 @@ function populateForecasts(crag, data = []) {
   forecasts.name = crag.name;
   forecasts.crag_index = crag.number;
   const updated = data.updateTime || data.generatedAt || data.updated;
-  forecasts.updated = updatedAt(updated);
+  forecasts.updated = updatedAt(updated, crag.timeZone);
   forecasts.periods = data.periods
     .reduce(function(a, b, i) {
       let day_icons = [];
@@ -188,9 +196,9 @@ function populateForecasts(crag, data = []) {
           arr.push(b);
           return arr;
         } else {
-          start_date = longDate(a.startTime);
-          a.name = weekday(a.startTime);
-          a.date = isoDay(a.startTime);
+          start_date = longDate(a.startTime, crag.timeZone);
+          a.name = weekday(a.startTime, crag.timeZone);
+          a.date = isoDay(a.startTime, crag.timeZone);
           a.night_temperature = b.temperature;
           a.night_shortForecast = b.shortForecast;
           a.icon_split = (day_icons.length-1 > 1) ? true: false;
@@ -222,9 +230,9 @@ function populateForecasts(crag, data = []) {
         day_icons = a[a.length-1].icon.substring(35,a[a.length-1].icon.length-12).split("/");
         if((!half_day && i % 2 === 0) || (half_day && i % 2 != 0)) {
           if(half_day && i === data.periods.length-1) {
-            end_date = longDate(b.endTime);
-            b.date = isoDay(b.startTime);
-            b.name = weekday(b.startTime);
+            end_date = longDate(b.endTime, crag.timeZone);
+            b.date = isoDay(b.startTime, crag.timeZone);
+            b.name = weekday(b.startTime, crag.timeZone);
             b.night_temperature = null;
             b.night_shortForecast = null;
             b.icon_split = (day_icons.length-1 > 1) ? true: false;
@@ -255,10 +263,10 @@ function populateForecasts(crag, data = []) {
           }
           return a;
         } else {
-          start_date = (start_date) ? start_date : longDate(b.startTime);
-          end_date = longDate(a[a.length-1].endTime);
-          a[a.length-1].date = isoDay(a[a.length-1].startTime);
-          a[a.length-1].name = weekday(a[a.length-1].startTime);
+          start_date = (start_date) ? start_date : longDate(b.startTime, crag.timeZone);
+          end_date = longDate(a[a.length-1].endTime, crag.timeZone);
+          a[a.length-1].date = isoDay(a[a.length-1].startTime, crag.timeZone);
+          a[a.length-1].name = weekday(a[a.length-1].startTime, crag.timeZone);
           a[a.length-1].night_temperature = b.temperature;
           a[a.length-1].night_shortForecast = b.shortForecast;
           a[a.length-1].icon_split = (day_icons.length-1 > 1) ? true: false;
@@ -301,16 +309,16 @@ function populateForecasts(crag, data = []) {
 
   document.querySelectorAll('#forecast-'+crag.number+' .forecast-day').forEach(day => {
     day.addEventListener("mouseenter", () => {
-      day.innerHTML = monthDay(day.dataset.date);
+      day.innerHTML = dayMonth(day.dataset.date);
     });
     day.addEventListener("mouseleave", () => {
-      day.innerHTML = weekday(day.dataset.date);
+      day.innerHTML = dayName(day.dataset.date);
     });
   });
 
   //TODO show error in UI
   if (eval('hourly_'+crag.office.replace(/\//g, '_').replace(/,/g, '_'))) {
-    populateHourlyForecasts(crag.number, forecasts.periods[0].startTime, eval('hourly_'+crag.office.replace(/\//g, '_').replace(/,/g, '_')));
+    populateHourlyForecasts(crag.number, crag.timeZone, forecasts.periods[0].startTime, eval('hourly_'+crag.office.replace(/\//g, '_').replace(/,/g, '_')));
   } else {
     console.warn('Hourly forecast not available for ' + crag.office)
   }
@@ -322,7 +330,7 @@ function populateForecasts(crag, data = []) {
  * @param {Time}   week_start_time
  * @param {Object} data
  */
-function populateHourlyForecasts(crag_index, week_start_time, data) {
+function populateHourlyForecasts(crag_index, timeZone, week_start_time, data) {
   let hourly = [];
   //TODO make pretty
   let arr = [];
@@ -337,8 +345,8 @@ function populateHourlyForecasts(crag_index, week_start_time, data) {
   const lat = data.geometry.coordinates[0][0][1];
   const long = data.geometry.coordinates[0][0][0];
   let times = SunCalc.getTimes(new Date(), lat, long);
-  const sunrise = hourAt(times.sunrise, lat, long);
-  const sunset = hourAt(times.sunset, lat, long);
+  const sunrise = +hour(times.sunrise, timeZone);
+  const sunset = +hour(times.sunset, timeZone);
   let svgTime = '';
 
   hourly.days = data.properties.periods
@@ -352,26 +360,26 @@ function populateHourlyForecasts(crag_index, week_start_time, data) {
         delete a.name;
         delete a.endTime;
         delete a.temperatureTrend;
-        a.hour = hour(a.startTime);
+        a.hour = hour(a.startTime, timeZone);
         a.isDaytime = (+a.hour < sunrise || +a.hour > sunset) ? false : true;
         svgTime = (a.isDaytime) ? 'day' : 'night';
         a.svg = iconToSVG(svgTime, left_icons[1].split(",")[0]);
         a.border_class = (new RegExp(precipitation.join("|")).test(a.svg)) ? 'tw-border-yellow' : 'tw-border-green';
-        if(inWeek(a.startTime, week_start_time)) {
-          arr[days.indexOf(weekday(a.startTime).toLowerCase())].push(a);
+        if(inWeek(a.startTime, week_start_time, timeZone)) {
+          arr[days.indexOf(weekday(a.startTime, timeZone).toLowerCase())].push(a);
         }
         delete b.number;
         delete b.detailedForecast;
         delete b.name;
         delete b.endTime;
         delete b.temperatureTrend;
-        b.hour = hour(b.startTime);
+        b.hour = hour(b.startTime, timeZone);
         b.isDaytime = (+b.hour < sunrise || +b.hour > sunset) ? false : true;
         svgTime = (b.isDaytime) ? 'day' : 'night';
         b.svg = iconToSVG(svgTime, right_icons[1].split(",")[0]);
         b.border_class = (new RegExp(precipitation.join("|")).test(b.svg)) ? 'tw-border-yellow' : 'tw-border-green';
-        if(inWeek(b.startTime, week_start_time)) {
-          arr[days.indexOf(weekday(b.startTime).toLowerCase())].push(b);
+        if(inWeek(b.startTime, week_start_time, timeZone)) {
+          arr[days.indexOf(weekday(b.startTime, timeZone).toLowerCase())].push(b);
         }
         return arr;
       } else {
@@ -380,13 +388,13 @@ function populateHourlyForecasts(crag_index, week_start_time, data) {
         delete b.name;
         delete b.endTime;
         delete b.temperatureTrend;
-        b.hour = hour(b.startTime);
+        b.hour = hour(b.startTime, timeZone);
         b.isDaytime = (+b.hour < sunrise || +b.hour > sunset) ? false : true;
         svgTime = (b.isDaytime) ? 'day' : 'night';
         b.svg = iconToSVG(svgTime, right_icons[1].split(",")[0]);
         b.border_class = (new RegExp(precipitation.join("|")).test(b.svg)) ? 'tw-border-yellow' : 'tw-border-green';
-        if(inWeek(b.startTime, week_start_time)) {
-          a[days.indexOf(weekday(b.startTime).toLowerCase())].push(b);
+        if(inWeek(b.startTime, week_start_time, timeZone)) {
+          a[days.indexOf(weekday(b.startTime, timeZone).toLowerCase())].push(b);
         }
         return a;
       }
@@ -400,7 +408,7 @@ function populateHourlyForecasts(crag_index, week_start_time, data) {
       const last_hour = +value[value.length-1].hour;
       const first_hour = +value[0].hour;
       if(first_hour > 0) {
-        for (let i=first_hour-1; i > 0; i--) {
+        for (let i=first_hour-1; i >= 0; i--) {
           let isDaytime = (i < sunrise || i > sunset) ? false : true;
           let svg = (i < sunrise || i > sunset) ? 'night_na' : 'day_na';
           value.unshift({
@@ -455,8 +463,8 @@ function populateObservations(crag, data = []) {
   observations.curr_humidity = (props.relativeHumidity?.value) ? props.relativeHumidity.value.toFixed(0) : null;
 
   let times = SunCalc.getTimes(new Date(), crag.coordinates[1], crag.coordinates[0]);
-  observations.sunrise = clockAt(times.sunrise, crag.coordinates[1], crag.coordinates[0]);
-  observations.sunset = clockAt(times.sunset, crag.coordinates[1], crag.coordinates[0]);
+  observations.sunrise = clock(times.sunrise, crag.timeZone);
+  observations.sunset = clock(times.sunset, crag.timeZone);
 
   const recent = data.filter(
     period => new Date(period.properties.timestamp) >= new Date(data[0].properties.timestamp) - 2 * 24 * 60 * 60 * 1000
@@ -487,7 +495,7 @@ function populateObservations(crag, data = []) {
     .sort((a, b) => b[0] - a[0])
     .map(([key, precip]) => ({
       'precip': precip,
-      'date': isoMinute(key)
+      'date': isoMinute(key, crag.timeZone)
     }));
   const total_inches = precips.reduce((sum, p) => sum + p.precip, 0);
 
@@ -671,7 +679,12 @@ if (document.body.contains(weather_section)) {
     .filter(key => key.startsWith('crag-') || key === 'region-selector')
     .forEach(key => localStorage.removeItem(key));
 
-  crags_config.forEach((crag, i) => populate({ ...crag, number: i, slug: slugify(crag.name) }));
+  crags_config.forEach((crag, i) => populate({
+    ...crag,
+    number: i,
+    slug: slugify(crag.name),
+    timeZone: tzlookup(crag.coordinates[1], crag.coordinates[0])
+  }));
 
   // picking a metro goes straight to its page; a state change lists its metros
   // under a "Select metro" placeholder and waits for a pick
@@ -699,7 +712,7 @@ weather_section?.addEventListener("click", function(event) {
   if (!dayEl) return;
   const crag_index = dayEl.dataset.crag;
   const day_index = dayEl.dataset.day;
-  const date = weekday(dayEl.dataset.date).toLowerCase();
+  const date = dayName(dayEl.dataset.date).toLowerCase();
   const is_active = (dayEl.dataset.active == 'true');
 
   let hourly_forecast = (window.outerWidth > 480) ?
