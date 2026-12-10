@@ -1,6 +1,5 @@
 import * as d3 from 'd3';
 import moment from 'moment-timezone';
-import u from 'umbrellajs';
 import { getJSON } from './modules/utils/http.js';
 
 var SunCalc = require('suncalc');
@@ -29,7 +28,7 @@ const citySel = document.getElementById("citySel");
  */
 function getCrags(location) {
   crags = [];
-  u('#menu .menu-item').remove();
+  document.querySelectorAll('#menu .menu-item').forEach(el => el.remove());
   while (weather_section.firstChild) {
     weather_section.removeChild(weather_section.firstChild);
   }
@@ -343,11 +342,13 @@ function populateForecasts(crag, data = []) {
   document.getElementById("forecast-end-"+crag.number).innerHTML = end_date;
   document.getElementById("forecast-"+crag.number).innerHTML = template_weather_forecasts(forecasts);
 
-  u('#forecast-'+crag.number+' .forecast-day').on( "mouseenter", function(el) {
-    el.srcElement.innerHTML = moment(el.srcElement.dataset.date).format('MMM DD');
-  });
-  u('#forecast-'+crag.number+' .forecast-day').on( "mouseleave", function(el) {
-    el.srcElement.innerHTML = moment(el.srcElement.dataset.date).format('dddd');
+  document.querySelectorAll('#forecast-'+crag.number+' .forecast-day').forEach(day => {
+    day.addEventListener("mouseenter", () => {
+      day.innerHTML = moment(day.dataset.date).format('MMM DD');
+    });
+    day.addEventListener("mouseleave", () => {
+      day.innerHTML = moment(day.dataset.date).format('dddd');
+    });
   });
 
   //TODO show error in UI
@@ -682,27 +683,27 @@ function graph_precip(crag_index, data) {
  * @param {Boolean} show
  */
 function setDayBorders(crag_index, show) {
-  u('#forecast-'+crag_index+' .forecast-day').each(function(el) {
+  document.querySelectorAll('#forecast-'+crag_index+' .forecast-day').forEach(el => {
     if (!el.dataset.border) return;
     el.classList.toggle(el.dataset.border, show);
   });
 }
 
 function normalizePage() {
-  u('.hourly-forecast').each(function(el){
+  document.querySelectorAll('.hourly-forecast').forEach(el => {
     el.classList.remove('tw-flex');
     el.classList.add('tw-hidden');
   });
-  u('.forecast-day').each(function(el){
+  document.querySelectorAll('.forecast-day').forEach(el => {
     el.dataset.active = false;
     el.classList.remove('tw-bg-light-gray');
     if (el.dataset.border) el.classList.add(el.dataset.border);
   });
-  u('.daytime').each(function(el){
+  document.querySelectorAll('.daytime').forEach(el => {
     el.classList.remove('tw-bg-near-white');
     el.classList.add('tw-bg-white');
   });
-  u('.nighttime').each(function(el){
+  document.querySelectorAll('.nighttime').forEach(el => {
     el.classList.remove('tw-bg-gray');
     el.classList.add('tw-bg-mid-gray');
   });
@@ -745,11 +746,14 @@ if (document.body.contains(weather_section)) {
 }
 
 // load the hourly forecast for a particular day
-u('[id^=forecast-]').on("click", ".forecast-day", function(el) {
-  const crag_index = el.srcElement.dataset.crag;
-  const day_index = el.srcElement.dataset.day;
-  const date = moment(el.srcElement.dataset.date).format('dddd').toLowerCase();
-  const is_active = (el.srcElement.dataset.active == 'true');
+// (one listener on #weather, so crags re-added later get it too)
+weather_section?.addEventListener("click", function(event) {
+  const dayEl = event.target.closest('.forecast-day');
+  if (!dayEl) return;
+  const crag_index = dayEl.dataset.crag;
+  const day_index = dayEl.dataset.day;
+  const date = moment(dayEl.dataset.date).format('dddd').toLowerCase();
+  const is_active = (dayEl.dataset.active == 'true');
 
   let hourly_forecast = (window.outerWidth > 480) ?
     document.getElementById('hourly-forecast-'+crag_index) :
@@ -759,32 +763,32 @@ u('[id^=forecast-]').on("click", ".forecast-day", function(el) {
   if(is_active) {
     hourly_forecast.classList.remove('tw-flex');
     hourly_forecast.classList.add('tw-hidden');
-    u(el.srcElement).removeClass('tw-bg-light-gray');
-    el.srcElement.dataset.active = false;
+    dayEl.classList.remove('tw-bg-light-gray');
+    dayEl.dataset.active = false;
     setDayBorders(crag_index, true);
     daytime.classList.add('tw-bg-white');
     daytime.classList.remove('tw-bg-near-white');
     nighttime.classList.add('tw-bg-mid-gray');
     nighttime.classList.remove('tw-bg-gray');
   } else {
-    u('#forecast-'+crag_index+' .forecast-day').each(function(el) {
+    document.querySelectorAll('#forecast-'+crag_index+' .forecast-day').forEach(el => {
       el.dataset.active = false;
-      u(el).removeClass('tw-bg-light-gray');
+      el.classList.remove('tw-bg-light-gray');
     });
-    u(el.srcElement).addClass('tw-bg-light-gray');
-    el.srcElement.dataset.active = true;
+    dayEl.classList.add('tw-bg-light-gray');
+    dayEl.dataset.active = true;
     setDayBorders(crag_index, false);
     hourly_forecast.classList.remove('tw-hidden');
     hourly_forecast.classList.add('tw-flex');
-    u('#forecast-'+crag_index+' .daytime').each(function(el) {
-      u(el).removeClass('tw-bg-near-white');
-      u(el).addClass('tw-bg-white');
+    document.querySelectorAll('#forecast-'+crag_index+' .daytime').forEach(el => {
+      el.classList.remove('tw-bg-near-white');
+      el.classList.add('tw-bg-white');
     });
     daytime.classList.remove('tw-bg-white');
     daytime.classList.add('tw-bg-near-white');
-    u('#forecast-'+crag_index+' .nighttime').each(function(el) {
-      u(el).removeClass('tw-bg-gray');
-      u(el).addClass('tw-bg-mid-gray');
+    document.querySelectorAll('#forecast-'+crag_index+' .nighttime').forEach(el => {
+      el.classList.remove('tw-bg-gray');
+      el.classList.add('tw-bg-mid-gray');
     });
     nighttime.classList.remove('tw-bg-mid-gray');
     nighttime.classList.add('tw-bg-gray');
@@ -796,9 +800,11 @@ u('[id^=forecast-]').on("click", ".forecast-day", function(el) {
 
 
 // delete crag from localStorage and from weather section
-u('.crag-delete').on( "click", function(el) {
-  const crag_index = el.srcElement.dataset.crag;
-  const crag_name = el.srcElement.dataset.name;
+document.getElementById("menu")?.addEventListener("click", function(event) {
+  const target = event.target.closest('.crag-delete');
+  if (!target) return;
+  const crag_index = target.dataset.crag;
+  const crag_name = target.dataset.name;
   const remove = window.confirm("Are you sure you want to remove " + crag_name + "?");
 
   if(remove) {
@@ -810,10 +816,12 @@ u('.crag-delete').on( "click", function(el) {
 });
 
 // change active status
-u('.crag-status').on( "click", function(el) {
-  const crag_index = el.srcElement.dataset.crag;
-  const crag_active = el.srcElement.dataset.active;
-  const crag_slug = el.srcElement.dataset.slug;
+document.getElementById("menu")?.addEventListener("click", function(event) {
+  const target = event.target.closest('.crag-status');
+  if (!target) return;
+  const crag_index = target.dataset.crag;
+  const crag_active = target.dataset.active;
+  const crag_slug = target.dataset.slug;
   const crag = JSON.parse(localStorage.getItem("crag-"+crag_slug));
   crag.number = +crag_index;
   const crags = [];
@@ -840,38 +848,38 @@ u('.crag-status').on( "click", function(el) {
       populate(crags, false);
     } else {
       let active_crags = [];
-      u(".crag-weather").each(function(el) {
-        active_crags.push(+el.srcElement.dataset.crag);
+      document.querySelectorAll(".crag-weather").forEach(el => {
+        active_crags.push(+el.dataset.crag);
       });
       active_crags.push(crag.number);
-      active_crags.sort();
+      active_crags.sort((a, b) => a - b);
       populate(crags, false, "crag-"+(active_crags[active_crags.indexOf(crag.number)+1]), 'beforebegin');
     }
   }
 });
 
-u("#settings-toggle").on( "click", function() {
-  if(u("#settings").hasClass('open')) {
-    u("#settings").removeClass('open');
-    const toggled_text = u("#settings-toggle").text().replace("Hide", "Show");
-    u("#settings-toggle").text(toggled_text);
-    document.getElementById("settings").style.display = "none";
+document.getElementById("settings-toggle")?.addEventListener("click", function() {
+  const settings = document.getElementById("settings");
+  if (settings.classList.contains('open')) {
+    settings.classList.remove('open');
+    this.textContent = this.textContent.replace("Hide", "Show");
+    settings.style.display = "none";
   } else {
-    u("#settings").addClass('open');
-    const toggled_text = u("#settings-toggle").text().replace("Show", "Hide");
-    u("#settings-toggle").text(toggled_text);
-    document.getElementById("settings").style.display = "block";
+    settings.classList.add('open');
+    this.textContent = this.textContent.replace("Show", "Hide");
+    settings.style.display = "block";
   }
 });
 
-u("#issues-toggle").on( "click", function() {
-  if(u("#issues").hasClass('open')) {
-    u("#issues").removeClass('open');
-    u("#issues-toggle").text('Show Known Issues');
-    document.getElementById("issues").innerHTML = "";
+document.getElementById("issues-toggle")?.addEventListener("click", function() {
+  const issues = document.getElementById("issues");
+  if (issues.classList.contains('open')) {
+    issues.classList.remove('open');
+    this.textContent = 'Show Known Issues';
+    issues.innerHTML = "";
   } else {
-    u("#issues").addClass('open');
-    u("#issues-toggle").text('Hide Known Issues');
+    issues.classList.add('open');
+    this.textContent = 'Hide Known Issues';
     getIssues();
   }
 });
