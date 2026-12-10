@@ -1,5 +1,5 @@
-import { getJSON } from './modules/utils/http.js';
-import { parseDate } from './modules/utils/time.js';
+import { getJSON } from './modules/utils/http.ts';
+import { parseDate } from './modules/utils/time.ts';
 
 import report_template from './templates/avalanche_report.js';
 import resources_template from './templates/resources-simple.js';

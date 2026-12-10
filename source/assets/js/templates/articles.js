@@ -1,4 +1,4 @@
-import { html } from '../modules/utils/html.js';
+import { html } from '../modules/utils/html.ts';
 
 /**
  * Blog and trip archives: a heading per year or category, each with dated links.

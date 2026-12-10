@@ -1,4 +1,4 @@
-import { getJSON } from './modules/utils/http.js';
+import { getJSON } from './modules/utils/http.ts';
 
 const indexSel = document.getElementById("indexSel");
 const zoneSel = document.getElementById("zoneSel");

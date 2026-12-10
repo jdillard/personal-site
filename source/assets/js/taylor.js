@@ -6,7 +6,7 @@
  * related to the application.
  */
 
-import { getJSON } from './modules/utils/http.js';
+import { getJSON } from './modules/utils/http.ts';
 import template_tide_predictions from './templates/taylor_tides.js';
 
 // Max tide height (ft, MLLW) that keeps the slackline dry

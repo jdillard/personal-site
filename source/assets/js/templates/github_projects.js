@@ -1,4 +1,4 @@
-import { html } from '../modules/utils/html.js';
+import { html } from '../modules/utils/html.ts';
 
 /**
  * Home page GitHub projects list.

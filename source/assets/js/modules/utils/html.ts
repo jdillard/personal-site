@@ -9,33 +9,38 @@
  * null, undefined and false render as nothing, so `${cond && html`...`}` works.
  */
 
-const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const ESCAPES: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 
 /** Escape text for use in HTML content or a quoted attribute. */
-export function escapeHtml(value) {
+export function escapeHtml(value: unknown): string {
   return String(value).replace(/[&<>"']/g, char => ESCAPES[char]);
 }
 
 /** A string that is already safe HTML. Only html`` and raw() create these. */
-class SafeHtml {
-  constructor(value) {
+export class SafeHtml {
+  readonly value: string;
+
+  constructor(value: string) {
     this.value = value;
   }
 
-  toString() {
+  toString(): string {
     return this.value;
   }
 }
+
+/** Anything html`` accepts in a `${}`: text and numbers are escaped, SafeHtml is inserted as-is. */
+export type HtmlValue = SafeHtml | string | number | boolean | null | undefined | readonly HtmlValue[];
 
 /**
  * Mark a string as trusted HTML so html`` inserts it unescaped.
  * Only use this for markup you built yourself, with any outside text already escaped.
  */
-export function raw(value) {
+export function raw(value: string | null | undefined): SafeHtml {
   return new SafeHtml(value == null ? '' : String(value));
 }
 
-function render(value) {
+function render(value: HtmlValue): string {
   if (value == null || value === false) return '';
   if (value instanceof SafeHtml) return value.value;
   if (Array.isArray(value)) return value.map(render).join('');
@@ -43,7 +48,7 @@ function render(value) {
 }
 
 /** Tagged template: escapes interpolated values and returns SafeHtml (usable with innerHTML). */
-export function html(strings, ...values) {
+export function html(strings: TemplateStringsArray, ...values: HtmlValue[]): SafeHtml {
   let out = strings[0];
   values.forEach((value, i) => {
     out += render(value) + strings[i + 1];

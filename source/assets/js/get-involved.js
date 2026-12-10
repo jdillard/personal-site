@@ -1,4 +1,4 @@
-import { getJSON } from './modules/utils/http.js';
+import { getJSON } from './modules/utils/http.ts';
 
 import template from './templates/resources.js';
 

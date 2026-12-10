@@ -1,4 +1,4 @@
-import { html } from '../modules/utils/html.js';
+import { html } from '../modules/utils/html.ts';
 
 const SIZE = 'ns:tw-text-sm tw-text-xl tw-px-1 tw-pt-2 tw-pb-0 tw-leading-normal tw-flex tw-flex-col';
 

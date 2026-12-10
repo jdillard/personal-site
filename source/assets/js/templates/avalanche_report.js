@@ -1,4 +1,4 @@
-import { html } from '../modules/utils/html.js';
+import { html } from '../modules/utils/html.ts';
 
 const RULE = html`<hr class="ns:tw-max-w-lg tw-max-w-64 tw-my-0 tw-border-0 tw-border-t-2 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">`;
 const BOX_CLASS = 'tw-p-4 tw-text-center tw-max-w-lg tw-mx-auto tw-border tw-border-solid tw-border-light-gray tw-text-black/70 tw-bg-near-white tw-shadow-5';

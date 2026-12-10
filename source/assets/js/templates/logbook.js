@@ -1,4 +1,4 @@
-import { html } from '../modules/utils/html.js';
+import { html } from '../modules/utils/html.ts';
 
 const CELL = 'ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1';
 const HEAD = `tw-text-left tw-uppercase tw-font-semibold ${CELL}`;

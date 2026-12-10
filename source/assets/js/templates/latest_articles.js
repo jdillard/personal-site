@@ -1,4 +1,4 @@
-import { html } from '../modules/utils/html.js';
+import { html } from '../modules/utils/html.ts';
 
 const CARD_SHADOW = 'tw-shadow-[4px_4px_8px_0_rgba(0,0,0,0.2)]';
 

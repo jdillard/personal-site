@@ -1,4 +1,4 @@
-import { html } from '../modules/utils/html.js';
+import { html } from '../modules/utils/html.ts';
 
 /** One day: weekday and date on the left, its dry low-tide windows on the right. */
 const day = ({ weekday, date, lowtides }) => html`

@@ -1,4 +1,4 @@
-import { html, raw } from '../modules/utils/html.js';
+import { html, raw } from '../modules/utils/html.ts';
 
 /**
  * Home page GitHub activity feed, grouped by day.

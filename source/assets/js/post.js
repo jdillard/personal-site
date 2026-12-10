@@ -1,6 +1,6 @@
 import tippy from 'tippy.js';
-import { getJSON } from './modules/utils/http.js';
-import { parseDate } from './modules/utils/time.js';
+import { getJSON } from './modules/utils/http.ts';
+import { parseDate } from './modules/utils/time.ts';
 
 import articles_template from './templates/recent_articles.js';
 

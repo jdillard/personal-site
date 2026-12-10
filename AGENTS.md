@@ -32,6 +32,9 @@ Keep replies concise.
   (or `build-crags.yml`, `build-sphinx.yml`).
 - CSS/JS: run `npm start` alongside `rake serve` for live preview, then
   `npm run build` before committing the built assets.
+- JS is moving to TypeScript (`source/assets/js`, strict `tsconfig.json`);
+  run `npm run typecheck` after changes. Import `.ts` files with the `.ts`
+  extension.
 
 ## Mockups
 

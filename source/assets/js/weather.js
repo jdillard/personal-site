@@ -1,7 +1,7 @@
 import * as d3 from 'd3';
-import { getJSON } from './modules/utils/http.js';
-import { parseDate, timeSince } from './modules/utils/time.js';
-import { html } from './modules/utils/html.js';
+import { getJSON } from './modules/utils/http.ts';
+import { parseDate, timeSince } from './modules/utils/time.ts';
+import { html } from './modules/utils/html.ts';
 
 import SunCalc from 'suncalc';
 import tzlookup from 'tz-lookup';

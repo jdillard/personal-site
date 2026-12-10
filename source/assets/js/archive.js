@@ -1,5 +1,5 @@
-import { getJSON } from './modules/utils/http.js';
-import { formatShortDate, parseDate } from './modules/utils/time.js';
+import { getJSON } from './modules/utils/http.ts';
+import { formatShortDate, parseDate } from './modules/utils/time.ts';
 
 import template from './templates/articles.js';
 

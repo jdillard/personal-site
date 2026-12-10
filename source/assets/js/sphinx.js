@@ -1,4 +1,4 @@
-import { getJSON } from './modules/utils/http.js';
+import { getJSON } from './modules/utils/http.ts';
 import { human } from './sphinx-format';
 
 // /sphinx/packages explorer: the page ships with the top packages rendered; this loads

@@ -1,7 +1,7 @@
 /**
  * Articles section module
  */
-import { getJSON } from './utils/http.js';
+import { getJSON } from './utils/http.ts';
 
 import template from '../templates/latest_articles.js';
 

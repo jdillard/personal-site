@@ -1,4 +1,4 @@
-import { getJSON } from './modules/utils/http.js';
+import { getJSON } from './modules/utils/http.ts';
 
 // /sphinx/stats: draws its charts from sphinx.json. d3 is a separate chunk, loaded only for them.
 if (document.querySelector(".sphinx-chart")) {

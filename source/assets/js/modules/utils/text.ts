@@ -4,11 +4,10 @@
 
 /**
  * Trim text to whole words within `limit` characters, adding "…" if anything was cut.
- * @param {string} text
- * @param {number} limit - maximum length before the ellipsis
- * @returns {string}
+ * Anything that isn't a string (e.g. a missing field) gives "".
+ * @param limit maximum length before the ellipsis
  */
-export function limitChars(text, limit) {
+export function limitChars(text: string | null | undefined, limit: number): string {
   if (typeof text !== 'string') return '';
 
   let result = '';

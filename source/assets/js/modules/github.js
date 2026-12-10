@@ -1,10 +1,10 @@
 /**
  * GitHub section module
  */
-import { getJSON } from './utils/http.js';
-import { toggleActiveNav, setupNavListeners } from './utils/nav.js';
-import { formatShortDate, timeSince } from './utils/time.js';
-import { escapeHtml } from './utils/html.js';
+import { getJSON } from './utils/http.ts';
+import { toggleActiveNav, setupNavListeners } from './utils/nav.ts';
+import { formatShortDate, timeSince } from './utils/time.ts';
+import { escapeHtml } from './utils/html.ts';
 import templateActivity from '../templates/github_activity.js';
 import templateProjects from '../templates/github_projects.js';
 

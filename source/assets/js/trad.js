@@ -1,5 +1,5 @@
 import * as d3 from 'd3';
-import { getJSON } from './modules/utils/http.js';
+import { getJSON } from './modules/utils/http.ts';
 
 // currently selected piece, persisted across resize rebuilds
 let selectedKey = null;

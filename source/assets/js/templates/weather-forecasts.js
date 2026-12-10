@@ -1,4 +1,4 @@
-import { html, raw } from '../modules/utils/html.js';
+import { html, raw } from '../modules/utils/html.ts';
 
 const ICON = 'tw-w-16 tw-top-0 tw-left-0';
 

@@ -1,4 +1,4 @@
-import { html } from '../modules/utils/html.js';
+import { html } from '../modules/utils/html.ts';
 
 /**
  * Empty shell for one crag's weather; weather.js fills in observations, precipitation and forecasts by id.
