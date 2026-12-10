@@ -1,8 +1,8 @@
 import { getJSON } from './modules/utils/http.js';
 
-const report_template = require("./templates/avalanche_report.hbs");
-const resources_template = require("./templates/resources-simple.hbs");
-const trips_template = require("./templates/recent_trips.hbs");
+import report_template from './templates/avalanche_report.js';
+import resources_template from './templates/resources-simple.js';
+import trips_template from './templates/recent_trips.js';
 
 /* parallax on blog posts with cover image */
 const parallaxImage = document.getElementById('ParallaxImage');

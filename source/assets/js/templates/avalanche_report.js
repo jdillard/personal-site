@@ -1,0 +1,57 @@
+import { html } from '../modules/utils/html.js';
+
+const RULE = html`<hr class="ns:tw-max-w-lg tw-max-w-64 tw-my-0 tw-border-0 tw-border-t-2 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">`;
+const BOX_CLASS = 'tw-p-4 tw-text-center tw-max-w-lg tw-mx-auto tw-border tw-border-solid tw-border-light-gray tw-text-black/70 tw-bg-near-white tw-shadow-5';
+const CELL_CLASS = 'tw-border-4 tw-border-solid tw-border-white';
+
+// one table row per elevation band, keyed by the field prefix in each day's danger data
+const BANDS = [
+  { label: 'Above Treeline', key: 'upper', rowClass: 'tw-bg-near-white' },
+  { label: 'Near Treeline', key: 'middle', rowClass: 'tw-bg-light-gray' },
+  { label: 'Below Treeline', key: 'lower', rowClass: 'tw-bg-moon-gray' }
+];
+
+/** Shown off-season and once the forecast has expired: just a pointer to the avalanche map. */
+const mapLink = mapUrl => html`
+${RULE}
+<div class="tw-mt-4 tw-mb-8 ${BOX_CLASS}">
+  <p class="tw-mt-2 tw-mb-2 tw-text-sm">See the <a class="tw-text-light-red" href="${mapUrl}">avalanche map</a> for zones, forecasts, and CalTopo layers.</p>
+</div>`;
+
+/**
+ * Avalanche forecast on a trip report: danger by elevation band for each day.
+ * @param {{map_url: string, data: {offSeason: boolean, expired?: boolean, url: string, name: string, published: string, expires: string,
+ *   danger: {short_day: string, valid_day: string, upper_name: string, upper_num: number, middle_name: string, middle_num: number, lower_name: string, lower_num: number}[]}}} props
+ */
+export default function avalancheReport({ map_url, data }) {
+  // the Handlebars version used a loose `==` (ifEquals), so a missing offSeason also counts as off-season
+  if (data.offSeason != false || data.expired) {
+    return mapLink(map_url);
+  }
+
+  return html`
+${RULE}<div class="tw-mt-4 tw-mb-8 tw-font-bold ns:tw-text-2xl tw-text-center tw-text-xl tw-text-black/70">Avalanche Danger <a href="${data.url}"><img style="width: 15px;" src="/assets/images/svg/info-icon.svg"/></a></div>
+<table class="ns:tw-text-base tw-text-sm tw-border-collapse tw-border-spacing-0 tw-text-black/70 ns:tw-w-4/5 tw-mx-auto">
+  <thead class="tw-text-center">
+    <tr>
+      <td></td>
+      ${data.danger.map(day => html`<td><span class="ns:tw-hidden">${day.short_day}</span><span class="tw-hidden ns:tw-inline">${day.valid_day}</span></td>`)}
+    </tr>
+  </thead>
+  <tbody>
+    ${BANDS.map(band => html`
+    <tr class="${band.rowClass}">
+      <td class="tw-font-bold ${CELL_CLASS} tw-py-4 tw-px-2 tw-text-center">${band.label}</td>
+      ${data.danger.map(day => html`
+      <td class="tw-text-center ${CELL_CLASS} tw-py-4 tw-px-1 ns:tw-px-4">
+        <span class="tw-block">${day[band.key + '_name']}</span>
+        <a href="${data.url}"><img class="tw-align-middle tw-w-12 ns:tw-w-auto" src="/assets/images/svg/avalanche-ratings/NAPADS_${day[band.key + '_num']}.svg" /></a>
+      </td>`)}
+    </tr>`)}
+  </tbody>
+</table>
+<p class="tw-text-black/70 tw-text-sm tw-text-center tw-leading-normal"><span class="tw-block ns:tw-inline"><strong>Issued:</strong> ${data.published}</span> <span class="tw-block ns:tw-inline"><strong>Expires:</strong> ${data.expires}</span> <span class="tw-block ns:tw-inline"><strong>Provided By:</strong> <a class="tw-no-underline fancy-link tw-relative tw-text-light-red hover:tw-text-light-red focus-visible:tw-text-light-red" href="${data.url}">${data.name}</a></span></p>
+<div class="${BOX_CLASS} tw-mt-8">
+  <a href="${map_url}" class="tw-font-bold tw-text-mid-gray">View CalTopo Avalanche Layers</a>
+</div>`;
+}

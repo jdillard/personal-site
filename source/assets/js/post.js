@@ -1,7 +1,7 @@
 import tippy from 'tippy.js';
 import { getJSON } from './modules/utils/http.js';
 
-const articles_template = require("./templates/recent_articles.hbs");
+import articles_template from './templates/recent_articles.js';
 
 /* parallax on blog posts with cover image */
 var parallaxImage = document.getElementById('ParallaxImage');

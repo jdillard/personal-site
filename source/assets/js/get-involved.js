@@ -1,6 +1,6 @@
 import { getJSON } from './modules/utils/http.js';
 
-const template = require("./templates/resources.hbs");
+import template from './templates/resources.js';
 
 let articles = {};
 const categories = [];
