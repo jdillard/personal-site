@@ -16,21 +16,13 @@ precipitation-focused reports of current, past, and forecasted climbing weather 
 from <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" target="_blank" href="https://www.weather.gov/documentation/services-web-api">weather.gov</a>.
 </section>
 
-<p id="settings-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red tw-text-black/70 tw-cursor-pointer">Show Settings</p>
+<p id="settings-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red tw-text-black/70 tw-cursor-pointer">Show Instructions</p>
 <section id="settings" class="tw-overflow-hidden" style="display:none;">
     <div class="tw-my-2 tw-px-2 tw-mx-auto">
-        <div id="menu" class="tw-float-none ns:tw-float-left l:tw-w-1/2 tw-w-full tw-py-2 l:tw-pr-8">
-            <div class="tw-text-xs tw-text-center tw-font-bold">Select Defaults:</div>
-        </div>
-        <div class="tw-float-none tw-text-sm tw-text-center ns:tw-float-left l:tw-w-1/2 tw-w-full tw-py-2">
-            <span class="tw-text-xs tw-font-bold">Instructions:</span>
-            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Show/hide crags</strong> by clicking on their name to the left; green mean shown and gray means hidden.</p>
-            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+        <div class="tw-float-none tw-text-sm tw-text-center tw-py-2">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Show/hide hourly forecasts</strong> by clicking the desired day.</p>
             <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Current and Past conditions</strong> are measured by the nearest weather station. <strong>Forecast conditions</strong> are calculated and polled separately.</p>
-            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
-            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Having issues?</strong> Try <a id="clear-cache" class="tw-no-underline tw-relative fancy-link tw-text-light-red hover:tw-text-light-red focus-visible:tw-text-light-red" href="#">clearing the local cache</a>.</p>
         </div>
     </div>
       <hr class="tw-clear-both tw-max-w-64 tw-mb-4 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">

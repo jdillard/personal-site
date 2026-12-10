@@ -23,8 +23,6 @@ precipitation-focused reports of current, past, and forecasted climbing weather 
             <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Current and Past conditions</strong> are measured by the nearest weather station. <strong>Forecast conditions</strong> are calculated and polled separately.</p>
             <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
-            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Having issues?</strong> Try <a id="clear-cache" class="tw-no-underline tw-relative fancy-link tw-text-light-red hover:tw-text-light-red focus-visible:tw-text-light-red" href="#">clearing the local cache</a>.</p>
-            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
             <p class="tw-max-w-measure tw-leading-normal tw-mx-auto">Weather data sourced from <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" target="_blank" href="https://www.weather.gov/documentation/services-web-api">weather.gov</a>.</p>
         </div>
     </div>

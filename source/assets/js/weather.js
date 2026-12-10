@@ -16,35 +16,11 @@ import template_weather_hourly from './templates/weather-hourly.js';
 
 const weather_section = document.getElementById("weather");
 
-let crags = [];
-let storage_keys = Object.keys(localStorage).filter(word => word.startsWith("crag-"));
+// hourly forecasts per crag, keyed by crag number, for the day click handler
+const hourlyByCrag = {};
 
 const stateSel = document.getElementById("stateSel");
 const citySel = document.getElementById("citySel");
-
-/**
- * Get list of active crags
- * @param {String} location
- */
-function getCrags(location) {
-  crags = [];
-  document.querySelectorAll('#menu .menu-item').forEach(el => el.remove());
-  while (weather_section.firstChild) {
-    weather_section.removeChild(weather_section.firstChild);
-  }
-  for(let key in localStorage) {
-    localStorage.removeItem(key);
-  }
-
-  localStorage.setItem('region-selector', location);
-  for (let c in crags_config) {
-    crags_config[c].active = true;
-    localStorage.setItem("crag-"+slugify(crags_config[c].name), JSON.stringify(crags_config[c]));
-    crags.push(crags_config[c]);
-  }
-  storage_keys = Object.keys(localStorage).filter(word => word.startsWith("crag-"));
-  populate(crags);
-}
 
 function getIssues() {
   getJSON('https://api.github.com/repos/jdillard/personal-site/issues?labels=crags&state=open')
@@ -60,51 +36,24 @@ function getIssues() {
 }
 
 
+
 /**
- * Populates forecast and observations for each crag in array
- * @param {Array}   crags
- * @param {Boolean} menu
- * @param {String}  element
- * @param {String}  adjacent
+ * Adds a crag's empty layout, then fills in its observations and forecasts
+ * @param {Object} crag  one entry of crags_config, plus number and slug
  */
-function populate(crags, menu = true, element = 'weather', adjacent = 'beforeend') {
-  let temp_html = '';
-  for (let c in crags) {
-    crags[c].number = (crags[c].number) ? crags[c].number : c;
-    crags[c].slug = slugify(crags[c].name);
+function populate(crag) {
+  weather_section.insertAdjacentHTML('beforeend', template_crag_boilerplate(crag));
 
-    // populate top menu
-    //TODO only run on page load?
-    if(menu && document.getElementById("menu")) {
-      let status_class = (crags[c].active) ? 'tw-border-green' : 'tw-border-mid-gray';
-      temp_html = '<div id="menu-item-'+crags[c].number+'" class="menu-item tw-text-xs tw-border tw-border-solid tw-border-light-gray hover:tw-bg-near-white tw-my-1 tw-max-w-64 tw-mx-auto tw-cursor-pointer"><div id="crag-status-'+crags[c].number+'" data-crag="'+crags[c].number+'" data-slug="'+crags[c].slug+'" data-active="'+crags[c].active+'" class="crag-status tw-float-left tw-w-full tw-px-2 tw-py-1 tw-border-0 tw-border-l-4 tw-border-solid '+status_class+'">'+crags[c].name+'</div><span class="crag-delete tw-float-right tw-text-light-red -tw-mr-4 tw-py-1 tw-cursor-pointer" data-name="' + crags[c].name + '" data-crag="' + crags[c].number + '">&#215</span><div class="tw-flow-root"></div></div>';
-      document.getElementById("menu").insertAdjacentHTML("beforeend", temp_html);
-    }
+  getJSON('https://api.weather.gov/stations/' + crag.station + '/observations')
+    .then(data => populateObservations(crag, data.features))
+    .catch(error => console.log(error));
 
-    if(crags[c].active) {
-      document.getElementById(element).insertAdjacentHTML(adjacent, template_crag_boilerplate(crags[c]));
-
-      getJSON('https://api.weather.gov/stations/' + crags[c].station + '/observations')
-        .then(function (data) {
-          populateObservations(crags[c], data.features);
-        })
-        .catch(function (error) {
-          console.log(error);
-        });
-
-      if (eval('weekly_'+crags[c].office.replace(/\//g, '_').replace(/,/g, '_'))) {
-        populateForecasts(crags[c], eval('weekly_'+crags[c].office.replace(/\//g, '_').replace(/,/g, '_')));
-      } else {
-        console.warn('Daily forecast not available for ' + crags[c].office);
-        document.getElementById("forecast-"+crags[c].number).innerHTML = '<div class="tw-border tw-border-solid tw-border-light-gray tw-px-4 tw-py-8 tw-text-center tw-text-gray tw-text-base">Daily forecast not available at this time.</div>';
-      }
-
-    }
-  }
-
-  if(menu) {
-    //temp_html = '<div class="tw-text-xs tw-border tw-border-solid tw-border-light-gray tw-px-2 tw-py-1 tw-my-1 tw-max-w-64 tw-mx-auto tw-text-light-silver">Add A Crag <span class="crag-add tw-float-right tw-text-green -tw-mr-8 tw-cursor-pointer">&#43;</span></div>';
-    //document.getElementById("menu").insertAdjacentHTML("beforeend", temp_html);
+  const office = crag.office.replace(/\//g, '_').replace(/,/g, '_');
+  if (eval('weekly_' + office)) {
+    populateForecasts(crag, eval('weekly_' + office));
+  } else {
+    console.warn('Daily forecast not available for ' + crag.office);
+    document.getElementById("forecast-"+crag.number).innerHTML = '<div class="tw-border tw-border-solid tw-border-light-gray tw-px-4 tw-py-8 tw-text-center tw-text-gray tw-text-base">Daily forecast not available at this time.</div>';
   }
 }
 
@@ -472,9 +421,7 @@ function populateHourlyForecasts(crag_index, week_start_time, data) {
     }
   }
 
-  const crag = JSON.parse(localStorage.getItem(storage_keys[crag_index]));
-  crag.hourly = hourly.days;
-  localStorage.setItem(storage_keys[crag_index], JSON.stringify(crag));
+  hourlyByCrag[crag_index] = hourly.days;
 }
 
 function populateObservations(crag, data = []) {
@@ -710,14 +657,12 @@ function normalizePage() {
 }
 
 if (document.body.contains(weather_section)) {
-  if ((storage_keys.length == 0) || (weather_section.dataset.crag != localStorage.getItem('region-selector'))) {
-    getCrags(weather_section.dataset.crag);
-  } else {
-    for (let i=0; i < storage_keys.length; i++) {
-      crags.push(JSON.parse(localStorage[storage_keys[i]]));
-    }
-    populate(crags);
-  }
+  // Earlier versions cached crags in localStorage; clear what they left behind
+  Object.keys(localStorage)
+    .filter(key => key.startsWith('crag-') || key === 'region-selector')
+    .forEach(key => localStorage.removeItem(key));
+
+  crags_config.forEach((crag, i) => populate({ ...crag, number: i, slug: slugify(crag.name) }));
 
   // picking a metro goes straight to its page; a state change lists its metros
   // under a "Select metro" placeholder and waits for a pick
@@ -737,16 +682,9 @@ if (document.body.contains(weather_section)) {
   citySel.onchange = function () {
     if (this.value) goToMetro(this.value, stateSel.value);
   }
-
-  document.getElementById("clear-cache").addEventListener("click", function(event){
-    localStorage.clear();
-    getCrags('austin-tx');
-    event.preventDefault();
-  });
 }
 
 // load the hourly forecast for a particular day
-// (one listener on #weather, so crags re-added later get it too)
 weather_section?.addEventListener("click", function(event) {
   const dayEl = event.target.closest('.forecast-day');
   if (!dayEl) return;
@@ -794,69 +732,9 @@ weather_section?.addEventListener("click", function(event) {
     nighttime.classList.add('tw-bg-gray');
   }
 
-  const crag = JSON.parse(localStorage.getItem([storage_keys[crag_index]]));
-  hourly_forecast.innerHTML = template_weather_hourly(crag.hourly[days.indexOf(date)]);
+  hourly_forecast.innerHTML = template_weather_hourly(hourlyByCrag[crag_index][days.indexOf(date)]);
 });
 
-
-// delete crag from localStorage and from weather section
-document.getElementById("menu")?.addEventListener("click", function(event) {
-  const target = event.target.closest('.crag-delete');
-  if (!target) return;
-  const crag_index = target.dataset.crag;
-  const crag_name = target.dataset.name;
-  const remove = window.confirm("Are you sure you want to remove " + crag_name + "?");
-
-  if(remove) {
-    document.getElementById("menu-item-"+crag_index).remove();
-    document.getElementById("crag-"+crag_index).remove();
-    document.getElementById("hr-"+crag_index).remove();
-    localStorage.removeItem("crag-"+slugify(crag_name));
-  }
-});
-
-// change active status
-document.getElementById("menu")?.addEventListener("click", function(event) {
-  const target = event.target.closest('.crag-status');
-  if (!target) return;
-  const crag_index = target.dataset.crag;
-  const crag_active = target.dataset.active;
-  const crag_slug = target.dataset.slug;
-  const crag = JSON.parse(localStorage.getItem("crag-"+crag_slug));
-  crag.number = +crag_index;
-  const crags = [];
-
-  if(crag_active === "true") {
-    document.getElementById("crag-status-"+crag_index).dataset.active = false;
-    document.getElementById("crag-status-"+crag_index).classList.remove('tw-border-green');
-    document.getElementById("crag-status-"+crag_index).classList.add('tw-border-mid-gray');
-    document.getElementById("crag-"+crag_index).remove();
-    document.getElementById("hr-"+crag_index).remove();
-    crag.active = false;
-    localStorage.setItem("crag-"+crag_slug, JSON.stringify(crag));
-  } else {
-    document.getElementById("crag-status-"+crag_index).dataset.active = true;
-    document.getElementById("crag-status-"+crag_index).classList.remove('tw-border-mid-gray');
-    document.getElementById("crag-status-"+crag_index).classList.add('tw-border-green');
-    crag.active = true;
-    localStorage.setItem("crag-"+crag_slug, JSON.stringify(crag));
-    crags.push(crag);
-    // add to weather section in the correct ordering
-    if(+crag_index === 0) {
-      populate(crags, false, "weather", 'afterbegin');
-    } else if(+crag_index === localStorage.length-1) {
-      populate(crags, false);
-    } else {
-      let active_crags = [];
-      document.querySelectorAll(".crag-weather").forEach(el => {
-        active_crags.push(+el.dataset.crag);
-      });
-      active_crags.push(crag.number);
-      active_crags.sort((a, b) => a - b);
-      populate(crags, false, "crag-"+(active_crags[active_crags.indexOf(crag.number)+1]), 'beforebegin');
-    }
-  }
-});
 
 document.getElementById("settings-toggle")?.addEventListener("click", function() {
   const settings = document.getElementById("settings");
