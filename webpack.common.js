@@ -32,9 +32,6 @@ module.exports = {
         ]
       }
     }),
-    new webpack.ProvidePlugin({
-      moment: "moment"
-    }),
     new webpack.LoaderOptionsPlugin({
       options: {
           handlebarsLoader: {}

@@ -2,7 +2,6 @@
  * Articles section module
  */
 import { getJSON } from './utils/http.js';
-import moment from 'moment';
 
 const template = require('../templates/latest_articles.hbs');
 
@@ -22,7 +21,6 @@ function displayArticles(articles) {
   );
 
   sorted.forEach(article => {
-    article.date_published = moment(article.date_published).format('MMM DD, YYYY');
     article.summary = article.summary.split(' ').slice(0, SUMMARY_WORD_LIMIT).join(' ');
   });
 

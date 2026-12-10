@@ -2,9 +2,8 @@
  * GitHub section module
  */
 import { getJSON } from './utils/http.js';
-import moment from 'moment';
 import { toggleActiveNav, setupNavListeners } from './utils/nav.js';
-import { timeSince } from './utils/time.js';
+import { formatShortDate, timeSince } from './utils/time.js';
 
 const templateActivity = require('../templates/github_activity.hbs');
 const templateProjects = require('../templates/github_projects.hbs');
@@ -93,7 +92,7 @@ function displayActivity(activities = []) {
   );
 
   const activityList = activities.reduce((a, b, i) => {
-    b.created_at = moment(b.created_at).format('MMM DD, YYYY');
+    b.created_at = formatShortDate(b.created_at);
 
     switch (b.type) {
       case "WatchEvent":

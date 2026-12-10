@@ -2,6 +2,23 @@
  * Time utilities
  */
 
+const shortDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: '2-digit', year: 'numeric' });
+
+/**
+ * Format a date like "Nov 05, 2025".
+ *
+ * Date-only strings ("2025-11-05") are read as local midnight. `new Date("2025-11-05")`
+ * would read them as UTC midnight, which is the evening before anywhere west of UTC.
+ * @param {string|Date} value - ISO date or date-time string, or a Date
+ * @returns {string}
+ */
+export function formatShortDate(value) {
+  const date = typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
+    ? new Date(`${value}T00:00:00`)
+    : new Date(value);
+  return shortDate.format(date);
+}
+
 /**
  * Calculate human-readable time since a date
  * @param {Date} date - The past date to compare
