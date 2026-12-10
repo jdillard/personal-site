@@ -1,9 +1,10 @@
 import * as d3 from 'd3';
 import { getJSON } from './modules/utils/http.js';
 import { parseDate, timeSince } from './modules/utils/time.js';
+import { html } from './modules/utils/html.js';
 
-var SunCalc = require('suncalc');
-var tzlookup = require("tz-lookup");
+import SunCalc from 'suncalc';
+import tzlookup from 'tz-lookup';
 
 // Everything shows in the crag's time zone (crag.timeZone, from tz-lookup), so the days,
 // hourly columns and sunrise/sunset line up the same wherever the visitor is.
@@ -67,10 +68,8 @@ const citySel = document.getElementById("citySel");
 function getIssues() {
   getJSON('https://api.github.com/repos/jdillard/personal-site/issues?labels=crags&state=open')
     .then(function (data) {
-      for (let c in data) {
-        let temp_html = '<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="'+data[c].html_url+'">'+data[c].title+'</a></div>';
-        document.getElementById("issues").insertAdjacentHTML("beforeend", temp_html);
-      }
+      const issues = html`${data.map(issue => html`<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="${issue.html_url}">${issue.title}</a></div>`)}`;
+      document.getElementById("issues").insertAdjacentHTML("beforeend", issues);
     })
     .catch(function (error) {
       console.log(error);
@@ -90,13 +89,19 @@ function populate(crag) {
     .then(data => populateObservations(crag, data.features))
     .catch(error => console.log(error));
 
-  const office = crag.office.replace(/\//g, '_').replace(/,/g, '_');
-  if (eval('weekly_' + office)) {
-    populateForecasts(crag, eval('weekly_' + office));
+  // the page defines forecast data as globals named after the NWS office, e.g. var weekly_BOU_53_62
+  const weekly = window['weekly_' + officeKey(crag)];
+  if (weekly) {
+    populateForecasts(crag, weekly);
   } else {
     console.warn('Daily forecast not available for ' + crag.office);
     document.getElementById("forecast-"+crag.number).innerHTML = '<div class="tw-border tw-border-solid tw-border-light-gray tw-px-4 tw-py-8 tw-text-center tw-text-gray tw-text-base">Daily forecast not available at this time.</div>';
   }
+}
+
+/** Office part of the forecast globals' names: "BOU/53,62" -> "BOU_53_62" */
+function officeKey(crag) {
+  return crag.office.replace(/[/,]/g, '_');
 }
 
 function slugify(text) {
@@ -317,8 +322,9 @@ function populateForecasts(crag, data = []) {
   });
 
   //TODO show error in UI
-  if (eval('hourly_'+crag.office.replace(/\//g, '_').replace(/,/g, '_'))) {
-    populateHourlyForecasts(crag.number, crag.timeZone, forecasts.periods[0].startTime, eval('hourly_'+crag.office.replace(/\//g, '_').replace(/,/g, '_')));
+  const hourly = window['hourly_' + officeKey(crag)];
+  if (hourly) {
+    populateHourlyForecasts(crag.number, crag.timeZone, forecasts.periods[0].startTime, hourly);
   } else {
     console.warn('Hourly forecast not available for ' + crag.office)
   }
