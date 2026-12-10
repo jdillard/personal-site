@@ -1467,9 +1467,6 @@ select{
 .tw-pb-0{
   padding-bottom: 0px;
 }
-.tw-pb-16{
-  padding-bottom: 4rem;
-}
 .tw-pb-3{
   padding-bottom: 0.75rem;
 }
@@ -1881,11 +1878,6 @@ select{
   .ns\:tw-my-0{
     margin-top: 0px;
     margin-bottom: 0px;
-  }
-
-  .ns\:tw-my-16{
-    margin-top: 4rem;
-    margin-bottom: 4rem;
   }
 
   .ns\:tw-my-8{

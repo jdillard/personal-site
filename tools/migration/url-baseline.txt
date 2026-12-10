@@ -326,7 +326,6 @@ file /assets/json/avalanche-zones/fa22c754e33df48e5b323faec55a991d250e40bfe1041f
 file /assets/json/avalanche-zones/fa22c754e33df48e5b323faec55a991d250e40bfe1041f017ff7ccf939d7b296.geojson
 file /assets/json/avalanche-zones/ff27f89a78600ce8622e02e807bc89b31d7f1876832b9dc0ceab5b43cab072e5.geojson
 file /assets/json/get-involved.json
-file /assets/json/library.json
 file /assets/json/projects.json
 file /assets/json/sphinx.json
 file /assets/json/ticks.json
@@ -416,8 +415,6 @@ page /crags/vantage-washington-weather
 page /crags/yosemite-national-park-california-weather
 page /get-involved
 page /google7ad33c1a5f7d51f2
-page /library
-page /library/the-rock-warriors-way
 page /logbook
 page /sphinx
 page /sphinx/about

@@ -47,7 +47,6 @@ module.exports = {
     post: "./source/assets/js/post.js",
     commons: "./source/assets/js/commons.js",
     avy: "./source/assets/js/avy.js",
-    library: "./source/assets/js/library.js",
     logBook: "./source/assets/js/logBook.js",
     getInvolved: "./source/assets/js/get-involved.js",
     taylor: "./source/assets/js/taylor.js",

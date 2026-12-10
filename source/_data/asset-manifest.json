@@ -4,7 +4,6 @@
   "post.js": "js/post.29d0186e22b795d302e6.js",
   "commons.js": "js/commons.13cb16303db978593706.js",
   "avy.js": "js/avy.a552574d68cddf56912f.js",
-  "library.js": "js/library.15f989ee67acf3ef27d8.js",
   "logBook.js": "js/logBook.1ea9e6342c085c043c04.js",
   "getInvolved.js": "js/getInvolved.e1787f6fda928b3c0658.js",
   "taylor.js": "js/taylor.97bc4f3ece8796be5905.js",
@@ -19,6 +18,6 @@
   "sphinxDeps.js": "js/sphinxDeps.b9e728da49cedee9bd16.js",
   "tailwind.js": "js/tailwind.cc2d7d315debf1004ddd.js",
   "js/797.js": "js/797.c59a8e97d00284c4b3d3.js",
-  "styles.js": "js/styles.4117e55cf7a57a6865eb.js",
-  "styles.css": "css/styles.6db6f64bc1dd652e8c4e.css"
+  "styles.js": "js/styles.0992e02e5e5c73d10c84.js",
+  "styles.css": "css/styles.315d9ab51ddef4c1311f.css"
 }

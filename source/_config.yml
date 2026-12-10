@@ -23,9 +23,6 @@ social:
 permalink: /blog/:title
 
 collections:
-  library:
-    output: true
-    permalink: /library/:title
   crags:
     output: true
     permalink: /crags/:title
