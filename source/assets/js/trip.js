@@ -1,4 +1,5 @@
 import { getJSON } from './modules/utils/http.js';
+import { parseDate } from './modules/utils/time.js';
 
 import report_template from './templates/avalanche_report.js';
 import resources_template from './templates/resources-simple.js';
@@ -107,7 +108,7 @@ function trips(trips=[], current_trip, active_trip, active_type) {
         trip['border_class'] = 'tw-border-white';
         trip['text_class'] = 'tw-text-black/70';
       }
-      const date = new Date(trip['date_published']);
+      const date = parseDate(trip['date_published']);
       trip['date_published'] = date.toLocaleDateString("en-US", { year: 'numeric', month: 'long', day: 'numeric' });
       res.push(trip);
     }

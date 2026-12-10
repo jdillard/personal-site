@@ -1,5 +1,6 @@
 import tippy from 'tippy.js';
 import { getJSON } from './modules/utils/http.js';
+import { parseDate } from './modules/utils/time.js';
 
 import articles_template from './templates/recent_articles.js';
 
@@ -95,7 +96,7 @@ function articles(items=[], current_item, active_item, active_type) {
         item['border_class'] = 'tw-border-white';
         item['text_class'] = 'tw-text-black/70';
       }
-      const date = new Date(item['date_published']);
+      const date = parseDate(item['date_published']);
       item['date_published'] = date.toLocaleDateString("en-US", { year: 'numeric', month: 'long', day: 'numeric' });
       res.push(item);
     }

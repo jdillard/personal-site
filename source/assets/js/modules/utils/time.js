@@ -5,18 +5,26 @@
 const shortDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: '2-digit', year: 'numeric' });
 
 /**
- * Format a date like "Nov 05, 2025".
+ * Parse a date, reading date-only strings ("2025-11-05") as local midnight.
  *
- * Date-only strings ("2025-11-05") are read as local midnight. `new Date("2025-11-05")`
- * would read them as UTC midnight, which is the evening before anywhere west of UTC.
+ * `new Date("2025-11-05")` reads them as UTC midnight, which is the evening before
+ * anywhere west of UTC, so the displayed day would be one early.
  * @param {string|Date} value - ISO date or date-time string, or a Date
+ * @returns {Date}
+ */
+export function parseDate(value) {
+  return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
+    ? new Date(`${value}T00:00:00`)
+    : new Date(value);
+}
+
+/**
+ * Format a date like "Nov 05, 2025".
+ * @param {string|Date} value - see parseDate
  * @returns {string}
  */
 export function formatShortDate(value) {
-  const date = typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
-    ? new Date(`${value}T00:00:00`)
-    : new Date(value);
-  return shortDate.format(date);
+  return shortDate.format(parseDate(value));
 }
 
 /**
