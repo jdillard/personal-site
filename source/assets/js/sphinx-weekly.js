@@ -1,4 +1,4 @@
-import { human } from './sphinx-format';
+import { human } from './sphinx-format.ts';
 
 // Weekly download charts on /sphinx package and category pages, and the package page release
 // timeline. build.py draws them as static markup; this adds the hover readout (pointer, touch,

@@ -1,5 +1,5 @@
 import { getJSON } from './modules/utils/http.ts';
-import { human } from './sphinx-format';
+import { human } from './sphinx-format.ts';
 
 // /sphinx/packages explorer: the page ships with the top packages rendered; this loads
 // every package and filters/sorts it. State lives in the URL hash so views can be shared.

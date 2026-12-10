@@ -2,7 +2,7 @@ import {
   select, pointer, scaleTime, scaleLinear, scaleLog, scaleBand, axisBottom, axisLeft, line, stack,
   bisector, max, extent, timeFormat, utcParse, Delaunay,
 } from 'd3';
-import { human } from './sphinx-format';
+import { human } from './sphinx-format.ts';
 
 // Charts on /sphinx, drawn from sphinx.json (build.py): open issues/PRs in sphinx-doc/sphinx
 // over time, new packages per year, stars against downloads, how packages score, and OpenSSF
