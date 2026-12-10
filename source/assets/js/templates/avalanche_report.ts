@@ -1,18 +1,36 @@
 import { html } from '../modules/utils/html.ts';
 
+type Band = 'upper' | 'middle' | 'lower';
+
+/** One forecast day: a danger name and 0-5 rating per band (upper_name, upper_num, ...). */
+export type DangerDay = { short_day: string; valid_day: string } & { [K in `${Band}_name`]: string } & { [K in `${Band}_num`]: number };
+
+export interface AvalancheReport {
+  map_url: string;
+  data: {
+    offSeason?: boolean;
+    expired?: boolean;
+    url: string;
+    name: string;
+    published: string;
+    expires: string;
+    danger: DangerDay[];
+  };
+}
+
 const RULE = html`<hr class="ns:tw-max-w-lg tw-max-w-64 tw-my-0 tw-border-0 tw-border-t-2 tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">`;
 const BOX_CLASS = 'tw-p-4 tw-text-center tw-max-w-lg tw-mx-auto tw-border tw-border-solid tw-border-light-gray tw-text-black/70 tw-bg-near-white tw-shadow-5';
 const CELL_CLASS = 'tw-border-4 tw-border-solid tw-border-white';
 
 // one table row per elevation band, keyed by the field prefix in each day's danger data
-const BANDS = [
+const BANDS: { label: string; key: Band; rowClass: string }[] = [
   { label: 'Above Treeline', key: 'upper', rowClass: 'tw-bg-near-white' },
   { label: 'Near Treeline', key: 'middle', rowClass: 'tw-bg-light-gray' },
   { label: 'Below Treeline', key: 'lower', rowClass: 'tw-bg-moon-gray' }
 ];
 
 /** Shown off-season and once the forecast has expired: just a pointer to the avalanche map. */
-const mapLink = mapUrl => html`
+const mapLink = (mapUrl: string) => html`
 ${RULE}
 <div class="tw-mt-4 tw-mb-8 ${BOX_CLASS}">
   <p class="tw-mt-2 tw-mb-2 tw-text-sm">See the <a class="tw-text-light-red" href="${mapUrl}">avalanche map</a> for zones, forecasts, and CalTopo layers.</p>
@@ -20,10 +38,8 @@ ${RULE}
 
 /**
  * Avalanche forecast on a trip report: danger by elevation band for each day.
- * @param {{map_url: string, data: {offSeason: boolean, expired?: boolean, url: string, name: string, published: string, expires: string,
- *   danger: {short_day: string, valid_day: string, upper_name: string, upper_num: number, middle_name: string, middle_num: number, lower_name: string, lower_num: number}[]}}} props
  */
-export default function avalancheReport({ map_url, data }) {
+export default function avalancheReport({ map_url, data }: AvalancheReport) {
   // the Handlebars version used a loose `==` (ifEquals), so a missing offSeason also counts as off-season
   if (data.offSeason != false || data.expired) {
     return mapLink(map_url);
@@ -44,8 +60,8 @@ ${RULE}<div class="tw-mt-4 tw-mb-8 tw-font-bold ns:tw-text-2xl tw-text-center tw
       <td class="tw-font-bold ${CELL_CLASS} tw-py-4 tw-px-2 tw-text-center">${band.label}</td>
       ${data.danger.map(day => html`
       <td class="tw-text-center ${CELL_CLASS} tw-py-4 tw-px-1 ns:tw-px-4">
-        <span class="tw-block">${day[band.key + '_name']}</span>
-        <a href="${data.url}"><img class="tw-align-middle tw-w-12 ns:tw-w-auto" src="/assets/images/svg/avalanche-ratings/NAPADS_${day[band.key + '_num']}.svg" /></a>
+        <span class="tw-block">${day[`${band.key}_name`]}</span>
+        <a href="${data.url}"><img class="tw-align-middle tw-w-12 ns:tw-w-auto" src="/assets/images/svg/avalanche-ratings/NAPADS_${day[`${band.key}_num`]}.svg" /></a>
       </td>`)}
     </tr>`)}
   </tbody>

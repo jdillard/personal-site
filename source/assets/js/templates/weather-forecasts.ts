@@ -1,9 +1,35 @@
 import { html, raw } from '../modules/utils/html.ts';
 
+/** One day: the daytime period, plus the following night's when there is one. */
+export interface ForecastDay {
+  /** YYYY-MM-DD in the crag's time zone */
+  date: string;
+  /** weekday name */
+  name: string;
+  day_border_class: string;
+  temperature: number;
+  icon_split: boolean;
+  icon_left: string;
+  icon_right?: string | null;
+  shortForecast: string;
+  icon_text: string;
+  night_temperature?: number | null;
+  night_icon_split?: boolean;
+  night_icon_left?: string;
+  night_icon_right?: string | null;
+  night_icon_text?: string;
+}
+
+export interface Forecast {
+  crag_index: number;
+  border_class: string;
+  periods: ForecastDay[];
+}
+
 const ICON = 'tw-w-16 tw-top-0 tw-left-0';
 
 /** One weather icon, or two halves overlaid when the period changes partway through. */
-const icon = (split, left, right, label) => split
+const icon = (split: boolean | undefined, left: string | undefined, right: string | null | undefined, label: string) => split
   ? html`
     <embed class="tw-relative ${ICON}" src="/assets/images/svg/${left}.svg#left" />
     <embed class="tw-absolute ${ICON}" src="/assets/images/svg/${right}.svg#right" />`
@@ -14,9 +40,8 @@ const icon = (split, left, right, label) => split
  * Seven-day forecast for one crag: a row of day names (desktop), then a column per day with
  * daytime and nighttime halves (each day name repeats above its column on phones).
  * icon_text / night_icon_text are markup built in weather.js (percentages joined by &rarr;), so they're inserted raw.
- * @param {{crag_index: number, border_class: string, periods: object[]}} forecast
  */
-export default function weatherForecasts({ crag_index, border_class, periods }) {
+export default function weatherForecasts({ crag_index, border_class, periods }: Forecast) {
   return html`
 <div class="tw-flex tw-flex-col ns:tw-flex-row tw-border-0 tw-border-l-8 tw-border-solid tw-border-light-gray">
   ${periods.map((p, i) => html`

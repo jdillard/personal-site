@@ -1,10 +1,19 @@
 import { html } from '../modules/utils/html.ts';
 
+export interface ProjectCard {
+  url: string;
+  name: string;
+  desc: string | null;
+  stargazers: number;
+  contributors: number;
+  /** e.g. "3 days ago" */
+  last_push: string;
+}
+
 /**
  * Home page GitHub projects list.
- * @param {{url: string, name: string, desc: string|null, stargazers: number, contributors: number, last_push: string}[]} projects
  */
-export default function githubProjects(projects) {
+export default function githubProjects(projects: readonly ProjectCard[]) {
   if (!projects.length) {
     return html`
 <div class="tw-m-2 tw-p-4 ns:tw-text-xl tw-text-base tw-border tw-border-solid tw-border-light-gray">

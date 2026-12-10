@@ -1,12 +1,23 @@
 import { html } from '../modules/utils/html.ts';
 
+export interface HourlyCell {
+  /** "00"-"23" in the crag's time zone */
+  hour: string;
+  isDaytime: boolean;
+  border_class: string;
+  /** icon file name, without .svg */
+  svg: string;
+  shortForecast: string;
+  /** null when there's no forecast for that hour */
+  temperature: number | null;
+}
+
 const SIZE = 'ns:tw-text-sm tw-text-xl tw-px-1 tw-pt-2 tw-pb-0 tw-leading-normal tw-flex tw-flex-col';
 
 /**
  * Hourly strip for one day (24 entries; hours with no data have temperature null).
- * @param {{hour: string, isDaytime: boolean, border_class: string, svg: string, shortForecast: string, temperature: number|null}[]} hours
  */
-export default function weatherHourly(hours) {
+export default function weatherHourly(hours: readonly HourlyCell[]) {
   return html`${hours.map(h => html`
   <div class="tw-text-center" style="flex:1;">
     <div class="tw-flex tw-items-stretch tw-justify-center tw-flex-row ns:tw-flex-col">

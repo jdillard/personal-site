@@ -1,10 +1,15 @@
 import { html } from '../modules/utils/html.ts';
 
+export interface ArchiveGroup {
+  slug: string;
+  heading: string;
+  data: { url: string; date: string; title: string }[];
+}
+
 /**
  * Blog and trip archives: a heading per year or category, each with dated links.
- * @param {{slug: string, heading: string, data: {url: string, date: string, title: string}[]}[]} groups
  */
-export default function articles(groups) {
+export default function articles(groups: readonly ArchiveGroup[]) {
   return html`
 <div class="entry">
   ${groups.map(group => html`

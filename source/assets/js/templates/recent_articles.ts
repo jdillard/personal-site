@@ -1,13 +1,24 @@
 import { html } from '../modules/utils/html.ts';
 
+export interface RelatedTab {
+  type: string;
+  bg_class: string;
+}
+
+export interface RelatedArticles {
+  types: RelatedTab[];
+  items: { title: string; text_class: string; border_class: string }[];
+  /** the selected article; missing when the category has none */
+  item_info?: { date_published: string; summary: string; url: string };
+}
+
 const NAV_CLASS = 'related-top-nav tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-rounded tw-py-1 tw-px-2 tw-mb-2 tw-mx-1 tw-inline-block tw-text-white';
 const READ_MORE_CLASS = 'tw-rounded-full tw-font-bold tw-text-light-red hover:tw-text-white focus-visible:tw-text-white hover:tw-bg-light-red focus-visible:tw-bg-light-red tw-no-underline tw-border tw-border-solid tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus-visible:tw-scale-105 active:tw-scale-90 tw-py-1 tw-px-4 tw-inline-block tw-inline-flex tw-items-center tw-my-4';
 
 /**
  * Related articles on a post: category tabs, a title list, and the selected article's summary.
- * @param {{types: {type: string, bg_class: string}[], items: {title: string, text_class: string, border_class: string}[], item_info?: {date_published: string, summary: string, url: string}}} props
  */
-export default function recentArticles({ types, items, item_info }) {
+export default function recentArticles({ types, items, item_info }: RelatedArticles) {
   return html`
 <div class="tw-text-center tw-my-4">
   ${types.map(t => html`<span data-type="${t.type}" class="${NAV_CLASS} ${t.bg_class} tw-cursor-pointer">${t.type}</span>`)}

@@ -1,6 +1,6 @@
 import { getJSON } from './modules/utils/http.ts';
 
-import template from './templates/resources.js';
+import template from './templates/resources.ts';
 
 let articles = {};
 const categories = [];

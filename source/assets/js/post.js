@@ -2,7 +2,7 @@ import tippy from 'tippy.js';
 import { getJSON } from './modules/utils/http.ts';
 import { parseDate } from './modules/utils/time.ts';
 
-import articles_template from './templates/recent_articles.js';
+import articles_template from './templates/recent_articles.ts';
 
 /* parallax on blog posts with cover image */
 var parallaxImage = document.getElementById('ParallaxImage');

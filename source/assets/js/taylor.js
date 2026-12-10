@@ -7,7 +7,7 @@
  */
 
 import { getJSON } from './modules/utils/http.ts';
-import template_tide_predictions from './templates/taylor_tides.js';
+import template_tide_predictions from './templates/taylor_tides.ts';
 
 // Max tide height (ft, MLLW) that keeps the slackline dry
 const MAX_TIDE_FT = 4;

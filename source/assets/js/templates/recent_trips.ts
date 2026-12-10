@@ -1,14 +1,21 @@
 import { html } from '../modules/utils/html.ts';
 import { limitChars } from '../modules/utils/text.ts';
+import type { RelatedTab } from './recent_articles.ts';
+
+export interface RelatedTrips {
+  types: RelatedTab[];
+  trips: { title: string; text_class: string; border_class: string }[];
+  /** the selected trip; missing when the category has none */
+  trip_info?: { url: string; image: string; title: string; date_published: string; summary: string };
+}
 
 const NAV_CLASS = 'related-top-nav tw-text-sm tw-no-underline tw-transition-[color,background-color,border-color,opacity] hover:tw-opacity-50 focus-visible:tw-opacity-50 active:tw-opacity-80 tw-rounded tw-py-1 tw-px-2 tw-mb-2 tw-mx-1 tw-inline-block tw-text-white';
 const READ_MORE_CLASS = 'tw-rounded-full tw-font-bold tw-text-light-red hover:tw-text-white focus-visible:tw-text-white hover:tw-bg-light-red focus-visible:tw-bg-light-red tw-no-underline tw-border tw-border-solid tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus-visible:tw-scale-105 active:tw-scale-90 tw-py-1 tw-px-4 tw-inline-block tw-inline-flex tw-items-center tw-my-4';
 
 /**
  * Related trips on a trip report: category tabs, a title list, and the selected trip's card.
- * @param {{types: {type: string, bg_class: string}[], trips: {title: string, text_class: string, border_class: string}[], trip_info?: {url: string, image: string, title: string, date_published: string, summary: string}}} props
  */
-export default function recentTrips({ types, trips, trip_info }) {
+export default function recentTrips({ types, trips, trip_info }: RelatedTrips) {
   return html`
 <div class="tw-text-center tw-my-4">
   ${types.map(t => html`<span data-type="${t.type}" class="${NAV_CLASS} ${t.bg_class} tw-cursor-pointer">${t.type}</span>`)}

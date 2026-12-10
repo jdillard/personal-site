@@ -3,7 +3,7 @@
  */
 import { getJSON } from './utils/http.ts';
 
-import template from '../templates/latest_trips.js';
+import template from '../templates/latest_trips.ts';
 
 const TRIPS_URL = '/assets/json/trips.json';
 const DISPLAY_COUNT = 9;

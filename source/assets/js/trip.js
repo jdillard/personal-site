@@ -1,9 +1,9 @@
 import { getJSON } from './modules/utils/http.ts';
 import { parseDate } from './modules/utils/time.ts';
 
-import report_template from './templates/avalanche_report.js';
-import resources_template from './templates/resources-simple.js';
-import trips_template from './templates/recent_trips.js';
+import report_template from './templates/avalanche_report.ts';
+import resources_template from './templates/resources-simple.ts';
+import trips_template from './templates/recent_trips.ts';
 
 /* parallax on blog posts with cover image */
 const parallaxImage = document.getElementById('ParallaxImage');

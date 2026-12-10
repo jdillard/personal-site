@@ -1,10 +1,15 @@
 import { html } from '../modules/utils/html.ts';
 
+export interface ResourceLink {
+  url: string;
+  title: string;
+  desc: string;
+}
+
 /**
  * Get Involved list on a trip report.
- * @param {{url: string, title: string, desc: string}[]} items
  */
-export default function resourcesSimple(items) {
+export default function resourcesSimple(items: readonly ResourceLink[]) {
   return html`
 <ul class="tw-list-none tw-pl-0">
   ${items.map(item => html`

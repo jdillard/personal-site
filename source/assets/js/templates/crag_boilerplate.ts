@@ -1,10 +1,18 @@
 import { html } from '../modules/utils/html.ts';
 
+export interface CragShell {
+  number: number;
+  name: string;
+  /** [longitude, latitude] */
+  coordinates: [number, number];
+  mountainProject: string;
+  note: string;
+}
+
 /**
  * Empty shell for one crag's weather; weather.js fills in observations, precipitation and forecasts by id.
- * @param {{number: number, name: string, coordinates: [number, number], mountainProject: string, note: string}} crag
  */
-export default function cragBoilerplate(crag) {
+export default function cragBoilerplate(crag: CragShell) {
   const n = crag.number;
   return html`
 <div id="crag-${n}" data-crag="${n}" class="crag-weather tw-text-xs tw-bg-white tw-border tw-border-solid tw-border-moon-gray tw-shadow-4">

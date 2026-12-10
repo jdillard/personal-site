@@ -1,11 +1,20 @@
 import { html, raw } from '../modules/utils/html.ts';
 
+export interface ActivityDay {
+  date: string;
+  data: {
+    link: string;
+    /** markup, see below */
+    action: string;
+    repo: { name: string };
+  }[];
+}
+
 /**
  * Home page GitHub activity feed, grouped by day.
  * `action` is markup built in modules/github.js (with outside text escaped there), so it's inserted raw.
- * @param {{date: string, data: {link: string, action: string, repo: {name: string}}[]}[]} days
  */
-export default function githubActivity(days) {
+export default function githubActivity(days: readonly ActivityDay[]) {
   if (!days.length) {
     return html`
 <div class="entry">

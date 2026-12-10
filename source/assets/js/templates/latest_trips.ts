@@ -1,12 +1,17 @@
 import { html } from '../modules/utils/html.ts';
 
+export interface TripCard {
+  url: string;
+  title: string;
+  image: string;
+}
+
 const CARD_SHADOW = 'tw-shadow-[4px_4px_8px_0_rgba(0,0,0,0.2)]';
 
 /**
  * Home page "latest trips" photo grid.
- * @param {{url: string, title: string, image: string}[]} trips
  */
-export default function latestTrips(trips) {
+export default function latestTrips(trips: readonly TripCard[]) {
   return html`
 <div class="tw-grid tw-grid-cols-3 tw-gap-y-6 tw-justify-items-center tw-mt-8">
   ${trips.map(trip => html`

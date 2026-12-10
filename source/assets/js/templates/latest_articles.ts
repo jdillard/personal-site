@@ -1,12 +1,17 @@
 import { html } from '../modules/utils/html.ts';
 
+export interface ArticleCard {
+  url: string;
+  title: string;
+  categories: string[];
+}
+
 const CARD_SHADOW = 'tw-shadow-[4px_4px_8px_0_rgba(0,0,0,0.2)]';
 
 /**
  * Home page "latest articles" list.
- * @param {{url: string, title: string, categories: string[]}[]} articles
  */
-export default function latestArticles(articles) {
+export default function latestArticles(articles: readonly ArticleCard[]) {
   return html`
 <div class="entry tw-mt-8">
   ${articles.map(article => html`

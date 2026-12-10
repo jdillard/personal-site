@@ -52,10 +52,10 @@ const dayMonth = ymd => formatter('UTC', { month: 'short', day: '2-digit' }).for
 const days = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"];
 const precipitation = ["rain", "sleet", "snow", "thunderstorms"];
 
-import template_crag_boilerplate from './templates/crag_boilerplate.js';
-import template_weather_observations from './templates/weather-observations.js';
-import template_weather_forecasts from './templates/weather-forecasts.js';
-import template_weather_hourly from './templates/weather-hourly.js';
+import template_crag_boilerplate from './templates/crag_boilerplate.ts';
+import template_weather_observations from './templates/weather-observations.ts';
+import template_weather_forecasts from './templates/weather-forecasts.ts';
+import template_weather_hourly from './templates/weather-hourly.ts';
 
 const weather_section = document.getElementById("weather");
 

@@ -1,10 +1,15 @@
 import { html } from '../modules/utils/html.ts';
 
+export interface ResourceGroup {
+  slug: string;
+  heading: string;
+  data: { url: string; desc: string; title: string }[];
+}
+
 /**
  * Get Involved page: a heading per state or category, each with described links.
- * @param {{slug: string, heading: string, data: {url: string, desc: string, title: string}[]}[]} groups
  */
-export default function resources(groups) {
+export default function resources(groups: readonly ResourceGroup[]) {
   return html`
 <div class="entry">
   ${groups.map(group => html`

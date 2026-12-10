@@ -5,8 +5,8 @@ import { getJSON } from './utils/http.ts';
 import { toggleActiveNav, setupNavListeners } from './utils/nav.ts';
 import { formatShortDate, timeSince } from './utils/time.ts';
 import { escapeHtml } from './utils/html.ts';
-import templateActivity from '../templates/github_activity.js';
-import templateProjects from '../templates/github_projects.js';
+import templateActivity from '../templates/github_activity.ts';
+import templateProjects from '../templates/github_projects.ts';
 
 const GITHUB_EVENTS_URL = 'https://api.github.com/users/jdillard/events';
 const GITHUB_REPOS_URL = 'https://api.github.com/users/jdillard/repos';

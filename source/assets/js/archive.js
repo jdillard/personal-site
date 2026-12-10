@@ -1,7 +1,7 @@
 import { getJSON } from './modules/utils/http.ts';
 import { formatShortDate, parseDate } from './modules/utils/time.ts';
 
-import template from './templates/articles.js';
+import template from './templates/articles.ts';
 
 let articles = {};
 const categories = [];

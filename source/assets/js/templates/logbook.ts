@@ -1,13 +1,21 @@
 import { html } from '../modules/utils/html.ts';
 
+export interface Tick {
+  url: string;
+  route: string;
+  rating: string;
+  type: string;
+  style: string;
+  date: string;
+}
+
 const CELL = 'ns:tw-py-2 tw-py-1 ns:tw-px-4 tw-px-1';
 const HEAD = `tw-text-left tw-uppercase tw-font-semibold ${CELL}`;
 
 /**
  * Logbook table of the selected routes.
- * @param {Record<string, {url: string, route: string, rating: string, type: string, style: string, date: string}[]>} routesByRating
  */
-export default function logbook(routesByRating) {
+export default function logbook(routesByRating: Record<string, Tick[]>) {
   const routes = Object.values(routesByRating).flat();
 
   return html`

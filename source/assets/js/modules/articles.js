@@ -3,7 +3,7 @@
  */
 import { getJSON } from './utils/http.ts';
 
-import template from '../templates/latest_articles.js';
+import template from '../templates/latest_articles.ts';
 
 const ARTICLES_URL = '/assets/json/articles.json';
 const DISPLAY_COUNT = 5;
