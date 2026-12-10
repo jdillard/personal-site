@@ -1,4 +1,3 @@
-import u from 'umbrellajs';
 import { getJSON } from './modules/utils/http.js';
 
 const indexSel = document.getElementById("indexSel");
@@ -560,30 +559,32 @@ function onToggle(selector, handler) {
 }
 
 onToggle("#settings-toggle", function() {
-  if(u("#settings").hasClass('open')) {
-    u("#settings").removeClass('open');
-    const toggled_text = u("#settings-toggle").text().replace("Hide", "Show");
-    u("#settings-toggle").text(toggled_text);
-    document.getElementById("settings").style.display = "none";
+  const settings = document.getElementById("settings");
+  const toggle = document.getElementById("settings-toggle");
+  if (settings.classList.contains('open')) {
+    settings.classList.remove('open');
+    toggle.textContent = toggle.textContent.replace("Hide", "Show");
+    settings.style.display = "none";
     return false;
   } else {
-    u("#settings").addClass('open');
-    const toggled_text = u("#settings-toggle").text().replace("Show", "Hide");
-    u("#settings-toggle").text(toggled_text);
-    document.getElementById("settings").style.display = "block";
+    settings.classList.add('open');
+    toggle.textContent = toggle.textContent.replace("Show", "Hide");
+    settings.style.display = "block";
     return true;
   }
 });
 
 onToggle("#issues-toggle", function() {
-  if(u("#issues").hasClass('open')) {
-    u("#issues").removeClass('open');
-    u("#issues-toggle").text('Show Known Issues');
-    document.getElementById("issues").innerHTML = "";
+  const issues = document.getElementById("issues");
+  const toggle = document.getElementById("issues-toggle");
+  if (issues.classList.contains('open')) {
+    issues.classList.remove('open');
+    toggle.textContent = 'Show Known Issues';
+    issues.innerHTML = "";
     return false;
   } else {
-    u("#issues").addClass('open');
-    u("#issues-toggle").text('Hide Known Issues');
+    issues.classList.add('open');
+    toggle.textContent = 'Hide Known Issues';
     getIssues();
     return true;
   }

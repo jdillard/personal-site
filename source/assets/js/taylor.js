@@ -6,7 +6,6 @@
  * related to the application.
  */
 
-import u from 'umbrellajs';
 import { getJSON } from './modules/utils/http.js';
 import template_tide_predictions from './templates/taylor_tides.hbs';
 
@@ -246,14 +245,15 @@ function organizeTideData(dayGroups) {
 // Initialize tide predictions on page load
 document.addEventListener('DOMContentLoaded', fetchTidePredictions);
 
-u("#issues-toggle").on('click', function() {
-    if(u("#issues").hasClass('open')) {
-        u("#issues").removeClass('open');
-        u("#issues-toggle").text('Show Known Issues');
-        document.getElementById("issues").innerHTML = "";
+document.getElementById("issues-toggle")?.addEventListener('click', function() {
+    const issues = document.getElementById("issues");
+    if (issues.classList.contains('open')) {
+        issues.classList.remove('open');
+        this.textContent = 'Show Known Issues';
+        issues.innerHTML = "";
     } else {
-        u("#issues").addClass('open');
-        u("#issues-toggle").text('Hide Known Issues');
+        issues.classList.add('open');
+        this.textContent = 'Hide Known Issues';
         getIssues();
     }
-    });
+});

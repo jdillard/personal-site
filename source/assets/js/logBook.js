@@ -1,5 +1,4 @@
 import * as d3 from 'd3';
-import u from 'umbrellajs';
 import { getJSON } from './modules/utils/http.js';
 
 const template_logbook = require("./templates/logbook.hbs");
@@ -304,7 +303,7 @@ function createGraph(logData) {
 const ratingOrder = ["V1", "V2", "V3", "V4", "V5", "V6", "V7", "5.6", "5.7", "5.8", "5.9", "5.10a", "5.10b", "5.10c", "5.10d", "5.11a", "5.11b", "5.11c", "5.11d", "5.12a", "5.12b", "5.12c", "5.12d", "5.13a", "5.13b", "5.13c", "5.13d", "5.14a", "5.14b", "5.14c", "5.14d"];
 
 //TODO figure out how to use reDrawGraph
-u('#route-types').on('change', function() {
+document.getElementById('route-types').addEventListener('change', function() {
   const selectedType = document.querySelector("input[name='routeType']:checked").value;
   filterRoutes(JSON.parse(localStorage.getItem("logbook-routes")), selectedType);
 });
@@ -318,12 +317,12 @@ function reDrawGraph(firstLoad = false) {
       selectedType = document.querySelector("input[name='routeType']:checked").value;
     }
     if(document.querySelector("input[name='routeStyles[]']:checked")) {
-      u("input[name='routeStyles[]']:checked").each(function(el){
+      document.querySelectorAll("input[name='routeStyles[]']:checked").forEach(el => {
         selectedStyles.push(el.value);
       });
     }
     if(document.querySelector("input[name='routeYears[]']:checked")) {
-      u("input[name='routeYears[]']:checked").each(function(el){
+      document.querySelectorAll("input[name='routeYears[]']:checked").forEach(el => {
         selectedYears.push(el.value);
       });
     }
@@ -342,11 +341,11 @@ function reDrawGraph(firstLoad = false) {
 
 reDrawGraph(true);
 
-u('#route-styles').on('change', function() {
+document.getElementById('route-styles').addEventListener('change', function() {
   reDrawGraph();
 });
 
-u('#route-years').on('change', function() {
+document.getElementById('route-years').addEventListener('change', function() {
   reDrawGraph();
 });
 

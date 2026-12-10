@@ -1,5 +1,4 @@
 import * as d3 from 'd3';
-import u from 'umbrellajs';
 import { getJSON } from './modules/utils/http.js';
 
 // currently selected piece, persisted across resize rebuilds
@@ -737,6 +736,11 @@ function toggleBrand(brand, domElement) {
     rebuildTimeline(domElement);
 }
 
+/** Attach the same listener to every element matching `selector`. */
+function onEach(selector, type, listener) {
+    document.querySelectorAll(selector).forEach(el => el.addEventListener(type, listener));
+}
+
 function getIssues() {
     getJSON('https://api.github.com/repos/jdillard/personal-site/issues?labels=trad&state=open')
       .then(function (data) {
@@ -757,7 +761,7 @@ document.addEventListener('DOMContentLoaded', function() {
     setupResizeHandler(timelineElement);
 
     // show all / hide all brands
-    u(".brand-all").on('click', function(event) {
+    onEach(".brand-all", 'click', function(event) {
         event.preventDefault();
         const show = event.currentTarget.dataset.show === "true";
         allBrands.forEach(b => show ? hiddenBrands.delete(b) : hiddenBrands.add(b));
@@ -765,7 +769,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // metric / imperial units
-    u(".units-toggle").on('click', function(event) {
+    onEach(".units-toggle", 'click', function(event) {
         const metric = event.currentTarget.dataset.units === 'metric';
         if (metric === metricUnits) { return; }
         metricUnits = metric;
@@ -778,7 +782,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // log / linear scale
-    u(".scale-toggle").on('click', function(event) {
+    onEach(".scale-toggle", 'click', function(event) {
         const log = event.currentTarget.dataset.scale === 'log';
         if (log === logScale) { return; }
         logScale = log;
@@ -791,7 +795,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // show / hide rows by protection type
-    u(".type-toggle[data-type]").on('click', function(event) {
+    onEach(".type-toggle[data-type]", 'click', function(event) {
         const button = event.currentTarget;
         const type = button.dataset.type;
         if (visibleTypes.has(type)) {
@@ -806,14 +810,15 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // Setup issues toggle
-    u("#issues-toggle").on('click', function(event, d) {
-        if(u("#issues").hasClass('open')) {
-            u("#issues").removeClass('open');
-            u("#issues-toggle").text('Show Known Issues');
-            document.getElementById("issues").innerHTML = "";
+    document.getElementById("issues-toggle")?.addEventListener('click', function() {
+        const issues = document.getElementById("issues");
+        if (issues.classList.contains('open')) {
+            issues.classList.remove('open');
+            this.textContent = 'Show Known Issues';
+            issues.innerHTML = "";
         } else {
-            u("#issues").addClass('open');
-            u("#issues-toggle").text('Hide Known Issues');
+            issues.classList.add('open');
+            this.textContent = 'Hide Known Issues';
             getIssues();
         }
     });

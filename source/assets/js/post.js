@@ -1,5 +1,4 @@
 import tippy from 'tippy.js';
-import u from 'umbrellajs';
 import { getJSON } from './modules/utils/http.js';
 
 const articles_template = require("./templates/recent_articles.hbs");
@@ -113,23 +112,27 @@ function articles(items=[], current_item, active_item, active_type) {
 }
 
 /* Recent articles nav */
-u("#articles").on('click', '.related-top-nav', function(node) {
+const articles_container = document.getElementById("articles");
+
+articles_container?.addEventListener('click', function(event) {
+  const nav = event.target.closest('.related-top-nav');
+  if (!nav) return;
   getJSON('/assets/json/articles.json')
     .then(function (data) {
-      const articles_element = document.getElementById("articles");
-      articles_element.dataset.type = u(node.target).data('type');
-      articles(data, articles_element.dataset.article, false, u(node.target).data('type'));
+      articles_container.dataset.type = nav.dataset.type;
+      articles(data, articles_container.dataset.article, false, nav.dataset.type);
     })
     .catch(function (error) {
       // call local file on 403
       console.log(error);
     });
 })
-u("#articles").on('click', '.related-side-nav', function(node) {
+articles_container?.addEventListener('click', function(event) {
+  const nav = event.target.closest('.related-side-nav');
+  if (!nav) return;
   getJSON('/assets/json/articles.json')
     .then(function (data) {
-      const articles_element = document.getElementById("articles");
-      articles(data, articles_element.dataset.article, u(node.target).data('article'), articles_element.dataset.type);
+      articles(data, articles_container.dataset.article, nav.dataset.article, articles_container.dataset.type);
     })
     .catch(function (error) {
       // call local file on 403

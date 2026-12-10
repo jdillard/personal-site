@@ -1,4 +1,3 @@
-import u from 'umbrellajs';
 import { getJSON } from './modules/utils/http.js';
 
 const report_template = require("./templates/avalanche_report.hbs");
@@ -136,23 +135,27 @@ const fetchTripsData = async () => {
 };
 
 /* recent trips nav */
-u("#trips").on('click', '.related-top-nav', async node => {
+const trips_container = document.getElementById("trips");
+
+trips_container?.addEventListener('click', async event => {
+  const nav = event.target.closest('.related-top-nav');
+  if (!nav) return;
   try {
     const data = await fetchTripsData();
-    const trips_element = document.getElementById("trips");
-    trips_element.dataset.type = u(node.target).data('type');
-    trips(data, trips_element.dataset.trip, false, u(node.target).data('type'));
+    trips_container.dataset.type = nav.dataset.type;
+    trips(data, trips_container.dataset.trip, false, nav.dataset.type);
   } catch (error) {
     // call local file on 403
     console.log(error);
   }
 })
 
-u("#trips").on('click', '.related-side-nav', async node => {
+trips_container?.addEventListener('click', async event => {
+  const nav = event.target.closest('.related-side-nav');
+  if (!nav) return;
   try {
     const data = await fetchTripsData();
-    const trips_element = document.getElementById("trips");
-    trips(data, trips_element.dataset.trip, u(node.target).data('trip'), trips_element.dataset.type);
+    trips(data, trips_container.dataset.trip, nav.dataset.trip, trips_container.dataset.type);
   } catch (error) {
     // call local file on 403
     console.log(error);
