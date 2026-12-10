@@ -9,10 +9,10 @@ var tzlookup = require("tz-lookup");
 const days = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"];
 const precipitation = ["rain", "sleet", "snow", "thunderstorms"];
 
-const template_crag_boilerplate = require("./templates/crag_boilerplate.hbs");
-const template_weather_observations = require("./templates/weather-observations.hbs");
-const template_weather_forecasts = require("./templates/weather-forecasts.hbs");
-const template_weather_hourly = require("./templates/weather-hourly.hbs");
+import template_crag_boilerplate from './templates/crag_boilerplate.js';
+import template_weather_observations from './templates/weather-observations.js';
+import template_weather_forecasts from './templates/weather-forecasts.js';
+import template_weather_hourly from './templates/weather-hourly.js';
 
 const weather_section = document.getElementById("weather");
 

@@ -32,11 +32,6 @@ module.exports = {
         ]
       }
     }),
-    new webpack.LoaderOptionsPlugin({
-      options: {
-          handlebarsLoader: {}
-      }
-    }),
     new WebpackManifestPlugin({
       fileName: '../../_data/asset-manifest.json'
     })
@@ -72,10 +67,6 @@ module.exports = {
       {
         test: /\.(png|woff|woff2|eot|ttf|svg)$/,
         use: 'url-loader?limit=100000'
-      },
-      {
-        test: /\.hbs$/,
-        loader: 'handlebars-loader'
       },
       {
         test: /\.js$/,
