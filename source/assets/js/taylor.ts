@@ -7,7 +7,15 @@
  */
 
 import { getJSON } from './modules/utils/http.ts';
-import template_tide_predictions from './templates/taylor_tides.ts';
+import { byId } from './modules/utils/dom.ts';
+import { html } from './modules/utils/html.ts';
+import template_tide_predictions, { type TideDay, type TideWeeks } from './templates/taylor_tides.ts';
+
+/** NOAA datagetter predictions: t is station-local "YYYY-MM-DD HH:MM", v is height in feet as a string */
+interface Prediction { t: string; v: string }
+interface LowTide { t: Date; v: number }
+interface Streak { start?: Date; end?: Date }
+interface Issue { html_url: string; title: string }
 
 // Max tide height (ft, MLLW) that keeps the slackline dry
 const MAX_TIDE_FT = 4;
@@ -19,9 +27,9 @@ const LAST_HOUR = 21;
  * Fetches GitHub issues with the 'taylor' label and displays them on the page
  * @async
  */
-async function getIssues() {
+async function getIssues(): Promise<void> {
     try {
-        const data = await getJSON(
+        const data = await getJSON<Issue[]>(
         'https://api.github.com/repos/jdillard/personal-site/issues',
         {
             params: {
@@ -31,25 +39,23 @@ async function getIssues() {
         }
         );
 
-        const issuesContainer = document.getElementById("issues");
+        const issuesContainer = byId("issues");
 
         if(data.length) {
-            const issuesHTML = data.map(issue =>
-                `<div class="tw-my-2">
+            const issuesHTML = html`${data.map(issue => html`<div class="tw-my-2">
                   <a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="${issue.html_url}">
                     ${issue.title}
                   </a>
-                </div>`
-            ).join('');
+                </div>`)}`;
 
-            issuesContainer.innerHTML = issuesHTML;
+            issuesContainer.innerHTML = String(issuesHTML);
         } else {
             issuesContainer.innerHTML = '<div class="tw-p-8 tw-text-center tw-text-silver tw-m-4 tw-border tw-border-solid tw-border-light-gray">No Issues Found.</div>';
         }
     } catch (error) {
         console.error('Error fetching GitHub issues:', error);
 
-        document.getElementById("issues").innerHTML =
+        byId("issues").innerHTML =
         '<div class="tw-p-8 tw-text-center tw-text-silver tw-m-4 tw-border tw-border-solid tw-border-light-gray">Unable to load issues. Please try again later.</div>';
     }
 }
@@ -59,7 +65,7 @@ async function getIssues() {
  * @param {Date} date - The date to format
  * @returns {string} - Formatted date string
  */
-function formatDateYYYYMMDD(date) {
+function formatDateYYYYMMDD(date: Date): string {
     const year = date.getFullYear();
     const month = String(date.getMonth() + 1).padStart(2, '0');
     const day = String(date.getDate()).padStart(2, '0');
@@ -70,7 +76,7 @@ function formatDateYYYYMMDD(date) {
  * Fetches tide predictions from the NOAA API
  * @async
  */
-async function fetchTidePredictions() {
+async function fetchTidePredictions(): Promise<void> {
     try {
       // Calculate date range
       const today = new Date();
@@ -80,7 +86,7 @@ async function fetchTidePredictions() {
       const todayString = formatDateYYYYMMDD(today);
       const lastdayString = formatDateYYYYMMDD(lastday);
 
-      const data = await getJSON(
+      const data = await getJSON<{ predictions?: Prediction[] }>(
         'https://api.tidesandcurrents.noaa.gov/api/prod/datagetter',
         {
             params: {
@@ -107,11 +113,11 @@ async function fetchTidePredictions() {
       const dayGroups = calculateTideStreaks(lowTides);
       const formattedData = organizeTideData(dayGroups);
 
-      document.getElementById("dates").innerHTML = template_tide_predictions(formattedData);
+      byId("dates").innerHTML = String(template_tide_predictions(formattedData));
     } catch (error) {
       console.error('Error fetching tide predictions:', error);
 
-      document.getElementById("dates").innerHTML =
+      byId("dates").innerHTML =
         '<div class="tw-p-8 tw-text-center tw-text-silver tw-m-4 tw-border tw-border-solid tw-border-light-gray">Error loading tide data.</div>';
     }
 }
@@ -121,14 +127,14 @@ async function fetchTidePredictions() {
  * @param {Array} predictions - Raw tide predictions
  * @returns {Array} - Filtered low tides
  */
-function filterLowTides(predictions) {
+function filterLowTides(predictions: Prediction[]): LowTide[] {
     return predictions
       .map(prediction => {
         const regexMatch = /(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})/.exec(prediction.t);
 
         if (!regexMatch) return null;
 
-        const [_, year, month, day, hour, minute] = regexMatch;
+        const [, year, month, day, hour, minute] = regexMatch;
 
         // Station-local wall-clock time; only used for display/grouping
         const localDate = new Date(
@@ -139,12 +145,13 @@ function filterLowTides(predictions) {
             parseInt(minute)
         );
 
-        return {
+        const tide: LowTide = {
             t: localDate,
             v: parseFloat(prediction.v)
         };
+        return tide;
       })
-      .filter(item =>
+      .filter((item): item is LowTide =>
         item !== null &&
         item.v < MAX_TIDE_FT &&
         item.t.getHours() >= FIRST_HOUR &&
@@ -157,9 +164,9 @@ function filterLowTides(predictions) {
  * @param {Array} lowTides - Filtered low tides
  * @returns {Object} - Object with days as keys and arrays of tide streaks as values
  */
-function calculateTideStreaks(lowTides) {
-    const days = {};
-    let currentStreak = {};
+function calculateTideStreaks(lowTides: LowTide[]): Record<string, Streak[]> {
+    const days: Record<string, Streak[]> = {};
+    let currentStreak: Streak = {};
 
     lowTides.forEach((tide, index) => {
       const thisDate = new Date(tide.t);
@@ -202,8 +209,8 @@ function calculateTideStreaks(lowTides) {
  * @param {Object} dayGroups - Object with days as keys and arrays of tide streaks as values
  * @returns {Object} - Organized data for template rendering
  */
-function organizeTideData(dayGroups) {
-    const dates = {
+function organizeTideData(dayGroups: Record<string, Streak[]>): TideWeeks {
+    const dates: TideWeeks = {
       thisweek: [],
       nextweek: []
     };
@@ -215,28 +222,29 @@ function organizeTideData(dayGroups) {
     nextWeekStart.setHours(0);
     nextWeekStart.setDate(nextWeekStart.getDate() + 7);
 
-    Object.entries(dayGroups).forEach(([dayKey, streaks]) => {
+    Object.values(dayGroups).forEach(streaks => {
       if (!streaks.length) return;
 
-      const lowtides = streaks.map(streak => {
-        if (!streak.start || !streak.end) return null;
+      const lowtides = streaks.flatMap(streak => {
+        if (!streak.start || !streak.end) return [];
 
         const startTime = new Date(streak.start);
         const endTime = new Date(streak.end);
 
-        return {
+        return [{
           streak: `${startTime.toLocaleString('en-US', { hour: 'numeric', hour12: true })} - ${endTime.toLocaleString('en-US', { hour: 'numeric', hour12: true })}`
-        };
-      }).filter(Boolean);
+        }];
+      });
 
-      const currentDay = new Date(streaks[0].start);
+      const currentDay = new Date(streaks[0].start!);
       const weekGroup = currentDay < nextWeekStart ? 'thisweek' : 'nextweek';
 
-      dates[weekGroup].push({
+      const day: TideDay = {
         weekday: currentDay.toLocaleString('en-US', { weekday: 'short' }).toUpperCase(),
         date: `${currentDay.getMonth() + 1}/${currentDay.getDate()}`,
         lowtides
-      });
+      };
+      dates[weekGroup].push(day);
     });
 
     return dates;
@@ -245,8 +253,8 @@ function organizeTideData(dayGroups) {
 // Initialize tide predictions on page load
 document.addEventListener('DOMContentLoaded', fetchTidePredictions);
 
-document.getElementById("issues-toggle")?.addEventListener('click', function() {
-    const issues = document.getElementById("issues");
+document.getElementById("issues-toggle")?.addEventListener('click', function(this: HTMLElement) {
+    const issues = byId("issues");
     if (issues.classList.contains('open')) {
         issues.classList.remove('open');
         this.textContent = 'Show Known Issues';

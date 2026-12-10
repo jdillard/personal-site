@@ -1,4 +1,30 @@
 import { human } from './sphinx-format.ts';
+import { find } from './modules/utils/dom.ts';
+
+/** data-trend on a trend figure, written by build.py */
+interface TrendData {
+  /** first week, YYYY-MM-DD */
+  start: string;
+  peak: number;
+  series: { name: string; counts: number[]; color?: number }[];
+}
+
+/** One entry of data-events on a release timeline, written by build.py */
+interface TimelineEvent {
+  /** position along the track, 0-100 */
+  pos: number;
+  label: string;
+  /** display date */
+  date: string;
+  /** YYYY-MM-DD */
+  day: string;
+  /** the last push to the repository rather than a release */
+  commit?: boolean;
+  major?: boolean;
+}
+
+/** Arrow-key steps for scrubbing a chart */
+const STEPS: Record<string, number> = { ArrowLeft: -1, ArrowRight: 1, Home: -Infinity, End: Infinity };
 
 // Weekly download charts on /sphinx package and category pages, and the package page release
 // timeline. build.py draws them as static markup; this adds the hover readout (pointer, touch,
@@ -6,29 +32,29 @@ import { human } from './sphinx-format.ts';
 const DAY = 24 * 60 * 60 * 1000;
 const fmtWeek = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 
-function weekLabel(start, i) {
+function weekLabel(start: number, i: number): string {
   return `Week of ${fmtWeek.format(new Date(start + i * 7 * DAY))}`;
 }
 
 // matches build.py's line_path(): `top` sits 4 of 120 units below the top edge
-function topPercent(value, top) {
+function topPercent(value: number, top: number): string {
   return `${100 - (top ? value / top : 0) * (116 / 120) * 100}%`;
 }
 
 // same as build.py's line_path()
-function linePath(values, top, width, height) {
+function linePath(values: number[], top: number, width: number, height: number): string {
   return "M" + values.map((v, i) => `${(i * width / (values.length - 1)).toFixed(1)},${(height - (top ? v / top : 0) * (height - 4)).toFixed(1)}`).join(" L");
 }
 
 // a round step for about `n` gridlines up to `peak`: 1, 2, 2.5 or 5 times a power of ten
-function niceStep(peak, n = 4) {
+function niceStep(peak: number, n = 4): number {
   const raw = peak / n;
   const power = 10 ** Math.floor(Math.log10(raw));
   const f = raw / power;
   return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * power;
 }
 
-function marker(plot, cls) {
+function marker(plot: HTMLElement, cls: string): HTMLElement {
   const el = document.createElement("span");
   el.className = cls;
   plot.append(el);
@@ -36,10 +62,10 @@ function marker(plot, cls) {
 }
 
 // Pointer, touch and keyboard input on a plot, reported as a week index (null = none).
-function scrub(plot, last, show) {
-  let current = null;
-  const set = i => { current = i; show(i); };
-  const fromPointer = event => {
+function scrub(plot: HTMLElement, last: number, show: (i: number | null) => void): () => number | null {
+  let current: number | null = null;
+  const set = (i: number | null) => { current = i; show(i); };
+  const fromPointer = (event: PointerEvent) => {
     const rect = plot.getBoundingClientRect();
     const frac = Math.min(1, Math.max(0, (event.clientX - rect.left) / rect.width));
     set(Math.round(frac * last));
@@ -49,7 +75,7 @@ function scrub(plot, last, show) {
   plot.addEventListener("pointerleave", event => { if (event.pointerType === "mouse") set(null); });
   plot.addEventListener("blur", () => set(null));
   plot.addEventListener("keydown", event => {
-    const step = { ArrowLeft: -1, ArrowRight: 1, Home: -Infinity, End: Infinity }[event.key];
+    const step = STEPS[event.key];
     if (step === undefined) return;
     event.preventDefault();
     set(current === null ? last : Math.min(last, Math.max(0, current + step)));
@@ -59,17 +85,17 @@ function scrub(plot, last, show) {
 
 // trend.html.j2 (package and category pages): weekly downloads, one line per package; on
 // category pages, legend buttons hide lines and the scale follows the lines still shown
-document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
-  const data = JSON.parse(figure.dataset.trend);
+document.querySelectorAll<HTMLElement>(".sphinx-trend[data-trend]").forEach(figure => {
+  const data: TrendData = JSON.parse(figure.dataset.trend!);
   const start = Date.parse(`${data.start}T00:00:00Z`);
-  const plot = figure.querySelector(".sphinx-trend-plot");
-  const readout = figure.querySelector(".sphinx-trend-readout");
-  const grid = figure.querySelector(".sphinx-trend-grid");
-  const xaxis = figure.querySelector(".sphinx-trend-xaxis");
-  const legend = [...figure.querySelectorAll(".sphinx-trend-toggle")];
-  const paths = [...figure.querySelectorAll(".sphinx-trend-line")];
-  const [, , width, height] = figure.querySelector("svg").getAttribute("viewBox").split(" ").map(Number);
-  const area = figure.querySelector(".sphinx-trend-area");
+  const plot = find(figure, ".sphinx-trend-plot");
+  const readout = find(figure, ".sphinx-trend-readout");
+  const grid = find(figure, ".sphinx-trend-grid");
+  const xaxis = find(figure, ".sphinx-trend-xaxis");
+  const legend = [...figure.querySelectorAll<HTMLElement>(".sphinx-trend-toggle")];
+  const paths = [...figure.querySelectorAll<SVGPathElement>(".sphinx-trend-line")];
+  const [, , width, height] = find<SVGSVGElement>(figure, "svg").getAttribute("viewBox")!.split(" ").map(Number);
+  const area = find<SVGPathElement>(figure, ".sphinx-trend-area");
   // lines whose legend button starts off (a package page's dependents) start hidden
   const visible = data.series.map(() => true);
   legend.forEach((button, n) => {
@@ -79,7 +105,7 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
   let peak = data.peak;
   const last = data.series[0].counts.length - 1;
   const rule = marker(plot, "sphinx-weekly-rule");
-  const color = n => data.series[n].color ?? n + 1;
+  const color = (n: number) => data.series[n].color ?? n + 1;
   const dots = data.series.map((_, n) => marker(plot, `sphinx-weekly-dot sphinx-trend-dot sphinx-trend-${color(n)}`));
   // hover tooltip: the week's visible packages, most downloaded first
   const tip = marker(plot, "sphinx-trend-tip");
@@ -88,7 +114,7 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
   // y gridlines at round values; redrawn when hiding a line changes the scale
   function yTicks() {
     const step = niceStep(peak);
-    const ticks = [];
+    const ticks: HTMLElement[] = [];
     for (let v = step; v <= peak; v += step) {
       const line = document.createElement("span");
       line.className = "sphinx-trend-gridline";
@@ -118,7 +144,7 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
     }
   }());
 
-  function fillTip(i) {
+  function fillTip(i: number): void {
     const title = document.createElement("div");
     title.className = "sphinx-trend-tip-title";
     title.textContent = weekLabel(start, i);
@@ -134,14 +160,14 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
         return row;
       });
     tip.replaceChildren(title, ...rows);
-    readout.textContent = `${title.textContent}: ${rows.map(row => row.textContent.trim()).join(", ")}`;
+    readout.textContent = `${title.textContent}: ${rows.map(row => (row.textContent ?? '').trim()).join(", ")}`;
     // beside the rule, flipped to its left on the right half so it stays inside the chart
     const left = i > last / 2;
     tip.style.left = `${(100 * i) / last}%`;
     tip.classList.toggle("is-left", left);
   }
 
-  function show(i) {
+  function show(i: number | null): void {
     figure.classList.toggle("is-active", i !== null);
     data.series.forEach((s, n) => {
       dots[n].hidden = !visible[n];
@@ -187,18 +213,18 @@ document.querySelectorAll(".sphinx-trend[data-trend]").forEach(figure => {
 
 // release timeline (package pages): the release or last commit nearest the pointer, with its date
 // and the gap since the release before
-document.querySelectorAll(".sphinx-timeline-track[data-events]").forEach(track => {
-  const events = JSON.parse(track.dataset.events);
+document.querySelectorAll<HTMLElement>(".sphinx-timeline-track[data-events]").forEach(track => {
+  const events: TimelineEvent[] = JSON.parse(track.dataset.events!);
   const releases = events.filter(e => !e.commit);
   const marks = [...track.querySelectorAll(".sphinx-timeline-tick, .sphinx-timeline-commit")];
-  const tip = track.querySelector(".sphinx-timeline-tip");
-  const rule = track.querySelector(".sphinx-timeline-rule");
-  const readout = track.closest("section").querySelector(".sphinx-timeline-readout");
+  const tip = find(track, ".sphinx-timeline-tip");
+  const rule = find(track, ".sphinx-timeline-rule");
+  const readout = find(track.closest("section")!, ".sphinx-timeline-readout");
   // date order, for the arrow keys (the last commit can fall between releases)
   const order = events.map((_, i) => i).sort((a, b) => events[a].pos - events[b].pos);
-  let current = null;
+  let current: number | null = null;
 
-  function detail(e) {
+  function detail(e: TimelineEvent): string {
     if (e.commit) return "Latest push to the repository";
     const n = releases.indexOf(e);
     const prev = releases[n - 1];
@@ -209,7 +235,7 @@ document.querySelectorAll(".sphinx-timeline-track[data-events]").forEach(track =
     return `${text} · ${days} day${days === 1 ? "" : "s"} after ${prev.label}`;
   }
 
-  function show(i) {
+  function show(i: number | null): void {
     current = i;
     marks.forEach((mark, n) => mark.classList.toggle("is-on", n === i));
     track.classList.toggle("is-active", i !== null);
@@ -229,8 +255,8 @@ document.querySelectorAll(".sphinx-timeline-track[data-events]").forEach(track =
     readout.textContent = `${e.label}, ${e.date}. ${note.textContent}`;
   }
 
-  const nearest = x => events.reduce((best, e, i) => (Math.abs(e.pos - x) < Math.abs(events[best].pos - x) ? i : best), 0);
-  const fromPointer = event => {
+  const nearest = (x: number) => events.reduce((best, e, i) => (Math.abs(e.pos - x) < Math.abs(events[best].pos - x) ? i : best), 0);
+  const fromPointer = (event: PointerEvent) => {
     const rect = track.getBoundingClientRect();
     show(nearest((100 * (event.clientX - rect.left)) / rect.width));
   };
@@ -239,7 +265,7 @@ document.querySelectorAll(".sphinx-timeline-track[data-events]").forEach(track =
   track.addEventListener("pointerleave", event => { if (event.pointerType === "mouse") show(null); });
   track.addEventListener("blur", () => show(null));
   track.addEventListener("keydown", event => {
-    const step = { ArrowLeft: -1, ArrowRight: 1, Home: -Infinity, End: Infinity }[event.key];
+    const step = STEPS[event.key];
     if (step === undefined) return;
     event.preventDefault();
     const at = current === null ? order.length - 1 : order.indexOf(current) + step;

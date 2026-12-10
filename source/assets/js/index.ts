@@ -4,7 +4,7 @@
  */
 import { init as initArticles } from './modules/articles.ts';
 import { init as initTrips } from './modules/trips.ts';
-import { init as initGithub } from './modules/github.js';
+import { init as initGithub } from './modules/github.ts';
 
 initArticles();
 initTrips();

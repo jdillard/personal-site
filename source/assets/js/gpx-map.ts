@@ -5,9 +5,7 @@
  * reveal the path from start to finish based on distance.
  */
 
-(function () {
-  'use strict';
-
+function init(): void {
   const mapContainer = document.getElementById('gpx-map');
   if (!mapContainer) return;
 
@@ -28,25 +26,24 @@
   }).addTo(map);
 
   // Track data
-  let trackCoords = [];
-  let cumulativeDistances = [];
+  const trackCoords: L.LatLngLiteral[] = [];
+  let cumulativeDistances: number[] = [];
   let totalDistance = 0;
 
   // Polylines
-  let ghostTrack = null;
-  let visibleTrack = null;
+  let ghostTrack: L.Polyline | null = null;
+  let visibleTrack: L.Polyline | null = null;
 
   // Markers
-  let startMarker = null;
-  let endMarker = null;
+  let endMarker: L.Marker | null = null;
 
   // UI elements
-  const slider = document.getElementById('gpx-distance-slider');
+  const slider = document.getElementById('gpx-distance-slider') as HTMLInputElement;
 
   /**
    * Calculate distance between two points using Haversine formula
    */
-  function haversineDistance(lat1, lon1, lat2, lon2) {
+  function haversineDistance(lat1: number, lon1: number, lat2: number, lon2: number): number {
     const R = 6371000; // Earth's radius in meters
     const phi1 = lat1 * Math.PI / 180;
     const phi2 = lat2 * Math.PI / 180;
@@ -64,7 +61,7 @@
   /**
    * Calculate cumulative distances for all track points
    */
-  function calculateCumulativeDistances(coords) {
+  function calculateCumulativeDistances(coords: L.LatLngLiteral[]) {
     const distances = [0];
     let total = 0;
 
@@ -83,12 +80,12 @@
   /**
    * Get track points up to a given distance
    */
-  function getPointsUpToDistance(targetDistance) {
+  function getPointsUpToDistance(targetDistance: number): L.LatLngLiteral[] {
     if (trackCoords.length < 2) return trackCoords;
     if (targetDistance <= 0) return [trackCoords[0], trackCoords[0]]; // Polyline needs 2+ points
     if (targetDistance >= totalDistance) return trackCoords;
 
-    const points = [];
+    const points: L.LatLngLiteral[] = [];
     for (let i = 0; i < cumulativeDistances.length; i++) {
       if (cumulativeDistances[i] <= targetDistance) {
         points.push(trackCoords[i]);
@@ -115,7 +112,7 @@
   /**
    * Update the visible track based on slider value
    */
-  function updateTrack(distanceMeters) {
+  function updateTrack(distanceMeters: number): void {
     const points = getPointsUpToDistance(distanceMeters);
 
     if (visibleTrack) {
@@ -132,7 +129,7 @@
   /**
    * Handle slider input
    */
-  function onSliderInput() {
+  function onSliderInput(): void {
     const percent = parseFloat(slider.value);
     const distanceMeters = (percent / 100) * totalDistance;
     updateTrack(distanceMeters);
@@ -156,11 +153,12 @@
   /**
    * Recursively flatten nested coordinate arrays and filter valid points
    */
-  function flattenCoords(arr, result) {
+  // getLatLngs() nests arrays for multi-part lines and polygons
+  type NestedLatLngs = L.LatLng | NestedLatLngs[];
+  function flattenCoords(arr: NestedLatLngs[], result: L.LatLngLiteral[]): void {
     if (!Array.isArray(arr)) return;
-    for (var i = 0; i < arr.length; i++) {
-      var item = arr[i];
-      if (item && typeof item.lat === 'number' && typeof item.lng === 'number') {
+    for (const item of arr) {
+      if (item && !Array.isArray(item) && typeof item.lat === 'number' && typeof item.lng === 'number') {
         result.push({ lat: item.lat, lng: item.lng });
       } else if (Array.isArray(item)) {
         flattenCoords(item, result);
@@ -169,7 +167,7 @@
   }
 
   // Load GPX using leaflet-gpx plugin (don't add to map, just parse)
-  var gpxLayer = new L.GPX(gpxUrl, {
+  const gpxLayer = new L.GPX(gpxUrl, {
     async: true,
     marker_options: {
       startIconUrl: '',
@@ -178,14 +176,11 @@
     }
   });
 
-  gpxLayer.on('loaded', function (e) {
-    const gpx = e.target;
-
+  gpxLayer.on('loaded', function () {
     // Extract coordinates from the GPX layer
-    gpx.getLayers().forEach(function (layer) {
-      if (layer.getLatLngs) {
-        var latlngs = layer.getLatLngs();
-        flattenCoords(latlngs, trackCoords);
+    gpxLayer.getLayers().forEach(layer => {
+      if (layer instanceof L.Polyline) {
+        flattenCoords(layer.getLatLngs() as NestedLatLngs[], trackCoords);
       }
     });
 
@@ -214,7 +209,7 @@
     }).addTo(map);
 
     // Add start marker
-    startMarker = L.marker([trackCoords[0].lat, trackCoords[0].lng], {
+    L.marker([trackCoords[0].lat, trackCoords[0].lng], {
       icon: startIcon
     }).addTo(map);
 
@@ -230,14 +225,16 @@
     });
 
     // Set slider to 100% (full track visible)
-    slider.value = 100;
+    slider.value = '100';
 
     // Enable slider
     slider.disabled = false;
     slider.addEventListener('input', onSliderInput);
 
-  }).on('error', function (e) {
+  }).on('error', function (e: L.LeafletEvent) {
     console.error('GPX map: Failed to load GPX file', e);
   });
 
-})();
+}
+
+init();

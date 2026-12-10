@@ -17,6 +17,8 @@
     "allowJs": true,
     "checkJs": false,
     "skipLibCheck": true,
+    // Leaflet (avy, trip maps) loads from a CDN as the global `L`; @types/leaflet describes it
+    "allowUmdGlobalAccess": true,
     "types": ["vite/client"]
   },
   "include": ["source/assets/js/**/*"]

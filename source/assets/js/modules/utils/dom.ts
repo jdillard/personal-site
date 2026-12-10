@@ -11,3 +11,10 @@ export function byId<T extends HTMLElement = HTMLElement>(id: string): T {
   if (!el) throw new Error(`#${id} not found`);
   return el as T;
 }
+
+/** querySelector for elements that must be there; throws with the selector if one isn't. */
+export function find<T extends Element = HTMLElement>(root: ParentNode, selector: string): T {
+  const el = root.querySelector<T>(selector);
+  if (!el) throw new Error(`${selector} not found`);
+  return el;
+}
