@@ -3,7 +3,7 @@
  */
 import { getJSON } from './utils/http.js';
 
-const template = require('../templates/latest_articles.hbs');
+import template from '../templates/latest_articles.js';
 
 const ARTICLES_URL = '/assets/json/articles.json';
 const DISPLAY_COUNT = 5;

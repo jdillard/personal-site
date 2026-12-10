@@ -4,9 +4,9 @@
 import { getJSON } from './utils/http.js';
 import { toggleActiveNav, setupNavListeners } from './utils/nav.js';
 import { formatShortDate, timeSince } from './utils/time.js';
-
-const templateActivity = require('../templates/github_activity.hbs');
-const templateProjects = require('../templates/github_projects.hbs');
+import { escapeHtml } from './utils/html.js';
+import templateActivity from '../templates/github_activity.js';
+import templateProjects from '../templates/github_projects.js';
 
 const GITHUB_EVENTS_URL = 'https://api.github.com/users/jdillard/events';
 const GITHUB_REPOS_URL = 'https://api.github.com/users/jdillard/repos';
@@ -140,10 +140,10 @@ function displayActivity(activities = []) {
         break;
       case "CreateEvent":
         if (b.payload.ref_type === "repository") {
-          b.words = 'a <strong>' + b.payload.ref_type + '</strong>';
+          b.words = 'a <strong>' + escapeHtml(b.payload.ref_type) + '</strong>';
           b.link = "https://github.com/" + b.repo.name;
         } else {
-          b.words = '<strong>' + b.payload.ref_type + ' ' + b.payload.ref + '</strong>';
+          b.words = '<strong>' + escapeHtml(b.payload.ref_type + ' ' + b.payload.ref) + '</strong>';
           b.link = "https://github.com/" + b.repo.name;
         }
         break;
@@ -164,7 +164,7 @@ function displayActivity(activities = []) {
         b.link = "https://github.com/" + b.repo.name;
         break;
       case "ReleaseEvent":
-        b.words = '<strong>' + (b.payload.release?.name || 'a release') + '</strong>';
+        b.words = '<strong>' + escapeHtml(b.payload.release?.name || 'a release') + '</strong>';
         b.link = b.payload.release?.html_url || "https://github.com/" + b.repo.name;
         break;
     }

@@ -1634,10 +1634,6 @@ select{
   --tw-text-opacity: 1;
   color: rgb(85 85 85 / var(--tw-text-opacity, 1));
 }
-.tw-text-near-white{
-  --tw-text-opacity: 1;
-  color: rgb(244 244 244 / var(--tw-text-opacity, 1));
-}
 .tw-text-red{
   --tw-text-opacity: 1;
   color: rgb(255 65 54 / var(--tw-text-opacity, 1));
