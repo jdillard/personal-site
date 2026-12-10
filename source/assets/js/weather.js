@@ -1,9 +1,43 @@
 import * as d3 from 'd3';
-import moment from 'moment-timezone';
 import { getJSON } from './modules/utils/http.js';
+import { parseDate, timeSince } from './modules/utils/time.js';
 
 var SunCalc = require('suncalc');
 var tzlookup = require("tz-lookup");
+
+// Dates show in the visitor's time zone, except sunrise/sunset, which use the crag's.
+const pad = n => String(n).padStart(2, '0');
+const formatter = options => {
+  const f = new Intl.DateTimeFormat('en-US', options);
+  return value => f.format(parseDate(value));
+};
+const weekday = formatter({ weekday: 'long' });                                 // Wednesday
+const monthDay = formatter({ month: 'short', day: '2-digit' });                  // Dec 09
+const longDate = formatter({ month: 'short', day: '2-digit', year: 'numeric' }); // Dec 09, 2026
+const isoDay = value => { const d = parseDate(value); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
+const isoMinute = value => { const d = parseDate(value); return `${isoDay(d)} ${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+const hour = value => pad(parseDate(value).getHours());                        // 07
+/** 12/09 03:04 pm */
+const updatedAt = value => {
+  const d = parseDate(value);
+  return `${pad(d.getMonth() + 1)}/${pad(d.getDate())} ${pad(d.getHours() % 12 || 12)}:${pad(d.getMinutes())} ${d.getHours() < 12 ? 'am' : 'pm'}`;
+};
+/** Hour of the day (0-23) at a crag */
+const hourAt = (date, lat, long) =>
+  +new Intl.DateTimeFormat('en-US', { hour: 'numeric', hourCycle: 'h23', timeZone: tzlookup(lat, long) }).format(date);
+/** Time of day at a crag, like 7:21am */
+const clockAt = (date, lat, long) => {
+  const parts = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit', timeZone: tzlookup(lat, long) }).formatToParts(date);
+  const get = type => parts.find(part => part.type === type).value;
+  return `${get('hour')}:${get('minute')}${get('dayPeriod').toLowerCase()}`;
+};
+/** Whether a time falls on one of the seven calendar days starting with weekStart's day */
+const inWeek = (value, weekStart) => {
+  const start = parseDate(weekStart); start.setHours(0, 0, 0, 0);
+  const end = new Date(start); end.setDate(end.getDate() + 7);
+  const d = parseDate(value);
+  return d >= start && d < end;
+};
 
 
 const days = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"];
@@ -65,32 +99,6 @@ function slugify(text) {
 }
 
 // TODO make DRY, this is pulled from index.js
-function timeSince(date, recentDate = new Date()) {
-  if (isNaN(date) || isNaN(recentDate)) return "unknown time";
-  var seconds = Math.floor((recentDate - date) / 1000);
-  var interval = Math.floor(seconds / 31536000);
-
-  if (interval > 1) {
-    return interval + " years";
-  }
-  interval = Math.floor(seconds / 2592000);
-  if (interval > 1) {
-    return interval + " months";
-  }
-  interval = Math.floor(seconds / 86400);
-  if (interval > 1) {
-    return interval + " days";
-  }
-  interval = Math.floor(seconds / 3600);
-  if (interval > 1) {
-    return interval + " hours";
-  }
-  interval = Math.floor(seconds / 60);
-  if (interval > 1) {
-    return interval + " minutes";
-  }
-  return Math.floor(seconds) + " seconds";
-}
 
 // helper function for getDistanceFromLatLonInMi
 function deg2rad(deg) {
@@ -166,7 +174,7 @@ function populateForecasts(crag, data = []) {
   forecasts.name = crag.name;
   forecasts.crag_index = crag.number;
   const updated = data.updateTime || data.generatedAt || data.updated;
-  forecasts.updated = moment(updated).format('MM/DD hh:mm a');
+  forecasts.updated = updatedAt(updated);
   forecasts.periods = data.periods
     .reduce(function(a, b, i) {
       let day_icons = [];
@@ -180,9 +188,9 @@ function populateForecasts(crag, data = []) {
           arr.push(b);
           return arr;
         } else {
-          start_date = moment(a.startTime).format('MMM DD, YYYY');
-          a.name = moment(a.startTime).format('dddd');
-          a.date = moment(a.startTime).format('YYYY-MM-DD');
+          start_date = longDate(a.startTime);
+          a.name = weekday(a.startTime);
+          a.date = isoDay(a.startTime);
           a.night_temperature = b.temperature;
           a.night_shortForecast = b.shortForecast;
           a.icon_split = (day_icons.length-1 > 1) ? true: false;
@@ -214,9 +222,9 @@ function populateForecasts(crag, data = []) {
         day_icons = a[a.length-1].icon.substring(35,a[a.length-1].icon.length-12).split("/");
         if((!half_day && i % 2 === 0) || (half_day && i % 2 != 0)) {
           if(half_day && i === data.periods.length-1) {
-            end_date = moment(b.endTime).format('MMM DD, YYYY');
-            b.date = moment(b.startTime).format('YYYY-MM-DD');
-            b.name = moment(b.startTime).format('dddd');
+            end_date = longDate(b.endTime);
+            b.date = isoDay(b.startTime);
+            b.name = weekday(b.startTime);
             b.night_temperature = null;
             b.night_shortForecast = null;
             b.icon_split = (day_icons.length-1 > 1) ? true: false;
@@ -247,10 +255,10 @@ function populateForecasts(crag, data = []) {
           }
           return a;
         } else {
-          start_date = (start_date) ? start_date : moment(b.startTime).format('MMM DD, YYYY');
-          end_date = moment(a[a.length-1].endTime).format('MMM DD, YYYY');
-          a[a.length-1].date = moment(a[a.length-1].startTime).format('YYYY-MM-DD');
-          a[a.length-1].name = moment(a[a.length-1].startTime).format('dddd');
+          start_date = (start_date) ? start_date : longDate(b.startTime);
+          end_date = longDate(a[a.length-1].endTime);
+          a[a.length-1].date = isoDay(a[a.length-1].startTime);
+          a[a.length-1].name = weekday(a[a.length-1].startTime);
           a[a.length-1].night_temperature = b.temperature;
           a[a.length-1].night_shortForecast = b.shortForecast;
           a[a.length-1].icon_split = (day_icons.length-1 > 1) ? true: false;
@@ -293,10 +301,10 @@ function populateForecasts(crag, data = []) {
 
   document.querySelectorAll('#forecast-'+crag.number+' .forecast-day').forEach(day => {
     day.addEventListener("mouseenter", () => {
-      day.innerHTML = moment(day.dataset.date).format('MMM DD');
+      day.innerHTML = monthDay(day.dataset.date);
     });
     day.addEventListener("mouseleave", () => {
-      day.innerHTML = moment(day.dataset.date).format('dddd');
+      day.innerHTML = weekday(day.dataset.date);
     });
   });
 
@@ -329,8 +337,8 @@ function populateHourlyForecasts(crag_index, week_start_time, data) {
   const lat = data.geometry.coordinates[0][0][1];
   const long = data.geometry.coordinates[0][0][0];
   let times = SunCalc.getTimes(new Date(), lat, long);
-  const sunrise = moment(times.sunrise).tz(tzlookup(lat, long)).format('k');
-  const sunset = moment(times.sunset).tz(tzlookup(lat, long)).format('k');
+  const sunrise = hourAt(times.sunrise, lat, long);
+  const sunset = hourAt(times.sunset, lat, long);
   let svgTime = '';
 
   hourly.days = data.properties.periods
@@ -344,26 +352,26 @@ function populateHourlyForecasts(crag_index, week_start_time, data) {
         delete a.name;
         delete a.endTime;
         delete a.temperatureTrend;
-        a.hour = moment(a.startTime).format('HH');
+        a.hour = hour(a.startTime);
         a.isDaytime = (+a.hour < sunrise || +a.hour > sunset) ? false : true;
         svgTime = (a.isDaytime) ? 'day' : 'night';
         a.svg = iconToSVG(svgTime, left_icons[1].split(",")[0]);
         a.border_class = (new RegExp(precipitation.join("|")).test(a.svg)) ? 'tw-border-yellow' : 'tw-border-green';
-        if(moment(a.startTime).isSameOrAfter(moment(week_start_time), 'day') && moment(a.startTime).isBefore(moment(week_start_time).add(1, 'week'), 'day')) {
-          arr[days.indexOf(moment(a.startTime).format('dddd').toLowerCase())].push(a);
+        if(inWeek(a.startTime, week_start_time)) {
+          arr[days.indexOf(weekday(a.startTime).toLowerCase())].push(a);
         }
         delete b.number;
         delete b.detailedForecast;
         delete b.name;
         delete b.endTime;
         delete b.temperatureTrend;
-        b.hour = moment(b.startTime).format('HH');
+        b.hour = hour(b.startTime);
         b.isDaytime = (+b.hour < sunrise || +b.hour > sunset) ? false : true;
         svgTime = (b.isDaytime) ? 'day' : 'night';
         b.svg = iconToSVG(svgTime, right_icons[1].split(",")[0]);
         b.border_class = (new RegExp(precipitation.join("|")).test(b.svg)) ? 'tw-border-yellow' : 'tw-border-green';
-        if(moment(b.startTime).isSameOrAfter(moment(week_start_time), 'day') && moment(b.startTime).isBefore(moment(week_start_time).add(1, 'week'), 'day')) {
-          arr[days.indexOf(moment(b.startTime).format('dddd').toLowerCase())].push(b);
+        if(inWeek(b.startTime, week_start_time)) {
+          arr[days.indexOf(weekday(b.startTime).toLowerCase())].push(b);
         }
         return arr;
       } else {
@@ -372,13 +380,13 @@ function populateHourlyForecasts(crag_index, week_start_time, data) {
         delete b.name;
         delete b.endTime;
         delete b.temperatureTrend;
-        b.hour = moment(b.startTime).format('HH');
+        b.hour = hour(b.startTime);
         b.isDaytime = (+b.hour < sunrise || +b.hour > sunset) ? false : true;
         svgTime = (b.isDaytime) ? 'day' : 'night';
         b.svg = iconToSVG(svgTime, right_icons[1].split(",")[0]);
         b.border_class = (new RegExp(precipitation.join("|")).test(b.svg)) ? 'tw-border-yellow' : 'tw-border-green';
-        if(moment(b.startTime).isSameOrAfter(moment(week_start_time), 'day') && moment(b.startTime).isBefore(moment(week_start_time).add(1, 'week'), 'day')) {
-          a[days.indexOf(moment(b.startTime).format('dddd').toLowerCase())].push(b);
+        if(inWeek(b.startTime, week_start_time)) {
+          a[days.indexOf(weekday(b.startTime).toLowerCase())].push(b);
         }
         return a;
       }
@@ -447,11 +455,11 @@ function populateObservations(crag, data = []) {
   observations.curr_humidity = (props.relativeHumidity?.value) ? props.relativeHumidity.value.toFixed(0) : null;
 
   let times = SunCalc.getTimes(new Date(), crag.coordinates[1], crag.coordinates[0]);
-  observations.sunrise = moment(times.sunrise).tz(tzlookup(crag.coordinates[1], crag.coordinates[0])).format('h:mma');
-  observations.sunset = moment(times.sunset).tz(tzlookup(crag.coordinates[1], crag.coordinates[0])).format('h:mma');
+  observations.sunrise = clockAt(times.sunrise, crag.coordinates[1], crag.coordinates[0]);
+  observations.sunset = clockAt(times.sunset, crag.coordinates[1], crag.coordinates[0]);
 
   const recent = data.filter(
-    period => moment(period.properties.timestamp).isSameOrAfter(moment(data[0].properties.timestamp).subtract(2, "days"))
+    period => new Date(period.properties.timestamp) >= new Date(data[0].properties.timestamp) - 2 * 24 * 60 * 60 * 1000
   );
 
   // Stations file a routine report once an hour plus specials in between, and each one's
@@ -459,17 +467,18 @@ function populateObservations(crag, data = []) {
   // into the hour ending at the routine report (most common minute) and keep the max per bucket.
   const minuteCounts = {};
   recent.forEach(i => {
-    const m = moment(i.properties.timestamp).utc().minute();
+    const m = new Date(i.properties.timestamp).getUTCMinutes();
     minuteCounts[m] = (minuteCounts[m] || 0) + 1;
   });
   const routineMinute = +Object.keys(minuteCounts).reduce((a, b) => minuteCounts[a] >= minuteCounts[b] ? a : b, 0);
 
   const buckets = new Map();
   recent.forEach(i => {
-    const t = moment(i.properties.timestamp).utc();
-    const end = t.clone().minute(routineMinute).second(0).millisecond(0);
-    if (end.isBefore(t)) end.add(1, 'hour');
-    const key = end.valueOf();
+    const t = new Date(i.properties.timestamp);
+    const end = new Date(t);
+    end.setUTCMinutes(routineMinute, 0, 0);
+    if (end < t) end.setTime(end.getTime() + 60 * 60 * 1000);
+    const key = end.getTime();
     const inches = precipToInches(i.properties.precipitationLastHour);
     buckets.set(key, Math.max(buckets.get(key) || 0, inches));
   });
@@ -478,7 +487,7 @@ function populateObservations(crag, data = []) {
     .sort((a, b) => b[0] - a[0])
     .map(([key, precip]) => ({
       'precip': precip,
-      'date': moment(key).format('YYYY-MM-DD HH:mm')
+      'date': isoMinute(key)
     }));
   const total_inches = precips.reduce((sum, p) => sum + p.precip, 0);
 
@@ -511,7 +520,7 @@ function populateObservations(crag, data = []) {
 
   document.getElementById("overview-"+crag.number).classList.add(observations.border_class);
   document.getElementById("precip-total-"+crag.number).innerHTML = (total_inches < 0.005 && total_inches > 0) ? "< 0.005 inches" : total_inches.toFixed(2) + " inches";
-  document.getElementById("precip-period-"+crag.number).innerHTML = "last " + timeSince(new Date(moment(precips[precips.length-1].date)),new Date(moment(precips[0].date)));
+  document.getElementById("precip-period-"+crag.number).innerHTML = "last " + timeSince(parseDate(precips[precips.length-1].date.replace(' ', 'T')), parseDate(precips[0].date.replace(' ', 'T')));
   document.getElementById("observation-"+crag.number).insertAdjacentHTML("afterbegin", template_weather_observations(observations));
   graph_precip(crag.number, precips);
 }
@@ -690,7 +699,7 @@ weather_section?.addEventListener("click", function(event) {
   if (!dayEl) return;
   const crag_index = dayEl.dataset.crag;
   const day_index = dayEl.dataset.day;
-  const date = moment(dayEl.dataset.date).format('dddd').toLowerCase();
+  const date = weekday(dayEl.dataset.date).toLowerCase();
   const is_active = (dayEl.dataset.active == 'true');
 
   let hourly_forecast = (window.outerWidth > 480) ?

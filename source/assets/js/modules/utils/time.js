@@ -34,6 +34,7 @@ export function formatShortDate(value) {
  * @returns {string} Human-readable time difference (e.g., "2 days")
  */
 export function timeSince(date, recentDate = new Date()) {
+  if (isNaN(date) || isNaN(recentDate)) return "unknown time";
   const seconds = Math.floor((recentDate - date) / 1000);
 
   let interval = Math.floor(seconds / 31536000);
