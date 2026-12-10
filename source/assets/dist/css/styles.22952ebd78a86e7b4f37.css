@@ -910,12 +910,6 @@ select{
   margin-top: 2rem;
   margin-bottom: 2rem;
 }
-.-tw-mr-4{
-  margin-right: -1rem;
-}
-.-tw-mr-8{
-  margin-right: -2rem;
-}
 .tw-mb-0{
   margin-bottom: 0px;
 }
@@ -1615,17 +1609,9 @@ select{
   --tw-text-opacity: 1;
   color: rgb(119 119 119 / var(--tw-text-opacity, 1));
 }
-.tw-text-green{
-  --tw-text-opacity: 1;
-  color: rgb(25 169 116 / var(--tw-text-opacity, 1));
-}
 .tw-text-light-red{
   --tw-text-opacity: 1;
   color: rgb(255 114 92 / var(--tw-text-opacity, 1));
-}
-.tw-text-light-silver{
-  --tw-text-opacity: 1;
-  color: rgb(170 170 170 / var(--tw-text-opacity, 1));
 }
 .tw-text-mid-gray{
   --tw-text-opacity: 1;
@@ -2142,17 +2128,9 @@ select{
 }
 @media (min-width: 60em){
 
-  .l\:tw-w-1\/2{
-    width: 50%;
-  }
-
   .l\:tw-px-0{
     padding-left: 0px;
     padding-right: 0px;
-  }
-
-  .l\:tw-pr-8{
-    padding-right: 2rem;
   }
 }
 
