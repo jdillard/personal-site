@@ -13,7 +13,7 @@ const entries = {
   logBook: js('logBook.ts'),
   getInvolved: js('get-involved.ts'),
   taylor: js('taylor.ts'),
-  trad: js('trad.js'),
+  trad: js('trad.ts'),
   trip: js('trip.ts'),
   gpxMap: js('gpx-map.ts'),
   tripArchive: js('trip-archive.ts'),

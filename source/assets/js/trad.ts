@@ -1,18 +1,70 @@
 import * as d3 from 'd3';
 import { getJSON } from './modules/utils/http.ts';
+import { byId } from './modules/utils/dom.ts';
+import { html } from './modules/utils/html.ts';
+
+/** One row of cams-by-size.csv: a piece of protection and its range in mm. */
+interface Piece {
+    manufacturer: string;
+    model: string;
+    size: string;
+    /** swatch class */
+    color: string;
+    start: string;
+    end: string;
+    type: 'active' | 'passive' | string;
+}
+
+/** A brand's band in the chart. */
+interface BrandInfo { name: string; count: number; hidden: boolean }
+
+/** Anything redrawn by timeline.redraw. */
+interface Component { redraw(): void }
+
+type XScale = d3.ScaleContinuousNumeric<number, number> & { ticks(count?: number): number[] };
+type G = d3.Selection<SVGGElement, unknown, HTMLElement, unknown>;
+
+interface Band extends Component {
+    id: string;
+    x: number;
+    y: number;
+    w: number;
+    h: number;
+    trackOffset: number;
+    trackHeight: number;
+    itemHeight: number;
+    parts: Component[];
+    xScale: XScale;
+    yScale(track: number): number;
+    g: G;
+    addActions(actions: [string, (event: MouseEvent, d: Piece) => void][]): void;
+}
+
+interface Timeline {
+    data(items: Piece[]): Timeline;
+    band(brands: BrandInfo[]): Timeline;
+    tooltips(bandNames: string[]): Timeline;
+    xAxis(bandName: string): Timeline;
+    selected(): Piece | null;
+    compare(resultsElement: string): Timeline;
+    redraw(): void;
+}
+
+/** An equivalent to the selected piece, for the compare table. */
+interface Match { item: Piece; coverage: number; closeness: number; note: string }
 
 // currently selected piece, persisted across resize rebuilds
-let selectedKey = null;
+let selectedKey: string | null = null;
 // protection types with visible rows: 'active' (cams), 'passive' (nuts, hexes, tricams)
 const visibleTypes = new Set(['active', 'passive']);
 // brands whose rows are hidden
-const hiddenBrands = new Set();
+const hiddenBrands = new Set<string>();
 // x axis scale: logarithmic (default) or linear
 let logScale = true;
 // units: metric (mm) or imperial (in)
 let metricUnits = true;
 
-function itemKey(d) {
+function itemKey(d: Piece): string {
     return d.manufacturer + '|' + d.model + '|' + d.size;
 }
 
@@ -21,18 +73,18 @@ const MIN_COVERAGE = 0.6;
 // width ratio beyond which a piece is flagged as wider / narrower
 const WIDTH_FLAG = 1.5;
 
-function overlap(a, b) {
+function overlap(a: Piece, b: Piece): number {
     if (a.type !== b.type) { return 0; }
     return Math.max(0, Math.min(+a.end, +b.end) - Math.max(+a.start, +b.start));
 }
 
 // share of the selected range that piece b covers (0 - 1)
-function coverage(selected, b) {
+function coverage(selected: Piece, b: Piece): number {
     return overlap(selected, b) / (+selected.end - +selected.start);
 }
 
 // how close two ranges are in size and position: intersection / union (0 - 1)
-function closeness(a, b) {
+function closeness(a: Piece, b: Piece): number {
     const inter = overlap(a, b);
     if (inter <= 0) { return 0; }
     const union = Math.max(+a.end, +b.end) - Math.min(+a.start, +b.start);
@@ -40,7 +92,7 @@ function closeness(a, b) {
 }
 
 // e.g. "2.5× wider", or "" when the widths are similar
-function widthNote(selected, b) {
+function widthNote(selected: Piece, b: Piece): string {
     const ratio = (+b.end - +b.start) / (+selected.end - +selected.start);
     if (ratio >= WIDTH_FLAG) { return ratio.toFixed(1) + '× wider'; }
     if (ratio <= 1 / WIDTH_FLAG) { return (1 / ratio).toFixed(1) + '× narrower'; }
@@ -50,10 +102,10 @@ function widthNote(selected, b) {
 
 // "nice" tick values for a log scale (1, 2, 5, 10, 20, 50, ...) within the domain,
 // thinned out to at most maxTicks
-function logTicks(domain, maxTicks) {
+function logTicks(domain: number[], maxTicks: number): number[] {
     const [lo, hi] = domain.map(Number);
     for (const steps of [[1, 2, 3, 5, 7], [1, 2, 5], [1, 3], [1]]) {
-        const ticks = [];
+        const ticks: number[] = [];
         for (let p = Math.pow(10, Math.floor(Math.log10(lo))); p <= hi; p *= 10) {
             steps.forEach(m => {
                 const v = +(m * p).toPrecision(6); // avoid float noise like 0.30000000000000004
@@ -64,15 +116,16 @@ function logTicks(domain, maxTicks) {
         }
         if (ticks.length <= Math.max(2, maxTicks) || steps.length === 1) { return ticks; }
     }
+    return []; // unreachable: the last steps always return
 }
 
 // tick values for either scale type
-function scaleTicks(scale, maxTicks) {
+function scaleTicks(scale: XScale, maxTicks: number): number[] {
     if (logScale) { return logTicks(scale.domain(), maxTicks); }
     return scale.ticks(Math.max(2, Math.floor(maxTicks)));
 }
 
-function create_timeline(domElement, min, max, brandInfo, metric=true) {
+function create_timeline(domElement: string, min: number, max: number, brandInfo: BrandInfo[], metric = true): Timeline {
 
     /***
     A timeline can have the following components:
@@ -87,22 +140,13 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
             bandName - string; the name of the band the xAxis will  be
                 attached to.
 
-        // Shows the start and end of the range of the band.
-        .labels(bandName)
-            bandName - string; the name of the band the labels will be
-                attached to.
-
         // Shows tooltips for the selected interval of the band.
         .tooltips(bandName)
             bandName - string; the name of the band the labels will be
                 attached to.
 
-        // Controls the time interval of the targetBand.
-        .brush(parentBand, targetBands]
-            parentBand - string; the band that the brush will be
-                attached to.
-            targetBands - array; the bands that are controlled by the
-                brush.
+        // Highlights a clicked piece and lists its equivalents.
+        .compare(resultsElement)
     ***/
 
     //--------------------------------------------------------------------------
@@ -110,14 +154,14 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
 
     // chart geometry
     const margin = {top: 10, right: 10, bottom: 10, left: 10};
-    const containerWidth = d3.select(domElement).node().getBoundingClientRect().width;
+    const containerWidth = d3.select<HTMLElement, unknown>(domElement).node()!.getBoundingClientRect().width;
     const outerWidth = Math.min(containerWidth, 750); // Use container width but cap at 750px
     const axisHeight = 22;   // room for an x axis (top and bottom)
     const headerHeight = 21; // brand header above each band
     const trackHeight = 10;  // one row per piece
     const bandGap = 3;       // Gap between to consecutive bands
     // height of a band: header, plus its rows unless the brand is hidden
-    const bandHeight = b => headerHeight + (b.hidden ? 0 : b.count * trackHeight + 6);
+    const bandHeight = (b: BrandInfo) => headerHeight + (b.hidden ? 0 : b.count * trackHeight + 6);
     const outerHeight = d3.sum(brandInfo, b => bandHeight(b) + bandGap) +
         2*axisHeight + margin.top + margin.bottom;
     const width = outerWidth - margin.left - margin.right;
@@ -125,15 +169,15 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
     const units = metric ? "mm" : "in";
 
     // global timeline variables
-    const timeline = {};   // The timeline
-    const data = {};       // Container for the data
-    const components = []; // All the components of the timeline for redrawing
-    const bands = {};      // Registry for all the bands in the timeline
+    const timeline = {} as Timeline; // The timeline; its methods are added below
+    const data: { items: Piece[] } = { items: [] }; // Container for the data
+    const components: Component[] = []; // All the components of the timeline for redrawing
+    const bands: Record<string, Band> = {}; // Registry for all the bands in the timeline
     let bandY = axisHeight; // Y-Position of the next band (below the top axis)
     let bandNum = 0;     // Count of bands for ids
 
     // Create svg element
-    const svg = d3.select(domElement).append("svg")
+    const svg = d3.select<HTMLElement, unknown>(domElement).append("svg")
         .attr("class", "svg")
         .attr("id", "svg")
         .attr("width", outerWidth)
@@ -151,7 +195,7 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
             .attr("class", "chart")
             .attr("clip-path", "url(#chart-area)" );
 
-    let tooltip = d3.select("body").select("div.tooltip");
+    let tooltip = d3.select("body").select<HTMLDivElement>("div.tooltip");
     if (tooltip.empty()) {
         tooltip = d3.select("body")
             .append("div")
@@ -160,18 +204,18 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
     tooltip.style("visibility", "hidden");
 
     // mm (as stored in the csv) -> display units, as a number
-    function convertToInches(length, metric=true) {
+    function convertToInches(length: string | number, metric = true): number {
         return metric ? +length : +length / 25.4;
     }
 
     // a length as display text without units, e.g. "13.6" or "0.54"
-    function fmtLength(length) {
+    function fmtLength(length: string): string {
         const v = convertToInches(length, metric);
         return metric ? String(+v.toFixed(1)) : v.toFixed(2);
     }
 
     // a piece's range as display text, e.g. "13.6–22.5mm"
-    function fmtRange(d) {
+    function fmtRange(d: Piece): string {
         return fmtLength(d.start) + '–' + fmtLength(d.end) + units;
     }
 
@@ -180,11 +224,9 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
 
     timeline.data = function(items) {
 
-        const tracks = [];
-
         data.items = items;
 
-        function compareAscending(item1, item2) {
+        function compareAscending(item1: Piece, item2: Piece): number {
             let result = +item1.start - +item2.start;
             // earlier first
             if (result < 0) { return -1; }
@@ -196,25 +238,8 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
             return 0;
         }
 
-        function calculateTracks(items) {
-            let track = 0;
-
-            function sortForward() {
-                items.forEach(function (item) {
-                    item.track = track;
-                    tracks[track] = +item.end;
-                    track++;
-                });
-            }
-
-            data.items.sort(compareAscending);
-            sortForward();
-        }
-
-        calculateTracks(data.items);
-        data.nTracks = tracks.length;
-        data.minItem = d3.min(data.items, function (d) { return convertToInches(d.start, metric); });
-        data.maxItem = d3.max(data.items, function (d) { return convertToInches(d.end, metric); });
+        // one row per piece, in this order
+        data.items.sort(compareAscending);
 
         return timeline;
     };
@@ -229,7 +254,8 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
             const bandName = info.name;
             const filtered = info.hidden ? [] : data.items.filter(d => d.manufacturer === bandName);
 
-            const band = {};
+            // filled in below
+            const band = {} as Band;
             band.id = "band" + bandNum;
             band.x = 0;
             band.y = bandY;
@@ -239,10 +265,10 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
             band.trackHeight = trackHeight;
             band.itemHeight = band.trackHeight * 0.8;
             band.parts = [];
-            band.xScale = (logScale ? d3.scaleLog() : d3.scaleLinear())
+            band.xScale = (logScale ? d3.scaleLog() : d3.scaleLinear() as XScale)
                 .domain([convertToInches(min, metric), convertToInches(max, metric)])
                 .range([0, band.w]);
-            band.yScale = function (track) {
+            band.yScale = function (track: number) {
                 return band.trackOffset + track * band.trackHeight;
             };
 
@@ -255,7 +281,7 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
                 .attr("class", "bandHeader" + (info.hidden ? " collapsed" : ""))
                 .attr("role", "button")
                 .attr("aria-expanded", !info.hidden)
-                .on("click", (event) => {
+                .on("click", (event: MouseEvent) => {
                     event.stopPropagation(); // don't clear the selection
                     toggleBrand(bandName, domElement);
                 });
@@ -284,7 +310,7 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
                 .text(" · " + info.count + (info.hidden ? " hidden" : ""));
 
             // Items
-            const items = band.g.selectAll("svg.interval")
+            const items = band.g.selectAll<SVGSVGElement, Piece>("svg.interval")
                 .data(filtered)
                 .join("svg")
                 .attr("y", function (d, i) { return band.yScale(i); })
@@ -297,10 +323,9 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
 
             // Gridlines, behind the rows only
             if (!info.hidden) {
-                const gridlines = d3.axisTop()
-                    .tickFormat("")
+                const gridlines = d3.axisTop(band.xScale)
+                    .tickFormat(() => "")
                     .tickSize(band.h - headerHeight)
-                    .scale(band.xScale)
                     .tickValues(scaleTicks(band.xScale, band.w / 50));
 
                 band.g.append("g").lower()
@@ -311,8 +336,8 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
 
             band.addActions = function(actions) {
                 // actions - array: [[trigger, function], ...]
-                actions.forEach(function (action) {
-                    items.on(action[0], action[1]);
+                actions.forEach(function ([trigger, listener]) {
+                    items.on(trigger, listener);
                 });
             };
 
@@ -335,71 +360,6 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
     };
 
     //----------------------------------------------------------------------
-    // labels
-
-    timeline.labels = function (bandName) {
-
-        const band = bands[bandName],
-            labelWidth = 46,
-            labelHeight = 20,
-            labelTop = band.y + band.h - 10,
-            y = band.y + band.h + 1,
-            yText = 15;
-
-        const labelDefs = [
-                ["start", "bandMinMaxLabel", 0, 4,
-                    function(min, max) { return min.toFixed(2) + units; },
-                    "Start of the selected interval", band.x + 30, labelTop],
-                ["end", "bandMinMaxLabel", band.w - labelWidth, band.w - 4,
-                    function(min, max) { return max.toFixed(2) + units; },
-                    "End of the selected interval", band.x + band.w - 152, labelTop]
-            ];
-
-        const bandLabels = chart.append("g")
-            .attr("id", bandName + "Labels")
-            .attr("transform", "translate(0," + (band.y + band.h + 1) +  ")")
-            .selectAll("#" + bandName + "Labels")
-            .data(labelDefs)
-            .enter().append("g")
-            .on("mouseover", function(event, d) {
-                const [mx, my] = d3.pointer(event, document.body);
-                tooltip.html(d[5])
-                    .style("top", `${my}px`)
-                    .style("left", `${mx}px`)
-                    .style("visibility", "visible");
-                })
-            .on("mouseout", function(event, d){
-                tooltip.style("visibility", "hidden");
-            });
-
-        bandLabels.append("rect")
-            .attr("class", "bandLabel")
-            .attr("x", function(d) { return d[2];})
-            .attr("width", labelWidth)
-            .attr("height", labelHeight)
-            .style("opacity", 1);
-
-        const labels = bandLabels.append("text")
-            .attr("class", d => d[1])
-            .attr("id", d => d[0])
-            .attr("x", d => d[3])
-            .attr("y", yText)
-            .attr("text-anchor", d => d[0]);
-
-        labels.redraw = function () {
-            const min = band.xScale.domain()[0],
-                max = band.xScale.domain()[1];
-
-            labels.text(function (d) { return d[4](min, max); });
-        };
-
-        band.parts.push(labels);
-        components.push(labels);
-
-        return timeline;
-    };
-
-    //----------------------------------------------------------------------
     // tooltips
 
     timeline.tooltips = function (bandNames) {
@@ -414,7 +374,7 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
                 ["mouseout", hideTooltip]
             ]);
 
-            function getHtml(element, d) {
+            function getHtml(element: Piece): string {
                 let html = element.manufacturer + '<br>' + element.model + ' #' + element.size + "<br>" + fmtRange(element);
                 const selected = timeline.selected();
                 if (selected && itemKey(selected) !== itemKey(element)) {
@@ -425,17 +385,17 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
                 return html;
             }
 
-            function showTooltip (event, d) {
+            function showTooltip (event: MouseEvent, d: Piece) {
                 const [mx, my] = d3.pointer(event, document.body);
 
                 tooltip
-                    .html(getHtml(d, d))
+                    .html(getHtml(d))
                     .style("top", `${my + 15}px`)
                     .style("left", `${mx + 15}px`)
                     .style("visibility", "visible");
             }
 
-            function hideTooltip (event, d) {
+            function hideTooltip () {
                 tooltip.style("visibility", "hidden");
             }
         });
@@ -451,52 +411,22 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
         const band = bands[bandName];
 
         // same ticks above the first band and below the last one
-        [[d3.axisTop, axisHeight], [d3.axisBottom, band.y + band.h]].forEach(([makeAxis, y]) => {
+        ([[d3.axisTop, axisHeight], [d3.axisBottom, band.y + band.h]] as const).forEach(([makeAxis, y]) => {
             const axis = makeAxis(band.xScale)
                 .tickSize(6)
                 .tickSizeOuter(0)
-                .tickFormat(d => d3.format("~g")(d) + units)
+                .tickFormat(d => d3.format("~g")(+d) + units)
                 .tickValues(scaleTicks(band.xScale, band.w / 100));
 
             const xAxis = chart.append("g")
                 .attr("class", "axis")
                 .attr("transform", "translate(0," + y + ")");
 
-            xAxis.redraw = () => xAxis.call(axis);
+            const part = { redraw: () => { xAxis.call(axis); } };
 
-            band.parts.push(xAxis); // for brush.redraw
-            components.push(xAxis); // for timeline.redraw
+            band.parts.push(part); // redrawn with its band
+            components.push(part); // for timeline.redraw
         });
-
-        return timeline;
-    };
-
-    //----------------------------------------------------------------------
-    // brush
-
-    timeline.brush = function (bandName, targetNames) {
-
-        const band = bands[bandName];
-
-        const brush = d3.brushX()
-            .extent([[0, 0], [band.w, band.h]])
-            .on("brush", function(event, d) {
-                const domain = event.selection === null
-                    ? band.xScale.domain()
-                    : event.selection.map(band.xScale.invert);
-                targetNames.forEach(function(targetName) {
-                    bands[targetName].xScale.domain(domain);
-                    bands[targetName].redraw();
-                });
-            });
-
-        const xBrush = band.g.append("svg")
-            .attr("class", "x brush")
-            .call(brush);
-
-        xBrush.selectAll("rect")
-            .attr("y", 4)
-            .attr("height", band.h - 4);
 
         return timeline;
     };
@@ -512,7 +442,7 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
     timeline.compare = function (resultsElement) {
 
         const anyBand = Object.values(bands)[0];
-        const intervals = chart.selectAll("svg.interval");
+        const intervals = chart.selectAll<SVGSVGElement, Piece>("svg.interval");
         const results = d3.select(resultsElement);
 
         // highlighted range, drawn beneath everything
@@ -522,12 +452,12 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
             .attr("height", height)
             .style("display", "none");
 
-        function select(key) {
+        function select(key: string): void {
             selectedKey = (key === selectedKey) ? null : key;
             update();
         }
 
-        intervals.on("click", function (event, d) {
+        intervals.on("click", function (event: MouseEvent, d) {
             event.stopPropagation();
             select(itemKey(d));
         });
@@ -536,11 +466,11 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
         d3.select(domElement).select("svg").on("click", () => {
             if (selectedKey !== null) { selectedKey = null; update(); }
         });
-        d3.select(document).on("keydown.compare", (event) => {
+        d3.select(document).on("keydown.compare", (event: KeyboardEvent) => {
             if (event.key === "Escape" && selectedKey !== null) { selectedKey = null; update(); }
         });
 
-        function update() {
+        function update(): void {
             const selected = timeline.selected();
 
             if (!selected) {
@@ -567,7 +497,7 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
 
             // per model (excluding the selected piece's own model), the closest-sized
             // piece that covers enough of the selected range
-            const best = {};
+            const best: Record<string, Match> = {};
             data.items.forEach(d => {
                 if (d.manufacturer === selected.manufacturer && d.model === selected.model) { return; }
                 const cov = coverage(selected, d);
@@ -589,7 +519,7 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
                 .html('Closest equivalents to <strong>' + selected.manufacturer + ' ' + selected.model +
                       ' #' + selected.size + '</strong> (' + fmt(selected) + ')' +
                       ' <a href="#" class="clear-compare tw-no-underline tw-text-light-red tw-text-sm tw-ml-2">clear</a>');
-            results.select(".clear-compare").on("click", (event) => {
+            results.select(".clear-compare").on("click", (event: MouseEvent) => {
                 event.preventDefault();
                 selectedKey = null;
                 update();
@@ -615,7 +545,7 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
                 .data(rows)
                 .join("tr")
                 .attr("class", "tw-cursor-pointer hover:tw-bg-near-white")
-                .on("click", (event, r) => select(itemKey(r.item)));
+                .on("click", (_event, r) => select(itemKey(r.item)));
 
             row.append("td").attr("class", "tw-py-1 tw-px-2")
                 .html(r => '<span class="swatch ' + r.item.color + '"></span>');
@@ -648,8 +578,8 @@ function create_timeline(domElement, min, max, brandInfo, metric=true) {
 }
 
 // redraw the chart when window is resized
-function setupResizeHandler(domElement) {
-    let resizeTimer;
+function setupResizeHandler(domElement: string): void {
+    let resizeTimer: ReturnType<typeof setTimeout> | undefined;
     window.addEventListener('resize', function() {
         clearTimeout(resizeTimer);
         resizeTimer = setTimeout(function() {
@@ -663,9 +593,11 @@ function setupResizeHandler(domElement) {
 }
 
 // load data and initialize timeline
-function loadTimelineData(domElement) {
+function loadTimelineData(domElement: string): void {
     d3.csv("/assets/csv/cams-by-size.csv")
-        .then(function(dataset) {
+        .then(function(rows) {
+            // every column is always present in the csv
+            const dataset = rows as unknown as Piece[];
             allBrands = [...new Set(dataset.map(d => d.manufacturer))];
             syncBrandAll();
 
@@ -692,8 +624,8 @@ function loadTimelineData(domElement) {
 
             // fit the axis to the visible pieces (or everything, if all brands are hidden)
             const domainData = filteredData.length ? filteredData : typeData;
-            const filteredMax = d3.max(domainData, d => +d.end);
-            const filteredMin = d3.min(domainData, d => +d.start);
+            const filteredMax = d3.max(domainData, d => +d.end)!;
+            const filteredMin = d3.min(domainData, d => +d.start)!;
 
             // log scale: pad a little on each side, can't start at 0
             const domainMin = logScale ? filteredMin * 0.9 : 0;
@@ -709,25 +641,25 @@ function loadTimelineData(domElement) {
 }
 
 // rebuild the chart with the current filters
-function rebuildTimeline(domElement) {
+function rebuildTimeline(domElement: string): void {
     d3.select(domElement).selectAll("*").remove();
     loadTimelineData(domElement);
 }
 
 // every brand in the csv, for "show all" / "hide all"
-let allBrands = [];
+let allBrands: string[] = [];
 
 // "Show all" / "Hide all" look selected only when every brand is shown / hidden
 function syncBrandAll() {
     const hidden = allBrands.filter(b => hiddenBrands.has(b)).length;
-    document.querySelectorAll('.brand-all').forEach(b => {
+    document.querySelectorAll<HTMLElement>('.brand-all').forEach(b => {
         const on = b.dataset.show === 'true' ? hidden === 0 : hidden === allBrands.length;
         b.classList.toggle('selected', on);
-        b.setAttribute('aria-pressed', on);
+        b.setAttribute('aria-pressed', String(on));
     });
 }
 
-function toggleBrand(brand, domElement) {
+function toggleBrand(brand: string, domElement: string): void {
     if (hiddenBrands.has(brand)) {
         hiddenBrands.delete(brand);
     } else {
@@ -737,16 +669,16 @@ function toggleBrand(brand, domElement) {
 }
 
 /** Attach the same listener to every element matching `selector`. */
-function onEach(selector, type, listener) {
-    document.querySelectorAll(selector).forEach(el => el.addEventListener(type, listener));
+function onEach(selector: string, type: string, listener: (event: Event & { currentTarget: HTMLElement }) => void): void {
+    document.querySelectorAll<HTMLElement>(selector).forEach(el => el.addEventListener(type, listener as EventListener));
 }
 
-function getIssues() {
-    getJSON('https://api.github.com/repos/jdillard/personal-site/issues?labels=trad&state=open')
+function getIssues(): void {
+    getJSON<{ html_url: string; title: string }[]>('https://api.github.com/repos/jdillard/personal-site/issues', { params: { labels: 'trad', state: 'open' } })
       .then(function (data) {
-        for (let c in data) {
-          let temp_html = '<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="'+data[c].html_url+'">'+data[c].title+'</a></div>';
-          document.getElementById("issues").insertAdjacentHTML("beforeend", temp_html);
+        for (const issue of data) {
+          const temp_html = html`<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="${issue.html_url}">${issue.title}</a></div>`;
+          byId("issues").insertAdjacentHTML("beforeend", String(temp_html));
         }
       })
       .catch(function (error) {
@@ -773,10 +705,10 @@ document.addEventListener('DOMContentLoaded', function() {
         const metric = event.currentTarget.dataset.units === 'metric';
         if (metric === metricUnits) { return; }
         metricUnits = metric;
-        document.querySelectorAll('.units-toggle').forEach(b => {
+        document.querySelectorAll<HTMLElement>('.units-toggle').forEach(b => {
             const on = (b.dataset.units === 'metric') === metricUnits;
             b.classList.toggle('selected', on);
-            b.setAttribute('aria-pressed', on);
+            b.setAttribute('aria-pressed', String(on));
         });
         rebuildTimeline(timelineElement);
     });
@@ -786,10 +718,10 @@ document.addEventListener('DOMContentLoaded', function() {
         const log = event.currentTarget.dataset.scale === 'log';
         if (log === logScale) { return; }
         logScale = log;
-        document.querySelectorAll('.scale-toggle').forEach(b => {
+        document.querySelectorAll<HTMLElement>('.scale-toggle').forEach(b => {
             const on = (b.dataset.scale === 'log') === logScale;
             b.classList.toggle('selected', on);
-            b.setAttribute('aria-pressed', on);
+            b.setAttribute('aria-pressed', String(on));
         });
         rebuildTimeline(timelineElement);
     });
@@ -797,7 +729,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // show / hide rows by protection type
     onEach(".type-toggle[data-type]", 'click', function(event) {
         const button = event.currentTarget;
-        const type = button.dataset.type;
+        const type = button.dataset.type!;
         if (visibleTypes.has(type)) {
             if (visibleTypes.size === 1) { return; } // keep at least one type visible
             visibleTypes.delete(type);
@@ -805,13 +737,13 @@ document.addEventListener('DOMContentLoaded', function() {
             visibleTypes.add(type);
         }
         button.classList.toggle('selected', visibleTypes.has(type));
-        button.setAttribute('aria-pressed', visibleTypes.has(type));
+        button.setAttribute('aria-pressed', String(visibleTypes.has(type)));
         rebuildTimeline(timelineElement);
     });
 
     // Setup issues toggle
-    document.getElementById("issues-toggle")?.addEventListener('click', function() {
-        const issues = document.getElementById("issues");
+    document.getElementById("issues-toggle")?.addEventListener('click', function(this: HTMLElement) {
+        const issues = byId("issues");
         if (issues.classList.contains('open')) {
             issues.classList.remove('open');
             this.textContent = 'Show Known Issues';
