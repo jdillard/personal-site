@@ -1,31 +1,37 @@
 import * as d3 from 'd3';
-import { getJSON } from './modules/utils/http.ts';
+import { getJSON, HttpError } from './modules/utils/http.ts';
+import { byId } from './modules/utils/dom.ts';
 
-import template_logbook from './templates/logbook.ts';
+import template_logbook, { type Tick } from './templates/logbook.ts';
 
-function getTicks(email) {
-  getJSON('/.netlify/functions/get-mp-ticks', { params: { email } })
+/** One bar of the chart: a rating, its tick count per style, and the total. */
+type GraphRow = { rating: string; total: number } & Record<string, number | string>;
+
+// not called anywhere yet (the page has no form for it)
+function getTicks(email: string): void {
+  getJSON<{ name: string; routes: Tick[] }>('/.netlify/functions/get-mp-ticks', { params: { email } })
   .then(data => {
-    document.getElementById("log-owner").innerHTML = data.name + "'s Ticks";
+    byId("log-owner").innerHTML = data.name + "'s Ticks";
     localStorage.setItem('logbook-routes', JSON.stringify(data.routes));
-    localStorage.setItem('logbook-status', Date.now());
+    localStorage.setItem('logbook-status', String(Date.now()));
     filterRoutes(data.routes);
   })
   .catch(error => {
     // the function answers bad requests with a non-2xx status and {error: "..."}
-    if (error.body?.error) {
-      alert(error.body.error)
+    const message = error instanceof HttpError ? (error.body as { error?: string } | undefined)?.error : undefined;
+    if (message) {
+      alert(message)
     } else {
       console.log('Error', error);
     }
   });
 }
 
-function filterRoutes(selectedroutes, selectedType='', selectedStyles=[], selectedYears=[]) {
+function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles: string[] = [], selectedYears: string[] = []): void {
     const routeTypes = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'type');
     // Generate radio buttons based on the different route types
     let index = 0;
-    document.getElementById("route-types").innerHTML = "";
+    byId("route-types").innerHTML = "";
     for (let type in routeTypes) {
       if (routeTypes.hasOwnProperty(type) && type != '' && type != 'TR') {
         let checked = '';
@@ -35,13 +41,13 @@ function filterRoutes(selectedroutes, selectedType='', selectedStyles=[], select
         }
         if(selectedType != '' && type === selectedType) { checked = "checked"; }
         let temp_html = `<input type="radio" id="${type}" name="routeType" value="${type}" ${checked}></input><label class="tw-leading-normal tw-ml-1 tw-mr-4" for="${type}"><strong>${type}</strong> <small>(${routeTypes[type].length})</small></label>`;
-        document.getElementById("route-types").insertAdjacentHTML("beforeend", temp_html);
+        byId("route-types").insertAdjacentHTML("beforeend", temp_html);
         index++;
       }
     }
     // Generate checkboxes based on the different route styles
     const routeStyles = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'style', selectedType);
-    document.getElementById("route-styles").innerHTML = "";
+    byId("route-styles").innerHTML = "";
     let empty = false;
     if(selectedStyles.length === 0) { empty = true; }
     for (let style in routeStyles) {
@@ -53,13 +59,13 @@ function filterRoutes(selectedroutes, selectedType='', selectedStyles=[], select
         }
         if(selectedStyles.includes(style)) { checked = "checked"; }
         let temp_html = `<input type="checkbox" id="${style}" name="routeStyles[]" value="${style}" ${checked}></input><label class="tw-leading-normal tw-ml-1 tw-mr-4" for="${style}"><strong>${style}</strong> <small>(${routeStyles[style].length})</small></label>`;
-        document.getElementById("route-styles").insertAdjacentHTML("beforeend", temp_html);
+        byId("route-styles").insertAdjacentHTML("beforeend", temp_html);
         index++;
       }
     }
     // Generate checkboxes based on the different route years
     const routeYears = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'date', selectedType);
-    document.getElementById("route-years").innerHTML = "";
+    byId("route-years").innerHTML = "";
     empty = false;
     if(selectedYears.length === 0) { empty = true; }
     for (let year in routeYears) {
@@ -71,17 +77,17 @@ function filterRoutes(selectedroutes, selectedType='', selectedStyles=[], select
         }
         if(selectedYears.includes(year)) { checked = "checked"; }
         let temp_html = `<input type="checkbox" id="${year}" name="routeYears[]" value="${year}" ${checked}></input><label class="tw-leading-normal tw-ml-1 tw-mr-4" for="${year}"><strong>${year}</strong> <small>(${routeYears[year].length})</small></label>`;
-        let position = (year.includes(" and before")) ? "beforeend" : "afterbegin";
-        document.getElementById("route-years").insertAdjacentHTML(position, temp_html);
+        const position: InsertPosition = (year.includes(" and before")) ? "beforeend" : "afterbegin";
+        byId("route-years").insertAdjacentHTML(position, temp_html);
         index++;
       }
     }
 
-    const formattedTicks = [];
+    const formattedTicks: GraphRow[] = [];
     let routeRatings = groupBy(routeTypes[selectedType].filter(route => selectedStyles.includes(route.style) && isSelectedYear(route.date.substring(0, 4), selectedYears) && route.hasOwnProperty("rating")), 'rating');
     for(var key in routeRatings) {
       if(routeRatings.hasOwnProperty(key)) {
-        let chartData = {};
+        const chartData: Record<string, number> = {};
         for(const route of routeRatings[key]) {
             if(route.style in chartData) {
               chartData[route.style] += 1;
@@ -89,18 +95,16 @@ function filterRoutes(selectedroutes, selectedType='', selectedStyles=[], select
               chartData[route.style] = 1;
             }
         }
-        chartData.rating = key;
-        chartData.total = routeRatings[key].length;
-        formattedTicks.push(chartData);
+        formattedTicks.push({ ...chartData, rating: key, total: routeRatings[key].length } as GraphRow);
       }
     }
     formattedTicks.sort((a, b) => ratingOrder.indexOf(a.rating) - ratingOrder.indexOf(b.rating));
     createGraph({ticks: formattedTicks, keys: Object.keys(groupBy(selectedroutes, 'style')).filter(function(e){return e;})});
-    const logbook = document.getElementById("logbook");
-    logbook.innerHTML = template_logbook(routeRatings);
+    const logbook = byId("logbook");
+    logbook.innerHTML = String(template_logbook(routeRatings));
 }
 
-function isSelectedYear(year, selectedYears) {
+function isSelectedYear(year: string, selectedYears: string[]): boolean {
   if(selectedYears.includes(year)) {
     return true;
   } else {
@@ -117,8 +121,8 @@ function isSelectedYear(year, selectedYears) {
 }
 
 // If a route has multiple types, it is added to all of its types
-const groupBy = function(xs, key, firstType='') {
-  return xs.sort((a, b) => new Date(b.date) - new Date(a.date)).reduce(function(rv, x) {
+const groupBy = function(xs: Tick[], key: 'type' | 'style' | 'date' | 'rating', firstType = ''): Record<string, Tick[]> {
+  return xs.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()).reduce(function(rv: Record<string, Tick[]>, x) {
     if(key === "type") {
       const types = x.type.split(', ');
       types.forEach(function (type) {
@@ -150,8 +154,8 @@ const groupBy = function(xs, key, firstType='') {
   }, {});
 };
 
-function createGraph(logData) {
-  document.getElementById("log-chart").innerHTML = "";
+function createGraph(logData: { ticks: GraphRow[]; keys: string[] }): void {
+  byId("log-chart").innerHTML = "";
 
   // margin.middle is distance from center line to each y-axis
   var margin = {
@@ -162,7 +166,7 @@ function createGraph(logData) {
     middle: 28
   };
 
-  var width = document.getElementById("log-chart").clientWidth - margin.left - margin.right,
+  var width = byId("log-chart").clientWidth - margin.left - margin.right,
       height = 70 + 30 * logData.ticks.length - margin.top - margin.bottom;
 
   // the width of each side of the chart
@@ -178,9 +182,8 @@ function createGraph(logData) {
     g = svg.append('g') // for the space within the margins
     .attr("transform", "translate(" + margin.left + "," + margin.top + ")");
 
-  var maxValue = Math.max(
-    d3.max(logData.ticks, function(d) { return d.total; })
-  );
+  // NaN with no ticks, as before
+  var maxValue = d3.max(logData.ticks, function(d) { return d.total; }) ?? NaN;
 
   // SET UP SCALES
 
@@ -191,9 +194,9 @@ function createGraph(logData) {
 
   var yScale = d3.scaleBand()
     .domain(logData.ticks.map(function(d) { return d.rating; }))
-    .range([height,0], 0.1);
+    .range([height,0]);
 
-  var z = d3.scaleOrdinal()
+  var z = d3.scaleOrdinal<string, string>()
     .range(["#555555", "#FF6300", "#FF725C", "#FFB700", "#999999", "#9EEBCF", "#FF80CC"]);
 
   z.domain(logData.keys);
@@ -201,12 +204,12 @@ function createGraph(logData) {
   // DRAW AXES
 
   var yAxisLeft = d3.axisRight(yScale)
-    .tickSize(4,0)
+    .tickSize(4)
     .tickPadding(margin.middle-4);
 
   var yAxisRight = d3.axisLeft(yScale)
-    .tickSize(4,0)
-    .tickFormat('');
+    .tickSize(4)
+    .tickFormat(() => '');
 
   var xAxisRight = d3.axisBottom(xScale)
     .ticks(maxValue,"d");
@@ -245,26 +248,29 @@ function createGraph(logData) {
   var rightBarGroup = g.append('g')
     .attr('transform', translation(pointB, 0));
 
+  // styles a rating has no ticks in stack as NaN, as d3's default accessor did
+  const stack = d3.stack<GraphRow>().keys(logData.keys).value((d, key) => Number(d[key]));
+
   leftBarGroup.selectAll('.bar.left')
-    .data(d3.stack().keys(logData.keys)(logData.ticks))
+    .data(stack(logData.ticks))
     .enter().append("g")
       .attr("fill", function(d) { return z(d.key); })
     .selectAll("rect")
     .data(function(d) { return d; })
     .enter().append("rect")
-      .attr("y", function(d) { return yScale(d.data.rating); })
+      .attr("y", function(d) { return yScale(d.data.rating) ?? 0; })
       .attr("x", function(d) { return xScale(d[0]); })
       .attr("width", function(d) { return xScale(d[1]) - xScale(d[0]); })
       .attr("height", yScale.bandwidth());
 
   rightBarGroup.selectAll('.bar.left')
-    .data(d3.stack().keys(logData.keys)(logData.ticks))
+    .data(stack(logData.ticks))
     .enter().append("g")
       .attr("fill", function(d) { return z(d.key); })
     .selectAll("rect")
     .data(function(d) { return d; })
     .enter().append("rect")
-      .attr("y", function(d) { return yScale(d.data.rating); })
+      .attr("y", function(d) { return yScale(d.data.rating) ?? 0; })
       .attr("x", function(d) { return xScale(d[0]); })
       .attr("width", function(d) { return xScale(d[1]) - xScale(d[0]); })
       .attr("height", yScale.bandwidth());
@@ -285,8 +291,8 @@ function createGraph(logData) {
       .attr("width", 19)
       .attr("height", 19)
       .attr("fill", z)
-      .on("click", function(d){
-        console.log(d);
+      .on("click", function(event: MouseEvent){
+        console.log(event);
       });
 
   legend.append("text")
@@ -295,7 +301,7 @@ function createGraph(logData) {
       .attr("dy", "0.32em")
       .text(function(d) { return d; });
 
-  function translation(x,y) {
+  function translation(x: number, y: number): string {
     return 'translate(' + x + ',' + y + ')';
   }
 }
@@ -303,32 +309,22 @@ function createGraph(logData) {
 const ratingOrder = ["V1", "V2", "V3", "V4", "V5", "V6", "V7", "5.6", "5.7", "5.8", "5.9", "5.10a", "5.10b", "5.10c", "5.10d", "5.11a", "5.11b", "5.11c", "5.11d", "5.12a", "5.12b", "5.12c", "5.12d", "5.13a", "5.13b", "5.13c", "5.13d", "5.14a", "5.14b", "5.14c", "5.14d"];
 
 //TODO figure out how to use reDrawGraph
-document.getElementById('route-types').addEventListener('change', function() {
-  const selectedType = document.querySelector("input[name='routeType']:checked").value;
-  filterRoutes(JSON.parse(localStorage.getItem("logbook-routes")), selectedType);
+/** The routes saved by the last load. */
+const savedRoutes = (): Tick[] => JSON.parse(localStorage.getItem("logbook-routes") ?? "[]");
+const checkedValues = (name: string) =>
+  [...document.querySelectorAll<HTMLInputElement>(`input[name='${name}']:checked`)].map(el => el.value);
+
+byId('route-types').addEventListener('change', function() {
+  const selectedType = document.querySelector<HTMLInputElement>("input[name='routeType']:checked")!.value;
+  filterRoutes(savedRoutes(), selectedType);
 });
 
-function reDrawGraph(firstLoad = false) {
+function reDrawGraph(firstLoad = false): void {
   if(!firstLoad && localStorage.getItem("logbook-routes")) {
-    let selectedType =  '';
-    let selectedStyles = [];
-    let selectedYears = [];
-    if(document.querySelector("input[name='routeType']:checked")) {
-      selectedType = document.querySelector("input[name='routeType']:checked").value;
-    }
-    if(document.querySelector("input[name='routeStyles[]']:checked")) {
-      document.querySelectorAll("input[name='routeStyles[]']:checked").forEach(el => {
-        selectedStyles.push(el.value);
-      });
-    }
-    if(document.querySelector("input[name='routeYears[]']:checked")) {
-      document.querySelectorAll("input[name='routeYears[]']:checked").forEach(el => {
-        selectedYears.push(el.value);
-      });
-    }
-    filterRoutes(JSON.parse(localStorage.getItem("logbook-routes")), selectedType, selectedStyles, selectedYears);
+    const selectedType = checkedValues('routeType')[0] ?? '';
+    filterRoutes(savedRoutes(), selectedType, checkedValues('routeStyles[]'), checkedValues('routeYears[]'));
   } else {
-    getJSON('/assets/json/ticks.json')
+    getJSON<Tick[]>('/assets/json/ticks.json')
       .then(function (data) {
         localStorage.setItem('logbook-routes', JSON.stringify(data));
         filterRoutes(data);
@@ -341,15 +337,16 @@ function reDrawGraph(firstLoad = false) {
 
 reDrawGraph(true);
 
-document.getElementById('route-styles').addEventListener('change', function() {
+byId('route-styles').addEventListener('change', function() {
   reDrawGraph();
 });
 
-document.getElementById('route-years').addEventListener('change', function() {
+byId('route-years').addEventListener('change', function() {
   reDrawGraph();
 });
 
-document.getElementById("clear-cache").addEventListener("click", function(event){
+// no #clear-cache button on the page yet
+document.getElementById("clear-cache")?.addEventListener("click", function(){
   localStorage.clear();
   //TODO reload graph
 });

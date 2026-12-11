@@ -1,6 +1,6 @@
 import { html } from '../modules/utils/html.ts';
 
-/** What a card needs: sphinx.json's short keys plus the display fields sphinx.js derives. */
+/** What a card needs: sphinx.json's short keys plus the display fields sphinx.ts derives. */
 export interface PackageCard {
   /** name */
   n: string;
@@ -32,7 +32,7 @@ const BUNDLED_BADGE = html`<svg class="sphinx-badge sphinx-bundled" viewBox="0 0
 // ternaries, not &&: a falsy 0 would otherwise render as "0"
 
 /**
- * One package card. Field names are the short keys from sphinx.json plus fields sphinx.js derives.
+ * One package card. Field names are the short keys from sphinx.json plus fields sphinx.ts derives.
  * x: inactive reason (no page here, links to PyPI), o: official, b: bundled, n: name, d: summary, sc: score
  */
 const card = (p: PackageCard) => html`
