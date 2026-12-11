@@ -116,8 +116,8 @@ css_includes:
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/ak.html#zone-CNFAIC-2817" title="Seward and Lost Lake">Seward and Lost Lake</a>
                 </li>
                 
-                <li data-zone="CNFAIC-2816" data-color="#fff200" class="tw-py-1">
-                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="CNFAIC-2816" data-color="#939598" class="tw-py-1">
+                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/ak.html#zone-CNFAIC-2816" title="Summit Lake">Summit Lake</a>
                 </li>
                 
@@ -171,18 +171,18 @@ css_includes:
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/ak.html#zone-HPAC-2152" title="Hatcher Pass">Hatcher Pass</a>
                 </li>
                 
-                <li data-zone="VAC-1611" data-color="#939598" class="tw-py-1">
-                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="VAC-1611" data-color="#f7941e" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/ak.html#zone-VAC-1611" title="Continental">Continental</a>
                 </li>
                 
-                <li data-zone="VAC-1610" data-color="#939598" class="tw-py-1">
-                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="VAC-1610" data-color="#f7941e" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/ak.html#zone-VAC-1610" title="Intermountain">Intermountain</a>
                 </li>
                 
-                <li data-zone="VAC-1609" data-color="#939598" class="tw-py-1">
-                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="VAC-1609" data-color="#f7941e" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/ak.html#zone-VAC-1609" title="Maritime">Maritime</a>
                 </li>
                 
@@ -238,29 +238,14 @@ css_includes:
             <h3 class="avy-layer-title"><a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html">Colorado</a></h3>
             <ul id="co-zones" class="tw-list-none tw-pl-1 tw-text-base tw-my-1">
                 
-                <li data-zone="CAIC-2638" data-color="#50b848" class="tw-py-1">
+                <li data-zone="CAIC-2747" data-color="#50b848" class="tw-py-1">
                     <div style="clear: both;background-color: #50b848" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2638" title="La Garita Mountains, Cochetopa Hills, Northern San Juan Mountains">La Garita Mountains +2 more</a>
-                </li>
-                
-                <li data-zone="CAIC-2697" data-color="#fff200" class="tw-py-1">
-                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2697" title="Flat Top Mountains, Elkhead Mountains, Park Range, Gore Range">Flat Top Mountains +3 more</a>
-                </li>
-                
-                <li data-zone="CAIC-2651" data-color="#fff200" class="tw-py-1">
-                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2651" title="Sangre de Cristo Mountains, Pikes Peak Massif">Sangre de Cristo Mountains +1 more</a>
-                </li>
-                
-                <li data-zone="CAIC-2747" data-color="#fff200" class="tw-py-1">
-                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2747" title="Grand Mesa, Battlement Mesa">Grand Mesa, Battlement Mesa</a>
                 </li>
                 
-                <li data-zone="CAIC-2751" data-color="#fff200" class="tw-py-1">
-                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2751" title="Elk Mountains, West Elk Mountains">Elk Mountains +1 more</a>
+                <li data-zone="CAIC-2638" data-color="#50b848" class="tw-py-1">
+                    <div style="clear: both;background-color: #50b848" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2638" title="La Garita Mountains, Cochetopa Hills, Northern San Juan Mountains">La Garita Mountains +2 more</a>
                 </li>
                 
                 <li data-zone="CAIC-2755" data-color="#fff200" class="tw-py-1">
@@ -268,9 +253,9 @@ css_includes:
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2755" title="Mosquito Range, Front Range, Red Table and Hardscrabble, Ten Mile Range, Sawatch Mountains, Medicine Bow Mountains, Rabbit Ears Mountains, Gore Range, Never Summer Mountains">Mosquito Range +8 more</a>
                 </li>
                 
-                <li data-zone="CAIC-2754" data-color="#fff200" class="tw-py-1">
+                <li data-zone="CAIC-2651" data-color="#fff200" class="tw-py-1">
                     <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2754" title="Sawatch Mountains, Elk Mountains">Sawatch Mountains +1 more</a>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2651" title="Sangre de Cristo Mountains, Pikes Peak Massif">Sangre de Cristo Mountains +1 more</a>
                 </li>
                 
                 <li data-zone="CAIC-2660" data-color="#fff200" class="tw-py-1">
@@ -278,8 +263,23 @@ css_includes:
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2660" title="La Plata Mountains, Northern San Juan Mountains, Rico Mountains, La Garita Mountains, Southern San Juan Mountains">La Plata Mountains +4 more</a>
                 </li>
                 
-                <li data-zone="CAIC-2690" data-color="#f7941e" class="tw-py-1">
-                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="CAIC-2754" data-color="#fff200" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2754" title="Sawatch Mountains, Elk Mountains">Sawatch Mountains +1 more</a>
+                </li>
+                
+                <li data-zone="CAIC-2697" data-color="#fff200" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2697" title="Flat Top Mountains, Elkhead Mountains, Park Range, Gore Range">Flat Top Mountains +3 more</a>
+                </li>
+                
+                <li data-zone="CAIC-2751" data-color="#fff200" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2751" title="Elk Mountains, West Elk Mountains">Elk Mountains +1 more</a>
+                </li>
+                
+                <li data-zone="CAIC-2690" data-color="#fff200" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/co.html#zone-CAIC-2690" title="Park Range">Park Range</a>
                 </li>
                 
@@ -292,18 +292,18 @@ css_includes:
             <h3 class="avy-layer-title"><a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/id.html">Idaho</a></h3>
             <ul id="id-zones" class="tw-list-none tw-pl-1 tw-text-base tw-my-1">
                 
-                <li data-zone="IPAC-3018" data-color="#939598" class="tw-py-1">
-                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="IPAC-3018" data-color="#f7941e" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/id.html#zone-IPAC-3018" title="Selkirk Mountains">Selkirk Mountains</a>
                 </li>
                 
-                <li data-zone="IPAC-1902" data-color="#939598" class="tw-py-1">
-                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="IPAC-1902" data-color="#fff200" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/id.html#zone-IPAC-1902" title="Silver Valley & Bitterroot Mountains">Silver Valley & Bitterroot Mountains</a>
                 </li>
                 
-                <li data-zone="IPAC-1900" data-color="#939598" class="tw-py-1">
-                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="IPAC-1900" data-color="#f7941e" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/id.html#zone-IPAC-1900" title="West Cabinet Mountains">West Cabinet Mountains</a>
                 </li>
                 
@@ -507,18 +507,18 @@ css_includes:
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/or.html#zone-WAC-2985" title="Blues">Blues</a>
                 </li>
                 
-                <li data-zone="WAC-2984" data-color="#939598" class="tw-py-1">
-                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="WAC-2984" data-color="#fff200" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/or.html#zone-WAC-2984" title="Elkhorns">Elkhorns</a>
                 </li>
                 
-                <li data-zone="WAC-2982" data-color="#939598" class="tw-py-1">
-                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="WAC-2982" data-color="#fff200" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/or.html#zone-WAC-2982" title="Northern Wallowas">Northern Wallowas</a>
                 </li>
                 
-                <li data-zone="WAC-2983" data-color="#939598" class="tw-py-1">
-                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                <li data-zone="WAC-2983" data-color="#fff200" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/or.html#zone-WAC-2983" title="Southern Wallowas">Southern Wallowas</a>
                 </li>
                 
@@ -682,14 +682,69 @@ css_includes:
             <h3 class="avy-layer-title"><a class="tw-no-underline fancy-link tw-relative tw-text-dark-gray hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html">Canada</a></h3>
             <ul id="canada-zones" class="tw-list-none tw-pl-1 tw-text-base tw-my-1">
                 
-                <li data-zone="14cb3ee8b3d2e2aa8f879077e43aaa6dd865c462104e7f5d161cfc9ba24927da" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
+                <li data-zone="b2a14eb464567902bcdf5b0cf1efe870416fee4de1d80d5b1f6d9cbc1b3bd73a" data-color="#ed1c24" class="tw-py-1">
                     <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-14cb3ee8b3d2e2aa8f879077e43aaa6dd865c462104e7f5d161cfc9ba24927da" title="Birkenhead, Duffey, South Chilcotin, Stein, Taseko">Birkenhead, Duffey +3 more</a>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-b2a14eb464567902bcdf5b0cf1efe870416fee4de1d80d5b1f6d9cbc1b3bd73a" title="Glacier">Glacier</a>
+                </li>
+                
+                <li data-zone="272cbf0fe4e521ca3c8ca1ea73064fd1813da2e8b61f806db50b240d1de2991b" data-color="#f7941e" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-272cbf0fe4e521ca3c8ca1ea73064fd1813da2e8b61f806db50b240d1de2991b" title="Boundary, Howson, Kitimat, Nass, Rupert, Seven Sisters, Shames, Stewart">Boundary, Howson +6 more</a>
+                </li>
+                
+                <li data-zone="9c954acce94c4ec311e79acad187c704d8ba2ad9b21da3472ad2e531a146b589" data-color="#f7941e" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-9c954acce94c4ec311e79acad187c704d8ba2ad9b21da3472ad2e531a146b589" title="Bonnington, Crawford, Grohman, Kokanee, Kootenay Pass, Moyie, Norns, St. Mary, Ymir">Bonnington, Crawford +7 more</a>
+                </li>
+                
+                <li data-zone="a6eaa6fc749af511729c647e3225934acf3cc711efdc09d2e673515f4fa2ca62" data-color="#f7941e" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-a6eaa6fc749af511729c647e3225934acf3cc711efdc09d2e673515f4fa2ca62" title="Coquihalla, Harrison-Fraser, Manning, Skagit">Coquihalla +3 more</a>
+                </li>
+                
+                <li data-zone="2c9088bd3656cc50dde613e8988aa032bb054cfb3c2601e1a9e050b8dc2169b1" data-color="#fff200" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-2c9088bd3656cc50dde613e8988aa032bb054cfb3c2601e1a9e050b8dc2169b1" title="North Shore, Sasquatch, Sky Pilot, Tetrahedron">North Shore +3 more</a>
+                </li>
+                
+                <li data-zone="22f8effd952a627fef02a5c8a7d562795ca1143e8c0a28fa68d13ede54a73d16" data-color="#fff200" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-22f8effd952a627fef02a5c8a7d562795ca1143e8c0a28fa68d13ede54a73d16" title="Akamina, Bull, Crowsnest North, Crowsnest South, Elkford East, Elkford West, Flathead, Lizard">Akamina, Bull +6 more</a>
+                </li>
+                
+                <li data-zone="03eb3e06c31ffda095ce133e8c6974197efdccd29c7723d078ef27742ff6a762" data-color="#50b848" class="tw-py-1">
+                    <div style="clear: both;background-color: #50b848" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-03eb3e06c31ffda095ce133e8c6974197efdccd29c7723d078ef27742ff6a762" title="Chic-Chocs">Chic-Chocs</a>
+                </li>
+                
+                <li data-zone="426b4bc4f761f2890921214b32ed3bf9f5de086f39b6f755296daf3a3048587e" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-426b4bc4f761f2890921214b32ed3bf9f5de086f39b6f755296daf3a3048587e" title="Brazeau, Churchill, Cirrus-Wilson, Fryatt, Icefields, Maligne, Marmot, Miette Lake, Pyramid">Brazeau, Churchill +7 more</a>
+                </li>
+                
+                <li data-zone="010016cb778a7962e0174e68d5a278372db93924e19e450052de07b95eb72c85" data-color="#939598" class="tw-py-1">
+                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-010016cb778a7962e0174e68d5a278372db93924e19e450052de07b95eb72c85" title="Waterton">Waterton</a>
                 </li>
                 
                 <li data-zone="76677f8b456f0efafa1e5d686775434cdc162b64d79f557880b8eefa6ed09891" data-color="#50b848" data-subregions="true" class="tw-py-1">
                     <div style="clear: both;background-color: #50b848" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-76677f8b456f0efafa1e5d686775434cdc162b64d79f557880b8eefa6ed09891" title="East Island, North Island, South Island, West Island">East Island +3 more</a>
+                </li>
+                
+                <li data-zone="6832021ccd53924459d6723ac8ec1fb45577deff7f5fef50b2c8ebd0b66e671d" data-color="#f7941e" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-6832021ccd53924459d6723ac8ec1fb45577deff7f5fef50b2c8ebd0b66e671d" title="Brandywine, Garibaldi, Homathko, Powell River, Spearhead, Tantalus">Brandywine +5 more</a>
+                </li>
+                
+                <li data-zone="7a5cd88aefa046aa332fbc830fcb5f3f7e422f620aa12e41f176b4b28b7f2767" data-color="#f7941e" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-7a5cd88aefa046aa332fbc830fcb5f3f7e422f620aa12e41f176b4b28b7f2767" title="Dogtooth, East Purcell">Dogtooth, East Purcell</a>
+                </li>
+                
+                <li data-zone="2e2d70ec8c53844ea6a0c0d527884ad3d7f76cb269418a8df28a77bd8bc982b4" data-color="#f7941e" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-2e2d70ec8c53844ea6a0c0d527884ad3d7f76cb269418a8df28a77bd8bc982b4" title="Tutshi, Wheaton, White Pass East, White Pass West">Tutshi, Wheaton +2 more</a>
                 </li>
                 
                 <li data-zone="2b27cc579bf40b0d3360a5ffe527102213d07f32526775c4e2f0af58e02f8d3d" data-color="#939598" data-subregions="true" class="tw-py-1">
@@ -702,104 +757,44 @@ css_includes:
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-ff27f89a78600ce8622e02e807bc89b31d7f1876832b9dc0ceab5b43cab072e5" title="Haines Pass">Haines Pass</a>
                 </li>
                 
+                <li data-zone="fa22c754e33df48e5b323faec55a991d250e40bfe1041f017ff7ccf939d7b296" data-color="#f7941e" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-fa22c754e33df48e5b323faec55a991d250e40bfe1041f017ff7ccf939d7b296" title="Blue River, Kakwa, McBride, McGregor, Pine Pass, Premier, Quesnel, Renshaw, Robson, Sugarbowl">Blue River, Kakwa +8 more</a>
+                </li>
+                
+                <li data-zone="14cb3ee8b3d2e2aa8f879077e43aaa6dd865c462104e7f5d161cfc9ba24927da" data-color="#f7941e" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-14cb3ee8b3d2e2aa8f879077e43aaa6dd865c462104e7f5d161cfc9ba24927da" title="Birkenhead, Duffey, South Chilcotin, Stein, Taseko">Birkenhead, Duffey +3 more</a>
+                </li>
+                
                 <li data-zone="e880b850f7c62b6413a1b8afd303a312ac44703c8c8c7ab4034429a7f809a533" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
                     <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-e880b850f7c62b6413a1b8afd303a312ac44703c8c8c7ab4034429a7f809a533" title="Badshot-Battle, Central Selkirk, Clemina, Esplanade, Goat, Gold, Jordan, North Monashee, North Selkirk, Retallack, Valhalla, West Purcell, Whatshan">Badshot-Battle +12 more</a>
                 </li>
                 
-                <li data-zone="0ff9e2064580287ebbe6fa690c22577987bfe22d155bcb23730ab01b596e5040" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-0ff9e2064580287ebbe6fa690c22577987bfe22d155bcb23730ab01b596e5040" title="Howson, Kitimat, Nass, Rupert, Seven Sisters, Shames, Stewart">Howson, Kitimat +5 more</a>
-                </li>
-                
-                <li data-zone="2c9088bd3656cc50dde613e8988aa032bb054cfb3c2601e1a9e050b8dc2169b1" data-color="#f7941e" data-subregions="true" class="tw-py-1">
+                <li data-zone="1fedc91cf84423e14f506201e8134c85e89fe8b795798e20881e70318800ce13" data-color="#f7941e" data-subregions="true" class="tw-py-1">
                     <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-2c9088bd3656cc50dde613e8988aa032bb054cfb3c2601e1a9e050b8dc2169b1" title="North Shore, Sasquatch, Sky Pilot, Tetrahedron">North Shore +3 more</a>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-1fedc91cf84423e14f506201e8134c85e89fe8b795798e20881e70318800ce13" title="Kispiox, Microwave-Sinclair, Ningunsaw, North Bulkley, South Bulkley, Telkwa">Kispiox +5 more</a>
                 </li>
                 
-                <li data-zone="7a5cd88aefa046aa332fbc830fcb5f3f7e422f620aa12e41f176b4b28b7f2767" data-color="#f7941e" data-subregions="true" class="tw-py-1">
+                <li data-zone="d15dff296f550c29a26e3203191d60ed0a36eeda9361320a324047b0850d77ea" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-d15dff296f550c29a26e3203191d60ed0a36eeda9361320a324047b0850d77ea" title="Bow Valley, Highwood Pass, North 40, Spray - KLakes">Bow Valley +3 more</a>
+                </li>
+                
+                <li data-zone="8f49a977bf38c41aaa4bdb0ae8124af7ab4c606a4747e9fd485bc20539d80db6" data-color="#fff200" data-subregions="true" class="tw-py-1">
+                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
+                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-8f49a977bf38c41aaa4bdb0ae8124af7ab4c606a4747e9fd485bc20539d80db6" title="Clearwater, North Okanagan, Rossland, Shuswap, South Okanagan">Clearwater +4 more</a>
+                </li>
+                
+                <li data-zone="eefb330847fa0e43f1d46efc0d748f0ceb5c8d771ba6d3c0623e3460f549a5f7" data-color="#f7941e" data-subregions="true" class="tw-py-1">
                     <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-7a5cd88aefa046aa332fbc830fcb5f3f7e422f620aa12e41f176b4b28b7f2767" title="Dogtooth, East Purcell">Dogtooth, East Purcell</a>
-                </li>
-                
-                <li data-zone="606fafaa115bdaaef3975229af906dc7298843c42d7c1c5ed0196825d2827ee8" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-606fafaa115bdaaef3975229af906dc7298843c42d7c1c5ed0196825d2827ee8" title="Kispiox, Microwave-Sinclair, North Bulkley, South Bulkley, Telkwa">Kispiox +4 more</a>
-                </li>
-                
-                <li data-zone="fa22c754e33df48e5b323faec55a991d250e40bfe1041f017ff7ccf939d7b296" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-fa22c754e33df48e5b323faec55a991d250e40bfe1041f017ff7ccf939d7b296" title="Blue River, Kakwa, McBride, McGregor, Pine Pass, Premier, Quesnel, Renshaw, Robson, Sugarbowl">Blue River, Kakwa +8 more</a>
-                </li>
-                
-                <li data-zone="6832021ccd53924459d6723ac8ec1fb45577deff7f5fef50b2c8ebd0b66e671d" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-6832021ccd53924459d6723ac8ec1fb45577deff7f5fef50b2c8ebd0b66e671d" title="Brandywine, Garibaldi, Homathko, Powell River, Spearhead, Tantalus">Brandywine +5 more</a>
-                </li>
-                
-                <li data-zone="eefb330847fa0e43f1d46efc0d748f0ceb5c8d771ba6d3c0623e3460f549a5f7" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-eefb330847fa0e43f1d46efc0d748f0ceb5c8d771ba6d3c0623e3460f549a5f7" title="East Kakwa, Tumbler">East Kakwa, Tumbler</a>
-                </li>
-                
-                <li data-zone="03eb3e06c31ffda095ce133e8c6974197efdccd29c7723d078ef27742ff6a762" data-color="#50b848" class="tw-py-1">
-                    <div style="clear: both;background-color: #50b848" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-03eb3e06c31ffda095ce133e8c6974197efdccd29c7723d078ef27742ff6a762" title="Chic-Chocs">Chic-Chocs</a>
                 </li>
                 
                 <li data-zone="afe9ffd14c0637d10e2530857f8e7a8cba0277f33351d3b31c8f37f4111c6ecf" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
                     <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
                     <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-afe9ffd14c0637d10e2530857f8e7a8cba0277f33351d3b31c8f37f4111c6ecf" title="Banff, East Side 93N, Field, Kootenay, Lake Louise, Little Yoho, LLSA, Sunshine, West Side 93N">Banff, East Side 93N +7 more</a>
-                </li>
-                
-                <li data-zone="b2a14eb464567902bcdf5b0cf1efe870416fee4de1d80d5b1f6d9cbc1b3bd73a" data-color="#ed1c24" class="tw-py-1">
-                    <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-b2a14eb464567902bcdf5b0cf1efe870416fee4de1d80d5b1f6d9cbc1b3bd73a" title="Glacier">Glacier</a>
-                </li>
-                
-                <li data-zone="426b4bc4f761f2890921214b32ed3bf9f5de086f39b6f755296daf3a3048587e" data-color="#f7941e" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-426b4bc4f761f2890921214b32ed3bf9f5de086f39b6f755296daf3a3048587e" title="Brazeau, Churchill, Cirrus-Wilson, Fryatt, Icefields, Maligne, Marmot, Miette Lake, Pyramid">Brazeau, Churchill +7 more</a>
-                </li>
-                
-                <li data-zone="010016cb778a7962e0174e68d5a278372db93924e19e450052de07b95eb72c85" data-color="#939598" class="tw-py-1">
-                    <div style="clear: both;background-color: #939598" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-010016cb778a7962e0174e68d5a278372db93924e19e450052de07b95eb72c85" title="Waterton">Waterton</a>
-                </li>
-                
-                <li data-zone="2e2d70ec8c53844ea6a0c0d527884ad3d7f76cb269418a8df28a77bd8bc982b4" data-color="#f7941e" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-2e2d70ec8c53844ea6a0c0d527884ad3d7f76cb269418a8df28a77bd8bc982b4" title="Tutshi, Wheaton, White Pass East, White Pass West">Tutshi, Wheaton +2 more</a>
-                </li>
-                
-                <li data-zone="4df0216c6a87359c807511cecdff95562620f37809187d64b872371fcb782a78" data-color="#f7941e" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-4df0216c6a87359c807511cecdff95562620f37809187d64b872371fcb782a78" title="Bonnington, Crawford, Grohman, Kokanee, Kootenay Pass, Moyie, Norns, Rossland, St. Mary, Ymir">Bonnington, Crawford +8 more</a>
-                </li>
-                
-                <li data-zone="22f8effd952a627fef02a5c8a7d562795ca1143e8c0a28fa68d13ede54a73d16" data-color="#f7941e" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #f7941e" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-22f8effd952a627fef02a5c8a7d562795ca1143e8c0a28fa68d13ede54a73d16" title="Akamina, Bull, Crowsnest North, Crowsnest South, Elkford East, Elkford West, Flathead, Lizard">Akamina, Bull +6 more</a>
-                </li>
-                
-                <li data-zone="d15dff296f550c29a26e3203191d60ed0a36eeda9361320a324047b0850d77ea" data-color="#fff200" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-d15dff296f550c29a26e3203191d60ed0a36eeda9361320a324047b0850d77ea" title="Bow Valley, Highwood Pass, North 40, Spray - KLakes">Bow Valley +3 more</a>
-                </li>
-                
-                <li data-zone="9476288b73b38d428c40abcdac4a2bc9efcee359e23c201ff05a5b0b45346609" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-9476288b73b38d428c40abcdac4a2bc9efcee359e23c201ff05a5b0b45346609" title="Boundary, Ningunsaw">Boundary, Ningunsaw</a>
-                </li>
-                
-                <li data-zone="c1b40250bd08bc9fe63cf78672b43b86d26444c4b701f52ceb2984d201d62ecc" data-color="#fff200" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #fff200" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-c1b40250bd08bc9fe63cf78672b43b86d26444c4b701f52ceb2984d201d62ecc" title="Clearwater, North Okanagan, Shuswap, South Okanagan">Clearwater +3 more</a>
-                </li>
-                
-                <li data-zone="a6eaa6fc749af511729c647e3225934acf3cc711efdc09d2e673515f4fa2ca62" data-color="#ed1c24" data-subregions="true" class="tw-py-1">
-                    <div style="clear: both;background-color: #ed1c24" class="tw-float-left tw-mr-2 tw-h-4 tw-w-4"></div>
-                    <a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="/avy/canada.html#zone-a6eaa6fc749af511729c647e3225934acf3cc711efdc09d2e673515f4fa2ca62" title="Coquihalla, Harrison-Fraser, Manning, Skagit">Coquihalla +3 more</a>
                 </li>
                 
             </ul>
