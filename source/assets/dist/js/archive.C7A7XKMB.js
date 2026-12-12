@@ -1,0 +1,1 @@
+import{t as e}from"./archive.BK4CciG_.js";e(`/assets/json/articles.json`);

@@ -1,0 +1,1 @@
+function e(e){let t=document.getElementById(e);if(!t)throw Error(`#${e} not found`);return t}function t(e,t){let n=e.querySelector(t);if(!n)throw Error(`${t} not found`);return n}export{t as n,e as t};
