@@ -214,40 +214,41 @@ function iconParts(url: string, cut: number): string[] {
 }
 
 /** One side (day or night) of a forecast day: its icon, or two icons with their chances of precipitation */
-function iconSide(icons: string[], withRightText = true) {
+function iconSide(icons: string[]) {
   const split = icons.length - 1 > 1;
   const left = iconToSVG(icons[0], icons[1].split(",")[0]);
   const left_text = (icons[1].split(",")[1]) ? icons[1].split(",")[1] + '%' : '';
   const right = split ? iconToSVG(icons[0], icons[2].split(",")[0]) : null;
-  const right_text = (withRightText && right && icons[2].split(",")[1]) ? icons[2].split(",")[1] + '%' : '';
+  const right_text = (right && icons[2].split(",")[1]) ? icons[2].split(",")[1] + '%' : '';
   return { split, left, left_text, right, right_text };
 }
 
 /**
- * Fills in a day's display fields from its icons and the night that follows it (null for a last
- * day with no night). The flags keep two long-standing quirks of the original code:
- * withRightText: false drops the day's second chance of precipitation, and textFromNight shows the
- * day's chances only when the night has some.
+ * Fills in a day's display fields from its own icon and the night that follows it (null for a
+ * last day with no night, which shows as N/A).
  */
-function describeDay(day: DayDraft, timeZone: string, dayIcons: string[], nightIcons: string[], night: ForecastPeriod | null,
-  { withRightText = true, textFromNight = false } = {}): boolean {
-  const d = iconSide(dayIcons, withRightText);
-  const n = iconSide(nightIcons);
+function describeDay(day: DayDraft, timeZone: string, night: ForecastPeriod | null): boolean {
+  const d = iconSide(iconParts(day.icon, 12));
   day.date = isoDay(day.startTime, timeZone);
   day.name = weekday(day.startTime, timeZone);
   day.night_temperature = night ? night.temperature : null;
   day.night_shortForecast = night ? night.shortForecast : null;
   day.icon_left = d.left;
   day.icon_right = d.right;
-  day.night_icon_left = n.left;
-  day.night_icon_right = n.right;
-  day.icon_text = (textFromNight ? (n.left_text || n.right_text) : (d.left_text || d.right_text)) ? d.left_text + " &rarr; " + d.right_text : '&nbsp;';
-  day.night_icon_text = (n.left_text || n.right_text) ? n.left_text + " &rarr; " + n.right_text : '&nbsp;';
+  day.icon_text = (d.left_text || d.right_text) ? d.left_text + " &rarr; " + d.right_text : '&nbsp;';
   // two icons, but they are the same
   day.icon_split = (d.left === d.right) ? false : d.split;
-  day.night_icon_split = (n.left === n.right) ? false : n.split;
+  let dry = !PRECIPITATION.test(d.left);
+  if (night) {
+    const n = iconSide(iconParts(night.icon, 12));
+    day.night_icon_left = n.left;
+    day.night_icon_right = n.right;
+    day.night_icon_text = (n.left_text || n.right_text) ? n.left_text + " &rarr; " + n.right_text : '&nbsp;';
+    day.night_icon_split = (n.left === n.right) ? false : n.split;
+    dry = dry && !PRECIPITATION.test(n.left);
+  }
   // whether the day stays dry
-  return !(PRECIPITATION.test(d.left) || PRECIPITATION.test(n.left));
+  return dry;
 }
 
 /** A forecast period on its way to becoming a ForecastDay. */
@@ -273,26 +274,24 @@ function populateForecasts(crag: Crag, data: DailyForecast): void {
   } else {
     const first: DayDraft = { ...periods[0] };
     start_date = longDate(first.startTime, crag.timeZone);
-    clear_forecast = describeDay(first, crag.timeZone, iconParts(first.icon, 12), iconParts(periods[1].icon, 12), periods[1], { textFromNight: true }) && clear_forecast;
+    clear_forecast = describeDay(first, crag.timeZone, periods[1]) && clear_forecast;
     days_.push(first);
   }
 
   for (let i = 2; i < periods.length; i++) {
     const b = periods[i];
     const last = days_[days_.length - 1];
-    const day_icons = iconParts(last.icon, 12);
-    const night_icons = iconParts(b.icon, 12);
     if ((!half_day && i % 2 === 0) || (half_day && i % 2 != 0)) {
       const day: DayDraft = { ...b };
       if (half_day && i === periods.length - 1) {
         end_date = longDate(b.endTime, crag.timeZone);
-        clear_forecast = describeDay(day, crag.timeZone, day_icons, night_icons, null) && clear_forecast;
+        clear_forecast = describeDay(day, crag.timeZone, null) && clear_forecast;
       }
       days_.push(day);
     } else {
       start_date = (start_date) ? start_date : longDate(b.startTime, crag.timeZone);
       end_date = longDate(last.endTime, crag.timeZone);
-      clear_forecast = describeDay(last, crag.timeZone, day_icons, night_icons, b, { withRightText: false }) && clear_forecast;
+      clear_forecast = describeDay(last, crag.timeZone, b) && clear_forecast;
     }
   }
 
