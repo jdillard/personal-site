@@ -1,46 +1,6 @@
-import { getJSON } from './modules/utils/http.ts';
-
 const indexSel = document.getElementById("indexSel");
 const zoneSel = document.getElementById("zoneSel");
 const regionSel = document.getElementById("regionSel");
-
-// known issues (open GitHub issues labeled avy), fetched once and reused on later toggles
-let issuesRequest = null;
-
-function getIssues() {
-  if (!issuesRequest) {
-    issuesRequest = getJSON('https://api.github.com/repos/jdillard/personal-site/issues?labels=avy&state=open')
-      .catch(error => {
-        console.log(error);
-        issuesRequest = null; // retry on the next open
-        return null;
-      });
-  }
-
-  issuesRequest.then(issues => {
-    const section = document.getElementById("issues");
-    if (!section.classList.contains('open')) return; // closed while loading
-    section.innerHTML = "";
-
-    if (issues && issues.length) {
-      issues.forEach(issue => {
-        const div = document.createElement("div");
-        div.className = "tw-my-2";
-        const link = document.createElement("a");
-        link.className = "tw-no-underline tw-relative tw-text-sm tw-text-black/70 hover:tw-text-light-red";
-        link.href = issue.html_url;
-        link.textContent = issue.title;
-        div.appendChild(link);
-        section.appendChild(div);
-      });
-    } else {
-      const div = document.createElement("div");
-      div.className = "tw-p-8 tw-text-center tw-text-silver tw-m-4 tw-border tw-border-solid tw-border-light-gray";
-      div.textContent = issues ? "No Issues Found." : "Couldn't load issues. Try again later.";
-      section.appendChild(div);
-    }
-  });
-}
 
 // update the url hash without triggering a navigation or hashchange event
 function setHash(hash) {
@@ -570,22 +530,6 @@ onToggle("#settings-toggle", function() {
     settings.classList.add('open');
     toggle.textContent = toggle.textContent.replace("Show", "Hide");
     settings.style.display = "block";
-    return true;
-  }
-});
-
-onToggle("#issues-toggle", function() {
-  const issues = document.getElementById("issues");
-  const toggle = document.getElementById("issues-toggle");
-  if (issues.classList.contains('open')) {
-    issues.classList.remove('open');
-    toggle.textContent = 'Show Known Issues';
-    issues.innerHTML = "";
-    return false;
-  } else {
-    issues.classList.add('open');
-    toggle.textContent = 'Hide Known Issues';
-    getIssues();
     return true;
   }
 });
