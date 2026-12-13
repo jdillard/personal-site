@@ -1,6 +1,9 @@
 ---
 layout: page
+masthead: Avalanche Forecast Layers
+masthead_url: /avy/
 title: New York Avalanche Forecast Layers for CalTopo
+title_override: New York
 description: The latest avalanche forecasts for New York as CalTopo map layers, with danger rating and avalanche problem shading for each advisory zone.
 tool: avy
 image:
@@ -18,8 +21,8 @@ css_includes:
 
 <!-- Looking out for you... -->
 
-<section class="tw-max-w-measure tw-mx-auto tw-leading-normal ns:tw-text-base tw-text-sm tw-px-2 tw-my-4" style="text-align: justify;">
-    The latest avalanche forecasts as CalTopo map layers. Each advisory zone gets danger rating and avalanche problem shading, pulled automatically from the local forecast center. Open a zone in CalTopo with one click, or copy the DEM shading rules into your own map. This is a planning aid, not a replacement for reading the full forecast.
+<section class="tw-max-w-measure tw-mx-auto tw-leading-normal ns:tw-text-base tw-text-sm tw-px-2 tw-my-4 tw-text-center">
+    Danger rating and avalanche problem shading for each New York advisory zone from the latest forecast, to help you plan. Not meant to replace reading the full forecast.
 </section>
 
 <p id="settings-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red focus-visible:tw-text-light-red tw-text-black/70 tw-cursor-pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="settings">Show Instructions</p>
