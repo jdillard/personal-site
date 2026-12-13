@@ -4,7 +4,7 @@ layout: page
 tool: sphinx
 masthead: Sphinx Ecosystem
 masthead_url: /sphinx/
-title: {{ (pkg.name ~ (" - the Python documentation generator" if pkg.core else " - Sphinx " ~ pkg.type_label)) | yaml_str }}
+title: {{ (pkg.name ~ (": the Python documentation generator" if pkg.core else ": Sphinx " ~ pkg.type_label ~ " stats") ~ " | Sphinx Ecosystem") | yaml_str }}
 title_override: {{ pkg.name | text | yaml_str }}
 description: {{ (pkg.summary or ("A Sphinx " ~ pkg.type_label ~ " on PyPI.")) | yaml_str }}
 {% if trend or pkg.timeline %}

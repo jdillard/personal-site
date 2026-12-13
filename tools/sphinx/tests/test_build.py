@@ -614,6 +614,7 @@ def test_sphinx_dependencies_get_unranked_pages(config):
     docutils = by_slug["docutils"]
     assert docutils["type"] == "dependency" and docutils["type_label"] == "dependency"
     assert docutils["downloads"] == 5000 and docutils["categories"] == [] and not docutils.get("rank")
+    assert not docutils["indexable"] and not by_slug["sphinx"]["indexable"]
     assert by_slug["jinja2"]["released"] == date(2025, 3, 1)
     # linked both ways with the ecosystem
     assert [p["slug"] for p in docutils["used_by"]] == ["sphinx-ext"]

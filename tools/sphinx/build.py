@@ -577,6 +577,8 @@ def build_packages(config, metadata, downloads, github, today, inactive=None, de
             # outside the ecosystem: no categories, and kept out of the rankings
             pkg.update(dependency=True, categories=[], card_categories=[], card_category=None,
                        same_repo=[], same_owner=[], related=[], depends_on=[], used_by=[])
+            # searches for Sphinx, docutils or Jinja2 want the project, not this site's page on it
+            pkg["indexable"] = False
             if core:
                 # kept out of "Depends on" and "Used by": nearly every package needs Sphinx
                 pkg["core"] = True
