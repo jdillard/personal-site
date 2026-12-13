@@ -658,6 +658,23 @@ header.post-cover {
     box-shadow: 2px 2px 0 #FF725C;
 }
 
+// secondary: white like .avy-select, gray shadow that turns red on hover
+.brutal-button.brutal-button-secondary {
+    color: $avy-gray;
+    background: #fff;
+    box-shadow: 5px 5px 0 $avy-gray;
+}
+
+.brutal-button.brutal-button-secondary:hover,
+.brutal-button.brutal-button-secondary:focus-visible {
+    color: $avy-gray;
+    box-shadow: 7px 7px 0 #FF725C;
+}
+
+.brutal-button.brutal-button-secondary:active {
+    box-shadow: 2px 2px 0 $avy-gray;
+}
+
 // region page: danger + problem rule lists as brutalist cards, like the pickers
 // card + tab border width. Browsers round a 1.5px border down to 1px on 1x screens but
 // not the tab's inset, so pick a whole pixel there to keep the tab border matching the card

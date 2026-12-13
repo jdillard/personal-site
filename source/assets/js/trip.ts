@@ -47,9 +47,17 @@ if (reportEl) {
       // presenting stale ratings as current.
       if (data?.expires_at) data.expired = new Date(data.expires_at) <= new Date();
       // a short day for narrow screens: "Saturday, December 05, 2026" -> "Sat, Dec 5"
+      // and "Today"/"Tomorrow" by weekday (Avalanche Canada gives only the weekday)
+      const weekday = (offset: number) => {
+        const d = new Date();
+        d.setDate(d.getDate() + offset);
+        return d.toLocaleDateString("en-US", { weekday: "long" });
+      };
+      const relative: Record<string, string> = { [weekday(0)]: "Today", [weekday(1)]: "Tomorrow" };
       for (const day of data?.danger || []) {
         const m = /^(\w+), (\w+) (\d+), \d{4}$/.exec(day.valid_day || "");
         day.short_day = m ? `${m[1].slice(0, 3)}, ${m[2].slice(0, 3)} ${Number(m[3])}` : day.valid_day;
+        day.relative_day = relative[(day.valid_day || "").split(",")[0]];
       }
       reportEl.innerHTML = String(reportTemplate({ map_url: mapUrl, data }));
     })
