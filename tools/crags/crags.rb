@@ -123,6 +123,7 @@ def crags_config(f, crags)
     f << '    "mountainProject": "' + crag[:url] + '",'+"\n"
     f << '    "station": "' + crag[:station] + '",'+"\n"
     f << '    "office": "' + crag[:office] + '",'+"\n"
+    f << '    "page": "' + crag[:page] + '",'+"\n" if crag[:page]
     f << '    "coordinates": ['+"\n"
     f << "      " + crag[:lat] + ",\n"
     f << "      " + crag[:long] + "\n"
@@ -293,7 +294,8 @@ def create_metros(crags)
 
   crags.each do |crag|
     crag[:metros].split("|").each do |metro|
-      local_crags[metro].push({ name: crag[:name], note: crag[:note], url: crag[:url], station: crag[:station], office: crag[:office], lat: crag[:lat], long: crag[:long] })
+      page = '/crags/' + crag[:name].gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase + '-' + crag[:state].gsub(' ', '-').gsub(/[^\w-]/, '').gsub(/(-){2,}/, '-').downcase + '-weather.html'
+      local_crags[metro].push({ name: crag[:name], note: crag[:note], url: crag[:url], station: crag[:station], office: crag[:office], page: page, lat: crag[:lat], long: crag[:long] })
     end
   end
 
@@ -311,36 +313,15 @@ def create_metros(crags)
       f << "js_includes:\n"
       f << "  - weather.js\n"
       f << "---\n\n"
-      f << '<section class="tw-max-w-measure tw-mx-auto tw-leading-normal ns:tw-text-base tw-text-sm tw-px-2 tw-my-8" style="text-align: justify;">'+"\n"
-      f << '<strong>"Is it dry?"</strong>, an oft-repeated, age-old question. Here are real-time,'+"\n"
-      f << 'precipitation-focused reports of current, past, and forecasted climbing weather for crags near ' + metro + ', sourced'+"\n"
-      f << 'from <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" target="_blank" href="https://www.weather.gov/documentation/services-web-api">weather.gov</a>.'+"\n"
+      f << '<section class="tw-max-w-measure tw-mx-auto tw-leading-normal ns:tw-text-base tw-text-sm tw-px-2 tw-my-8 tw-text-center">'+"\n"
+      f << '<strong>"Is it dry?"</strong> The week ahead for crags near ' + metro + ', at a glance. Each day is colored by its'+"\n"
+      f << 'chance of rain; pick a crag for past precipitation and hourly forecasts.'+"\n"
       f << "</section>\n\n"
-      f << '<p id="settings-toggle" class="tw-max-w-64 tw-font-bold tw-mx-auto tw-text-center hover:tw-text-light-red tw-text-black/70 tw-cursor-pointer">Show Instructions</p>'+"\n"
-      f << '<section id="settings" class="tw-overflow-hidden" style="display:none;">'+"\n"
-      f << '    <div class="tw-my-2 tw-px-2 tw-mx-auto">'+"\n"
-      f << '        <div class="tw-float-none tw-text-sm tw-text-center tw-py-2">'+"\n"
-      f << '            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Show/hide hourly forecasts</strong> by clicking the desired day.</p>'+"\n"
-      f << '            <hr class="tw-max-w-64 tw-my-2 tw-opacity-60 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">'+"\n"
-      f << '            <p class="tw-max-w-measure tw-leading-normal tw-mx-auto"><strong>Current and Past conditions</strong> are measured by the nearest weather station. <strong>Forecast conditions</strong> are calculated and polled separately.</p>'+"\n"
-      f << "        </div>\n"
-      f << "    </div>\n"
-      f << '      <hr class="tw-clear-both tw-max-w-64 tw-mb-4 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">'+"\n"
-      f << '    <section class="ns:tw-mx-16 tw-mx-2 tw-p-4 tw-border tw-border-solid tw-border-moon-gray tw-rounded tw-bg-near-white">'+"\n"
-      f << '      <h3 class="tw-mt-2">Submit a New Area</h3>'+"\n"
-      f << '      <form class="tw-text-black/80" name="new-crag" data-netlify="true">'+"\n"
-      f << '          <label for="mp-url" class="tw-text-sm tw-font-bold tw-block tw-mb-2">Mountain Project Area URL</label>'+"\n"
-      f << '          <input id="metro" name="metro" type="hidden" value="' + metro + '">'+"\n"
-      f << '          <input id="mp-url" name="mp-url" class="tw-appearance-none tw-border tw-border-solid tw-border-moon-gray tw-p-2 tw-mb-2 tw-block tw-w-full" placeholder="https://www.mountainproject.com/area/105833381/yosemite-national-park" type="text">'+"\n"
-      f << '        <div class="tw-mt-4"><input class="tw-font-bold tw-px-4 tw-py-2 tw-appearance-none tw-border tw-border-solid tw-border-black tw-bg-white tw-transition-transform tw-duration-[250ms] tw-ease-out hover:tw-scale-105 focus-visible:tw-scale-105 active:tw-scale-90 tw-cursor-pointer tw-text-sm" type="submit" value="Submit"></div>'+"\n"
-      f << '      </form>'+"\n"
-      f << '    </section>'+"\n"
-      f << "</section>\n"
       f << '<section id="weather" data-metro data-crag="' + slug + '" class="ns:tw-my-8 tw-my-4 tw-px-2 tw-mx-auto"></section>'+"\n"
       f << "<script>\n"
-      local_crags[metro].each do |crag|
+      # the overview only needs the daily forecasts; hourly ones are on the crag pages
+      local_crags[metro].uniq { |crag| crag[:office] }.each do |crag|
         create_forecast(f, crag[:office])
-        create_hourly(f, crag[:office])
       end
       crag_array = Array.new
       crags_config(f, local_crags[metro])

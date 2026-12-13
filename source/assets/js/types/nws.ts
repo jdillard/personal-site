@@ -13,6 +13,10 @@ export interface ForecastPeriod {
   startTime: string;
   endTime: string;
   temperature: number;
+  /** daily periods only */
+  isDaytime?: boolean;
+  /** percent; value is null when not given */
+  probabilityOfPrecipitation?: Quantity;
   /** e.g. https://api.weather.gov/icons/land/day/rain,40/snow,60?size=medium */
   icon: string;
   shortForecast: string;

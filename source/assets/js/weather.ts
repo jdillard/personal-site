@@ -19,6 +19,8 @@ interface CragConfig {
   office: string;
   /** [longitude, latitude] */
   coordinates: [number, number];
+  /** the crag's own weather page (metro pages only) */
+  page?: string;
 }
 
 /** A crag with its position on the page and its time zone. */
@@ -89,6 +91,7 @@ import template_crag_boilerplate from './templates/crag_boilerplate.ts';
 import template_weather_observations, { type Observations } from './templates/weather-observations.ts';
 import template_weather_forecasts, { type ForecastDay } from './templates/weather-forecasts.ts';
 import template_weather_hourly, { type HourlyCell } from './templates/weather-hourly.ts';
+import template_weather_overview, { type GlanceDay } from './templates/weather-overview.ts';
 
 const weather_section = document.getElementById("weather");
 
@@ -126,6 +129,36 @@ function populate(crag: Crag): void {
     console.warn('Daily forecast not available for ' + crag.office);
     byId("forecast-"+crag.number).innerHTML = '<div class="tw-border tw-border-solid tw-border-light-gray tw-px-4 tw-py-8 tw-text-center tw-text-gray tw-text-base">Daily forecast not available at this time.</div>';
   }
+}
+
+/**
+ * The crag's forecast days for the metro overview. Like populateForecasts, a leading night is
+ * dropped so each day is a daytime period plus the night after it.
+ */
+function glanceDays(crag: Crag, data: DailyForecast): GlanceDay[] {
+  const periods = data.periods.slice(data.periods[0]?.isDaytime === false ? 1 : 0);
+  const out: GlanceDay[] = [];
+  for (let i = 0; i < periods.length; i += 2) {
+    const day = periods[i], night = periods[i + 1] ?? null;
+    const chance = Math.max(day.probabilityOfPrecipitation?.value ?? 0, night?.probabilityOfPrecipitation?.value ?? 0);
+    out.push({
+      date: isoDay(day.startTime, crag.timeZone),
+      name: formatter(crag.timeZone, { weekday: 'short' }).format(new Date(day.startTime)),
+      high: day.temperature,
+      low: night ? night.temperature : null,
+      chance,
+      summary: night ? day.shortForecast + ', then ' + night.shortForecast.toLowerCase() : day.shortForecast,
+    });
+  }
+  return out;
+}
+
+/** Metro pages: one compact row per crag, linking to its full page. */
+function populateOverview(crags: Crag[]): void {
+  weather_section!.innerHTML = String(template_weather_overview(crags.map(crag => {
+    const weekly = pageData['weekly_' + officeKey(crag)];
+    return { name: crag.name, page: crag.page, days: weekly ? glanceDays(crag, weekly) : null };
+  })));
 }
 
 /** Office part of the forecast globals' names: "BOU/53,62" -> "BOU_53_62" */
@@ -639,12 +672,17 @@ if (document.body.contains(weather_section)) {
     .filter(key => key.startsWith('crag-') || key === 'region-selector')
     .forEach(key => localStorage.removeItem(key));
 
-  crags_config.forEach((crag, i) => populate({
+  const crags: Crag[] = crags_config.map((crag, i) => ({
     ...crag,
     number: i,
     slug: slugify(crag.name),
     timeZone: tzlookup(crag.coordinates[1], crag.coordinates[0])
   }));
+  if (weather_section!.dataset.metro !== undefined) {
+    populateOverview(crags);
+  } else {
+    crags.forEach(populate);
+  }
 
   // picking a metro goes straight to its page; a state change lists its metros
   // under a "Select metro" placeholder and waits for a pick
