@@ -19,8 +19,10 @@ export default function logbook(routesByRating: Record<string, Tick[]>) {
   const routes = Object.values(routesByRating).flat();
 
   return html`
-<h2 class="tw-text-center">Selected Routes</h2>
-<table class="tw-border-collapse tw-border-spacing-0 tw-border tw-border-solid tw-rounded tw-border-black/10 tw-mx-auto tw-py-2 tw-px-4 ns:tw-text-sm tw-text-xs">
+<div class="avy-map-card avy-map-framed log-card">
+<h3 class="avy-layer-title">Selected Routes (${routes.length})</h3>
+<div class="tw-overflow-x-auto">
+<table class="tw-border-collapse tw-border-spacing-0 tw-w-full ns:tw-text-sm tw-text-xs">
   <tbody>
     <tr class="odd:tw-bg-light-gray ">
       <th class="${HEAD}">Route</th>
@@ -43,5 +45,6 @@ export default function logbook(routesByRating: Record<string, Tick[]>) {
     </tr>`)}
   </tbody>
 </table>
-<hr id="hr-1" class="tw-max-w-64 tw-my-8 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">`;
+</div>
+</div>`;
 }

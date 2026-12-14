@@ -46,17 +46,21 @@ js_includes:
     <p id="logbook-status" class="tw-text-center tw-text-sm tw-text-mid-gray" role="status"></p>
 </section>
 
-<section id="log-book" class="ns:tw-my-8 tw-text-center tw-my-4 tw-px-2 tw-mx-auto">
-    <h2 id="log-owner">Joe Dirtbag's Ticks</h2>
-    <div class="tw-p-2 tw-text-xs" id="route-types"></div>
-    <span class="avy-picker brutal-range log-years" id="route-years-range">
-      <label for="route-years">Years <output class="brutal-range-value" id="route-years-value" for="route-years"></output></label>
-      <span class="brutal-range-track"><input id="route-years" type="range" step="1" aria-label="Oldest year"></span>
-    </span>
-    <svg id="log-chart" class="ns:tw-w-4/5 tw-w-full"></svg>
-    <div id="log-empty" class="tw-p-8 tw-text-center tw-text-mid-gray tw-m-4 tw-border tw-border-solid tw-border-light-gray" hidden>No ticks match these filters.</div>
-    <div id="log-legend" class="tw-flex tw-flex-wrap tw-justify-center tw-gap-x-4 tw-gap-y-2 tw-px-2"></div>
-    <hr id="hr-1" class="tw-max-w-64 tw-my-8 tw-opacity-70 tw-border-0 tw-border-t tw-border-solid tw-border-light-red tw-text-light-red tw-bg-light-red">
+<section id="log-book" class="tw-px-2 tw-text-center">
+  <h2 id="log-owner">Joe Dirtbag's Ticks</h2>
+  <div class="log-filter" role="radiogroup" aria-labelledby="route-types-label">
+    <div class="log-filter-label" id="route-types-label">Route type</div>
+    <div id="route-types"></div>
+  </div>
+  <span class="avy-picker brutal-range log-years" id="route-years-range">
+    <label for="route-years">Years <output class="brutal-range-value" id="route-years-value" for="route-years"></output></label>
+    <span class="brutal-range-track"><input id="route-years" type="range" step="1" aria-label="Oldest year"></span>
+  </span>
+  <svg id="log-chart" class="tw-w-full ns:tw-w-4/5"></svg>
+  <div id="log-empty" class="tw-p-8 tw-text-center tw-text-mid-gray tw-m-4 tw-border tw-border-solid tw-border-light-gray" hidden>No ticks match these filters.</div>
+  <div role="group" aria-labelledby="log-legend-label">
+    <div class="tw-sr-only" id="log-legend-label">Styles</div>
+    <div id="log-legend"></div>
+  </div>
+  <div id="logbook" class="tw-text-left"></div>
 </section>
-
-<section id="logbook"></section>

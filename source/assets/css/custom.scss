@@ -841,10 +841,55 @@ header.post-cover {
     outline: none;
 }
 
+// logbook table: an avy map card (.avy-map-card .avy-map-framed), centered and only as wide as the table
+.avy-map-card.log-card {
+    width: fit-content;
+    max-width: 100%;
+    margin: 4.5rem auto 3rem;
+    background: #fff;
+}
+
 // logbook year slider: the label in the /sphinx filter style
 .log-years label {
     color: #777;
     font-weight: 600;
+}
+
+// logbook: route type and years above the chart, the styles legend (also a filter) under it
+.log-filter {
+    margin: .75rem auto;
+}
+
+.log-years {
+    text-align: left;
+}
+
+#route-types,
+#log-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .5rem 1.5rem;
+    font-size: .75rem;
+}
+
+#log-legend {
+    gap: .5rem 1rem;
+    padding: 0 .5rem;
+}
+
+#route-types .brutal-check {
+    margin: 0;
+}
+
+// logbook filter headings (route type, styles), like the year slider's label
+.log-filter-label {
+    margin-bottom: .35rem;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #777;
 }
 
 // the swatch's color comes from an inline `color`: filled when on, hollow when off

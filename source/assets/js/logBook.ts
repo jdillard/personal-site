@@ -29,7 +29,7 @@ function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?
           selectedType = type;
         }
         if(selectedType != '' && type === selectedType) { checked = "checked"; }
-        let temp_html = html`<label class="brutal-check brutal-check-radio tw-mx-3 tw-my-1"><input type="radio" name="routeType" value="${type}" ${checked}>${type} (${routeTypes[type].length})</label>`;
+        let temp_html = html`<label class="brutal-check brutal-check-radio"><input type="radio" name="routeType" value="${type}" ${checked}>${type} (${routeTypes[type].length})</label>`;
         byId("route-types").insertAdjacentHTML("beforeend", String(temp_html));
         index++;
       }
@@ -70,11 +70,16 @@ function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?
     const allStyles = Object.keys(groupBy(selectedroutes, 'style')).filter(function(e){return e;});
     const shownStyles = allStyles.filter(style => formattedTicks.some(row => style in row));
     const color = d3.scaleOrdinal<string, string>().domain(allStyles).range(PALETTE);
+    // a row for every grade of this type, whatever the filters, so the chart keeps its height
+    const ratings = [...new Set(typeRoutes.map(route => route.rating))]
+      .sort((a, b) => ratingOrder.indexOf(a) - ratingOrder.indexOf(b));
+    // and an x-axis up to the most ticks at any of them, so bars shrink as the filters take ticks away
+    const maxTotal = Math.max(...Object.values(groupBy(typeRoutes.slice(), 'rating')).map(ticks => ticks.length));
     // with nothing to chart, a message in place of the chart and table; the legend stays to turn styles back on
     const empty = formattedTicks.length === 0;
     byId('log-chart').classList.toggle('tw-hidden', empty);
     byId('log-empty').hidden = !empty;
-    if (empty) { byId('log-chart').innerHTML = ''; } else { createGraph({ticks: formattedTicks, keys: shownStyles, color}); }
+    if (empty) { byId('log-chart').innerHTML = ''; } else { createGraph({ticks: formattedTicks, keys: shownStyles, color, ratings, maxTotal}); }
     // the legend lists every style of this type, with its count; the ones filtered out are hollow
     drawLegend(allStyles.filter(style => style in routeStyles), routeStyles, styles, color);
     const logbook = byId("logbook");
@@ -141,7 +146,7 @@ function drawLegend(styles: string[], ticksByStyle: Record<string, Tick[]>, sele
   byId('log-legend').innerHTML = String(html`${styles.map(style => html`<button type="button" class="log-legend-item" data-style="${style}" aria-pressed="${String(selected.includes(style))}"><span class="log-legend-swatch" style="color: ${color(style)}"></span>${style} (${ticksByStyle[style].length})</button>`)}`);
 }
 
-function createGraph(logData: { ticks: GraphRow[]; keys: string[]; color: (style: string) => string }): void {
+function createGraph(logData: { ticks: GraphRow[]; keys: string[]; color: (style: string) => string; ratings: string[]; maxTotal: number }): void {
   byId("log-chart").innerHTML = "";
   drawnWidth = byId("log-chart").clientWidth;
 
@@ -155,7 +160,7 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[]; color: (style
   };
 
   var width = byId("log-chart").clientWidth - margin.left - margin.right,
-      height = 70 + 30 * logData.ticks.length - margin.top - margin.bottom;
+      height = 70 + 30 * logData.ratings.length - margin.top - margin.bottom;
 
   // the width of each side of the chart
   var regionWidth = width/2 - margin.middle;
@@ -170,8 +175,7 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[]; color: (style
     g = svg.append('g') // for the space within the margins
     .attr("transform", "translate(" + margin.left + "," + margin.top + ")");
 
-  // NaN with no ticks, as before
-  var maxValue = d3.max(logData.ticks, function(d) { return d.total; }) ?? NaN;
+  var maxValue = logData.maxTotal;
 
   // SET UP SCALES
 
@@ -181,7 +185,7 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[]; color: (style
     .nice();
 
   var yScale = d3.scaleBand()
-    .domain(logData.ticks.map(function(d) { return d.rating; }))
+    .domain(logData.ratings)
     .range([height,0]);
 
   var z = logData.color;
