@@ -75,11 +75,16 @@ function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?
       .sort((a, b) => ratingOrder.indexOf(a) - ratingOrder.indexOf(b));
     // and an x-axis up to the most ticks at any of them, so bars shrink as the filters take ticks away
     const maxTotal = Math.max(...Object.values(groupBy(typeRoutes.slice(), 'rating')).map(ticks => ticks.length));
+    // the routes behind each bar segment, newest first, for its tooltip
+    const routesAt: Record<string, Tick[]> = {};
+    for (const [rating, ticks] of Object.entries(routeRatings)) {
+      for (const tick of ticks) { (routesAt[`${rating}|${tick.style}`] ??= []).push(tick); }
+    }
     // with nothing to chart, a message in place of the chart and table; the legend stays to turn styles back on
     const empty = formattedTicks.length === 0;
     byId('log-chart').classList.toggle('tw-hidden', empty);
     byId('log-empty').hidden = !empty;
-    if (empty) { byId('log-chart').innerHTML = ''; } else { createGraph({ticks: formattedTicks, keys: shownStyles, color, ratings, maxTotal}); }
+    if (empty) { byId('log-chart').innerHTML = ''; } else { createGraph({ticks: formattedTicks, keys: shownStyles, color, ratings, maxTotal, routesAt}); }
     // the legend lists every style of this type, with its count; the ones filtered out are hollow
     drawLegend(allStyles.filter(style => style in routeStyles), routeStyles, styles, color);
     const logbook = byId("logbook");
@@ -146,7 +151,8 @@ function drawLegend(styles: string[], ticksByStyle: Record<string, Tick[]>, sele
   byId('log-legend').innerHTML = String(html`${styles.map(style => html`<button type="button" class="log-legend-item" data-style="${style}" aria-pressed="${String(selected.includes(style))}"><span class="log-legend-swatch" style="color: ${color(style)}"></span>${style} (${ticksByStyle[style].length})</button>`)}`);
 }
 
-function createGraph(logData: { ticks: GraphRow[]; keys: string[]; color: (style: string) => string; ratings: string[]; maxTotal: number }): void {
+function createGraph(logData: { ticks: GraphRow[]; keys: string[]; color: (style: string) => string; ratings: string[]; maxTotal: number; routesAt: Record<string, Tick[]> }): void {
+  hideTip();
   byId("log-chart").innerHTML = "";
   drawnWidth = byId("log-chart").clientWidth;
 
@@ -237,37 +243,68 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[]; color: (style
   var rightBarGroup = g.append('g')
     .attr('transform', translation(pointB, 0));
 
-  // styles a rating has no ticks in stack as NaN, as d3's default accessor did
-  const stack = d3.stack<GraphRow>().keys(logData.keys).value((d, key) => Number(d[key]));
+  const stack = d3.stack<GraphRow>().keys(logData.keys).value((d, key) => Number(d[key]) || 0);
+  // one segment per style a grade has ticks in, keyed "rating|style" to find its routes
+  const segments = stack(logData.ticks).flatMap(series => series
+    .filter(point => series.key in point.data)
+    .map(point => ({ point, style: series.key, id: `${point.data.rating}|${series.key}` })));
 
-  leftBarGroup.selectAll('.bar.left')
-    .data(stack(logData.ticks))
-    .enter().append("g")
-      .attr("fill", function(d) { return z(d.key); })
-    .selectAll("rect")
-    .data(function(d) { return d; })
-    .enter().append("rect")
-      .attr("y", function(d) { return yScale(d.data.rating) ?? 0; })
-      .attr("x", function(d) { return xScale(d[0]); })
-      .attr("width", function(d) { return xScale(d[1]) - xScale(d[0]); })
-      .attr("height", yScale.bandwidth());
-
-  rightBarGroup.selectAll('.bar.left')
-    .data(stack(logData.ticks))
-    .enter().append("g")
-      .attr("fill", function(d) { return z(d.key); })
-    .selectAll("rect")
-    .data(function(d) { return d; })
-    .enter().append("rect")
-      .attr("y", function(d) { return yScale(d.data.rating) ?? 0; })
-      .attr("x", function(d) { return xScale(d[0]); })
-      .attr("width", function(d) { return xScale(d[1]) - xScale(d[0]); })
-      .attr("height", yScale.bandwidth());
+  for (const group of [leftBarGroup, rightBarGroup]) {
+    group.selectAll('rect')
+      .data(segments)
+      .enter().append('rect')
+        .attr('class', 'log-bar')
+        .attr('data-id', d => d.id)
+        .attr('fill', d => z(d.style))
+        .attr('y', d => yScale(d.point.data.rating) ?? 0)
+        .attr('x', d => xScale(d.point[0]))
+        .attr('width', d => xScale(d.point[1]) - xScale(d.point[0]))
+        .attr('height', yScale.bandwidth())
+        .on('pointerenter pointermove', (event: PointerEvent, d) => showTip(event, d.id, logData.routesAt[d.id] ?? []))
+        .on('pointerleave', (event: PointerEvent) => { if (event.pointerType !== 'touch') { hideTip(); } });
+  }
 
   function translation(x: number, y: number): string {
     return 'translate(' + x + ',' + y + ')';
   }
 }
+
+/** Most route names a tooltip lists before "and N more". */
+const TIP_ROUTES = 8;
+
+/** Shows the tooltip for a bar segment by the pointer, and outlines the segment on both sides. */
+function showTip(event: PointerEvent, id: string, ticks: Tick[]): void {
+  const tip = byId('log-tip');
+  const [rating, style] = id.split('|');
+  if (tip.dataset.id !== id) {
+    tip.dataset.id = id;
+    const more = ticks.length - TIP_ROUTES;
+    tip.innerHTML = String(html`<div class="log-tip-head">${rating} · ${style} (${ticks.length})</div>
+<ul>${ticks.slice(0, TIP_ROUTES).map(tick => html`<li>${tick.route}</li>`)}</ul>
+${more > 0 && html`<div class="log-tip-more">and ${more} more</div>`}`);
+    document.querySelectorAll('.log-bar.is-hover').forEach(el => el.classList.remove('is-hover'));
+    document.querySelectorAll(`.log-bar[data-id="${CSS.escape(id)}"]`).forEach(el => el.classList.add('is-hover'));
+  }
+  tip.hidden = false;
+  // beside the pointer, flipped to its left near the right edge, inside the chart's section
+  const box = byId('log-book').getBoundingClientRect();
+  const x = event.clientX - box.left, y = event.clientY - box.top;
+  const left = x + 14 + tip.offsetWidth > box.width ? x - 14 - tip.offsetWidth : x + 14;
+  tip.style.left = `${Math.max(0, left)}px`;
+  tip.style.top = `${y + 14}px`;
+}
+
+function hideTip(): void {
+  const tip = byId('log-tip');
+  tip.hidden = true;
+  delete tip.dataset.id;
+  document.querySelectorAll('.log-bar.is-hover').forEach(el => el.classList.remove('is-hover'));
+}
+
+// a tap shows a tooltip until the next tap off the bars
+document.addEventListener('pointerdown', function(event) {
+  if (!(event.target as Element).closest('.log-bar')) { hideTip(); }
+});
 
 const UPLOAD_KEY = 'logbook-upload';
 const SAMPLE_OWNER = "Joe Dirtbag's Ticks";

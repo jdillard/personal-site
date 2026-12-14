@@ -46,7 +46,7 @@ js_includes:
     <p id="logbook-status" class="tw-text-center tw-text-sm tw-text-mid-gray" role="status"></p>
 </section>
 
-<section id="log-book" class="tw-px-2 tw-text-center">
+<section id="log-book" class="tw-px-2 tw-text-center tw-relative">
   <h2 id="log-owner">Joe Dirtbag's Ticks</h2>
   <div class="log-filter" role="radiogroup" aria-labelledby="route-types-label">
     <div class="log-filter-label" id="route-types-label">Route type</div>
@@ -56,6 +56,7 @@ js_includes:
     <label for="route-years">Years <output class="brutal-range-value" id="route-years-value" for="route-years"></output></label>
     <span class="brutal-range-track"><input id="route-years" type="range" step="1" aria-label="Oldest year"></span>
   </span>
+  <div id="log-tip" class="log-tip" role="tooltip" hidden></div>
   <svg id="log-chart" class="tw-w-full ns:tw-w-4/5"></svg>
   <div id="log-empty" class="tw-p-8 tw-text-center tw-text-mid-gray tw-m-4 tw-border tw-border-solid tw-border-light-gray" hidden>No ticks match these filters.</div>
   <div role="group" aria-labelledby="log-legend-label">

@@ -882,6 +882,47 @@ header.post-cover {
     margin: 0;
 }
 
+// logbook bar tooltip: grade, style and the routes behind the segment, in the avy card look
+.log-tip {
+    position: absolute;
+    z-index: 10;
+    max-width: 16rem;
+    padding: .4rem .6rem;
+    font-size: .75rem;
+    line-height: 1.4;
+    text-align: left;
+    color: #333;
+    background: #fff;
+    border: var(--avy-card-bw) solid $avy-card-border;
+    box-shadow: 3px 3px 0 #ececec;
+    pointer-events: none;
+}
+
+.log-tip ul {
+    margin: .25rem 0 0;
+    padding-left: 1rem;
+}
+
+.log-tip-head {
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.log-tip-more {
+    margin-top: .15rem;
+    color: #777;
+}
+
+.log-bar {
+    cursor: pointer;
+}
+
+.log-bar.is-hover {
+    stroke: #333;
+    stroke-width: 1.5;
+}
+
 // logbook filter headings (route type, styles), like the year slider's label
 .log-filter-label {
     margin-bottom: .35rem;
