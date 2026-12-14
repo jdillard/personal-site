@@ -734,6 +734,119 @@ header.post-cover {
     outline-offset: 2px;
 }
 
+// range slider (/sphinx filters, logbook): the rail fills from --lo to --hi. For two handles
+// (/sphinx), two overlapping range inputs; only the thumbs take pointer events
+.brutal-range,
+.sphinx-range {
+    --lo: 0%;
+    --hi: 100%;
+}
+
+.brutal-range-value,
+.sphinx-range-value {
+    margin-left: .35rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #FF725C;
+}
+
+.brutal-range-track,
+.sphinx-range-track {
+    position: relative;
+    display: block;
+    width: 14rem;
+    max-width: 100%;
+    height: 2.6rem;
+}
+
+// rail, with the selected span filled between the handles
+.brutal-range-track::before,
+.sphinx-range-track::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 9px;
+    right: 9px;
+    height: 3px;
+    transform: translateY(-50%);
+    background: linear-gradient(to right,
+        #ddd var(--lo), #FF725C var(--lo), #FF725C var(--hi), #ddd var(--hi));
+}
+
+.brutal-range-track input,
+.sphinx-range-track input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    background: none;
+    pointer-events: none;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.brutal-range-track input::-webkit-slider-runnable-track,
+.sphinx-range-track input::-webkit-slider-runnable-track {
+    background: none;
+    border: 0;
+}
+
+.brutal-range-track input::-moz-range-track,
+.sphinx-range-track input::-moz-range-track {
+    background: none;
+    border: 0;
+}
+
+.brutal-range-track input::-webkit-slider-thumb,
+.sphinx-range-track input::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 14px;
+    height: 14px;
+    background: #fff;
+    border: 2px solid $avy-gray;
+    border-radius: 0;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.brutal-range-track input::-moz-range-thumb,
+.sphinx-range-track input::-moz-range-thumb {
+    width: 10px;
+    height: 10px;
+    background: #fff;
+    border: 2px solid $avy-gray;
+    border-radius: 0;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.brutal-range-track input:hover::-webkit-slider-thumb,
+.sphinx-range-track input:hover::-webkit-slider-thumb,
+.brutal-range-track input:focus-visible::-webkit-slider-thumb,
+.sphinx-range-track input:focus-visible::-webkit-slider-thumb {
+    border-color: #FF725C;
+}
+
+.brutal-range-track input:hover::-moz-range-thumb,
+.sphinx-range-track input:hover::-moz-range-thumb,
+.brutal-range-track input:focus-visible::-moz-range-thumb,
+.sphinx-range-track input:focus-visible::-moz-range-thumb {
+    border-color: #FF725C;
+}
+
+.brutal-range-track input:focus-visible,
+.sphinx-range-track input:focus-visible {
+    outline: none;
+}
+
+// logbook year slider: the label in the /sphinx filter style
+.log-years label {
+    color: #777;
+    font-weight: 600;
+}
+
 // the swatch's color comes from an inline `color`: filled when on, hollow when off
 .log-legend-swatch {
     width: 14px;

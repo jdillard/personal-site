@@ -16,7 +16,7 @@ const NOT_SENDS = ['Fell/Hung', 'Follow', 'TR', 'Attempt'];
  * Draws the filters, chart and table. With no selectedStyles, the sends are checked (or every
  * style, if there are no sends); an empty list means the visitor unchecked them all.
  */
-function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?: string[], selectedYears: string[] = []): void {
+function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?: string[], fromYear?: number): void {
     const routeTypes = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'type');
     // Generate radio buttons based on the different route types
     let index = 0;
@@ -34,38 +34,24 @@ function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?
         index++;
       }
     }
+    // the year slider sets the oldest year on show; it starts at the type's oldest tick
+    const typeRoutes = routeTypes[selectedType] ?? [];
+    const years = typeRoutes.map(route => yearOf(route)).filter(year => !isNaN(year));
+    const since = drawYearSlider(years, fromYear);
+    const sinceRoutes = typeRoutes.filter(route => !(yearOf(route) < since));
+    byId('route-years-value').textContent = years.length ? `${since}–${Math.max(...years)} (${sinceRoutes.length})` : '';
     // the route styles are filtered by the legend under the chart
-    const routeStyles = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'style', selectedType);
+    const routeStyles = groupBy(sinceRoutes, 'style');
     if (!selectedStyles) {
       const styles = Object.keys(routeStyles).filter(style => style != '');
       const sends = styles.filter(style => !NOT_SENDS.includes(style));
       selectedStyles = sends.length ? sends : styles;
     }
     const styles = selectedStyles;
-    // Generate checkboxes based on the different route years
-    const routeYears = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'date', selectedType);
-    byId("route-years").innerHTML = "";
-    let empty = false;
-    if(selectedYears.length === 0) { empty = true; }
-    for (let year in routeYears) {
-      if (routeYears.hasOwnProperty(year) && year != '') {
-        let checked = '';
-        if(empty) {
-          selectedYears.push(year);
-          checked = "checked";
-        }
-        if(selectedYears.includes(year)) { checked = "checked"; }
-        let temp_html = html`<label class="brutal-check tw-mx-3 tw-my-1"><input type="checkbox" name="routeYears[]" value="${year}" ${checked}>${year} (${routeYears[year].length})</label>`;
-        const position: InsertPosition = (year.includes(" and before")) ? "beforeend" : "afterbegin";
-        byId("route-years").insertAdjacentHTML(position, String(temp_html));
-        index++;
-      }
-    }
-
     if (!routeTypes[selectedType]) { byId('log-legend').innerHTML = ''; return; }
 
     const formattedTicks: GraphRow[] = [];
-    let routeRatings = groupBy(routeTypes[selectedType].filter(route => styles.includes(route.style) && isSelectedYear(route.date.substring(0, 4), selectedYears) && route.hasOwnProperty("rating")), 'rating');
+    let routeRatings = groupBy(sinceRoutes.filter(route => styles.includes(route.style)), 'rating');
     for(var key in routeRatings) {
       if(routeRatings.hasOwnProperty(key)) {
         const chartData: Record<string, number> = {};
@@ -84,30 +70,38 @@ function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?
     const allStyles = Object.keys(groupBy(selectedroutes, 'style')).filter(function(e){return e;});
     const shownStyles = allStyles.filter(style => formattedTicks.some(row => style in row));
     const color = d3.scaleOrdinal<string, string>().domain(allStyles).range(PALETTE);
-    createGraph({ticks: formattedTicks, keys: shownStyles, color});
+    // with nothing to chart, a message in place of the chart and table; the legend stays to turn styles back on
+    const empty = formattedTicks.length === 0;
+    byId('log-chart').classList.toggle('tw-hidden', empty);
+    byId('log-empty').hidden = !empty;
+    if (empty) { byId('log-chart').innerHTML = ''; } else { createGraph({ticks: formattedTicks, keys: shownStyles, color}); }
     // the legend lists every style of this type, with its count; the ones filtered out are hollow
     drawLegend(allStyles.filter(style => style in routeStyles), routeStyles, styles, color);
     const logbook = byId("logbook");
     // hardest grade first; newest tick first within a grade
     const hardestFirst = Object.fromEntries(Object.entries(routeRatings)
       .sort(([a], [b]) => ratingOrder.indexOf(b) - ratingOrder.indexOf(a)));
-    logbook.innerHTML = String(template_logbook(hardestFirst));
+    logbook.innerHTML = empty ? '' : String(template_logbook(hardestFirst));
 }
 
-function isSelectedYear(year: string, selectedYears: string[]): boolean {
-  if(selectedYears.includes(year)) {
-    return true;
-  } else {
-    if(selectedYears[selectedYears.length-1].includes("before")) {
-      if(parseInt(selectedYears[selectedYears.length-1].substring(0, 4)) >= parseInt(year)) {
-        return true;
-      } else {
-        return false;
-      }
-    } else {
-      return false;
-    }
-  }
+const yearOf = (tick: Tick) => parseInt(tick.date.substring(0, 4));
+
+/**
+ * Sets the year slider's range to the given years and returns its year: fromYear, clamped to
+ * that range, or the oldest year when there's none.
+ */
+function drawYearSlider(years: number[], fromYear?: number): number {
+  const slider = byId<HTMLInputElement>('route-years');
+  const min = years.length ? Math.min(...years) : 0;
+  const max = years.length ? Math.max(...years) : 0;
+  const year = fromYear === undefined ? min : Math.min(Math.max(fromYear, min), max);
+  slider.min = String(min);
+  slider.max = String(max);
+  slider.value = String(year);
+  slider.disabled = min === max;
+  // the rail is filled from the handle to the newest year
+  byId('route-years-range').style.setProperty('--lo', max > min ? `${(year - min) / (max - min) * 100}%` : '0%');
+  return year;
 }
 
 /**
@@ -122,7 +116,7 @@ function routeTypesOf(tick: Tick): string[] {
 }
 
 // If a route has multiple types, it is added to all of its types
-const groupBy = function(xs: Tick[], key: 'type' | 'style' | 'date' | 'rating', firstType = ''): Record<string, Tick[]> {
+const groupBy = function(xs: Tick[], key: 'type' | 'style' | 'rating', firstType = ''): Record<string, Tick[]> {
   return xs.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()).reduce(function(rv: Record<string, Tick[]>, x) {
     if(key === "type") {
       routeTypesOf(x).forEach(function (type) {
@@ -131,20 +125,6 @@ const groupBy = function(xs: Tick[], key: 'type' | 'style' | 'date' | 'rating', 
     } else if(key === "style") {
       if(!firstType || routeTypesOf(x).includes(firstType)) {
         (rv[x[key]] = rv[x[key]] || []).push(x);
-      }
-    } else if(key == "date") {
-      let year = x[key].substring(0, 4);
-      if(Object.keys(rv).length > 2) {
-        if(Object.keys(rv)[Object.keys(rv).length-1].includes("before")) {
-          year = Object.keys(rv)[Object.keys(rv).length-1];
-        } else if(Object.keys(rv)[0].includes(year)) {
-          year = Object.keys(rv)[0];
-        } else {
-          year = x[key].substring(0, 4)+" and before";
-        }
-      }
-      if(!firstType || routeTypesOf(x).includes(firstType)) {
-        (rv[year.toString()] = rv[year.toString()] || []).push(x);
       }
     }
     else {
@@ -310,7 +290,7 @@ const selectedStyles = () =>
 
 function reDrawGraph(): void {
   const selectedType = checkedValues('routeType')[0] ?? '';
-  filterRoutes(routes, selectedType, selectedStyles(), checkedValues('routeYears[]'));
+  filterRoutes(routes, selectedType, selectedStyles(), parseInt(byId<HTMLInputElement>('route-years').value));
 }
 
 byId('route-types').addEventListener('change', function() {
@@ -333,7 +313,7 @@ window.addEventListener('resize', function() {
     if (routes.length && byId('log-chart').clientWidth !== drawnWidth) { reDrawGraph(); }
   }, 150);
 });
-byId('route-years').addEventListener('change', reDrawGraph);
+byId('route-years').addEventListener('input', reDrawGraph);
 
 byId<HTMLInputElement>('logbook-file').addEventListener('change', async function() {
   const file = this.files?.[0];
