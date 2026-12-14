@@ -4,7 +4,6 @@
   "description": "source files for jared.dillard.com",
   "dependencies": {
     "ajv": "^6.12.6",
-    "axios": "^1.2.1",
     "baffle": "^0.3.6",
     "d3": "^7.8.0",
     "suncalc": "^1.9.0",
@@ -27,9 +26,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "vite build --watch --mode development",
     "build": "vite build",
-    "typecheck": "tsc --noEmit",
-    "start:lambda": "netlify-lambda serve functions",
-    "build:lambda": "netlify-lambda build functions"
+    "typecheck": "tsc --noEmit"
   },
   "repository": {
     "type": "git",

@@ -1,31 +1,11 @@
 import * as d3 from 'd3';
-import { getJSON, HttpError } from './modules/utils/http.ts';
+import { getJSON } from './modules/utils/http.ts';
 import { byId } from './modules/utils/dom.ts';
 
 import template_logbook, { type Tick } from './templates/logbook.ts';
 
 /** One bar of the chart: a rating, its tick count per style, and the total. */
 type GraphRow = { rating: string; total: number } & Record<string, number | string>;
-
-// not called anywhere yet (the page has no form for it)
-function getTicks(email: string): void {
-  getJSON<{ name: string; routes: Tick[] }>('/.netlify/functions/get-mp-ticks', { params: { email } })
-  .then(data => {
-    byId("log-owner").innerHTML = data.name + "'s Ticks";
-    localStorage.setItem('logbook-routes', JSON.stringify(data.routes));
-    localStorage.setItem('logbook-status', String(Date.now()));
-    filterRoutes(data.routes);
-  })
-  .catch(error => {
-    // the function answers bad requests with a non-2xx status and {error: "..."}
-    const message = error instanceof HttpError ? (error.body as { error?: string } | undefined)?.error : undefined;
-    if (message) {
-      alert(message)
-    } else {
-      console.log('Error', error);
-    }
-  });
-}
 
 function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles: string[] = [], selectedYears: string[] = []): void {
     const routeTypes = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'type');
