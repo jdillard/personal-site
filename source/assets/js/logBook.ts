@@ -34,23 +34,14 @@ function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?
         index++;
       }
     }
-    // Generate checkboxes based on the different route styles
+    // the route styles are filtered by the legend under the chart
     const routeStyles = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'style', selectedType);
-    byId("route-styles").innerHTML = "";
     if (!selectedStyles) {
       const styles = Object.keys(routeStyles).filter(style => style != '');
       const sends = styles.filter(style => !NOT_SENDS.includes(style));
       selectedStyles = sends.length ? sends : styles;
     }
     const styles = selectedStyles;
-    for (let style in routeStyles) {
-      if (routeStyles.hasOwnProperty(style) && style != '') {
-        const checked = styles.includes(style) ? 'checked' : '';
-        let temp_html = html`<label class="brutal-check tw-mx-3 tw-my-1"><input type="checkbox" name="routeStyles[]" value="${style}" ${checked}>${style} (${routeStyles[style].length})</label>`;
-        byId("route-styles").insertAdjacentHTML("beforeend", String(temp_html));
-        index++;
-      }
-    }
     // Generate checkboxes based on the different route years
     const routeYears = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'date', selectedType);
     byId("route-years").innerHTML = "";
@@ -71,7 +62,7 @@ function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?
       }
     }
 
-    if (!routeTypes[selectedType]) { return; }
+    if (!routeTypes[selectedType]) { byId('log-legend').innerHTML = ''; return; }
 
     const formattedTicks: GraphRow[] = [];
     let routeRatings = groupBy(routeTypes[selectedType].filter(route => styles.includes(route.style) && isSelectedYear(route.date.substring(0, 4), selectedYears) && route.hasOwnProperty("rating")), 'rating');
@@ -89,10 +80,13 @@ function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?
       }
     }
     formattedTicks.sort((a, b) => ratingOrder.indexOf(a.rating) - ratingOrder.indexOf(b.rating));
-    // every style gets the same color in every view; the legend and bars use only the styles on show
+    // every style gets the same color in every view; the bars use only the styles on show
     const allStyles = Object.keys(groupBy(selectedroutes, 'style')).filter(function(e){return e;});
     const shownStyles = allStyles.filter(style => formattedTicks.some(row => style in row));
-    createGraph({ticks: formattedTicks, keys: shownStyles, colorKeys: allStyles});
+    const color = d3.scaleOrdinal<string, string>().domain(allStyles).range(PALETTE);
+    createGraph({ticks: formattedTicks, keys: shownStyles, color});
+    // the legend lists every style of this type, with its count; the ones filtered out are hollow
+    drawLegend(allStyles.filter(style => style in routeStyles), routeStyles, styles, color);
     const logbook = byId("logbook");
     // hardest grade first; newest tick first within a grade
     const hardestFirst = Object.fromEntries(Object.entries(routeRatings)
@@ -160,7 +154,14 @@ const groupBy = function(xs: Tick[], key: 'type' | 'style' | 'date' | 'rating', 
   }, {});
 };
 
-function createGraph(logData: { ticks: GraphRow[]; keys: string[]; colorKeys: string[] }): void {
+const PALETTE = ["#555555", "#FF6300", "#FF725C", "#FFB700", "#999999", "#9EEBCF", "#FF80CC", "#357EDD", "#A463F2", "#137752"];
+
+/** The legend under the chart, which is also the style filter: one toggle per style. */
+function drawLegend(styles: string[], ticksByStyle: Record<string, Tick[]>, selected: string[], color: (style: string) => string): void {
+  byId('log-legend').innerHTML = String(html`${styles.map(style => html`<button type="button" class="log-legend-item" data-style="${style}" aria-pressed="${String(selected.includes(style))}"><span class="log-legend-swatch" style="color: ${color(style)}"></span>${style} (${ticksByStyle[style].length})</button>`)}`);
+}
+
+function createGraph(logData: { ticks: GraphRow[]; keys: string[]; color: (style: string) => string }): void {
   byId("log-chart").innerHTML = "";
   drawnWidth = byId("log-chart").clientWidth;
 
@@ -168,7 +169,7 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[]; colorKeys: st
   var margin = {
     top: 20,
     right: 20,
-    bottom: 50,
+    bottom: 30,
     left: 20,
     middle: 28
   };
@@ -183,13 +184,9 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[]; colorKeys: st
   var pointA = regionWidth,
       pointB = width - regionWidth;
 
-  // the legend wraps onto as many 70px-wide, 24px-tall rows as it needs
-  var legendPerRow = Math.max(1, Math.floor((width + margin.left) / 70));
-  var legendRows = Math.ceil(logData.keys.length / legendPerRow);
-
   var svg = d3.select("#log-chart")
     .attr('width', margin.left + width + margin.right)
-    .attr('height', margin.top + height + margin.bottom + 24 * (legendRows - 1)),
+    .attr('height', margin.top + height + margin.bottom),
     g = svg.append('g') // for the space within the margins
     .attr("transform", "translate(" + margin.left + "," + margin.top + ")");
 
@@ -207,10 +204,7 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[]; colorKeys: st
     .domain(logData.ticks.map(function(d) { return d.rating; }))
     .range([height,0]);
 
-  var z = d3.scaleOrdinal<string, string>()
-    .range(["#555555", "#FF6300", "#FF725C", "#FFB700", "#999999", "#9EEBCF", "#FF80CC", "#357EDD", "#A463F2", "#137752"]);
-
-  z.domain(logData.colorKeys);
+  var z = logData.color;
 
   // DRAW AXES
 
@@ -286,32 +280,6 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[]; colorKeys: st
       .attr("width", function(d) { return xScale(d[1]) - xScale(d[0]); })
       .attr("height", yScale.bandwidth());
 
-  // DRAW LEGEND
-
-  var legend = svg.append("g")
-      .attr("font-family", "sans-serif")
-      .attr("font-size", 10)
-      .attr("text-anchor", "end")
-    .selectAll("g")
-    .data(logData.keys.slice().reverse())
-    .enter().append("g")
-    .attr("transform", function(d, i) { return "translate(" + (-(i % legendPerRow) * 70) + "," + (height + margin.bottom + 24 * Math.floor(i / legendPerRow)) + ")"; });
-
-  legend.append("rect")
-      .attr("x", width - 19)
-      .attr("width", 19)
-      .attr("height", 19)
-      .attr("fill", z)
-      .on("click", function(event: MouseEvent){
-        console.log(event);
-      });
-
-  legend.append("text")
-      .attr("x", width - 24)
-      .attr("y", 9.5)
-      .attr("dy", "0.32em")
-      .text(function(d) { return d; });
-
   function translation(x: number, y: number): string {
     return 'translate(' + x + ',' + y + ')';
   }
@@ -336,15 +304,24 @@ function show(newRoutes: Tick[], uploaded: boolean): void {
   filterRoutes(routes);
 }
 
+/** The styles toggled on in the legend. */
+const selectedStyles = () =>
+  [...document.querySelectorAll<HTMLElement>(".log-legend-item[aria-pressed='true']")].map(el => el.dataset.style ?? '');
+
 function reDrawGraph(): void {
   const selectedType = checkedValues('routeType')[0] ?? '';
-  filterRoutes(routes, selectedType, checkedValues('routeStyles[]'), checkedValues('routeYears[]'));
+  filterRoutes(routes, selectedType, selectedStyles(), checkedValues('routeYears[]'));
 }
 
 byId('route-types').addEventListener('change', function() {
   filterRoutes(routes, checkedValues('routeType')[0] ?? '');
 });
-byId('route-styles').addEventListener('change', reDrawGraph);
+byId('log-legend').addEventListener('click', function(event) {
+  const item = (event.target as Element).closest<HTMLElement>('.log-legend-item');
+  if (!item) { return; }
+  item.setAttribute('aria-pressed', String(item.getAttribute('aria-pressed') !== 'true'));
+  reDrawGraph();
+});
 
 // the chart is drawn at the width it had then: redraw it when that changes (resize, rotation),
 // but not when only the height does (a phone's address bar showing or hiding)

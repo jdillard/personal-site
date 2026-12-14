@@ -715,6 +715,38 @@ header.post-cover {
     border-color: #FF725C;
 }
 
+// logbook chart legend, which is also its style filter: a toggle per style
+.log-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    padding: 0;
+    font-size: .75rem;
+    color: #555;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+
+.log-legend-item:focus-visible {
+    outline: 2px solid #FF725C;
+    outline-offset: 2px;
+}
+
+// the swatch's color comes from an inline `color`: filled when on, hollow when off
+.log-legend-swatch {
+    width: 14px;
+    height: 14px;
+    flex: none;
+    background: currentColor;
+    border: 2px solid currentColor;
+}
+
+.log-legend-item[aria-pressed="false"] .log-legend-swatch {
+    background: transparent;
+}
+
 // secondary: white like .avy-select, gray shadow that turns red on hover
 .brutal-button.brutal-button-secondary {
     color: $avy-gray;
