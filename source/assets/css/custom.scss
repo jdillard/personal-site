@@ -646,7 +646,8 @@ header.post-cover {
 .avy-button:hover,
 .avy-button:focus-visible,
 .brutal-button:hover,
-.brutal-button:focus-visible {
+.brutal-button:focus-visible,
+.brutal-button:has(input:focus-visible) {
     outline: none;
     color: #fff;
     box-shadow: 7px 7px 0 #FF725C;

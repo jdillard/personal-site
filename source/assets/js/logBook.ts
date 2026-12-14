@@ -1,6 +1,7 @@
 import * as d3 from 'd3';
 import { getJSON } from './modules/utils/http.ts';
 import { byId } from './modules/utils/dom.ts';
+import { ratingOrder, ticksFromCsv } from './modules/ticks.ts';
 
 import template_logbook, { type Tick } from './templates/logbook.ts';
 
@@ -156,9 +157,13 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[] }): void {
   var pointA = regionWidth,
       pointB = width - regionWidth;
 
+  // the legend wraps onto as many 70px-wide, 24px-tall rows as it needs
+  var legendPerRow = Math.max(1, Math.floor((width + margin.left) / 70));
+  var legendRows = Math.ceil(logData.keys.length / legendPerRow);
+
   var svg = d3.select("#log-chart")
     .attr('width', margin.left + width + margin.right)
-    .attr('height', margin.top + height + margin.bottom),
+    .attr('height', margin.top + height + margin.bottom + 24 * (legendRows - 1)),
     g = svg.append('g') // for the space within the margins
     .attr("transform", "translate(" + margin.left + "," + margin.top + ")");
 
@@ -177,7 +182,7 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[] }): void {
     .range([height,0]);
 
   var z = d3.scaleOrdinal<string, string>()
-    .range(["#555555", "#FF6300", "#FF725C", "#FFB700", "#999999", "#9EEBCF", "#FF80CC"]);
+    .range(["#555555", "#FF6300", "#FF725C", "#FFB700", "#999999", "#9EEBCF", "#FF80CC", "#357EDD", "#A463F2", "#137752"]);
 
   z.domain(logData.keys);
 
@@ -192,11 +197,11 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[] }): void {
     .tickFormat(() => '');
 
   var xAxisRight = d3.axisBottom(xScale)
-    .ticks(maxValue,"d");
+    .ticks(Math.min(maxValue, regionWidth / 25),"d");
 
   // reverse the x-axis scale on the left side by reversing the range
   var xAxisLeft = d3.axisBottom(xScale.copy().range([pointA, 0]))
-    .ticks(maxValue,"d");
+    .ticks(Math.min(maxValue, regionWidth / 25),"d");
 
   g.append('g')
     .attr('class', 'axis y left')
@@ -264,7 +269,7 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[] }): void {
     .selectAll("g")
     .data(logData.keys.slice().reverse())
     .enter().append("g")
-    .attr("transform", function(d, i) { return "translate(" + (-i * 70) + "," + (height+margin.bottom) + ")"; });
+    .attr("transform", function(d, i) { return "translate(" + (-(i % legendPerRow) * 70) + "," + (height + margin.bottom + 24 * Math.floor(i / legendPerRow)) + ")"; });
 
   legend.append("rect")
       .attr("x", width - 19)
@@ -286,47 +291,67 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[] }): void {
   }
 }
 
-const ratingOrder = ["V1", "V2", "V3", "V4", "V5", "V6", "V7", "5.6", "5.7", "5.8", "5.9", "5.10a", "5.10b", "5.10c", "5.10d", "5.11a", "5.11b", "5.11c", "5.11d", "5.12a", "5.12b", "5.12c", "5.12d", "5.13a", "5.13b", "5.13c", "5.13d", "5.14a", "5.14b", "5.14c", "5.14d"];
+const UPLOAD_KEY = 'logbook-upload';
+const SAMPLE_OWNER = "Joe Dirtbag's Ticks";
 
-//TODO figure out how to use reDrawGraph
-/** The routes saved by the last load. */
-const savedRoutes = (): Tick[] => JSON.parse(localStorage.getItem("logbook-routes") ?? "[]");
+/** The routes on show: the sample ticks, or the visitor's uploaded export. */
+let routes: Tick[] = [];
+
 const checkedValues = (name: string) =>
   [...document.querySelectorAll<HTMLInputElement>(`input[name='${name}']:checked`)].map(el => el.value);
 
-byId('route-types').addEventListener('change', function() {
-  const selectedType = document.querySelector<HTMLInputElement>("input[name='routeType']:checked")!.value;
-  filterRoutes(savedRoutes(), selectedType);
-});
-
-function reDrawGraph(firstLoad = false): void {
-  if(!firstLoad && localStorage.getItem("logbook-routes")) {
-    const selectedType = checkedValues('routeType')[0] ?? '';
-    filterRoutes(savedRoutes(), selectedType, checkedValues('routeStyles[]'), checkedValues('routeYears[]'));
-  } else {
-    getJSON<Tick[]>('/assets/json/ticks.json')
-      .then(function (data) {
-        localStorage.setItem('logbook-routes', JSON.stringify(data));
-        filterRoutes(data);
-      })
-      .catch(function (error) {
-        console.log(error);
-      });
-  }
+function setStatus(message: string): void {
+  byId('logbook-status').textContent = message;
 }
 
-reDrawGraph(true);
+function show(newRoutes: Tick[], uploaded: boolean): void {
+  routes = newRoutes;
+  byId('log-owner').textContent = uploaded ? 'Your Ticks' : SAMPLE_OWNER;
+  filterRoutes(routes);
+}
 
-byId('route-styles').addEventListener('change', function() {
-  reDrawGraph();
+function reDrawGraph(): void {
+  const selectedType = checkedValues('routeType')[0] ?? '';
+  filterRoutes(routes, selectedType, checkedValues('routeStyles[]'), checkedValues('routeYears[]'));
+}
+
+byId('route-types').addEventListener('change', function() {
+  filterRoutes(routes, checkedValues('routeType')[0] ?? '');
+});
+byId('route-styles').addEventListener('change', reDrawGraph);
+byId('route-years').addEventListener('change', reDrawGraph);
+
+byId<HTMLInputElement>('logbook-file').addEventListener('change', async function() {
+  const file = this.files?.[0];
+  this.value = '';
+  if (!file) { return; }
+  try {
+    const ticks = ticksFromCsv(await file.text());
+    if (!ticks.length) {
+      setStatus('No rated rock or boulder ticks were found in that file.');
+      return;
+    }
+    try {
+      localStorage.setItem(UPLOAD_KEY, JSON.stringify(ticks));
+    } catch {
+      // too big to keep for the next visit; still show it now
+    }
+    setStatus('');
+    show(ticks, true);
+  } catch (error) {
+    setStatus(error instanceof Error ? error.message : "Couldn't read that file.");
+  }
 });
 
-byId('route-years').addEventListener('change', function() {
-  reDrawGraph();
-});
+// keys from the retired Mountain Project API version of this page
+localStorage.removeItem('logbook-routes');
+localStorage.removeItem('logbook-status');
 
-// no #clear-cache button on the page yet
-document.getElementById("clear-cache")?.addEventListener("click", function(){
-  localStorage.clear();
-  //TODO reload graph
-});
+const saved = localStorage.getItem(UPLOAD_KEY);
+if (saved) {
+  show(JSON.parse(saved) as Tick[], true);
+} else {
+  getJSON<Tick[]>('/assets/json/ticks.json')
+    .then(data => show(data, false))
+    .catch(error => console.log(error));
+}

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Climbing Log Book
-description: Create a digital log book with a filterable route pyramid directly from your Mountain Project ticks to help increase training performance.
+description: Turn your Mountain Project tick export into a filterable route pyramid and log book to help guide your training.
 js_includes:
   - logBook.js
 ---
@@ -31,14 +31,19 @@ js_includes:
       target="_blank" href="https://rockclimberstrainingmanual.com/">The Rock
       Climbers Training Manual</a>.
     </p>
-    <blockquote style="margin-left:-25px;margin-right: -25px;" class="tw-shadow-5 tw-m-0 tw-text-dark-blue tw-bg-lightest-blue tw-border-0 tw-border-l-8 tw-border-solid tw-border-dark-blue">
-      <p class="tw-p-4"><strong>Note:</strong> Unfortunately, onX has <a href="https://www.mountainproject.com/forum/topic/120168991/mountain-project-data-api-deprecated">deprecated the data API</a>
-      so this tool is no longer functional. I recommend using <a href="https://www.thecrag.com/">thecrag.com</a>
-      instead, as they have built in <a href="https://www.thecrag.com/climber/leecujes">route pyramids</a>
-      and their user content is <a href="https://www.thecrag.com/terms#licensing-of-ip-user-content">creative commons</a>.
-      They even have an <a href="https://www.thecrag.com/en/article/importlogbook">import tool</a>
-      if you want to migrate your ticks over.</p>
-    </blockquote>
+    <p>
+      To see your own pyramid, open your Mountain Project profile, go to
+      <strong>Ticks</strong>, and click <strong>Export CSV</strong>. Then load
+      that file below. It's read in your browser and never uploaded; this
+      browser remembers it for your next visit.
+    </p>
+    <div class="tw-flex tw-justify-center tw-mt-6 tw-mb-4">
+      <label class="brutal-button tw-cursor-pointer">
+        Load tick export (CSV)
+        <input id="logbook-file" type="file" accept=".csv,text/csv" class="tw-sr-only">
+      </label>
+    </div>
+    <p id="logbook-status" class="tw-text-center tw-text-sm tw-text-mid-gray" role="status"></p>
 </section>
 
 <section id="log-book" class="ns:tw-my-8 tw-text-center tw-my-4 tw-px-2 tw-mx-auto">
