@@ -6,7 +6,7 @@ module.exports = {
     './source/_data/*.yml',
     './source/assets/js/**/*.{js,ts}',
     './tools/sphinx/templates/*.j2',
-    './tools/crags/*.rb',
+    './tools/crags/*.py',
   ],
   prefix: 'tw-',
   corePlugins: {

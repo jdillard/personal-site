@@ -7,7 +7,7 @@ import tzlookup from 'tz-lookup';
 import { byId } from './modules/utils/dom.ts';
 import type { DailyForecast, ForecastPeriod, HourlyForecast, Observation, Quantity } from './types/nws.ts';
 
-/** A crag as the page lists it in crags_config (tools/crags/crags.rb). */
+/** A crag as the page lists it in crags_config (tools/crags/crags.py). */
 interface CragConfig {
   name: string;
   note: string;

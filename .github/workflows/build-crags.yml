@@ -12,13 +12,13 @@ jobs:
     - name: Checkout repo
       uses: actions/checkout@v5
 
-    - name: Set up Ruby
-      uses: ruby/setup-ruby@v1
+    - name: Set up Python
+      uses: actions/setup-python@v7
       with:
-        ruby-version: '3.3'
-    
+        python-version: "3.12"
+
     - name: Run script
-      run: ruby tools/crags/crags.rb
+      run: python tools/crags/crags.py
 
     - name: Commit changes
       uses: EndBug/add-and-commit@v11

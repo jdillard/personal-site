@@ -11,7 +11,7 @@
     "ask": [
       "Bash(*download-avy-json.py*)",
       "Bash(*tools/avy/avalanche.py*)",
-      "Bash(*crags.rb*)",
+      "Bash(*tools/crags/crags.py*)",
       "Bash(gh workflow run*)"
     ]
   }

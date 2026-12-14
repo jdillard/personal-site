@@ -18,13 +18,13 @@ Keep replies concise.
   workflow regenerate them.
 - Regenerate locally: `.venv/bin/python tools/avy/caltopo_layers.py` (uses
   the downloaded reports in `tools/avy/avalanche-reports-raw`; run
-  `download-avy-json.py` first for fresh data), `ruby tools/crags/crags.rb`,
+  `download-avy-json.py` first for fresh data), `.venv/bin/python tools/crags/crags.py`,
   `.venv/bin/python tools/sphinx/build.py` (offline; uses
   `tools/sphinx/raw`, filled by `download.py`; `--raw tools/sphinx/tests/fixtures`
   for a mock). Sphinx curation lives in `tools/sphinx/projects.yaml`.
 - Ask before running scripts that hit external APIs:
   `tools/avy/download-avy-json.py`, `tools/avy/avalanche.py`,
-  `tools/crags/crags.rb`, `tools/sphinx/download.py` (BigQuery; use
+  `tools/crags/crags.py`, `tools/sphinx/download.py` (BigQuery; use
   `--dry-run` first to see bytes scanned), or the workflows below.
   `caltopo_layers.py` and `tools/sphinx/build.py` are offline.
 - Regenerate on a branch:
@@ -48,6 +48,10 @@ Keep replies concise.
 
 - Tests: `.venv/bin/python -m pytest -q tools/avy/tests` (system Python
   lacks `shapely`).
+
+## Crag weather (`tools/crags`)
+
+- Tests: `.venv/bin/python -m pytest -q tools/crags/tests`. Stdlib only.
 
 ## Sphinx explorer (`tools/sphinx`)
 
