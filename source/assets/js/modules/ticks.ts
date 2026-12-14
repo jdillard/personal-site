@@ -58,10 +58,26 @@ export const ratingOrder = [
   ...Array.from({ length: 6 }, (_, i) => letters.map(l => `5.${i + 10}${l}`)).flat(),
 ];
 
+/** Tick styles from best to worst; a route shows its best tick. Unlisted styles rank last. */
+const styleRank = [
+  'Onsight', 'Flash', 'Redpoint', 'Pinkpoint', 'Send', 'Solo', 'Lead',
+  'Fell/Hung', 'Follow', 'TR', 'Attempt', 'Unknown',
+];
+const rank = (style: string) => {
+  const i = styleRank.indexOf(style);
+  return i < 0 ? styleRank.length : i;
+};
+
+/** Whether tick a beats tick b: a better style, or the same style more recently. */
+function better(a: Tick, b: Tick): boolean {
+  const byStyle = rank(a.style) - rank(b.style);
+  return byStyle < 0 || (byStyle === 0 && a.date > b.date);
+}
+
 /**
  * Turns a Mountain Project tick export (CSV) into one tick per rated rock or boulder
- * route: its most recent tick, styled by the lead style (Onsight, Redpoint, ...), else
- * the style (Follow, TR, Send, ...), else 'Unknown'.
+ * route: its best tick (see styleRank), styled by the lead style (Onsight, Redpoint, ...),
+ * else the style (Follow, TR, Send, ...), else 'Unknown'.
  */
 export function ticksFromCsv(text: string): Tick[] {
   const [header, ...rows] = parseCsv(text);
@@ -81,7 +97,8 @@ export function ticksFromCsv(text: string): Tick[] {
     if (!rating) { continue; }
     const tick: Tick = {
       route: row[cols.route],
-      url: row[cols.url],
+      // only web links: the table puts it in an href
+      url: /^https?:\/\//i.test(row[cols.url]) ? row[cols.url] : '',
       type: row[cols.type],
       rating,
       style: row[cols.leadStyle] || row[cols.style] || 'Unknown',
@@ -89,7 +106,7 @@ export function ticksFromCsv(text: string): Tick[] {
     };
     const key = tick.url || tick.route;
     const seen = byRoute.get(key);
-    if (!seen || tick.date > seen.date) { byRoute.set(key, tick); }
+    if (!seen || better(tick, seen)) { byRoute.set(key, tick); }
   }
   return [...byRoute.values()];
 }

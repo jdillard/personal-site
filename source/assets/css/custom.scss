@@ -659,6 +659,62 @@ header.post-cover {
     box-shadow: 2px 2px 0 #FF725C;
 }
 
+// square checkbox in the picker style, uppercase label (/sphinx filters, logbook);
+// .brutal-check-radio is the round version for radio buttons
+.brutal-check,
+.sphinx-check {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #777;
+    cursor: pointer;
+}
+
+.brutal-check input,
+.sphinx-check input {
+    -webkit-appearance: none;
+    appearance: none;
+    flex: none;
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    background: #fff;
+    border: 1px solid #999;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.brutal-check-radio input {
+    border-radius: 50%;
+}
+
+// no focus ring after a click (the Tailwind forms plugin draws a blue one with box-shadow);
+// keyboard focus shows as the coral border instead. Before :checked, which sets its own shadow
+.brutal-check input:focus,
+.sphinx-check input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.brutal-check input:checked,
+.sphinx-check input:checked {
+    background: #FF725C;
+    border-color: #FF725C;
+    box-shadow: inset 0 0 0 2px #fff;
+}
+
+.brutal-check:hover input,
+.brutal-check input:focus-visible,
+.sphinx-check:hover input,
+.sphinx-check input:focus-visible {
+    outline: none;
+    border-color: #FF725C;
+}
+
 // secondary: white like .avy-select, gray shadow that turns red on hover
 .brutal-button.brutal-button-secondary {
     color: $avy-gray;

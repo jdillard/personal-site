@@ -1,6 +1,7 @@
 import * as d3 from 'd3';
 import { getJSON } from './modules/utils/http.ts';
 import { byId } from './modules/utils/dom.ts';
+import { html } from './modules/utils/html.ts';
 import { ratingOrder, ticksFromCsv } from './modules/ticks.ts';
 
 import template_logbook, { type Tick } from './templates/logbook.ts';
@@ -8,46 +9,52 @@ import template_logbook, { type Tick } from './templates/logbook.ts';
 /** One bar of the chart: a rating, its tick count per style, and the total. */
 type GraphRow = { rating: string; total: number } & Record<string, number | string>;
 
-function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles: string[] = [], selectedYears: string[] = []): void {
+/** Styles that aren't a send, left unchecked until the visitor checks them. */
+const NOT_SENDS = ['Fell/Hung', 'Follow', 'TR', 'Attempt'];
+
+/**
+ * Draws the filters, chart and table. With no selectedStyles, the sends are checked (or every
+ * style, if there are no sends); an empty list means the visitor unchecked them all.
+ */
+function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles?: string[], selectedYears: string[] = []): void {
     const routeTypes = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'type');
     // Generate radio buttons based on the different route types
     let index = 0;
     byId("route-types").innerHTML = "";
     for (let type in routeTypes) {
-      if (routeTypes.hasOwnProperty(type) && type != '' && type != 'TR') {
+      if (routeTypes.hasOwnProperty(type)) {
         let checked = '';
         if(selectedType === '' && index === 0) {
           checked = "checked";
           selectedType = type;
         }
         if(selectedType != '' && type === selectedType) { checked = "checked"; }
-        let temp_html = `<input type="radio" id="${type}" name="routeType" value="${type}" ${checked}></input><label class="tw-leading-normal tw-ml-1 tw-mr-4" for="${type}"><strong>${type}</strong> <small>(${routeTypes[type].length})</small></label>`;
-        byId("route-types").insertAdjacentHTML("beforeend", temp_html);
+        let temp_html = html`<label class="brutal-check brutal-check-radio tw-mx-3 tw-my-1"><input type="radio" name="routeType" value="${type}" ${checked}>${type} (${routeTypes[type].length})</label>`;
+        byId("route-types").insertAdjacentHTML("beforeend", String(temp_html));
         index++;
       }
     }
     // Generate checkboxes based on the different route styles
     const routeStyles = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'style', selectedType);
     byId("route-styles").innerHTML = "";
-    let empty = false;
-    if(selectedStyles.length === 0) { empty = true; }
+    if (!selectedStyles) {
+      const styles = Object.keys(routeStyles).filter(style => style != '');
+      const sends = styles.filter(style => !NOT_SENDS.includes(style));
+      selectedStyles = sends.length ? sends : styles;
+    }
+    const styles = selectedStyles;
     for (let style in routeStyles) {
       if (routeStyles.hasOwnProperty(style) && style != '') {
-        let checked = '';
-        if(empty) {
-          selectedStyles.push(style);
-          checked = "checked";
-        }
-        if(selectedStyles.includes(style)) { checked = "checked"; }
-        let temp_html = `<input type="checkbox" id="${style}" name="routeStyles[]" value="${style}" ${checked}></input><label class="tw-leading-normal tw-ml-1 tw-mr-4" for="${style}"><strong>${style}</strong> <small>(${routeStyles[style].length})</small></label>`;
-        byId("route-styles").insertAdjacentHTML("beforeend", temp_html);
+        const checked = styles.includes(style) ? 'checked' : '';
+        let temp_html = html`<label class="brutal-check tw-mx-3 tw-my-1"><input type="checkbox" name="routeStyles[]" value="${style}" ${checked}>${style} (${routeStyles[style].length})</label>`;
+        byId("route-styles").insertAdjacentHTML("beforeend", String(temp_html));
         index++;
       }
     }
     // Generate checkboxes based on the different route years
     const routeYears = groupBy(selectedroutes.filter(route => route.hasOwnProperty("rating")), 'date', selectedType);
     byId("route-years").innerHTML = "";
-    empty = false;
+    let empty = false;
     if(selectedYears.length === 0) { empty = true; }
     for (let year in routeYears) {
       if (routeYears.hasOwnProperty(year) && year != '') {
@@ -57,15 +64,17 @@ function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles:
           checked = "checked";
         }
         if(selectedYears.includes(year)) { checked = "checked"; }
-        let temp_html = `<input type="checkbox" id="${year}" name="routeYears[]" value="${year}" ${checked}></input><label class="tw-leading-normal tw-ml-1 tw-mr-4" for="${year}"><strong>${year}</strong> <small>(${routeYears[year].length})</small></label>`;
+        let temp_html = html`<label class="brutal-check tw-mx-3 tw-my-1"><input type="checkbox" name="routeYears[]" value="${year}" ${checked}>${year} (${routeYears[year].length})</label>`;
         const position: InsertPosition = (year.includes(" and before")) ? "beforeend" : "afterbegin";
-        byId("route-years").insertAdjacentHTML(position, temp_html);
+        byId("route-years").insertAdjacentHTML(position, String(temp_html));
         index++;
       }
     }
 
+    if (!routeTypes[selectedType]) { return; }
+
     const formattedTicks: GraphRow[] = [];
-    let routeRatings = groupBy(routeTypes[selectedType].filter(route => selectedStyles.includes(route.style) && isSelectedYear(route.date.substring(0, 4), selectedYears) && route.hasOwnProperty("rating")), 'rating');
+    let routeRatings = groupBy(routeTypes[selectedType].filter(route => styles.includes(route.style) && isSelectedYear(route.date.substring(0, 4), selectedYears) && route.hasOwnProperty("rating")), 'rating');
     for(var key in routeRatings) {
       if(routeRatings.hasOwnProperty(key)) {
         const chartData: Record<string, number> = {};
@@ -80,9 +89,15 @@ function filterRoutes(selectedroutes: Tick[], selectedType = '', selectedStyles:
       }
     }
     formattedTicks.sort((a, b) => ratingOrder.indexOf(a.rating) - ratingOrder.indexOf(b.rating));
-    createGraph({ticks: formattedTicks, keys: Object.keys(groupBy(selectedroutes, 'style')).filter(function(e){return e;})});
+    // every style gets the same color in every view; the legend and bars use only the styles on show
+    const allStyles = Object.keys(groupBy(selectedroutes, 'style')).filter(function(e){return e;});
+    const shownStyles = allStyles.filter(style => formattedTicks.some(row => style in row));
+    createGraph({ticks: formattedTicks, keys: shownStyles, colorKeys: allStyles});
     const logbook = byId("logbook");
-    logbook.innerHTML = String(template_logbook(routeRatings));
+    // hardest grade first; newest tick first within a grade
+    const hardestFirst = Object.fromEntries(Object.entries(routeRatings)
+      .sort(([a], [b]) => ratingOrder.indexOf(b) - ratingOrder.indexOf(a)));
+    logbook.innerHTML = String(template_logbook(hardestFirst));
 }
 
 function isSelectedYear(year: string, selectedYears: string[]): boolean {
@@ -101,16 +116,26 @@ function isSelectedYear(year: string, selectedYears: string[]): boolean {
   }
 }
 
+/**
+ * The types a route is filed under. TR on a route with another type ("Trad, TR") only means
+ * it can also be top-roped, so it's filed under that type; a TR-only route gets a TR type,
+ * and one with no type, Other.
+ */
+function routeTypesOf(tick: Tick): string[] {
+  const types = tick.type.split(', ').filter(type => type !== '');
+  const real = types.filter(type => type !== 'TR');
+  return real.length ? real : types.length ? ['TR'] : ['Other'];
+}
+
 // If a route has multiple types, it is added to all of its types
 const groupBy = function(xs: Tick[], key: 'type' | 'style' | 'date' | 'rating', firstType = ''): Record<string, Tick[]> {
   return xs.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()).reduce(function(rv: Record<string, Tick[]>, x) {
     if(key === "type") {
-      const types = x.type.split(', ');
-      types.forEach(function (type) {
+      routeTypesOf(x).forEach(function (type) {
         (rv[type] = rv[type] || []).push(x);
       });
     } else if(key === "style") {
-      if(x.type.includes(firstType)) {
+      if(!firstType || routeTypesOf(x).includes(firstType)) {
         (rv[x[key]] = rv[x[key]] || []).push(x);
       }
     } else if(key == "date") {
@@ -124,7 +149,7 @@ const groupBy = function(xs: Tick[], key: 'type' | 'style' | 'date' | 'rating', 
           year = x[key].substring(0, 4)+" and before";
         }
       }
-      if(x.type.includes(firstType)) {
+      if(!firstType || routeTypesOf(x).includes(firstType)) {
         (rv[year.toString()] = rv[year.toString()] || []).push(x);
       }
     }
@@ -135,8 +160,9 @@ const groupBy = function(xs: Tick[], key: 'type' | 'style' | 'date' | 'rating', 
   }, {});
 };
 
-function createGraph(logData: { ticks: GraphRow[]; keys: string[] }): void {
+function createGraph(logData: { ticks: GraphRow[]; keys: string[]; colorKeys: string[] }): void {
   byId("log-chart").innerHTML = "";
+  drawnWidth = byId("log-chart").clientWidth;
 
   // margin.middle is distance from center line to each y-axis
   var margin = {
@@ -184,7 +210,7 @@ function createGraph(logData: { ticks: GraphRow[]; keys: string[] }): void {
   var z = d3.scaleOrdinal<string, string>()
     .range(["#555555", "#FF6300", "#FF725C", "#FFB700", "#999999", "#9EEBCF", "#FF80CC", "#357EDD", "#A463F2", "#137752"]);
 
-  z.domain(logData.keys);
+  z.domain(logData.colorKeys);
 
   // DRAW AXES
 
@@ -319,6 +345,17 @@ byId('route-types').addEventListener('change', function() {
   filterRoutes(routes, checkedValues('routeType')[0] ?? '');
 });
 byId('route-styles').addEventListener('change', reDrawGraph);
+
+// the chart is drawn at the width it had then: redraw it when that changes (resize, rotation),
+// but not when only the height does (a phone's address bar showing or hiding)
+let drawnWidth = 0;
+let resizeTimer: number | undefined;
+window.addEventListener('resize', function() {
+  window.clearTimeout(resizeTimer);
+  resizeTimer = window.setTimeout(function() {
+    if (routes.length && byId('log-chart').clientWidth !== drawnWidth) { reDrawGraph(); }
+  }, 150);
+});
 byId('route-years').addEventListener('change', reDrawGraph);
 
 byId<HTMLInputElement>('logbook-file').addEventListener('change', async function() {

@@ -31,7 +31,9 @@ export default function logbook(routesByRating: Record<string, Tick[]>) {
     </tr>
     ${routes.map(route => html`
     <tr class="odd:tw-bg-light-gray ">
-      <td class="${CELL}"><a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="${route.url}" target="_blank">${route.route}</a></td>
+      <td class="${CELL}">${route.url
+        ? html`<a class="tw-no-underline fancy-link tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="${route.url}" target="_blank">${route.route}</a>`
+        : route.route}</td>
       <td class="${CELL}">${route.rating}</td>
       <td class="${CELL}">${route.type}</td>
       <td class="${CELL}">${route.style === 'Unknown'
