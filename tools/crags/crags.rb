@@ -4,6 +4,7 @@ require 'set'
 require 'net/http'
 require 'uri'
 require 'json'
+require_relative 'overview'
 
 # weekly forecast properties per office, fetched once and shared by every page that needs them
 $forecasts = {}
@@ -311,21 +312,20 @@ def create_metros(crags)
       f << "title_override: " + metro + "\n"
       f << "description: A lightweight climbing weather report for crags near " + metro + ". Optimized for slow internet connections.\n"
       f << "js_includes:\n"
-      f << "  - weather.js\n"
+      f << "  - weatherMetro.js\n"
       f << "---\n\n"
       f << '<section class="tw-max-w-measure tw-mx-auto tw-leading-normal ns:tw-text-base tw-text-sm tw-px-2 tw-my-8 tw-text-center">'+"\n"
       f << '<strong>"Is it dry?"</strong> The week ahead for crags near ' + metro + ', at a glance. Each day is colored by its'+"\n"
       f << 'chance of rain; pick a crag for past precipitation and hourly forecasts.'+"\n"
       f << "</section>\n\n"
-      f << '<section id="weather" data-metro data-crag="' + slug + '" class="ns:tw-my-8 tw-my-4 tw-px-2 tw-mx-auto"></section>'+"\n"
-      f << "<script>\n"
-      # the overview only needs the daily forecasts; hourly ones are on the crag pages
-      local_crags[metro].uniq { |crag| crag[:office] }.each do |crag|
-        create_forecast(f, crag[:office])
+      # the overview is plain HTML; the hourly forecasts and observations are on the crag pages
+      overview = local_crags[metro].map do |crag|
+        weekly = fetch_forecast(crag[:office])
+        { name: crag[:name], page: crag[:page], days: weekly ? Overview.glance_days(weekly) : nil }
       end
-      crag_array = Array.new
-      crags_config(f, local_crags[metro])
-      f << "</script>\n"
+      f << '<section class="ns:tw-my-8 tw-my-4 tw-px-2 tw-mx-auto">'+"\n"
+      f << Overview.render(overview)
+      f << "</section>\n"
       f << '<section id="nearby" class="tw-text-center tw-leading-normal tw-mt-6">'+"\n"
       f << '  <span class="avy-picker">'+"\n"
       f << '  <label for="stateSel">State</label>'+"\n"

@@ -18,6 +18,7 @@ const entries = {
   gpxMap: js('gpx-map.ts'),
   tripArchive: js('trip-archive.ts'),
   weather: js('weather.ts'),
+  weatherMetro: js('weather-metro.ts'),
   sphinx: js('sphinx.ts'),
   sphinxStats: js('sphinx-stats.ts'),
   sphinxWeekly: js('sphinx-weekly.ts'),

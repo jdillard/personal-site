@@ -1,7 +1,6 @@
 import * as d3 from 'd3';
 import { getJSON } from './modules/utils/http.ts';
 import { parseDate, timeSince } from './modules/utils/time.ts';
-import { html } from './modules/utils/html.ts';
 
 import SunCalc from 'suncalc';
 import tzlookup from 'tz-lookup';
@@ -19,8 +18,6 @@ interface CragConfig {
   office: string;
   /** [longitude, latitude] */
   coordinates: [number, number];
-  /** the crag's own weather page (metro pages only) */
-  page?: string;
 }
 
 /** A crag with its position on the page and its time zone. */
@@ -33,8 +30,6 @@ interface Crag extends CragConfig {
 declare global {
   // set by inline scripts on the crag pages
   var crags_config: CragConfig[];
-  /** state -> its metros, "|"-separated */
-  var states: Record<string, string>;
 }
 
 /** The forecast globals the page defines per office, e.g. weekly_BOU_53_62 and hourly_BOU_53_62. */
@@ -91,23 +86,13 @@ import template_crag_boilerplate from './templates/crag_boilerplate.ts';
 import template_weather_observations, { type Observations } from './templates/weather-observations.ts';
 import template_weather_forecasts, { type ForecastDay } from './templates/weather-forecasts.ts';
 import template_weather_hourly, { type HourlyCell } from './templates/weather-hourly.ts';
-import template_weather_overview, { type GlanceDay } from './templates/weather-overview.ts';
+import { initCragNav, slugify } from './modules/crag-nav.ts';
 
 const weather_section = document.getElementById("weather");
 
 // hourly forecasts per crag, keyed by crag number, for the day click handler
 const hourlyByCrag: Record<number, HourlyCell[][]> = {};
 
-function getIssues(): void {
-  getJSON<{ html_url: string; title: string }[]>('https://api.github.com/repos/jdillard/personal-site/issues', { params: { labels: 'crags', state: 'open' } })
-    .then(function (data) {
-      const issues = html`${data.map(issue => html`<div class="tw-my-2"><a class="tw-no-underline tw-relative tw-text-black/70 hover:tw-text-light-red focus-visible:tw-text-light-red" href="${issue.html_url}">${issue.title}</a></div>`)}`;
-      byId("issues").insertAdjacentHTML("beforeend", String(issues));
-    })
-    .catch(function (error) {
-      console.log(error);
-  });
-}
 
 
 
@@ -131,47 +116,12 @@ function populate(crag: Crag): void {
   }
 }
 
-/**
- * The crag's forecast days for the metro overview. Like populateForecasts, a leading night is
- * dropped so each day is a daytime period plus the night after it.
- */
-function glanceDays(crag: Crag, data: DailyForecast): GlanceDay[] {
-  const periods = data.periods.slice(data.periods[0]?.isDaytime === false ? 1 : 0);
-  const out: GlanceDay[] = [];
-  for (let i = 0; i < periods.length; i += 2) {
-    const day = periods[i], night = periods[i + 1] ?? null;
-    const chance = Math.max(day.probabilityOfPrecipitation?.value ?? 0, night?.probabilityOfPrecipitation?.value ?? 0);
-    out.push({
-      date: isoDay(day.startTime, crag.timeZone),
-      name: formatter(crag.timeZone, { weekday: 'short' }).format(new Date(day.startTime)),
-      high: day.temperature,
-      low: night ? night.temperature : null,
-      chance,
-      summary: night ? day.shortForecast + ', then ' + night.shortForecast.toLowerCase() : day.shortForecast,
-    });
-  }
-  return out;
-}
-
-/** Metro pages: one compact row per crag, linking to its full page. */
-function populateOverview(crags: Crag[]): void {
-  weather_section!.innerHTML = String(template_weather_overview(crags.map(crag => {
-    const weekly = pageData['weekly_' + officeKey(crag)];
-    return { name: crag.name, page: crag.page, days: weekly ? glanceDays(crag, weekly) : null };
-  })));
-}
 
 /** Office part of the forecast globals' names: "BOU/53,62" -> "BOU_53_62" */
 function officeKey(crag: Crag): string {
   return crag.office.replace(/[/,]/g, '_');
 }
 
-function slugify(text: string): string {
-  return text.toString().toLowerCase().trim()
-    .replace(/&/g, '-and-')      // Replace & with 'and'
-    .replace(/[\s\W-]+/g, '-')   // Replace spaces, non-word characters and dashes with a single dash (-)
-    .replace(/-$/, '');          // Remove last floating dash if exists
-}
 
 // TODO make DRY, this is pulled from index.js
 
@@ -663,9 +613,6 @@ function normalizePage(): void {
   });
 }
 
-const stateSel = document.getElementById("stateSel") as HTMLSelectElement;
-const citySel = document.getElementById("citySel") as HTMLSelectElement;
-
 if (document.body.contains(weather_section)) {
   // Earlier versions cached crags in localStorage; clear what they left behind
   Object.keys(localStorage)
@@ -678,31 +625,9 @@ if (document.body.contains(weather_section)) {
     slug: slugify(crag.name),
     timeZone: tzlookup(crag.coordinates[1], crag.coordinates[0])
   }));
-  if (weather_section!.dataset.metro !== undefined) {
-    populateOverview(crags);
-  } else {
-    crags.forEach(populate);
-  }
-
-  // picking a metro goes straight to its page; a state change lists its metros
-  // under a "Select metro" placeholder and waits for a pick
-  const goToMetro = (city: string, state: string) => {
-    window.location.href = '/crags/' + slugify(city) + '-' + slugify(state) + '-weather.html';
-  };
-
-  stateSel.onchange = function () {
-    citySel.length = 0;
-    const placeholder = new Option("Select metro", "", true, true);
-    placeholder.disabled = true;
-    citySel.add(placeholder);
-    states[stateSel.value].split("|").forEach(city => citySel.add(new Option(city, city)));
-    citySel.focus();
-  }
-
-  citySel.onchange = function () {
-    if (citySel.value) goToMetro(citySel.value, stateSel.value);
-  }
+  crags.forEach(populate);
 }
+initCragNav();
 
 // load the hourly forecast for a particular day
 weather_section?.addEventListener("click", function(event) {
@@ -769,18 +694,6 @@ document.getElementById("settings-toggle")?.addEventListener("click", function(t
   }
 });
 
-document.getElementById("issues-toggle")?.addEventListener("click", function(this: HTMLElement) {
-  const issues = byId("issues");
-  if (issues.classList.contains('open')) {
-    issues.classList.remove('open');
-    this.textContent = 'Show Known Issues';
-    issues.innerHTML = "";
-  } else {
-    issues.classList.add('open');
-    this.textContent = 'Hide Known Issues';
-    getIssues();
-  }
-});
 
 // normalize all crags hourly settings on window resize
 window.addEventListener("resize", normalizePage);
