@@ -149,7 +149,7 @@ css_includes:
     
     
     <div id="COAA-2470-title" class="avy-zone-link" data-id="COAA-2470">
-        <a id="COAA-2470-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=44.16220424600605,-121.7609014442638&z=12&b=mbt&a=sc_a0-0e0-7000fc50b848pa0-0e7001-8000fcf7941epa0-0e8001-20310fcf7941e&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-7000fc50b848pa0-0e7001-8000fcf7941epa0-0e8001-20310fcf7941e%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22f29a0603-5c9d-4ea1-94e5-a34047a9d04b%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Wind%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a339-158e7001-8000fcA200FFpa339-158e8001-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+        <a id="COAA-2470-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=44.16220424600605,-121.7609014442638&z=12&b=mbt&a=sc_a0-0e0-7000fc50b848pa0-0e7001-8000fcf7941epa0-0e8001-20310fcf7941e&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-7000fc50b848pa0-0e7001-8000fcf7941epa0-0e8001-20310fcf7941e%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22eba7ecdc-e338-4627-8603-e62f2cfbecf2%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Wind%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a339-158e7001-8000fcA200FFpa339-158e8001-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
@@ -161,33 +161,29 @@ css_includes:
     
     
     <div id="NWAC-3032-title" class="avy-zone-link tw-hidden" data-id="NWAC-3032">
-        <a id="NWAC-3032-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=45.33899248988176,-121.68897664207636&z=12&b=mbt&a=sc_a0-0e0-5500fcf7941epa0-0e5501-6500fcf7941epa0-0e6501-20310fced1c24&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-5500fcf7941epa0-0e5501-6500fcf7941epa0-0e6501-20310fced1c24%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22cceddc20-9842-4107-b568-11e08a341502%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Storm%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a158-158e0-5500fcA200FFpa158-158e5501-6500fcA200FFpa158-158e6501-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+        <a id="NWAC-3032-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=45.33899248988176,-121.68897664207636&z=12&b=mbt&a=sc_a0-0e0-5500fcf7941epa0-0e5501-6500fcf7941epa0-0e6501-20310fced1c24&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-5500fcf7941epa0-0e5501-6500fcf7941epa0-0e6501-20310fced1c24%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%2217853f83-024e-45d7-bc81-849bc4dc64bb%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Storm%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a158-158e0-5500fcA200FFpa158-158e5501-6500fcA200FFpa158-158e6501-20310fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
     
     
-    
-    <div id="WAC-2985-title" class="avy-zone-link tw-hidden" data-id="WAC-2985">
-        <a id="WAC-2985-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=45.72666496493766,-118.0367484120925&z=12&b=mbt&a=sc_a0-0e0-4000fc50b848pa0-0e4001-5000fc50b848pa0-0e5001-20310fc50b848&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-4000fc50b848pa0-0e4001-5000fc50b848pa0-0e5001-20310fc50b848%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
-    </div>
     
     
     
     <div id="WAC-2984-title" class="avy-zone-link tw-hidden" data-id="WAC-2984">
-        <a id="WAC-2984-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=44.87162814738997,-118.15321777208379&z=12&b=mbt&a=sc_a0-0e0-6500fc50b848pa0-0e6501-8000fc50b848pa0-0e8001-20310fc50b848&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-6500fc50b848pa0-0e6501-8000fc50b848pa0-0e8001-20310fc50b848%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+        <a id="WAC-2984-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=44.87162814738997,-118.15321777208379&z=12&b=mbt&a=sc_a0-0e0-6500fc50b848pa0-0e6501-8000fcfff200pa0-0e8001-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-20%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-6500fc50b848pa0-0e6501-8000fcfff200pa0-0e8001-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22d6118fd6-0874-4b82-802b-41a3dc97ebe6%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-20%20Wet%20Loose%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a158-158e0-6500fcA200FFpa158-158e6501-8000fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22997448ff-94ae-4d24-92c3-d15025fc296a%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-20%20Wind%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a158-158e8001-20310fc0000FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
     
     <div id="WAC-2982-title" class="avy-zone-link tw-hidden" data-id="WAC-2982">
-        <a id="WAC-2982-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=45.276541188096964,-117.41408884416249&z=12&b=mbt&a=sc_a0-0e0-6500fc50b848pa0-0e6501-8000fc50b848pa0-0e8001-20310fc50b848&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-6500fc50b848pa0-0e6501-8000fc50b848pa0-0e8001-20310fc50b848%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+        <a id="WAC-2982-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=45.276541188096964,-117.41408884416249&z=12&b=mbt&a=sc_a0-0e0-6500fc50b848pa0-0e6501-8000fcfff200pa0-0e8001-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-20%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-6500fc50b848pa0-0e6501-8000fcfff200pa0-0e8001-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%2254547265-a7f7-41f1-b4f3-456b1ed64794%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-20%20Wet%20Loose%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a158-158e0-6500fcA200FFpa158-158e6501-8000fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%2203982fb6-942a-40ac-8195-0f9044946050%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-20%20Wind%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a158-158e8001-20310fc0000FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
     
     <div id="WAC-2983-title" class="avy-zone-link tw-hidden" data-id="WAC-2983">
-        <a id="WAC-2983-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=45.08130796407526,-117.2812878067996&z=12&b=mbt&a=sc_a0-0e0-6500fc50b848pa0-0e6501-8000fc50b848pa0-0e8001-20310fc50b848&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-19%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-6500fc50b848pa0-0e6501-8000fc50b848pa0-0e8001-20310fc50b848%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
+        <a id="WAC-2983-url" class="avy-button" target="_blank" rel="noopener" href="https://caltopo.com/map.html#ll=45.08130796407526,-117.2812878067996&z=12&b=mbt&a=sc_a0-0e0-6500fc50b848pa0-0e6501-8000fcfff200pa0-0e8001-20310fcfff200&cl=%7B%0A%20%20%20%20%22cfglayers%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22fbfd2235-dc90-4f6f-bead-4826d4983f82%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-20%20Avalanche%20Danger%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a0-0e0-6500fc50b848pa0-0e6501-8000fcfff200pa0-0e8001-20310fcfff200%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22e03c5b0e-4216-43e2-b7b0-37e79e4dce39%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-20%20Wet%20Loose%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a158-158e0-6500fcA200FFpa158-158e6501-8000fcA200FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%22type%22%3A%20%22Feature%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22id%22%3A%20%22aa2105a5-9e94-4440-bb42-7a78de37b948%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22geometry%22%3A%20null%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%22properties%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22title%22%3A%20%222026-12-20%20Wind%20Slab%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22alias%22%3A%20%22sc_a158-158e8001-20310fc0000FF%22%2C%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%22class%22%3A%20%22ConfiguredLayer%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%5D%0A%7D">Open in CalTopo <span aria-hidden="true">↗</span></a>
     </div>
     
     
@@ -493,63 +489,20 @@ css_includes:
             
         </div>
         
-        <div id="WAC-2985-report" class="avy-zone tw-hidden" data-id="WAC-2985" data-color="#50b848" data-published="Friday, December 18, 2026 7:00AM">
-            
-            <section class="avy-layers" aria-label="CalTopo layers">
+        <div id="WAC-2985-report" class="avy-zone tw-hidden" data-id="WAC-2985" data-color="#939598" data-published="False">
             
             
-            <div class="avy-layer">
-            <dl class="tw-text-sm tw-m-0">
-                <dt>
-                    <strong>Avalanche Danger</strong>
-                </dt>
-                <dd class="tw-ml-0">
-                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e5001-20310f 50b848&#10;a0-0e4001-5000f 50b848&#10;a0-0e0-4000f 50b848" onclick="clickFunc(this, 'danger-tooltip-WAC-2985'); return false;" onmouseout="outFunc('danger-tooltip-WAC-2985')" onblur="outFunc('danger-tooltip-WAC-2985')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-WAC-2985" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
-                    <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-WAC-2985">
-                    
-                        <li class="tw-py-1 atl">
-                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
-                            
-                                data-color1="#50b848"
-                            
-                            ></div> <span class="desc">Low (above 5001')</span>
-                        </li>
-                    
-                        <li class="tw-py-1 ntl">
-                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
-                            
-                                data-color1="#50b848"
-                            
-                            ></div> <span class="desc">Low (4001' to 5000')</span>
-                        </li>
-                    
-                        <li class="tw-py-1 btl">
-                            <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
-                            
-                                data-color1="#50b848"
-                            
-                            ></div> <span class="desc">Low (below 4000')</span>
-                        </li>
-                    
-                    </ul>
-                </dd>
-            </dl>
-            <details class="avy-howto"><summary>How to use this <span class="tw-sr-only">danger </span>layer</summary><div class="avy-howto-body"><p>Danger ratings are regional. Each rating covers a whole elevation band across the forecast zone, not any single slope, and danger varies within a band. Treeline shifts with aspect, terrain and local weather, so band edges aren't lines.</p><p>A Low or Moderate rating doesn't mean every slope is safe: isolated dangerous slopes can exist at any level. Use the rating to set expectations for the day, not to pick slopes.</p></div></details>
-            </div>
+            
+            <div class="tw-py-8 tw-px-2 tw-text-center tw-border tw-border-solid tw-border-moon-gray">Report not available. See <a class="tw-no-underline fancy-link tw-relative tw-text-light-red" href="https://www.wallowaavalanchecenter.org/forecasts/#/blues">WAC</a> for more information.</div>
+            
             
 
             
-            
-            </section>
             
 
             
             
             <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
-            
-            <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Friday, December 18, 2026 7:00AM
-            </p>
             
             
             <p class="tw-text-sm tw-my-1 tw-max-w-measure tw-mx-auto">
@@ -560,7 +513,7 @@ css_includes:
             
         </div>
         
-        <div id="WAC-2984-report" class="avy-zone tw-hidden" data-id="WAC-2984" data-color="#50b848" data-published="Friday, December 18, 2026 7:00AM">
+        <div id="WAC-2984-report" class="avy-zone tw-hidden" data-id="WAC-2984" data-color="#fff200" data-published="Saturday, December 19, 2026 7:00AM">
             
             <section class="avy-layers" aria-label="CalTopo layers">
             
@@ -571,23 +524,23 @@ css_includes:
                     <strong>Avalanche Danger</strong>
                 </dt>
                 <dd class="tw-ml-0">
-                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e8001-20310f 50b848&#10;a0-0e6501-8000f 50b848&#10;a0-0e0-6500f 50b848" onclick="clickFunc(this, 'danger-tooltip-WAC-2984'); return false;" onmouseout="outFunc('danger-tooltip-WAC-2984')" onblur="outFunc('danger-tooltip-WAC-2984')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-WAC-2984" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e8001-20310f fff200&#10;a0-0e6501-8000f fff200&#10;a0-0e0-6500f 50b848" onclick="clickFunc(this, 'danger-tooltip-WAC-2984'); return false;" onmouseout="outFunc('danger-tooltip-WAC-2984')" onblur="outFunc('danger-tooltip-WAC-2984')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-WAC-2984" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
                     <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-WAC-2984">
                     
                         <li class="tw-py-1 atl">
                             <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
                             
-                                data-color1="#50b848"
+                                data-color1="#fff200"
                             
-                            ></div> <span class="desc">Low (above 8001')</span>
+                            ></div> <span class="desc">Moderate (above 8001')</span>
                         </li>
                     
                         <li class="tw-py-1 ntl">
                             <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
                             
-                                data-color1="#50b848"
+                                data-color1="#fff200"
                             
-                            ></div> <span class="desc">Low (6501' to 8000')</span>
+                            ></div> <span class="desc">Moderate (6501' to 8000')</span>
                         </li>
                     
                         <li class="tw-py-1 btl">
@@ -606,6 +559,50 @@ css_includes:
             
 
             
+            <div class="avy-layer">
+            <h3 class="avy-layer-title">Avalanche Problems</h3>
+            <dl class="tw-text-sm tw-m-0">
+                
+                <div class="avy-problem">
+                    <dt>
+                        <strong>Wet Loose</strong>
+                    </dt>
+                    <dd class="tw-ml-0">
+                        <div class="tooltip avy-copy"><a data-clipboard-text="a158-158e6501-8000f A200FF&#10;a158-158e0-6500f A200FF" onclick="clickFunc(this, 'problem-1-tooltip-WAC-2984'); return false;" onmouseout="outFunc('problem-1-tooltip-WAC-2984')" onblur="outFunc('problem-1-tooltip-WAC-2984')" href="#" role="button" aria-label="Copy Wet Loose rules"><span class="tooltiptext" id="problem-1-tooltip-WAC-2984" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-WAC-2984">
+                        
+                            <li class="tw-py-1 ntl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#A200FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#A200FF"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#A200FF"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#A200FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">All aspects (6501' to 8000')</span>
+                            </li>
+                        
+                            <li class="tw-py-1 btl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#A200FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#A200FF"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#A200FF"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#A200FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">All aspects (below 6500')</span>
+                            </li>
+                        
+                        </ul>
+                    </dd>
+                </div>
+                
+                <div class="avy-problem">
+                    <dt>
+                        <strong>Wind Slab</strong>
+                    </dt>
+                    <dd class="tw-ml-0">
+                        <div class="tooltip avy-copy"><a data-clipboard-text="a158-158e8001-20310f 0000FF" onclick="clickFunc(this, 'problem-2-tooltip-WAC-2984'); return false;" onmouseout="outFunc('problem-2-tooltip-WAC-2984')" onblur="outFunc('problem-2-tooltip-WAC-2984')" href="#" role="button" aria-label="Copy Wind Slab rules"><span class="tooltiptext" id="problem-2-tooltip-WAC-2984" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-WAC-2984">
+                        
+                            <li class="tw-py-1 atl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#0000FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#0000FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#0000FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#0000FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#0000FF"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#0000FF"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#0000FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#0000FF"/></svg> <span class="desc">All aspects (above 8001')</span>
+                            </li>
+                        
+                        </ul>
+                    </dd>
+                </div>
+                
+            </dl>
+            <details class="avy-howto"><summary>How to use these <span class="tw-sr-only">problem </span>layers</summary><div class="avy-howto-body"><p>Problem aspects and elevations show where the forecaster expects each problem to be most widespread or most sensitive, not hard boundaries. A problem can also exist on neighboring aspects and elevations, and unshaded slopes aren't free of it.</p><p>Gullies, ridges and convex rolls face many directions within one slope, so one slope can fall partly inside and partly outside the shading. A slope outside the shading can still be threatened by a shaded slope above it. Read the forecast's problem description for likelihood, size and distribution.</p></div></details>
+            </div>
+            
             
             </section>
             
@@ -615,7 +612,7 @@ css_includes:
             <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             
             <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Friday, December 18, 2026 7:00AM
+                <strong>Issued at:</strong> Saturday, December 19, 2026 7:00AM
             </p>
             
             
@@ -627,7 +624,7 @@ css_includes:
             
         </div>
         
-        <div id="WAC-2982-report" class="avy-zone tw-hidden" data-id="WAC-2982" data-color="#50b848" data-published="Friday, December 18, 2026 7:00AM">
+        <div id="WAC-2982-report" class="avy-zone tw-hidden" data-id="WAC-2982" data-color="#fff200" data-published="Saturday, December 19, 2026 7:00AM">
             
             <section class="avy-layers" aria-label="CalTopo layers">
             
@@ -638,23 +635,23 @@ css_includes:
                     <strong>Avalanche Danger</strong>
                 </dt>
                 <dd class="tw-ml-0">
-                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e8001-20310f 50b848&#10;a0-0e6501-8000f 50b848&#10;a0-0e0-6500f 50b848" onclick="clickFunc(this, 'danger-tooltip-WAC-2982'); return false;" onmouseout="outFunc('danger-tooltip-WAC-2982')" onblur="outFunc('danger-tooltip-WAC-2982')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-WAC-2982" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e8001-20310f fff200&#10;a0-0e6501-8000f fff200&#10;a0-0e0-6500f 50b848" onclick="clickFunc(this, 'danger-tooltip-WAC-2982'); return false;" onmouseout="outFunc('danger-tooltip-WAC-2982')" onblur="outFunc('danger-tooltip-WAC-2982')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-WAC-2982" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
                     <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-WAC-2982">
                     
                         <li class="tw-py-1 atl">
                             <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
                             
-                                data-color1="#50b848"
+                                data-color1="#fff200"
                             
-                            ></div> <span class="desc">Low (above 8001')</span>
+                            ></div> <span class="desc">Moderate (above 8001')</span>
                         </li>
                     
                         <li class="tw-py-1 ntl">
                             <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
                             
-                                data-color1="#50b848"
+                                data-color1="#fff200"
                             
-                            ></div> <span class="desc">Low (6501' to 8000')</span>
+                            ></div> <span class="desc">Moderate (6501' to 8000')</span>
                         </li>
                     
                         <li class="tw-py-1 btl">
@@ -673,6 +670,50 @@ css_includes:
             
 
             
+            <div class="avy-layer">
+            <h3 class="avy-layer-title">Avalanche Problems</h3>
+            <dl class="tw-text-sm tw-m-0">
+                
+                <div class="avy-problem">
+                    <dt>
+                        <strong>Wet Loose</strong>
+                    </dt>
+                    <dd class="tw-ml-0">
+                        <div class="tooltip avy-copy"><a data-clipboard-text="a158-158e6501-8000f A200FF&#10;a158-158e0-6500f A200FF" onclick="clickFunc(this, 'problem-1-tooltip-WAC-2982'); return false;" onmouseout="outFunc('problem-1-tooltip-WAC-2982')" onblur="outFunc('problem-1-tooltip-WAC-2982')" href="#" role="button" aria-label="Copy Wet Loose rules"><span class="tooltiptext" id="problem-1-tooltip-WAC-2982" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-WAC-2982">
+                        
+                            <li class="tw-py-1 ntl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#A200FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#A200FF"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#A200FF"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#A200FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">All aspects (6501' to 8000')</span>
+                            </li>
+                        
+                            <li class="tw-py-1 btl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#A200FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#A200FF"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#A200FF"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#A200FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">All aspects (below 6500')</span>
+                            </li>
+                        
+                        </ul>
+                    </dd>
+                </div>
+                
+                <div class="avy-problem">
+                    <dt>
+                        <strong>Wind Slab</strong>
+                    </dt>
+                    <dd class="tw-ml-0">
+                        <div class="tooltip avy-copy"><a data-clipboard-text="a158-158e8001-20310f 0000FF" onclick="clickFunc(this, 'problem-2-tooltip-WAC-2982'); return false;" onmouseout="outFunc('problem-2-tooltip-WAC-2982')" onblur="outFunc('problem-2-tooltip-WAC-2982')" href="#" role="button" aria-label="Copy Wind Slab rules"><span class="tooltiptext" id="problem-2-tooltip-WAC-2982" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-WAC-2982">
+                        
+                            <li class="tw-py-1 atl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#0000FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#0000FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#0000FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#0000FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#0000FF"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#0000FF"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#0000FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#0000FF"/></svg> <span class="desc">All aspects (above 8001')</span>
+                            </li>
+                        
+                        </ul>
+                    </dd>
+                </div>
+                
+            </dl>
+            <details class="avy-howto"><summary>How to use these <span class="tw-sr-only">problem </span>layers</summary><div class="avy-howto-body"><p>Problem aspects and elevations show where the forecaster expects each problem to be most widespread or most sensitive, not hard boundaries. A problem can also exist on neighboring aspects and elevations, and unshaded slopes aren't free of it.</p><p>Gullies, ridges and convex rolls face many directions within one slope, so one slope can fall partly inside and partly outside the shading. A slope outside the shading can still be threatened by a shaded slope above it. Read the forecast's problem description for likelihood, size and distribution.</p></div></details>
+            </div>
+            
             
             </section>
             
@@ -682,7 +723,7 @@ css_includes:
             <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             
             <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Friday, December 18, 2026 7:00AM
+                <strong>Issued at:</strong> Saturday, December 19, 2026 7:00AM
             </p>
             
             
@@ -694,7 +735,7 @@ css_includes:
             
         </div>
         
-        <div id="WAC-2983-report" class="avy-zone tw-hidden" data-id="WAC-2983" data-color="#50b848" data-published="Friday, December 18, 2026 7:00AM">
+        <div id="WAC-2983-report" class="avy-zone tw-hidden" data-id="WAC-2983" data-color="#fff200" data-published="Saturday, December 19, 2026 7:00AM">
             
             <section class="avy-layers" aria-label="CalTopo layers">
             
@@ -705,23 +746,23 @@ css_includes:
                     <strong>Avalanche Danger</strong>
                 </dt>
                 <dd class="tw-ml-0">
-                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e8001-20310f 50b848&#10;a0-0e6501-8000f 50b848&#10;a0-0e0-6500f 50b848" onclick="clickFunc(this, 'danger-tooltip-WAC-2983'); return false;" onmouseout="outFunc('danger-tooltip-WAC-2983')" onblur="outFunc('danger-tooltip-WAC-2983')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-WAC-2983" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                    <div class="tooltip avy-copy"><a data-clipboard-text="a0-0e8001-20310f fff200&#10;a0-0e6501-8000f fff200&#10;a0-0e0-6500f 50b848" onclick="clickFunc(this, 'danger-tooltip-WAC-2983'); return false;" onmouseout="outFunc('danger-tooltip-WAC-2983')" onblur="outFunc('danger-tooltip-WAC-2983')" href="#" role="button" aria-label="Copy danger rules"><span class="tooltiptext" id="danger-tooltip-WAC-2983" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
                     <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-WAC-2983">
                     
                         <li class="tw-py-1 atl">
                             <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
                             
-                                data-color1="#50b848"
+                                data-color1="#fff200"
                             
-                            ></div> <span class="desc">Low (above 8001')</span>
+                            ></div> <span class="desc">Moderate (above 8001')</span>
                         </li>
                     
                         <li class="tw-py-1 ntl">
                             <div style="clear: both;" class="dynamic-color tw-float-left tw-mr-2 tw-h-4 tw-w-4"
                             
-                                data-color1="#50b848"
+                                data-color1="#fff200"
                             
-                            ></div> <span class="desc">Low (6501' to 8000')</span>
+                            ></div> <span class="desc">Moderate (6501' to 8000')</span>
                         </li>
                     
                         <li class="tw-py-1 btl">
@@ -740,6 +781,50 @@ css_includes:
             
 
             
+            <div class="avy-layer">
+            <h3 class="avy-layer-title">Avalanche Problems</h3>
+            <dl class="tw-text-sm tw-m-0">
+                
+                <div class="avy-problem">
+                    <dt>
+                        <strong>Wet Loose</strong>
+                    </dt>
+                    <dd class="tw-ml-0">
+                        <div class="tooltip avy-copy"><a data-clipboard-text="a158-158e6501-8000f A200FF&#10;a158-158e0-6500f A200FF" onclick="clickFunc(this, 'problem-1-tooltip-WAC-2983'); return false;" onmouseout="outFunc('problem-1-tooltip-WAC-2983')" onblur="outFunc('problem-1-tooltip-WAC-2983')" href="#" role="button" aria-label="Copy Wet Loose rules"><span class="tooltiptext" id="problem-1-tooltip-WAC-2983" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-WAC-2983">
+                        
+                            <li class="tw-py-1 ntl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#A200FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#A200FF"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#A200FF"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#A200FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">All aspects (6501' to 8000')</span>
+                            </li>
+                        
+                            <li class="tw-py-1 btl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#A200FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#A200FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#A200FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#A200FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#A200FF"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#A200FF"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#A200FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#A200FF"/></svg> <span class="desc">All aspects (below 6500')</span>
+                            </li>
+                        
+                        </ul>
+                    </dd>
+                </div>
+                
+                <div class="avy-problem">
+                    <dt>
+                        <strong>Wind Slab</strong>
+                    </dt>
+                    <dd class="tw-ml-0">
+                        <div class="tooltip avy-copy"><a data-clipboard-text="a158-158e8001-20310f 0000FF" onclick="clickFunc(this, 'problem-2-tooltip-WAC-2983'); return false;" onmouseout="outFunc('problem-2-tooltip-WAC-2983')" onblur="outFunc('problem-2-tooltip-WAC-2983')" href="#" role="button" aria-label="Copy Wind Slab rules"><span class="tooltiptext" id="problem-2-tooltip-WAC-2983" aria-live="polite">Copy rules</span><img style="width: 15px;" src="/assets/images/svg/copy-icon.svg" alt=""></a></div>
+                        <ul class="tw-list-none tw-pl-0 tw-mt-1 tw-mb-0 tw-font-mono tw-text-xs rules-WAC-2983">
+                        
+                            <li class="tw-py-1 atl">
+                                <svg class="avy-rose tw-float-left tw-mr-2" style="clear: both;" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 10L6.36 1.22A9.5 9.5 0 0 1 13.64 1.22Z" fill="#0000FF"/><path d="M10 10L13.64 1.22A9.5 9.5 0 0 1 18.78 6.36Z" fill="#0000FF"/><path d="M10 10L18.78 6.36A9.5 9.5 0 0 1 18.78 13.64Z" fill="#0000FF"/><path d="M10 10L18.78 13.64A9.5 9.5 0 0 1 13.64 18.78Z" fill="#0000FF"/><path d="M10 10L13.64 18.78A9.5 9.5 0 0 1 6.36 18.78Z" fill="#0000FF"/><path d="M10 10L6.36 18.78A9.5 9.5 0 0 1 1.22 13.64Z" fill="#0000FF"/><path d="M10 10L1.22 13.64A9.5 9.5 0 0 1 1.22 6.36Z" fill="#0000FF"/><path d="M10 10L1.22 6.36A9.5 9.5 0 0 1 6.36 1.22Z" fill="#0000FF"/></svg> <span class="desc">All aspects (above 8001')</span>
+                            </li>
+                        
+                        </ul>
+                    </dd>
+                </div>
+                
+            </dl>
+            <details class="avy-howto"><summary>How to use these <span class="tw-sr-only">problem </span>layers</summary><div class="avy-howto-body"><p>Problem aspects and elevations show where the forecaster expects each problem to be most widespread or most sensitive, not hard boundaries. A problem can also exist on neighboring aspects and elevations, and unshaded slopes aren't free of it.</p><p>Gullies, ridges and convex rolls face many directions within one slope, so one slope can fall partly inside and partly outside the shading. A slope outside the shading can still be threatened by a shaded slope above it. Read the forecast's problem description for likelihood, size and distribution.</p></div></details>
+            </div>
+            
             
             </section>
             
@@ -749,7 +834,7 @@ css_includes:
             <div class="tw-bg-near-white tw-rounded tw-px-4 tw-py-2 tw-mt-4 tw-text-center tw-text-black/60">
             
             <p class="tw-text-xs ns:tw-text-sm tw-font-mono tw-mt-1 tw-mb-2">
-                <strong>Issued at:</strong> Friday, December 18, 2026 7:00AM
+                <strong>Issued at:</strong> Saturday, December 19, 2026 7:00AM
             </p>
             
             
