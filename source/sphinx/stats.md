@@ -7,7 +7,7 @@ masthead_url: /sphinx/
 width: full
 title: Sphinx Ecosystem Stats
 title_override: Stats
-description: "Charts of the Sphinx ecosystem: new extensions and themes per year, GitHub stars against PyPI downloads, how 763 packages score, OpenSSF Scorecard results, and open issues and pull requests in Sphinx itself."
+description: "Charts of the Sphinx ecosystem: new extensions and themes per year, GitHub stars against PyPI downloads, how 771 packages score, OpenSSF Scorecard results, and open issues and pull requests in Sphinx itself."
 permalink: /sphinx/stats
 js_includes:
   - sphinxStats.js
@@ -27,13 +27,13 @@ js_includes:
     <h2 class="avy-layer-title" id="sphinx-activity">Open Sphinx issues and pull requests</h2>
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
-        <li><span class="sphinx-chart-swatch sphinx-history-issues"></span> Issues <b id="sphinx-history-issues">1057</b></li>
-        <li><span class="sphinx-chart-swatch sphinx-history-prs"></span> Pull requests <b id="sphinx-history-prs">338</b></li>
-        <li class="sphinx-chart-note" id="sphinx-history-date">2026-12-16</li>
+        <li><span class="sphinx-chart-swatch sphinx-history-issues"></span> Issues <b id="sphinx-history-issues">1059</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-history-prs"></span> Pull requests <b id="sphinx-history-prs">365</b></li>
+        <li class="sphinx-chart-note" id="sphinx-history-date">2026-12-23</li>
       </ul>
     </div>
     <div class="sphinx-chart-plot" id="sphinx-history-chart" role="img"
-      aria-label="Line chart of open issues and pull requests in sphinx-doc/sphinx since 2015; 1057 issues and 338 pull requests open on 2026-12-16."></div>
+      aria-label="Line chart of open issues and pull requests in sphinx-doc/sphinx since 2015; 1059 issues and 365 pull requests open on 2026-12-23."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Open issues and pull requests in <a class="fancy-link" href="https://github.com/sphinx-doc/sphinx" rel="noopener">sphinx-doc/sphinx</a> over time, counted every week.</p></div></details>
   </figure>
   </div>
@@ -43,15 +43,15 @@ js_includes:
     <h2 class="avy-layer-title" id="sphinx-growth-heading">New packages per year</h2>
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
-        <li><span class="sphinx-chart-swatch sphinx-type-extension"></span> Extensions <b id="sphinx-growth-extension">530</b></li>
-        <li><span class="sphinx-chart-swatch sphinx-type-theme"></span> Themes <b id="sphinx-growth-theme">166</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-type-extension"></span> Extensions <b id="sphinx-growth-extension">537</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-type-theme"></span> Themes <b id="sphinx-growth-theme">167</b></li>
         <li><span class="sphinx-chart-swatch sphinx-type-domain"></span> Domains <b id="sphinx-growth-domain">28</b></li>
         <li><span class="sphinx-chart-swatch sphinx-type-other"></span> Tools <b id="sphinx-growth-other">46</b></li>
         <li class="sphinx-chart-note" id="sphinx-growth-year">All years</li>
       </ul>
     </div>
     <div class="sphinx-chart-plot" id="sphinx-growth-chart" role="img"
-      aria-label="Stacked bar chart of new Sphinx packages per year, 2009 to 2026; the most, 227, were first released in 2026."></div>
+      aria-label="Stacked bar chart of new Sphinx packages per year, 2009 to 2026; the most, 235, were first released in 2026."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Packages by the year of their first PyPI release. Only packages still on PyPI and listed here are counted, so earlier years run low.</p></div></details>
   </figure>
   </div>
@@ -61,7 +61,7 @@ js_includes:
     <h2 class="avy-layer-title" id="sphinx-scores-heading" data-usage="Packages by score" data-ossf="Repositories by OpenSSF score">Packages by score</h2>
     <div class="sphinx-chart-bar">
       <ul class="sphinx-chart-legend">
-        <li><span class="sphinx-chart-swatch sphinx-score-bar"></span> <span id="sphinx-scores-noun" data-usage="Packages" data-ossf="Repositories">Packages</span> <b id="sphinx-scores-count">763</b></li>
+        <li><span class="sphinx-chart-swatch sphinx-score-bar"></span> <span id="sphinx-scores-noun" data-usage="Packages" data-ossf="Repositories">Packages</span> <b id="sphinx-scores-count">771</b></li>
         <li class="sphinx-chart-note" id="sphinx-scores-note">All scores</li>
       </ul>
       <span class="sphinx-chart-ranges" role="group" aria-label="Score">
@@ -69,10 +69,10 @@ js_includes:
         <button type="button" data-source="ossf" aria-pressed="false" title="OpenSSF Scorecard security practices">OpenSSF</button>
       </span>
     </div>
-    <div class="sphinx-chart-plot" id="sphinx-scores-chart" role="img" aria-label="Bar chart of 763 packages by score out of 10; the most common score is 7, with 155 packages, and 59 score 9 or 10." data-usage="Bar chart of 763 packages by score out of 10; the most common score is 7, with 155 packages, and 59 score 9 or 10." data-ossf="Bar chart of 185 repositories by OpenSSF Scorecard score out of 10, rounded down; the most common is 3, with 63 repositories, and 5 score 7 or more."></div>
+    <div class="sphinx-chart-plot" id="sphinx-scores-chart" role="img" aria-label="Bar chart of 771 packages by score out of 10; the most common score is 7, with 156 packages, and 59 score 9 or 10." data-usage="Bar chart of 771 packages by score out of 10; the most common score is 7, with 156 packages, and 59 score 9 or 10." data-ossf="Bar chart of 184 repositories by OpenSSF Scorecard score out of 10, rounded down; the most common is 3, with 62 repositories, and 5 score 7 or more."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body">
       <p data-source-text="usage">How many packages get each score out of 10. <a class="fancy-link" href="/sphinx/about#scoring">How packages are scored</a> explains the points. Packages Sphinx installs as its own dependencies aren't scored. OpenSSF switches to the repositories' OpenSSF Scorecard scores.</p>
-      <p data-source-text="ossf" hidden>How many repositories get each <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> score, rounded down, so 3 covers 3.0 to 3.9. Scorecard rates how a GitHub repository is run (code review, pinned dependencies, a security policy, ...), not the package's code, and it isn't part of our score. It only scans some repositories, mostly larger ones, so these are the 185 it has scanned. Packages that share a repository count once. Usage switches back to our score.</p>
+      <p data-source-text="ossf" hidden>How many repositories get each <a class="fancy-link" href="https://scorecard.dev" rel="noopener">OpenSSF Scorecard</a> score, rounded down, so 3 covers 3.0 to 3.9. Scorecard rates how a GitHub repository is run (code review, pinned dependencies, a security policy, ...), not the package's code, and it isn't part of our score. It only scans some repositories, mostly larger ones, so these are the 184 it has scanned. Packages that share a repository count once. Usage switches back to our score.</p>
     </div></details>
   </figure>
   </div>
@@ -86,7 +86,7 @@ js_includes:
       </ul>
     </div>
     <div class="sphinx-chart-plot sphinx-chart-short" id="sphinx-points-chart" role="img"
-      aria-label="Stacked bar chart of the points packages earn from each signal: Downloads, 186 with 0; 204 with 1; 209 with 2; 93 with 3; 38 with 4; 33 with 5. Latest activity, 60 with 0; 105 with 1; 0 with 2; 90 with 3; 508 with 4. PyPI metadata, 101 with 0; 662 with 1."></div>
+      aria-label="Stacked bar chart of the points packages earn from each signal: Downloads, 176 with 0; 212 with 1; 215 with 2; 97 with 3; 36 with 4; 35 with 5. Latest activity, 60 with 0; 106 with 1; 0 with 2; 88 with 3; 517 with 4. PyPI metadata, 100 with 0; 671 with 1."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each bar is one of the three signals in the score, split by how many points packages earn from it. Darker means a larger share of that signal's points. Downloads are worth up to 5 points, latest activity up to 4, and PyPI metadata 1. Point at a segment to see how many packages earn those points.</p></div></details>
   </figure>
   </div>
@@ -103,8 +103,8 @@ js_includes:
       </ul>
     </div>
     <div class="sphinx-chart-plot sphinx-chart-checks" id="sphinx-ossf-checks-chart" role="img"
-      aria-label="Stacked bar chart of how 185 repositories do on each OpenSSF Scorecard check: Binary Artifacts, 1 fail, 1 partly, 183 pass; License, 14 fail, 0 partly, 171 pass; Dangerous Workflow, 0 fail, 0 partly, 147 pass, 38 not scored; Packaging, 0 fail, 0 partly, 60 pass, 125 not scored; Maintained, 105 fail, 42 partly, 38 pass; Token Permissions, 100 fail, 14 partly, 33 pass, 38 not scored; Security Policy, 170 fail, 0 partly, 15 pass; Pinned Dependencies, 108 fail, 27 partly, 13 pass, 37 not scored; Code Review, 108 fail, 67 partly, 9 pass, 1 not scored; SAST, 172 fail, 3 partly, 8 pass, 2 not scored; Signed Releases, 27 fail, 2 partly, 5 pass, 151 not scored; Branch Protection, 96 fail, 21 partly, 4 pass, 64 not scored; CII Best Practices, 182 fail, 3 partly, 0 pass; Fuzzing, 185 fail, 0 partly, 0 pass."></div>
-    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each bar is one Scorecard check across the 185 scanned repositories, most passing first. A check passes at 8 to 10 out of 10, partly passes at 1 to 7, and fails at 0. Not scored means Scorecard couldn't tell, often because the check doesn't apply. Checks Scorecard runs on only a few repositories (CI tests, vulnerabilities, ...) are left out. Point at a segment to see how many repositories it covers; package pages list each repository's checks and why they scored that.</p></div></details>
+      aria-label="Stacked bar chart of how 184 repositories do on each OpenSSF Scorecard check: Binary Artifacts, 1 fail, 1 partly, 182 pass; License, 14 fail, 0 partly, 170 pass; Dangerous Workflow, 0 fail, 0 partly, 146 pass, 38 not scored; Packaging, 0 fail, 0 partly, 60 pass, 124 not scored; Maintained, 104 fail, 42 partly, 38 pass; Token Permissions, 99 fail, 14 partly, 33 pass, 38 not scored; Security Policy, 169 fail, 0 partly, 15 pass; Pinned Dependencies, 107 fail, 27 partly, 13 pass, 37 not scored; Code Review, 109 fail, 65 partly, 9 pass, 1 not scored; SAST, 172 fail, 2 partly, 8 pass, 2 not scored; Signed Releases, 27 fail, 2 partly, 5 pass, 150 not scored; Branch Protection, 95 fail, 21 partly, 4 pass, 64 not scored; CII Best Practices, 181 fail, 3 partly, 0 pass; Fuzzing, 184 fail, 0 partly, 0 pass."></div>
+    <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each bar is one Scorecard check across the 184 scanned repositories, most passing first. A check passes at 8 to 10 out of 10, partly passes at 1 to 7, and fails at 0. Not scored means Scorecard couldn't tell, often because the check doesn't apply. Checks Scorecard runs on only a few repositories (CI tests, vulnerabilities, ...) are left out. Point at a segment to see how many repositories it covers; package pages list each repository's checks and why they scored that.</p></div></details>
   </figure>
   </div>
 
@@ -117,7 +117,7 @@ js_includes:
         <li><button type="button" class="sphinx-trend-toggle" data-type="theme" aria-pressed="true" title="Show or hide themes"><span class="sphinx-chart-swatch sphinx-type-theme"></span> Themes</button></li>
         <li><button type="button" class="sphinx-trend-toggle" data-type="domain" aria-pressed="true" title="Show or hide domains"><span class="sphinx-chart-swatch sphinx-type-domain"></span> Domains</button></li>
         <li><button type="button" class="sphinx-trend-toggle" data-type="other" aria-pressed="true" title="Show or hide tools"><span class="sphinx-chart-swatch sphinx-type-other"></span> Tools</button></li>
-        <li class="sphinx-chart-note" id="sphinx-scatter-note">608 packages</li>
+        <li class="sphinx-chart-note" id="sphinx-scatter-note">617 packages</li>
       </ul>
       <span class="sphinx-chart-ranges" id="sphinx-scatter-ranges" role="group" aria-label="Latest release or push">
         <button type="button" data-years="1" aria-pressed="false">1y</button>
@@ -127,7 +127,7 @@ js_includes:
       </span>
     </div>
     <div class="sphinx-chart-plot sphinx-chart-tall" id="sphinx-scatter-chart" role="img"
-      aria-label="Scatter plot of GitHub stars against monthly PyPI downloads for 608 Sphinx packages."></div>
+      aria-label="Scatter plot of GitHub stars against monthly PyPI downloads for 617 Sphinx packages."></div>
     <details class="avy-howto"><summary>How to read this chart</summary><div class="avy-howto-body"><p>Each dot is a package with a GitHub repository, placed by its stars and its PyPI downloads over the last 30 days. Both scales are logarithmic, so packages with no stars or downloads sit on the axes. Packages without a GitHub repository, and ones Sphinx installs as its own dependencies, are left out. Stars belong to the repository, so when packages share one, only the most downloaded of them is shown. Stars aren't part of the score. Select a type in the legend to show or hide its packages. The buttons keep only packages with a release or a push to their repository in the last 1, 2, or 4 years. Point at a dot to see the package, and click it to open the package's page; on a touch screen, tap once to see it and again to open it.</p></div></details>
   </figure>
   </div>
@@ -139,6 +139,6 @@ js_includes:
   <nav><a class="sphinx-footer-home" href="/sphinx/">Sphinx ecosystem</a>
     <a href="/sphinx/packages">All packages</a><a href="/sphinx/#categories">Categories</a><a
       href="/sphinx/dependencies">Dependency graph</a><a href="/sphinx/stats">Stats</a><a href="/sphinx/about">About this data</a></nav>
-  <p>Data from PyPI and GitHub, updated Dec 16, 2026</p>
+  <p>Data from PyPI and GitHub, updated Dec 23, 2026</p>
 </footer>
 </section>
