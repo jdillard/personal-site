@@ -140,7 +140,7 @@ css_includes:
 <div class="tw-flex tw-flex-col ns:tw-flex-row tw-mt-8">
     <div id="regional_zones" class="tw-px-4 tw-w-full ns:tw-w-1/2">
         
-        <div id="MWAC-2355-report" class="avy-zone" data-id="MWAC-2355" data-color="#939598" data-published="Monday, December 21, 2026 6:43AM">
+        <div id="MWAC-2355-report" class="avy-zone" data-id="MWAC-2355" data-color="#939598" data-published="Sunday, December 27, 2026 7:10AM">
             
             
             
